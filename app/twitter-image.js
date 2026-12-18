@@ -15,19 +15,19 @@ export default function Image() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#FDF9F1',
+          background: '#FFF9E6',
           padding: '72px 80px',
-          borderLeft: '24px solid #003752',
+          borderLeft: '24px solid #FF6B1A',
         }}
       >
-        <div style={{ display: 'flex', fontSize: 34, color: '#006A63', letterSpacing: 2 }}>DIGITALVALENCIA.COM</div>
+        <div style={{ display: 'flex', fontSize: 34, color: '#00756B', letterSpacing: 2 }}>DIGITALVALENCIA.COM</div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ display: 'flex', fontSize: 92, fontWeight: 700, color: '#003752', lineHeight: 1.05 }}>Digital Valencia</div>
-          <div style={{ display: 'flex', fontSize: 40, color: '#1C1C17', marginTop: 24, maxWidth: 950 }}>
+          <div style={{ display: 'flex', fontSize: 92, fontWeight: 700, color: '#0E1E38', lineHeight: 1.05 }}>Digital Valencia</div>
+          <div style={{ display: 'flex', fontSize: 40, color: '#0E1E38', marginTop: 24, maxWidth: 950 }}>
             Precios, agencias, ayudas y eventos para hacer negocio digital en Valencia.
           </div>
         </div>
-        <div style={{ display: 'flex', fontSize: 26, color: '#1C1C17' }}>Un proyecto del grupo BeTranslated</div>
+        <div style={{ display: 'flex', fontSize: 26, color: '#0E1E38' }}>Un proyecto del grupo BeTranslated</div>
       </div>
     ),
     { ...size }

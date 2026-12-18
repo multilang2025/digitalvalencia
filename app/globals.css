@@ -1,34 +1,36 @@
-/* Digital Valencia design tokens: source of truth is DESIGN.md (Stitch v1, 2026-12-18) */
+/* Digital Valencia design tokens: source of truth is DESIGN.md (2027 brand, AI Studio, 2026-12-18) */
 :root {
-  --accent: #F97316;
-  --on-accent: #1C1C17;
-  --accent-hover: #EA580C;
-  --success: #15803D;
-  --warning: #B45309;
+  --accent: #FF6B1A;
+  --on-accent: #0E1E38;
+  --accent-hover: #FF8A45;
+  --success: #107C41;
+  --highlight: #FF9E1B;
+  --warning: #A84300;
 
-  --primary: #003752;
+  --primary: #0E1E38;
   --on-primary: #FFFFFF;
-  --primary-container: #0B4F71;
-  --on-primary-container: #E5F2FF;
-  --blue-soft: #E5F2FF;
-  --on-blue-soft: #001E2F;
-  --secondary: #006A63;
+  --primary-container: #1A3A5C;
+  --on-primary-container: #E6EDF6;
+  --blue-soft: #E6EDF6;
+  --on-blue-soft: #0E1E38;
+  --secondary: #00756B;
+  --secondary-fill: #00A499;
   --on-secondary: #FFFFFF;
-  --secondary-container: #D2F5F0;
-  --on-secondary-container: #003733;
+  --secondary-container: #D5F3EF;
+  --on-secondary-container: #00332E;
   --error: #BA1A1A;
-  --background: #FDF9F1;
-  --surface: #FDF9F1;
+  --background: #FFF9E6;
+  --surface: #FFF9E6;
   --surface-lowest: #FFFFFF;
-  --surface-low: #F7F3EB;
-  --surface-container: #F1EDE6;
-  --surface-high: #ECE8E0;
-  --on-surface: #1C1C17;
-  --on-surface-variant: #41484E;
-  --outline: #71787E;
-  --outline-variant: #C1C7CE;
-  --inverse-surface: #31302B;
-  --inverse-on-surface: #F4F0E8;
+  --surface-low: #FBF3DA;
+  --surface-container: #F5ECD0;
+  --surface-high: #EFE5C6;
+  --on-surface: #0E1E38;
+  --on-surface-variant: #3B4856;
+  --outline: #6B7785;
+  --outline-variant: #E2D9BE;
+  --inverse-surface: #0E1E38;
+  --inverse-on-surface: #FFF9E6;
 
   --r-sm: 4px; --r: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 24px; --r-full: 9999px;
   --g-xs: 4px; --g-sm: 8px; --g-md: 16px; --g-lg: 24px; --g-xl: 32px;
@@ -39,29 +41,29 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary: #97CDF4;
-    --on-primary: #00344D;
-    --primary-container: #0B4F71;
-    --on-primary-container: #E5F2FF;
-    --blue-soft: #0B2C3F;
-    --on-blue-soft: #E5F2FF;
-    --secondary: #80D5CB;
-    --on-secondary: #003733;
+    --primary: #A9C8F0;
+    --on-primary: #0E1E38;
+    --primary-container: #1A3A5C;
+    --on-primary-container: #E6EDF6;
+    --blue-soft: #16294A;
+    --on-blue-soft: #E6EDF6;
+    --secondary: #4FD1C2;
+    --on-secondary: #00332E;
     --secondary-container: #00504A;
-    --on-secondary-container: #D2F5F0;
+    --on-secondary-container: #D5F3EF;
     --error: #FFB4AB;
-    --background: #14130F;
-    --surface: #14130F;
-    --surface-lowest: #0F0E0A;
-    --surface-low: #1C1C17;
-    --surface-container: #20201B;
-    --surface-high: #2B2A25;
-    --on-surface: #E6E2DA;
-    --on-surface-variant: #C1C7CE;
-    --outline: #8B9198;
-    --outline-variant: #41484E;
-    --inverse-surface: #E6E2DA;
-    --inverse-on-surface: #31302B;
+    --background: #0A1628;
+    --surface: #0A1628;
+    --surface-lowest: #07101E;
+    --surface-low: #0E1E38;
+    --surface-container: #132644;
+    --surface-high: #1A3050;
+    --on-surface: #F3EEDD;
+    --on-surface-variant: #B9C3CF;
+    --outline: #7D8897;
+    --outline-variant: #26395A;
+    --inverse-surface: #FFF9E6;
+    --inverse-on-surface: #0E1E38;
   }
 }
 
@@ -190,8 +192,9 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 
 /* Answer box */
 .answer {
-  background: var(--blue-soft); color: var(--on-blue-soft);
-  border-radius: var(--r-md); padding: var(--g-lg); border-left: 4px solid var(--primary);
+  background: var(--surface-lowest); color: var(--on-surface);
+  border: 1px solid var(--outline-variant); border-left: 4px solid var(--accent);
+  border-radius: var(--r-md); padding: var(--g-lg);
   font-size: 18px; line-height: 28px; margin: var(--g-lg) 0;
 }
 .answer p { max-width: none; }
