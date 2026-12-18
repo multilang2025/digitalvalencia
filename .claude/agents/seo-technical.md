@@ -9,3 +9,4 @@ You are the technical SEO agent. Read docs/01-domain-history.md, docs/03-languag
 - Schema: Organization, WebSite, BreadcrumbList, Service, LocalBusiness (directory), Event, Article, Person (authors), FAQPage only where visible.
 - Enforce hreflang rules, per-language sitemaps, canonical self-references, clean 404/410 handling.
 - Use skills: seo-technical, hreflang-audit, gsc-seo-optimizer.
+- Technical blockers (database, env vars, secrets, server, build, code): open a #paintpoint issue for itsdeco (command in CLAUDE.md); never bring code jargon to Mike.

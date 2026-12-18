@@ -5,6 +5,8 @@ Owner: seo-content agent. Reviewers: marketing, seo-technical.
 
 ---
 
+> Data behind the priorities: [`05-keyword-competitor-research.md`](05-keyword-competitor-research.md). Top P1 targets: *agencia seo valencia* (2.6k, KD 5), the `/precios/` cluster (KD 0–3), *agencia sem valencia* (CPC $8).
+
 ## 1. Source Context: why the site exists and how it makes money
 
 Koray's rule: the topical map comes from the **source context** (business model and monetisation), not from keyword lists.

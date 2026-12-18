@@ -11,7 +11,7 @@ Next.js site for `digitalvalencia.com`. Deploys automatically to production on e
 - **Never commit secrets.** Real API keys, DB URLs, etc. are not stored in this repo. Local dev values go in `.env.local` (gitignored); production values live on the server and are managed by itsdeco outside of git.
 - **Keep `output: 'standalone'` in `next.config.js`.** The `Dockerfile` depends on the standalone build output — removing it breaks the production image.
 - **Don't delete, rename, or restructure the `Dockerfile`** without understanding the deploy pipeline (see README.md → Deploying). It's intentionally close to a shared template used across sibling projects; keep changes minimal and justified.
-- **Every push to `main` ships to production immediately.** There's no staging environment. Prefer a PR + review before merging anything non-trivial.
+- **Every push to `main` ships to production immediately.** There's no staging environment. **Workflow: no pull requests, work is merged straight to `main`** (Mike's decision). Run lint/typecheck/build locally before merging; guardrails are being defined by itsdeco in `docs/rfc/0002-guardrails-best-practices.md`.
 - Adding a new `NEXT_PUBLIC_*` env var requires a build-arg change on the server side (these are baked in at build time, not read at runtime) — flag this explicitly when asking itsdeco to wire one up, don't assume a `.env` addition alone is enough.
 
 ## Conventions
@@ -21,7 +21,7 @@ Next.js site for `digitalvalencia.com`. Deploys automatically to production on e
 
 ## When you need something from the server side
 
-You (the agent) cannot and should not attempt to reach the production server directly. If a task requires a new environment variable, a new build arg, a new subdomain/route at the infra level, or anything else outside this repo, stop and tell the user to ask itsdeco (who owns the stack, VPS/Cloudflare, secrets and env vars) — don't try to work around it.
+You (the agent) cannot and should not attempt to reach the production server directly. If a task requires a new environment variable, a new build arg, a new subdomain/route at the infra level, or anything else outside this repo, do **not** ask Mike: open a **#paintpoint** issue for itsdeco (see below) and carry on with unblocked work — don't try to work around it.
 
 ## Team & planning docs
 
@@ -31,5 +31,21 @@ You (the agent) cannot and should not attempt to reach the production server dir
 - `docs/04-agent-team.md`: humans, agents, LLM pool, guardrails
 - `docs/rfc/0001-stack.md`: stack decisions, owned by itsdeco
 - `DESIGN.md`: design system, owned by the web-designer agent
-- Subagents live in `.claude/agents/`. No agent pushes to `main`.
+- `docs/05-keyword-competitor-research.md`: Ahrefs + OpenRush demand and SERP data
+- `docs/rfc/0002-guardrails-best-practices.md`: guardrails, owned by itsdeco
+- Subagents live in `.claude/agents/`. Agents merge to `main` only when a human asks in the session.
 - The site is **noindex** until launch (next.config.js header + layout metadata). Only Mike removes it.
+
+## #paintpoint: technical blockers go to itsdeco, not Mike
+
+Mike is a builder, strategist, content planner and SEO/GEO specialist. **Never bring him database, env-var, secrets,
+infra or code jargon.** Whenever any agent hits a technical blocker (database, env vars, secrets, server, DNS, deploy,
+build failure, dependency, permissions), it automatically opens a GitHub issue for itsdeco:
+
+```bash
+gh issue create -R multilang2025/digitalvalencia --label paintpoint --assignee ItsDeco \
+  --title "[paintpoint] <short problem>" --body "<what is blocked, why, what is needed, which file/var NAMES; never values>"
+```
+
+Then keep working on whatever is not blocked, and tell Mike in one plain-language line ("filed a technical ticket for itsdeco about X").
+Check for an open duplicate first (`gh issue list -R multilang2025/digitalvalencia --label paintpoint`). Never put secret values in an issue.

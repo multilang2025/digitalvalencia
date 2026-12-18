@@ -33,7 +33,7 @@ git push origin main
 
 The server picks up the push via a webhook, runs `git fetch && docker compose build && docker compose up -d`, and the new version is live within a couple minutes. Check the deployed version anytime via the build's `GIT_SHA`/`BUILD_TIME` (baked into the image at build time).
 
-No staging environment exists yet — everything pushed to `main` goes straight to production. Open a PR and get it reviewed before merging if you want a safety net.
+No staging environment exists yet — everything pushed to `main` goes straight to production. Workflow: no pull requests, work is merged straight to `main`. Technical blockers go to itsdeco as `paintpoint` issues (see CLAUDE.md).
 
 ## See also
 

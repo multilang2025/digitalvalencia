@@ -3,7 +3,7 @@
 **Decision owner: itsdeco** · Approver: Mike · Status: **OPEN, waiting for itsdeco**
 
 itsdeco, this is your chance to start a site from scratch. Please fill in every **Decision** line (or replace the
-default) and open a PR. You also own **#paintpoint**, **secrets** and **environment variables**: agents will only
+default) and commit it to `main` (no PRs in this repo). You also own **#paintpoint**, **secrets** and **environment variables**: agents will only
 ever add variable *names* to `.env.example` and ping you for values.
 
 ## What exists today (constraints you may keep or change)
@@ -31,7 +31,7 @@ ever add variable *names* to `.env.example` and ping you for values.
 | 12 | Analytics | GA4 + Consent Mode v2, Ahrefs Web Analytics; cookie banner (CMP) | |
 | 13 | Monitoring | Uptime check + Sentry (errors) + Docker log rotation | |
 | 14 | **Staging** | **Needed**: `staging` branch → staging.digitalvalencia.com (basic-auth, noindex). Today every push to `main` is production | |
-| 15 | CI | GitHub Actions: lint, typecheck, build, Lighthouse CI, link check on PRs | |
+| 15 | CI | GitHub Actions: lint, typecheck, build, Lighthouse CI, link check on every push to `main` | |
 | 16 | Secrets management | `.env` on server only, owned by itsdeco; consider Infisical/Doppler or `sops`; GitHub Actions secrets for CI | |
 | 17 | Backups | DB + media daily, 14-day retention, off-VPS (S3-compatible) | |
 | 18 | Media | Payload uploads → local volume + Cloudflare cache, or R2 | |
@@ -40,7 +40,7 @@ ever add variable *names* to `.env.example` and ping you for values.
 
 ## Env var inventory (names only, itsdeco wires values)
 
-Fill as decided. Agents append here + `.env.example` via PR.
+Fill as decided. Agents append names here + `.env.example` and open a `paintpoint` issue for you.
 
 | Name | Scope | Build-time? | Owner |
 |---|---|---|---|

@@ -8,7 +8,7 @@
 | **itsdeco** | Stack & infra (Hostinger VPS, Docker, deploy webhook, DNS/Cloudflare), **#paintpoint**, **secrets & environment variables** | Architecture, every `.env` value, every credential, server access |
 
 Agents never hold, read, generate or paste secrets. When a task needs a new env var, the agent adds the **name** to
-`.env.example`, opens a PR, and asks itsdeco to wire the value (and the Docker build arg if it is `NEXT_PUBLIC_*`).
+`.env.example` and opens a **#paintpoint** GitHub issue assigned to itsdeco to wire the value (and the Docker build arg if it is `NEXT_PUBLIC_*`).
 
 ## 2. Agent roster (Claude Code subagents in `.claude/agents/`)
 
@@ -22,14 +22,14 @@ Agents never hold, read, generate or paste secrets. When a task needs a new env 
 | `seo-outreach` | Link reclamation, digital PR from studies, local citations, partnerships, event community | `seo/outreach/`, `seo/disavow.txt` (proposes) | Mike (sends anything external) |
 
 **Orchestrator** = the main Claude Code session ("producer"). It reads this file, breaks work into tickets
-(GitHub Issues labelled `agent:<name>`), dispatches subagents, and merges results through PRs. **No agent pushes to `main`**:
-`main` deploys to production. Everything goes through a PR that Mike (content/public) or itsdeco (infra) approves.
+(GitHub Issues labelled `agent:<name>`), dispatches subagents and **merges results straight to `main`** (no pull requests, Mike's decision)
+when Mike asks. `main` deploys to production, so local lint/typecheck/build must pass first. Guardrails: RFC 0002 (itsdeco).
 
 ## 3. External tools & LLM pool: who does what
 
 | Tool | Role | Used by | Input → Output | Never |
 |---|---|---|---|---|
-| **Claude Code (Opus)** | Orchestrator, code, final editor, QA gate | all | tickets → PRs | push to main, touch secrets |
+| **Claude Code (Opus)** | Orchestrator, code, final editor, QA gate | all | tickets → commits on `main` | merge without a human ask, touch secrets |
 | **Claude Design** | UI exploration, high-fidelity prototypes, design-system drafts | web-designer | DESIGN.md + brief → prototypes → back into DESIGN.md | ship code directly |
 | **Google Stitch** | Fast screen variants (mobile/desktop) from a prompt, export to Figma/HTML for reference | web-designer | DESIGN.md tokens → 3–5 variants per template | be the source of truth (DESIGN.md is) |
 | **Pomelli** (Google Labs) | Brand DNA extraction + on-brand social/ad campaign assets once the site is live | marketing | live site URL → brand kit, campaign creatives | publish without Mike |
@@ -41,12 +41,12 @@ Agents never hold, read, generate or paste secrets. When a task needs a new env 
 
 Pipeline for one content page:
 `brief (seo-content/Claude)` → `draft (GLM or Qwen)` → `EAV coverage + style lint (Gemma)` → `fact-check (ChatGPT)` →
-`edit & internal links (Claude)` → `PR` → `Mike approves` → merge.
+`edit & internal links (Claude)` → `Mike approves` → merge to `main`.
 
 ## 4. Cadence
 
-- **Weekly**: orchestrator posts a status report (shipped / blocked / next) to the issue tracker; blockers on secrets/infra go to itsdeco via #paintpoint.
-- **Per cluster**: seo-content opens one PR with the whole cluster (see topical momentum).
+- **Weekly**: orchestrator posts a status report (shipped / blocked / next) to the issue tracker; technical blockers go to itsdeco as **#paintpoint** issues, automatically (see §6).
+- **Per cluster**: seo-content ships the whole cluster in one merge (see topical momentum).
 - **Monthly**: seo-technical crawl + GSC review; seo-outreach link report; marketing KPI report.
 
 ## 5. Guardrails
@@ -56,3 +56,10 @@ Pipeline for one content page:
 3. No fake reviews, fake authors or invented statistics. Every number has a source or our own dataset.
 4. No impersonation of the former site's organisers or brands.
 5. AI-drafted content is always human-edited and carries a real author.
+
+## 6. #paintpoint: technical blockers never reach Mike
+
+Mike is the builder, strategist, content planner and SEO/GEO lead. He does not handle database, env-var, secrets or code issues.
+Any agent that hits one **automatically opens a GitHub issue** in `multilang2025/digitalvalencia`:
+label `paintpoint`, assignee `ItsDeco`, title `[paintpoint] <problem>`, body = what is blocked, impact, what is needed (names only, never values).
+It then continues with unblocked work and reports to Mike in one plain-language sentence. Exact command: CLAUDE.md.
