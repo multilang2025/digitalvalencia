@@ -12,6 +12,7 @@ Next.js site for `digitalvalencia.com`. Deploys automatically to production on e
 - **Keep `output: 'standalone'` in `next.config.js`.** The `Dockerfile` depends on the standalone build output — removing it breaks the production image.
 - **Don't delete, rename, or restructure the `Dockerfile`** without understanding the deploy pipeline (see README.md → Deploying). It's intentionally close to a shared template used across sibling projects; keep changes minimal and justified.
 - **Every push to `main` ships to production immediately.** There's no staging environment. **Workflow: no pull requests, work is merged straight to `main`** (Mike's decision). Run lint/typecheck/build locally before merging; guardrails are being defined by itsdeco in `docs/rfc/0002-guardrails-best-practices.md`.
+- **Redirects are always 301** (Mike's hard rule). Never 302, 307 or 308. In `next.config.js` use `statusCode: 301`, never `permanent: true` (that sends 308). The trailing-slash redirect is done in `proxy.js` with a 301 (`skipTrailingSlashRedirect: true`); don't turn Next's built-in one back on. Server-level redirects (www → apex, http → https) must be 301 too: ask itsdeco via #paintpoint.
 - Adding a new `NEXT_PUBLIC_*` env var requires a build-arg change on the server side (these are baked in at build time, not read at runtime) — flag this explicitly when asking itsdeco to wire one up, don't assume a `.env` addition alone is enough.
 
 ## Conventions

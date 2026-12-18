@@ -2,9 +2,10 @@
 const nextConfig = {
   output: 'standalone', // required by the Dockerfile — do not remove
   trailingSlash: true, // URL plan in docs/02 uses /section/page/
-  // Legacy URLs that still have backlinks (Ahrefs, docs/01 + seo/legacy-redirects.csv). 301 = permanent.
+  skipTrailingSlashRedirect: true, // Next's built-in slash redirect is a 308; proxy.js adds the slash with a 301
+  // Legacy URLs that still have backlinks (Ahrefs, docs/01 + seo/legacy-redirects.csv).
   async redirects() {
-    const r = (source, destination) => ({ source, destination, permanent: true })
+    const r = (source, destination) => ({ source, destination, statusCode: 301 }) // HARD RULE: always 301 (never permanent:true = 308)
     return [
       r('/diva.html', '/eventos/'),
       r('/eventos/analisis-web-2016-no-sin-gtm/', '/guias/analitica-web/google-tag-manager/'),

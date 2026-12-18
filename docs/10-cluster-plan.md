@@ -1,0 +1,99 @@
+# 10 — Cluster plan: every P1 page, its query, links and data needs
+
+Owner: seo-content. Source: `02-topical-map.md` (structure), `05-keyword-competitor-research.md` (demand), `08-sources-of-truth.md` (data).
+This is the production backlog. A page is **built** only when its data rows exist in `data/sourced/` (see `11-sourcing-briefs.md`).
+
+Status: ✅ live (real content) · 🟡 live as prototype (sample data) · ⬜ to build.
+"Needs" = the sourcing file(s) the page waits for (brief ID in `11-sourcing-briefs.md`).
+
+## Linking rules recap (from 02 §5)
+Guide → its service page (anchor = shared attribute). Service → 2–4 guides max. Hub ↔ all children. Child → hub + 2–3 siblings.
+
+---
+
+## Cluster A — Servicios (core, money pages)
+
+Hub `/servicios/` ⬜ · Every service page follows the EAV order in 02 §2 (definition → precio → cómo elegir → proceso → errores → local → proveedores → FAQ → dato único).
+
+| URL | Main query | Status | Links out (guides) | Needs |
+|---|---|---|---|---|
+| /servicios/seo-valencia/ | agencia seo valencia | 🟡 | guias/seo/seo-local, guias/seo/google-business-profile, precios/precio-seo | B1, B2 |
+| /servicios/diseno-web-valencia/ | diseño web valencia | ⬜ | guias/web/wordpress, guias/web/core-web-vitals, precios/precio-pagina-web-valencia | B1, B2 |
+| /servicios/tiendas-online-ecommerce-valencia/ | tienda online valencia | ⬜ | guias/ecommerce/shopify, guias/ecommerce/woocommerce, precios/precio-tienda-online | B1, B2 |
+| /servicios/google-ads-valencia/ | agencia sem valencia | ⬜ | guias/publicidad/google-ads ✅, precios/precio-google-ads | B1, B2 |
+| /servicios/redes-sociales-valencia/ | community manager valencia | ⬜ | guias/redes-sociales/instagram, precios/precio-community-manager | B1, B2 |
+| /servicios/analitica-web-valencia/ | analítica web valencia | ⬜ | guias/analitica-web/google-tag-manager ✅, guias/analitica-web/ga4 | B1 |
+| /servicios/inteligencia-artificial-empresas-valencia/ | ia para empresas valencia | ⬜ | guias/ia/ia-para-pymes, guias/ia/automatizaciones | B1, B6 |
+
+## Cluster B — Precios (core, highest commercial intent, KD 0–3)
+
+Hub `/precios/` ⬜ · Each page: price table by tier, factors, what's included, Valencia vs Spain, sources line. Never publish a price without a source row.
+
+| URL | Main query | Status | Links to service | Needs |
+|---|---|---|---|---|
+| /precios/precio-pagina-web-valencia/ | cuánto cuesta una página web en valencia | 🟡 | diseno-web-valencia | B2 |
+| /precios/precio-seo/ | precio seo | ⬜ | seo-valencia | B2 |
+| /precios/precio-google-ads/ | precio google ads | ⬜ | google-ads-valencia | B2 |
+| /precios/precio-tienda-online/ | precio tienda online | ⬜ | tiendas-online-ecommerce-valencia | B2 |
+| /precios/precio-community-manager/ | precio community manager | ⬜ | redes-sociales-valencia | B2 |
+| /precios/precio-app/ | precio app | ⬜ | desarrollo-apps-valencia (P2) | B2 |
+
+## Cluster C — Directorio (core conversion)
+
+| URL | Status | Needs |
+|---|---|---|
+| /directorio/ + /directorio/<empresa>/ | 🟡 (6 sample profiles) | B1 (real agencies), Mike's own businesses with "Propiedad de Digital Valencia" badge |
+| /directorio/<categoria>/ (seo, diseno-web, google-ads, redes-sociales, ecommerce, ia) | ⬜ | B1 |
+
+## Cluster D — Guías (outer, authority)
+
+Hub `/guias/` ✅ (seed) · Each guide: answer box, steps, mistakes, FAQ, 1 contextual link to its service.
+
+| URL | Main query | Status | Links to service | Needs |
+|---|---|---|---|---|
+| /guias/analitica-web/google-tag-manager/ | google tag manager | ✅ | analitica-web-valencia | — |
+| /guias/analitica-web/ga4/ | google analytics 4 | ⬜ | analitica-web-valencia | — (Google docs) |
+| /guias/analitica-web/consent-mode-v2/ | consent mode v2 | ⬜ | analitica-web-valencia | B5 (legal sources) |
+| /guias/publicidad/google-ads/ | google ads | ✅ | google-ads-valencia | — |
+| /guias/publicidad/meta-ads/ | meta ads | ⬜ | redes-sociales-valencia | — |
+| /guias/seo/seo-local/ | seo local | ⬜ | seo-valencia | — |
+| /guias/seo/google-business-profile/ | google business profile | ⬜ | seo-valencia | — |
+| /guias/seo/seo-para-ia/ | seo para ia / aio | ⬜ | seo-valencia | — |
+| /guias/web/rgpd-lssi-cookies/ | aviso legal cookies web | ⬜ | diseno-web-valencia | B5 |
+| /guias/web/core-web-vitals/ | core web vitals | ⬜ | diseno-web-valencia | — |
+| /guias/ia/ia-para-pymes/ | ia para pymes | ⬜ | inteligencia-artificial-empresas-valencia | B6 |
+
+## Cluster E — Ecosistema (outer, local authority + PR)
+
+Hub `/ecosistema/` ⬜
+
+| URL | Main query | Status | Needs |
+|---|---|---|---|
+| /ecosistema/ayudas-subvenciones/ (hub) | ayudas digitalización valencia | ⬜ | B3 |
+| /ecosistema/ayudas-subvenciones/kit-digital/ | kit digital valencia | 🟡 (amounts to verify) | B3 |
+| /ecosistema/ayudas-subvenciones/ivace-digitaliza/ | ayudas ivace digitalización | ⬜ | B3 |
+| /ecosistema/startups-valencia/ | startups valencia | 🟡 (descriptions to verify) | B4 |
+| /ecosistema/aceleradoras/ | aceleradoras valencia | ⬜ | B4 |
+| /ecosistema/coworkings-valencia/ | coworking valencia | ⬜ | B4 |
+| /ecosistema/formacion/ | máster marketing digital valencia | ⬜ | B7 |
+
+## Cluster F — Eventos (historic continuity)
+
+| URL | Status | Needs |
+|---|---|---|
+| /eventos/ | 🟡 (5 sample events) | B8 (monthly) |
+| /eventos/<año>/<evento>/ | ⬜ (Event schema) | B8 |
+
+## Cluster G — E-E-A-T pages (required before launch)
+
+/sobre-nosotros/ · /metodologia/ · /autores/<autor>/ · /contacto/ — all ⬜. Needs: Mike (real author names, bios, photo). No invented people.
+
+---
+
+## Build order (P1)
+1. Precios cluster (B2) → quickest wins, KD 0–3.
+2. Servicios SEO, diseño web, Google Ads (B1 + B2).
+3. Kit Digital + ayudas hub (B3) — time-sensitive.
+4. Directory with real agencies (B1).
+5. Guides that need no sourcing (GA4, SEO local, GBP, Core Web Vitals) — fill gaps between data drops.
+6. E-E-A-T pages as soon as Mike gives author details.
