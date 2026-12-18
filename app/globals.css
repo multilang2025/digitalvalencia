@@ -137,7 +137,10 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 }
 .site-header .container { display: flex; align-items: center; gap: var(--g-lg); min-height: 68px; }
 .logo { font-family: var(--font-cormorant), Georgia, serif; font-size: 26px; font-weight: 700; color: var(--primary); text-decoration: none; white-space: nowrap; }
-.logo span { color: var(--secondary); }
+.logo { display: inline-flex; align-items: center; gap: 10px; }
+.logo img { display: block; flex: none; }
+.logo-text { font-family: var(--font-lato), system-ui, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.3px; color: var(--primary); }
+.logo-text span { color: inherit; }
 .nav { display: flex; gap: var(--g-lg); margin-left: auto; }
 .nav a { color: var(--on-surface); text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 0; }
 .nav a:hover { color: var(--primary); }

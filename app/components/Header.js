@@ -24,7 +24,8 @@ export default function Header() {
     <header className="site-header">
       <div className="container">
         <Link href="/" className="logo">
-          Digital <span>Valencia</span>
+          <img src="/brand/logo-symbol.svg" alt="" width="36" height="36" />
+          <span className="logo-text">Digital <span>Valencia</span></span>
         </Link>
         <nav className="nav" aria-label="Principal">
           {NAV.map((n) => (

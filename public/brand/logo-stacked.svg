@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230" role="img" aria-label="Digital Valencia">
+  <g transform="translate(110 8)"><g stroke-linejoin="round" stroke-width="4">
+    <path d="M47 6 L88 29 L88 71 L52 92 L60 74 L72 66 L72 40 L58 31 Z" fill="#FF6B1A" stroke="#FF6B1A"/>
+    <path d="M12 46 L34 54 L50 72 L48 92 L12 72 Z" fill="#0E1E38" stroke="#0E1E38"/>
+    <path d="M13 30 L40 14 L48 26 L32 44 L13 38 Z" fill="#FF6B1A" stroke="#FF6B1A"/>
+  </g></g>
+  <text x="150" y="150" text-anchor="middle" font-family="Lato, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" fill="#0E1E38" letter-spacing="-0.5">Digital</text>
+  <text x="150" y="194" text-anchor="middle" font-family="Lato, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" fill="#0E1E38" letter-spacing="-0.5">Valencia</text>
+</svg>

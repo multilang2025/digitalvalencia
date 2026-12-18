@@ -21,7 +21,7 @@ description: "Mediterranean editorial design system for Digital Valencia 2027: C
 
 Concept: a geometric "D" + "V" emblem read as an open sail / Mediterranean sunrise, in Taronger Viu and Blau Marí, beside the "Digital Valencia" wordmark (horizontal lockup, stacked lockup, emblem alone, favicon).
 
-- **Files:** the AI Studio SVGs are not in the repo yet. Store them in `public/brand/` (`logo-horizontal.svg`, `logo-stacked.svg`, `logo-symbol.svg`, `favicon.svg`, `logo-mono-dark.svg`, `logo-mono-light.svg`) once exported, then review before use.
+- **Files:** `public/brand/` — `logo-horizontal.svg`, `logo-stacked.svg`, `logo-symbol.svg`, `favicon.svg` (also `app/icon.svg`, the browser-tab icon), `logo-mono-dark.svg`, `logo-mono-light.svg`. Redrawn by hand from the brand-book board (`design/brand-2027/ai-studio-brand-board.jpg`); the SVG code AI Studio exported did not match its own board and was not used. Header: emblem + "Digital Valencia" in Lato bold (HTML text). Social card: `app/og-card.js`.
 - **Clear space:** 1 × the cap height of the wordmark "D" on all sides.
 - **Minimum size:** horizontal 140px (38 mm print), stacked 90px, emblem 24px (8 mm print), favicon 16/32px.
 - **Colour versions:** full colour on Crema Sol or white; mono Blau Marí on light backgrounds; mono white (or white + Taronger Viu) on Blau Marí.
