@@ -33,6 +33,7 @@ You (the agent) cannot and should not attempt to reach the production server dir
 - `DESIGN.md`: design system, owned by the web-designer agent
 - `docs/05-keyword-competitor-research.md`: Ahrefs + OpenRush demand and SERP data
 - `docs/06-link-plan.md`: competitor backlink gap + progressive link rollout
+- `docs/09-setup-log.md`: log of every account/tool setup step (GSC, GA4, Bing…)
 - `docs/08-sources-of-truth.md`: official data, free APIs, news and event sources for content
 - `docs/07-bt-recipes.md`: skills/recipes inherited from ../BT-Shared and ../BT-Tools (load them from there)
 - **This repo is PUBLIC.** Never commit private business data (own-site network lists, outreach partners, client info, lead data). Keep it in `private/` (gitignored).
