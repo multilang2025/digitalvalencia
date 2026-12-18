@@ -10,9 +10,11 @@ One line per action, newest last. Times CET. Never log passwords, API secrets or
 | 2026-12-18 | GA4 | Tag not installed yet: needs a cookie-consent banner (GDPR, Consent Mode v2) and a build-time variable | #paintpoint issue for itsdeco: https://github.com/multilang2025/digitalvalencia/issues/2 | Claude |
 | 2026-12-18 | GA4 | Tag + self-built ES/EN/VA cookie-consent banner (Consent Mode v2, analytics_storage denied by default, granted on accept) wired into `app/layout.js`; gated behind `NEXT_PUBLIC_GA_MEASUREMENT_ID` so builds without it load nothing. `.env.example` updated, Docker build arg set on the VPS. | Measurement ID **G-CHE8C2CHZH** wired as the server's build arg for `digitalvalencia`. Issue #2 closed. | itsdeco |
 | 2026-12-18 | Bing Webmaster Tools | Opened, rejected optional cookies, reached sign-in choice (Microsoft / Google / Facebook) | **Waiting for Mike to sign in**; then add site via "Import from Google Search Console" (after GSC is verified) or XML file verification | Claude |
+| 2026-12-18 | Search Console | Mike clicked Verify (HTML file method) | Done | Mike |
+| 2026-12-18 | Bing Webmaster Tools | Mike signed in; added `https://digitalvalencia.com/`; verified with `msvalidate.01` meta tag (in `app/layout.js`) + `public/BingSiteAuth.xml` | **Verified.** Keep both files after launch | Claude |
+| 2026-12-18 | GA4 | Started moving the property out of the BeTranslated.es account: new GA account "Digital Valencia" filled in (optional data sharing with Google products and business recommendations turned off) | **Waiting for Mike to accept Google's terms**; then use "Move property" to move 570886793 into it. Measurement ID G-CHE8C2CHZH stays the same | Claude |
 
 ## Open
-- [ ] Mike: Verify in Search Console (URL-prefix or domain property).
-- [ ] Mike: sign in to Bing Webmaster Tools; Claude continues with site add + verification + sitemap.
+- [ ] Mike: accept Google Analytics terms for the new "Digital Valencia" account; Claude then moves the property.
 - [x] itsdeco: GA4 tag + consent banner (issue #2, closed).
 - [ ] Later (seo-technical): submit sitemap to GSC and Bing at launch; IndexNow key (recipe in docs/07).
