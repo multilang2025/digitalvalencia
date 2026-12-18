@@ -33,7 +33,7 @@ export const metadata = {
   },
   description:
     'Guía independiente para hacer negocio digital en Valencia: precios, agencias, Kit Digital y eventos.',
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
   // Search-engine ownership verification (public codes, keep after launch)
   verification: { other: { 'msvalidate.01': 'E272FFC669ED9DC1DECA4D58A67CE372' } },
 }

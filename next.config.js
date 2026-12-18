@@ -20,9 +20,5 @@ const nextConfig = {
       r('/noticias/:path*', '/'),
     ]
   },
-  async headers() {
-    // Placeholder phase: keep the whole site out of search indexes.
-    return [{ source: '/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }]
-  },
 }
 module.exports = nextConfig
