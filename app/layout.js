@@ -3,6 +3,7 @@ import GoogleAnalytics from './GoogleAnalytics'
 import ConsentBanner from './ConsentBanner'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import OrganizationJsonLd from './components/OrganizationJsonLd'
 import './globals.css'
 
 const cormorant = Cormorant_Garamond({
@@ -42,6 +43,7 @@ export default function RootLayout({ children }) {
     <html lang="es" className={`${cormorant.variable} ${lato.variable} ${sourceCode.variable}`}>
       <head>
         <GoogleAnalytics />
+        <OrganizationJsonLd />
       </head>
       <body>
         <div className="proto-bar" role="note">
