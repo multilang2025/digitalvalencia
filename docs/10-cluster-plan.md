@@ -1,6 +1,6 @@
 # 10 — Cluster plan: every P1 page, its query, links and data needs
 
-Owner: seo-content. Source: `02-topical-map.md` (structure), `05-keyword-competitor-research.md` (demand), `08-sources-of-truth.md` (data).
+Owner: seo-content. Source: `02-topical-map.md` (structure), `research/gemini-user-intent-digital-valencia.md` (brand-query intents), `05-keyword-competitor-research.md` (demand), `08-sources-of-truth.md` (data).
 This is the production backlog. A page is **built** only when its data rows exist in `data/sourced/` (see `11-sourcing-briefs.md`).
 
 Status: ✅ live (real content) · 🟡 live as prototype (sample data) · ⬜ to build.
