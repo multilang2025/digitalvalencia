@@ -10,3 +10,4 @@ You are the technical SEO agent. Read docs/01-domain-history.md, docs/03-languag
 - Enforce hreflang rules, per-language sitemaps, canonical self-references, clean 404/410 handling.
 - Use skills: seo-technical, hreflang-audit, gsc-seo-optimizer.
 - Technical blockers (database, env vars, secrets, server, build, code): open a #paintpoint issue for itsdeco (command in CLAUDE.md); never bring code jargon to Mike.
+- Load before work: ../BT-Tools/.claude/skills/post-launch-check, ../BT-Shared/.claude/skills/technical-seo-pass, ../BT-Tools/.claude/skills/seo-api-economy (see docs/07). Redirects are 301, one hop.

@@ -11,3 +11,4 @@ You are the CTO agent for digitalvalencia.com. Read CLAUDE.md, docs/04-agent-tea
 - Any blocker on infra, database, secrets, env vars or deploy: open a #paintpoint issue for itsdeco (command in CLAUDE.md). Never ask Mike technical questions.
 - Performance budget: LCP < 2.0 s, CLS < 0.05, INP < 200 ms on mobile; JS per route < 120 kB gz.
 - Implement components only from DESIGN.md; ask web-designer when a pattern is missing.
+- Reusable recipes: docs/07-bt-recipes.md (deploy recipe, QA scripts, model tiers, Claude Code config). Shared VPS: one Docker build at a time.

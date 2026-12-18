@@ -17,7 +17,7 @@ ever add variable *names* to `.env.example` and ping you for values.
 
 | # | Topic | Default proposal | Decision (itsdeco) |
 |---|---|---|---|
-| 1 | Hosting | Hostinger VPS (KVM), Ubuntu LTS, Docker Compose, Caddy or Traefik for TLS | |
+| 1 | Hosting | Hostinger VPS (KVM), Docker Compose, Traefik + deploy-webhook (same recipe as BT: `../BT-Shared/docs/hebergeurs.md`). Same VPS as BT sites? If so, serialise builds (one at a time) | |
 | 2 | VPS size | KVM 2 (2 vCPU / 8 GB): Next + Postgres + CMS on one box | |
 | 3 | CDN / DNS / WAF | Cloudflare (proxy, caching static, bot fight mode) | |
 | 4 | Framework / language | Next.js 16 + **TypeScript** (placeholder is plain JS) | |

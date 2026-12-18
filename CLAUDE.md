@@ -32,6 +32,9 @@ You (the agent) cannot and should not attempt to reach the production server dir
 - `docs/rfc/0001-stack.md`: stack decisions, owned by itsdeco
 - `DESIGN.md`: design system, owned by the web-designer agent
 - `docs/05-keyword-competitor-research.md`: Ahrefs + OpenRush demand and SERP data
+- `docs/06-link-plan.md`: competitor backlink gap + progressive link rollout
+- `docs/07-bt-recipes.md`: skills/recipes inherited from ../BT-Shared and ../BT-Tools (load them from there)
+- **This repo is PUBLIC.** Never commit private business data (own-site network lists, outreach partners, client info, lead data). Keep it in `private/` (gitignored).
 - `docs/rfc/0002-guardrails-best-practices.md`: guardrails, owned by itsdeco
 - Subagents live in `.claude/agents/`. Agents merge to `main` only when a human asks in the session.
 - The site is **noindex** until launch (next.config.js header + layout metadata). Only Mike removes it.

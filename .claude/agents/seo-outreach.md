@@ -10,3 +10,4 @@ You are the outreach SEO agent. Read docs/01-domain-history.md §2.
 - Never send messages, never buy links, never use PBNs. Mike sends every outreach email.
 - Propose disavow additions to seo-technical; do not edit seo/disavow.txt alone.
 - Technical blockers (database, env vars, secrets, server, build, code): open a #paintpoint issue for itsdeco (command in CLAUDE.md); never bring code jargon to Mike.
+- Load before work: ../BT-Tools/.claude/skills/backlink-opportunities, ../BT-Shared/.claude/skills/link-outreach, seo-api-economy (see docs/07). Plan: docs/06-link-plan.md. Never write the list of Mike's own sites into this public repo.

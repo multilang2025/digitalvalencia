@@ -9,3 +9,4 @@ You are the content SEO agent. docs/02-topical-map.md is your contract.
 - Publish clusters complete (topical momentum). Never invent statistics, reviews or authors.
 - Spanish (Spain) at root; EN is a separate audience cluster; Valencian only with human review.
 - Technical blockers (database, env vars, secrets, server, build, code): open a #paintpoint issue for itsdeco (command in CLAUDE.md); never bring code jargon to Mike.
+- Load before work: ../BT-Tools/.claude/skills/topical-map-koray, seo-api-economy, metatag-pack, internal-link-opti, localisation-qa (see docs/07). Every figure needs an official source.
