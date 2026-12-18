@@ -21,11 +21,11 @@ You are collecting **source-of-truth data** for digitalvalencia.com. You do not 
 ## Briefs
 | ID | File | Best tool | Status |
 |---|---|---|---|
-| B1 | [B1-agencias-manus.md](B1-agencias-manus.md) | Manus (browsing, list building) | open |
-| B2 | [B2-precios-chatgpt.md](B2-precios-chatgpt.md) | Deep research | open |
-| B3 | [B3-ayudas-chatgpt.md](B3-ayudas-chatgpt.md) | Deep research | open |
-| B4 | [B4-ecosistema-startups-manus.md](B4-ecosistema-startups-manus.md) | Manus | open |
-| B5 | [B5-legal-web-chatgpt.md](B5-legal-web-chatgpt.md) | Deep research | open |
-| B6 | [B6-ia-pymes-chatgpt.md](B6-ia-pymes-chatgpt.md) | Deep research | in progress (Codex, 2026-12-18) |
-| B7 | [B7-formacion-manus.md](B7-formacion-manus.md) | Manus | open |
-| B8 | [B8-eventos-manus.md](B8-eventos-manus.md) | Manus (repeat monthly) | open |
+| B1 | [B1-agencias-manus.md](B1-agencias-manus.md) | Manus (browsing, list building) | needs fix (see data/sourced/REVIEW_2026-12-18.md) |
+| B2 | [B2-precios-chatgpt.md](B2-precios-chatgpt.md) | Deep research | done (2026-12-18, 18 rows) |
+| B3 | [B3-ayudas-chatgpt.md](B3-ayudas-chatgpt.md) | Deep research | needs fix (investigación parcial; ver B3_2026-12-18_method.md) |
+| B4 | [B4-ecosistema-startups-manus.md](B4-ecosistema-startups-manus.md) | Manus | needs fix (falta PDF oficial; ver B4_2026-12-18_method.md) |
+| B5 | [B5-legal-web-chatgpt.md](B5-legal-web-chatgpt.md) | Deep research | done (2026-12-18, 12 rows) |
+| B6 | [B6-ia-pymes-chatgpt.md](B6-ia-pymes-chatgpt.md) | Deep research | done (2026-12-18, 11 rows) |
+| B7 | [B7-formacion-manus.md](B7-formacion-manus.md) | Manus | done (2026-12-18, 13 rows) |
+| B8 | [B8-eventos-manus.md](B8-eventos-manus.md) | Manus (repeat monthly) | done (2026-12-18, 7 rows) |

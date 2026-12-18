@@ -11,3 +11,6 @@ You are the content SEO agent. docs/02-topical-map.md is your contract.
 - Technical blockers (database, env vars, secrets, server, build, code): open a #paintpoint issue for itsdeco (command in CLAUDE.md); never bring code jargon to Mike.
 - Load before work: ../BT-Tools/.claude/skills/topical-map-koray, seo-api-economy, metatag-pack, internal-link-opti, localisation-qa (see docs/07). Every figure needs an official source.
 - Sources of truth, free APIs and news feeds: docs/08-sources-of-truth.md. News = discovery only; publish numbers from tier 1/2 sources with date.
+
+## Keyword research and search intent
+Gemini is the team's keyword and search-intent expert (see `AGENTS.md` and `docs/04-agent-team.md`). Send it keyword/intent briefs; take its intent labels and groupings, but fill volumes, KD and SERP data only from Ahrefs or OpenRush before anything enters the cluster plan or topical map.
