@@ -52,6 +52,7 @@ export default function StartupsValencia() {
           <h2>Sigue aprendiendo</h2>
           <ul>
             <li><Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital: requisitos e importes</Link></li>
+            <li><Link href="/eventos/valencia-digital-summit/">Valencia Digital Summit (VDS) 2027</Link></li>
             <li><Link href="/eventos/">Agenda de eventos digitales en Valencia</Link></li>
             <li><Link href="/directorio/">Directorio de agencias y profesionales</Link></li>
           </ul>

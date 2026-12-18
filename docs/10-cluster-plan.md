@@ -82,6 +82,7 @@ Hub `/ecosistema/` ⬜
 | URL | Status | Needs |
 |---|---|---|
 | /eventos/ | 🟡 (5 sample events) | B8 (monthly) |
+| /eventos/valencia-digital-summit/ | ✅ (VDS 2027, 20–21 oct; facts from vds.tech, re-check quarterly) | — |
 | /eventos/<año>/<evento>/ | ⬜ (Event schema) | B8 |
 
 ## Cluster G — E-E-A-T pages (required before launch)
