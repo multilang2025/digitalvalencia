@@ -2,6 +2,23 @@
 const nextConfig = {
   output: 'standalone', // required by the Dockerfile — do not remove
   trailingSlash: true, // URL plan in docs/02 uses /section/page/
+  // Legacy URLs that still have backlinks (Ahrefs, docs/01 + seo/legacy-redirects.csv). 301 = permanent.
+  async redirects() {
+    const r = (source, destination) => ({ source, destination, permanent: true })
+    return [
+      r('/diva.html', '/eventos/'),
+      r('/eventos/analisis-web-2016-no-sin-gtm/', '/guias/analitica-web/google-tag-manager/'),
+      r('/eventos/novedades-google-adwords/', '/guias/publicidad/google-ads/'),
+      r('/eventos/novedades-en-google-adwords/', '/guias/publicidad/google-ads/'),
+      r('/eventos/taller-seo-valencia/', '/servicios/seo-valencia/'),
+      r('/noticias/taller-seo-valencia/', '/servicios/seo-valencia/'),
+      r('/digital-valencia/taller-seo-valencia-abril/', '/servicios/seo-valencia/'),
+      r('/eventos/marketing-digital-en-realidad-virtual-y-startups/', '/ecosistema/startups-valencia/'),
+      // Former organisers' profile pages: never recreated (no people pages for third parties).
+      r('/organizadores/:path*', '/eventos/'),
+      r('/noticias/:path*', '/'),
+    ]
+  },
   async headers() {
     // Placeholder phase: keep the whole site out of search indexes.
     return [{ source: '/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }]
