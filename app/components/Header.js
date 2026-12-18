@@ -10,12 +10,11 @@ export const NAV = [
 ]
 
 function LangSwitcher() {
-  // EN and VA sections don't exist yet (docs/03-language-strategy.md): shown, not linked.
+  // Scope is ES + EN (docs/03). EN section doesn't exist yet: shown, not linked.
   return (
     <div className="lang" aria-label="Idioma">
       <span aria-current="true">ES</span>
       <span title="Próximamente">EN</span>
-      <span title="Pròximament">VA</span>
     </div>
   )
 }

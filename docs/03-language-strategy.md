@@ -1,12 +1,14 @@
 # 03 — Language strategy: what lives in the root
 
-**Decision (proposed): Spanish (es-ES) lives in the root `/`.**
+**Decision (confirmed by Mike, 2026-12-18): Spanish (es-ES) lives in the root `/`. Current scope is ES + EN only.**
+French (`/fr/`) is planned later; Valencian (`/va/`) stays deferred. Don't build either until Mike reopens them.
 
 | Path | Language | hreflang | Phase | Scope |
 |---|---|---|---|---|
 | `/` | Spanish (Spain) | `es-ES` + `x-default` | P1 | Full site |
 | `/en/` | English | `en` | P2 | Core services + EN-only "doing business in Valencia" cluster (not a 1:1 copy) |
-| `/va/` | Valencian | `ca-ES-valencia` (fallback `ca`) | P3 | Core services, ayudas/subvenciones, public-sector topics |
+| `/va/` | Valencian | `ca-ES-valencia` (fallback `ca`) | Later (deferred) | Core services, ayudas/subvenciones, public-sector topics |
+| `/fr/` | French | `fr` | Later (planned) | To scope when Mike reopens it |
 
 ## Why Spanish in the root
 

@@ -59,7 +59,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom row between">
           <span>© {new Date().getFullYear()} Digital Valencia · Guía independiente desde Valencia</span>
-          <span>ES · EN · VA</span>
+          <span>ES · EN</span>
         </div>
       </div>
     </footer>
