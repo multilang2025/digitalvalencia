@@ -1,0 +1,12 @@
+from,to,status,notes
+/diva.html,/eventos/,301,DIVA 2003 event page (cac.es links)
+/eventos/analisis-web-2016-no-sin-gtm/,/guias/analitica-web/google-tag-manager/,301,best topical match
+/eventos/novedades-google-adwords/,/guias/publicidad/google-ads/,301,
+/eventos/novedades-en-google-adwords,/guias/publicidad/google-ads/,301,
+/eventos/taller-seo-valencia/,/servicios/seo-valencia/,301,
+/noticias/taller-seo-valencia/,/servicios/seo-valencia/,301,
+/digital-valencia/taller-seo-valencia-abril/,/servicios/seo-valencia/,301,
+/eventos/marketing-digital-en-realidad-virtual-y-startups/,/ecosistema/startups-valencia/,301,
+/eventos/*,/eventos/,301,catch-all
+/noticias/*,/actualidad/,301,catch-all
+/organizadores/*,/eventos/,301,do NOT recreate people pages for former organisers

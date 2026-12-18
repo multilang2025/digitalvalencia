@@ -20,8 +20,8 @@ npm run dev
 
 - `.env.example` lists every variable the app expects (names only, no values).
 - Real values are **never committed**. Runtime secrets and API keys live in a `.env` file on the server, managed outside this repo.
-- Need a new variable added or changed in production? Message Mike with the exact key name(s) — he'll add them server-side. You don't have (and don't need) direct server access.
-- `NEXT_PUBLIC_*` variables are baked in at **build time** (not runtime) — if you add one, it also needs to be passed as a Docker build arg. Tell Mike when you add a new `NEXT_PUBLIC_*` var so the build step picks it up.
+- Need a new variable added or changed in production? Message itsdeco with the exact key name(s); itsdeco adds them server-side. You don't have (and don't need) direct server access.
+- `NEXT_PUBLIC_*` variables are baked in at **build time** (not runtime) — if you add one, it also needs to be passed as a Docker build arg. Tell itsdeco when you add a new `NEXT_PUBLIC_*` var so the build step picks it up.
 
 ## Deploying
 
