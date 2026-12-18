@@ -4,6 +4,7 @@ import ConsentBanner from './ConsentBanner'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import OrganizationJsonLd from './components/OrganizationJsonLd'
+import ScrollReveal from './components/ScrollReveal'
 import './globals.css'
 
 const cormorant = Cormorant_Garamond({
@@ -59,6 +60,7 @@ export default function RootLayout({ children }) {
         {children}
         <Footer />
         <ConsentBanner lang="es" />
+        <ScrollReveal />
       </body>
     </html>
   )

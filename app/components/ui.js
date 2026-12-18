@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Check, FileText, UserRound, Euro, Search, CalendarDays, MapPin, Send } from 'lucide-react'
 
 const SITE = 'https://digitalvalencia.com'
 
@@ -85,20 +86,9 @@ export function AuthorBox() {
   )
 }
 
+const ICONS = { check: Check, doc: FileText, user: UserRound, euro: Euro, search: Search, cal: CalendarDays, pin: MapPin, send: Send }
+
 export function Icon({ name, size = 22 }) {
-  const paths = {
-    check: 'M5 12l4 4L19 6',
-    doc: 'M7 3h7l5 5v13H7zM14 3v5h5',
-    user: 'M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
-    euro: 'M17 6.5A7 7 0 107 17.5M4 10h9M4 14h9',
-    search: 'M11 18a7 7 0 100-14 7 7 0 000 14zM21 21l-5-5',
-    cal: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5',
-    pin: 'M12 21s-7-6.3-7-12a7 7 0 0114 0c0 5.7-7 12-7 12zM12 11a2 2 0 100-4 2 2 0 000 4z',
-    send: 'M4 12l16-8-6 16-2-6z',
-  }
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d={paths[name]} />
-    </svg>
-  )
+  const Glyph = ICONS[name]
+  return Glyph ? <Glyph size={size} strokeWidth={1.75} aria-hidden="true" /> : null
 }

@@ -80,15 +80,15 @@ export default function ConsentBanner({ lang = 'es' }) {
         alignItems: 'center',
         gap: '1rem',
         padding: '1rem 1.5rem',
-        background: '#111827',
-        color: '#f5f7fa',
-        borderTop: '1px solid #2a3344',
+        background: 'var(--primary)',
+        color: 'var(--on-primary)',
+        borderTop: '1px solid var(--primary-container)',
         fontSize: '0.9rem',
       }}
     >
       <p style={{ margin: 0, flex: '1 1 300px' }}>
         {t.text}{' '}
-        <a href={t.href} style={{ color: '#f5f7fa', textDecoration: 'underline' }}>{t.more}</a>
+        <a href={t.href} style={{ color: 'var(--on-primary)', textDecoration: 'underline' }}>{t.more}</a>
       </p>
       <div style={{ display: 'flex', gap: '0.5rem' }}>
         <button
@@ -99,8 +99,8 @@ export default function ConsentBanner({ lang = 'es' }) {
           style={{
             padding: '0.5rem 1rem',
             background: 'transparent',
-            color: '#f5f7fa',
-            border: '1px solid #4b5563',
+            color: 'var(--on-primary)',
+            border: '1px solid var(--on-primary-container)',
             borderRadius: 6,
             cursor: 'pointer',
           }}
@@ -114,8 +114,8 @@ export default function ConsentBanner({ lang = 'es' }) {
           }}
           style={{
             padding: '0.5rem 1rem',
-            background: '#2563eb',
-            color: '#fff',
+            background: 'var(--secondary)',
+            color: 'var(--on-secondary)',
             border: 'none',
             borderRadius: 6,
             cursor: 'pointer',
