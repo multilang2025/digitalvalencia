@@ -15,3 +15,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Digital Valencia: instructions for Codex, Manus and other agents
+
+This is a **public** repo and every push to `main` deploys to production. Read `CLAUDE.md` for the project rules.
+
+**Sourcing work (the usual job for Codex/Manus here):** follow the work order in [`docs/sourcing/README.md`](docs/sourcing/README.md).
+Pick an open brief, follow its RULES block, write the CSV + method file to `data/sourced/`, update the status table. Nothing else.
+
+- Do not edit site code, `private/`, or other docs unless Mike asks you directly.
+- Do not commit or push; Mike or Claude reviews and pushes.
+- Never invent data, never write secrets, no personal data about private individuals.

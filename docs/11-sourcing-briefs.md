@@ -1,6 +1,6 @@
 # 11 — Sourcing briefs for Manus and ChatGPT (copy-paste ready)
 
-> One ready-to-paste file per brief, rules included: [`docs/sourcing/`](sourcing/). This page is the master copy; edit here, then regenerate.
+> One ready-to-paste file per brief, rules included: [`docs/sourcing/`](sourcing/). Agents with folder access (Codex, Manus) follow the work order in [`docs/sourcing/README.md`](sourcing/README.md) and write straight to `data/sourced/`. This page is the master copy; edit here, then regenerate.
 
 Why: sourcing is delegated outside Claude to save tokens. Mike pastes each brief into **Manus** (agentic browsing, list building)
 or **ChatGPT Deep Research** (verification, prices, official figures), then drops the result file into `data/sourced/`.
