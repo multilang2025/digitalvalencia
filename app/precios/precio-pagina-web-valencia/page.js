@@ -3,7 +3,8 @@ import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../components/ui'
 import { WEB_PRICES, eur } from '../../data/sample'
 
 export const metadata = {
-  title: '¿Cuánto cuesta una página web en Valencia en 2027?',
+  alternates: { canonical: '/precios/precio-pagina-web-valencia/' },
+  title: { absolute: '¿Cuánto cuesta una página web en Valencia en 2027?' },
   description: 'Precios de páginas web en Valencia por tipo: landing, corporativa, tienda online y a medida, más mantenimiento.',
 }
 
@@ -35,7 +36,7 @@ export default function PrecioWeb() {
   return (
     <main>
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['/precios/', 'Precios'], ['', 'Precio página web']]} />
+        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>¿Cuánto cuesta una página web en Valencia en 2027?</h1>
           <AnswerBox updated="diciembre 2026">

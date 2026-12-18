@@ -4,8 +4,9 @@ import { SEO_PRICES, PROVIDERS } from '../../data/sample'
 import ProviderFilters from './ProviderFilters'
 
 export const metadata = {
-  title: 'Agencia SEO en Valencia: precios, cómo elegir y agencias verificadas',
-  description: 'Cuánto cuesta el SEO en Valencia, qué pedir a una agencia y un directorio de agencias verificadas.',
+  alternates: { canonical: '/servicios/seo-valencia/' },
+  title: { absolute: 'Agencia SEO en Valencia: precios y cómo elegir' },
+  description: 'Cuánto cuesta el SEO en Valencia, qué pedir a una agencia y cómo comparar propuestas antes de contratar.',
 }
 
 const CHECKLIST = [
@@ -28,7 +29,7 @@ export default function SeoValencia() {
   return (
     <main>
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['/servicios/', 'Servicios'], ['', 'SEO en Valencia']]} />
+        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Servicios'], ['', 'SEO en Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Agencia SEO en Valencia: precios, cómo elegir y agencias verificadas</h1>
           <AnswerBox updated="diciembre 2026">

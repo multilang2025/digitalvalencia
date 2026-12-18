@@ -4,7 +4,8 @@ import { EVENTS } from '../data/sample'
 import EventList from './EventList'
 
 export const metadata = {
-  title: 'Eventos digitales en Valencia: calendario 2027',
+  alternates: { canonical: '/eventos/' },
+  title: { absolute: 'Eventos digitales en Valencia: calendario 2027' },
   description: 'Calendario de eventos, meetups y jornadas de marketing digital, SEO, IA y startups en Valencia.',
 }
 

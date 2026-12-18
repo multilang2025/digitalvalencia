@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Breadcrumbs } from '../components/ui'
 
 export const metadata = {
+  alternates: { canonical: '/guias/' },
   title: 'Guías de marketing digital',
   description: 'Guías prácticas de analítica web, publicidad online y SEO para empresas de Valencia.',
 }

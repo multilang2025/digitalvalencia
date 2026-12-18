@@ -4,6 +4,7 @@ import { OWNER, LEGAL_UPDATED } from '../data/legal'
 import CookieSettings from './CookieSettings'
 
 export const metadata = {
+  alternates: { canonical: '/politica-de-cookies/' },
   title: 'Política de cookies',
   description: 'Qué cookies y almacenamiento del navegador usa digitalvalencia.com, para qué y cómo cambiar tu elección.',
 }

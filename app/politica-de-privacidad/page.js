@@ -3,6 +3,7 @@ import { Breadcrumbs } from '../components/ui'
 import { OWNER, LEGAL_UPDATED } from '../data/legal'
 
 export const metadata = {
+  alternates: { canonical: '/politica-de-privacidad/' },
   title: 'Política de privacidad',
   description: 'Quién trata tus datos en digitalvalencia.com, para qué, durante cuánto tiempo y cómo ejercer tus derechos.',
 }

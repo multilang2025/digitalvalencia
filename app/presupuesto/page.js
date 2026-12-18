@@ -3,8 +3,9 @@ import { Breadcrumbs } from '../components/ui'
 import QuoteForm from './QuoteForm'
 
 export const metadata = {
-  title: 'Pide presupuesto a agencias digitales de Valencia',
-  description: 'Cuéntanos tu proyecto en 3 pasos y recibe hasta 3 presupuestos de agencias verificadas en Valencia.',
+  alternates: { canonical: '/presupuesto/' },
+  title: 'Pide presupuesto a agencias digitales',
+  description: 'Cuéntanos tu proyecto digital en Valencia en tres pasos: tipo de servicio, presupuesto orientativo y plazos.',
 }
 
 export default function Presupuesto() {

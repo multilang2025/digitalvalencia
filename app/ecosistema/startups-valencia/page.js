@@ -2,7 +2,8 @@ import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq } from '../../components/ui'
 
 export const metadata = {
-  title: 'Ecosistema de startups en Valencia: aceleradoras, espacios y eventos',
+  alternates: { canonical: '/ecosistema/startups-valencia/' },
+  title: { absolute: 'Startups en Valencia: aceleradoras, espacios y eventos' },
   description: 'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves, Marina de Empresas y los principales eventos.',
 }
 
@@ -25,7 +26,7 @@ export default function StartupsValencia() {
   return (
     <main>
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['/ecosistema/', 'Ecosistema'], ['', 'Startups en Valencia']]} />
+        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Startups en Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Ecosistema de startups en Valencia: aceleradoras, espacios y eventos</h1>
           <AnswerBox updated="diciembre 2026">

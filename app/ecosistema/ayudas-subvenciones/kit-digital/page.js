@@ -4,7 +4,8 @@ import { PROVIDERS } from '../../../data/sample'
 import EligibilityChecker from './EligibilityChecker'
 
 export const metadata = {
-  title: 'Kit Digital en Valencia: requisitos, importes y agentes digitalizadores',
+  alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/' },
+  title: { absolute: 'Kit Digital en Valencia: requisitos e importes' },
   description: 'Qué es el Kit Digital, cuánto da según el tamaño de tu empresa, requisitos y agentes digitalizadores en Valencia.',
 }
 
@@ -36,7 +37,7 @@ export default function KitDigital() {
   return (
     <main>
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['/ecosistema/', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
+        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Kit Digital en Valencia: requisitos, importes y agentes digitalizadores</h1>
           <AnswerBox updated="diciembre 2026">

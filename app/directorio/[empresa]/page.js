@@ -11,7 +11,10 @@ export const dynamicParams = false
 export async function generateMetadata({ params }) {
   const { empresa } = await params
   const p = PROVIDERS.find((x) => x.slug === empresa)
-  return { title: p ? `${p.name}: agencia en ${p.barrio}, Valencia` : 'Agencia' }
+  return {
+    title: p ? `${p.name}: agencia en ${p.barrio}, Valencia` : 'Agencia',
+    alternates: { canonical: `/directorio/${empresa}/` },
+  }
 }
 
 export default async function Empresa({ params }) {

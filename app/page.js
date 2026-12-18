@@ -4,6 +4,11 @@ import { SERVICES, WEB_PRICES, PROVIDERS, EVENTS, eur } from './data/sample'
 import { SampleBadge, Icon } from './components/ui'
 import hero from '../public/images/hero-ciutat-de-les-arts.jpg'
 
+export const metadata = {
+  title: { absolute: 'Digital Valencia: precios, agencias y ayudas digitales' },
+  alternates: { canonical: '/' },
+}
+
 export default function Home() {
   return (
     <main>

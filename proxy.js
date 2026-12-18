@@ -17,6 +17,6 @@ export function proxy(request) {
 }
 
 export const config = {
-  // Skip Next internals and any path whose last segment has a dot (files).
-  matcher: ['/((?!_next/|api/).*)'],
+  // Skip Next internals, generated social images and any path whose last segment has a dot (files).
+  matcher: ['/((?!_next/|api/|opengraph-image|twitter-image).*)'],
 }

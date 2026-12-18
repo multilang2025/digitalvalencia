@@ -3,6 +3,7 @@ import { PROVIDERS } from '../data/sample'
 import DirectoryList from './DirectoryList'
 
 export const metadata = {
+  alternates: { canonical: '/directorio/' },
   title: 'Agencias de marketing digital en Valencia',
   description: 'Directorio de agencias de marketing digital, SEO, diseño web y publicidad en Valencia, con precios y servicios.',
 }

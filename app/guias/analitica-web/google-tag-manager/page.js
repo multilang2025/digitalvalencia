@@ -2,7 +2,8 @@ import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../components/ui'
 
 export const metadata = {
-  title: 'Google Tag Manager: qué es, para qué sirve y cómo configurarlo',
+  alternates: { canonical: '/guias/analitica-web/google-tag-manager/' },
+  title: { absolute: 'Google Tag Manager: qué es y cómo configurarlo' },
   description: 'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.',
 }
 

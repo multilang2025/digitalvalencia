@@ -2,7 +2,8 @@ import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../components/ui'
 
 export const metadata = {
-  title: 'Google Ads para negocios de Valencia: cómo funciona y por dónde empezar',
+  alternates: { canonical: '/guias/publicidad/google-ads/' },
+  title: { absolute: 'Google Ads en Valencia: cómo funciona y cómo empezar' },
   description: 'Guía práctica de Google Ads (antes Google AdWords): tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.',
 }
 
