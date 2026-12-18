@@ -58,7 +58,14 @@ export default function Footer() {
           ))}
         </div>
         <div className="footer-bottom row between">
-          <span>© {new Date().getFullYear()} Digital Valencia · Guía independiente desde Valencia</span>
+          <span>
+            © {new Date().getFullYear()} Digital Valencia · Un proyecto del <a href="https://betranslated.es/">grupo BeTranslated</a>
+          </span>
+          <span className="row" style={{ gap: 16 }}>
+            <Link href="/aviso-legal/">Aviso legal</Link>
+            <Link href="/politica-de-privacidad/">Privacidad</Link>
+            <Link href="/politica-de-cookies/">Cookies</Link>
+          </span>
           <span>ES · EN</span>
         </div>
       </div>

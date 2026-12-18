@@ -7,16 +7,22 @@ const COPY = {
     text: 'Usamos cookies de análisis para entender cómo se usa el sitio. Puedes aceptarlas o rechazarlas.',
     accept: 'Aceptar',
     reject: 'Rechazar',
+    more: 'Más información',
+    href: '/politica-de-cookies/',
   },
   en: {
     text: 'We use analytics cookies to understand how the site is used. You can accept or reject them.',
     accept: 'Accept',
     reject: 'Reject',
+    more: 'More information',
+    href: '/politica-de-cookies/',
   },
   va: {
     text: 'Fem servir cookies d\u2019anàlisi per entendre com s\u2019utilitza el lloc. Pots acceptar-les o rebutjar-les.',
     accept: 'Acceptar',
     reject: 'Rebutjar',
+    more: 'Més informació',
+    href: '/politica-de-cookies/',
   },
 }
 
@@ -80,7 +86,10 @@ export default function ConsentBanner({ lang = 'es' }) {
         fontSize: '0.9rem',
       }}
     >
-      <p style={{ margin: 0, flex: '1 1 300px' }}>{t.text}</p>
+      <p style={{ margin: 0, flex: '1 1 300px' }}>
+        {t.text}{' '}
+        <a href={t.href} style={{ color: '#f5f7fa', textDecoration: 'underline' }}>{t.more}</a>
+      </p>
       <div style={{ display: 'flex', gap: '0.5rem' }}>
         <button
           onClick={() => {
