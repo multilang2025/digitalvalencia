@@ -21,6 +21,7 @@ const COPY = {
 }
 
 function updateConsent(granted) {
+  window.dataLayer = window.dataLayer || [] // GA script may be absent (no measurement ID, blocked)
   window.gtag =
     window.gtag ||
     function () {

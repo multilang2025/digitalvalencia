@@ -1,0 +1,417 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Valencia — Móvil (390px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F97316',
+        'on-accent': '#1C1C17',
+        'accent-hover': '#EA580C',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#003752',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B4F71',
+        'light-on-primary-container': '#E5F2FF',
+        'light-blue-soft': '#E5F2FF',
+        'light-on-blue-soft': '#001E2F',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2F5F0',
+        'light-on-secondary-container': '#003733',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-on-surface-variant': '#41484E',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#C1C7CE',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'dark-primary': '#97CDF4',
+        'dark-on-primary': '#00344D',
+        'dark-primary-container': '#0B4F71',
+        'dark-on-primary-container': '#E5F2FF',
+        'dark-blue-soft': '#0B2C3F',
+        'dark-on-blue-soft': '#E5F2FF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#00504A',
+        'dark-on-secondary-container': '#D2F5F0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#0F0E0A',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-on-surface-variant': '#C1C7CE',
+        'dark-outline': '#8B9198',
+        'dark-outline-variant': '#41484E',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section': '64px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Mobile Header -->
+    <header class="sticky top-0 z-40 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="px-page-margin-mobile h-[64px] flex items-center justify-between gap-gutter-sm">
+        <a href="#inicio" class="inline-flex items-center gap-gutter-xs shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">waves</span>
+          </span>
+          <span class="font-headline text-title-md text-light-primary dark:text-dark-primary whitespace-nowrap" data-design-text-token="title-md">Digital Valencia</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-xs min-w-0">
+          <!-- Single Orange CTA in viewport -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded bg-accent hover:bg-accent-hover text-on-accent font-label text-label-md whitespace-nowrap transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-md">Pide presupuesto</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Mobile Drawer -->
+      <nav id="mobile-drawer" hidden aria-label="Menú móvil" class="px-page-margin-mobile py-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+        <a href="#servicios" class="min-h-[44px] flex items-center font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Servicios</a>
+        <a href="#precios" class="min-h-[44px] flex items-center font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Precios</a>
+        <a href="#directorio" class="min-h-[44px] flex items-center font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Directorio</a>
+        <a href="#kit-digital" class="min-h-[44px] flex items-center font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Kit Digital</a>
+        <a href="#guias" class="min-h-[44px] flex items-center font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Guías</a>
+        <a href="#eventos" class="min-h-[44px] flex items-center font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Eventos</a>
+        <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+          <div role="group" aria-label="Idioma" class="inline-flex items-center rounded border border-light-outline-variant dark:border-dark-outline-variant p-gutter-xs">
+            <button type="button" aria-pressed="true" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">ES</button>
+            <button type="button" aria-pressed="false" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">EN</button>
+            <button type="button" aria-pressed="false" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">VA</button>
+          </div>
+          <button type="button" id="theme-toggle-mobile" aria-label="Cambiar modo oscuro" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-sm font-label text-label-md text-light-primary dark:text-dark-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+            <span data-design-text-token="label-md">Modo oscuro</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="inicio" class="flex-1 flex flex-col gap-section-sm py-gutter-lg">
+      <!-- Mobile Hero -->
+      <section class="px-page-margin-mobile flex flex-col gap-gutter-md">
+        <h1 class="font-display text-display-lg-mobile text-light-primary dark:text-dark-primary text-balance" data-design-text-token="display-lg-mobile">
+          Todo lo digital en Valencia, explicado y comparado
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Guía independiente para pymes y autónomos: precios reales, agencias verificadas y ayudas públicas.
+        </p>
+
+        <!-- Blue-soft Answer Box -->
+        <div class="p-gutter-md rounded-md bg-light-blue-soft dark:bg-dark-blue-soft text-light-on-blue-soft dark:text-dark-on-blue-soft border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-sm">Actualizado: diciembre 2026</span>
+          <p class="font-body text-body-sm tabular-nums text-pretty" data-design-text-token="body-sm">
+            Web corporativa en Valencia: 1.200 € – 4.500 €. SEO mensual: 450 € – 1.800 €. Comparamos 34 agencias sin rankings pagados.
+          </p>
+        </div>
+
+        <!-- Search Form -->
+        <form action="#directorio" class="flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md" data-design-text-token="label-md">¿Qué necesitas?</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">search</span>
+              <input type="search" placeholder="¿Qué necesitas? (SEO, web, ads…)" class="w-full min-h-[44px] pl-11 pr-gutter-md py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary focus:outline-none">
+            </div>
+          </label>
+          <button type="submit" class="w-full min-h-[44px] rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Buscar en Valencia</span>
+          </button>
+        </form>
+
+        <img src="images/image_1.png" alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" class="w-full h-48 object-cover rounded-md border border-light-outline-variant dark:border-dark-outline-variant">
+      </section>
+
+      <!-- 3 Service Cards -->
+      <section id="servicios" class="px-page-margin-mobile flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile text-light-primary dark:text-dark-primary" data-design-text-token="headline-lg-mobile">Servicios más demandados</h2>
+        <div class="flex flex-col gap-gutter-md">
+          <a href="#seo" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between">
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">Posicionamiento SEO</h3>
+              <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-label text-label-md text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="label-md">450 € – 1.800 € / mes</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Auditoría técnica y SEO local en Google Maps.</p>
+          </a>
+
+          <a href="#web" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between">
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">Diseño web</h3>
+              <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-label text-label-md text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="label-md">1.200 € – 4.500 €</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Webs corporativas y tiendas online con plazos claros.</p>
+          </a>
+
+          <a href="#ads" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between">
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">Google Ads</h3>
+              <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-label text-label-md text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="label-md">350 € – 1.200 € / mes</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Campañas de búsqueda y Shopping con cuenta propia.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Kit Digital Banner -->
+      <section id="kit-digital" class="px-page-margin-mobile">
+        <div class="p-gutter-lg rounded-md bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">Subvención · Fuente: Red.es</span>
+          <h2 class="font-headline text-headline-lg-mobile" data-design-text-token="headline-lg-mobile">Kit Digital en Valencia: hasta 12.000 €</h2>
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Comprueba requisitos y consulta agentes digitalizadores locales.</p>
+          <a href="#hub-kit-digital" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest text-light-primary font-label text-label-md">
+            <span data-design-text-token="label-md">Comprobar requisitos</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Precios 2027 Table Preview -->
+      <section id="precios" class="px-page-margin-mobile flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-lg-mobile text-light-primary dark:text-dark-primary" data-design-text-token="headline-lg-mobile">Precios 2027</h2>
+        <div class="w-full overflow-x-auto rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm text-light-primary dark:text-dark-primary"><span data-design-text-token="label-sm">Servicio</span></th>
+                <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm text-light-primary dark:text-dark-primary text-right"><span data-design-text-token="label-sm">Típico</span></th>
+                <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-sm text-light-primary dark:text-dark-primary text-right"><span data-design-text-token="label-sm">Máx.</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+              <tr>
+                <td class="px-gutter-sm py-gutter-sm font-body text-body-sm"><span data-design-text-token="body-sm">Web corporativa</span></td>
+                <td class="px-gutter-sm py-gutter-sm font-label text-label-md text-light-primary dark:text-dark-primary text-right tabular-nums"><span data-design-text-token="label-md">2.400 €</span></td>
+                <td class="px-gutter-sm py-gutter-sm font-body text-body-sm text-right tabular-nums"><span data-design-text-token="body-sm">4.500 €</span></td>
+              </tr>
+              <tr>
+                <td class="px-gutter-sm py-gutter-sm font-body text-body-sm"><span data-design-text-token="body-sm">Tienda online</span></td>
+                <td class="px-gutter-sm py-gutter-sm font-label text-label-md text-light-primary dark:text-dark-primary text-right tabular-nums"><span data-design-text-token="label-md">3.900 €</span></td>
+                <td class="px-gutter-sm py-gutter-sm font-body text-body-sm text-right tabular-nums"><span data-design-text-token="body-sm">8.500 €</span></td>
+              </tr>
+              <tr>
+                <td class="px-gutter-sm py-gutter-sm font-body text-body-sm"><span data-design-text-token="body-sm">SEO mensual</span></td>
+                <td class="px-gutter-sm py-gutter-sm font-label text-label-md text-light-primary dark:text-dark-primary text-right tabular-nums"><span data-design-text-token="label-md">780 €</span></td>
+                <td class="px-gutter-sm py-gutter-sm font-body text-body-sm text-right tabular-nums"><span data-design-text-token="body-sm">1.800 €</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Fuente: Encuesta Digital Valencia (dic. 2026)</span>
+      </section>
+
+      <!-- Directory Teaser -->
+      <section id="directorio" class="px-page-margin-mobile flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile text-light-primary dark:text-dark-primary" data-design-text-token="headline-lg-mobile">Directorio en Valencia</h2>
+        <div class="flex flex-col gap-gutter-md">
+          <article class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-start justify-between gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">Estudio Turia Digital</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Verificado</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Ruzafa · 650 € – 1.800 € / mes</p>
+          </article>
+
+          <article class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-start justify-between gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">Naranjo &amp; Datos</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Verificado</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">El Carmen · 450 € – 1.100 € / mes</p>
+          </article>
+
+          <article class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-start justify-between gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">Valencia Media Lab</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Verificado</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Benimaclet · 1.500 € – 4.200 €</p>
+            <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-blue-soft text-light-on-blue-soft font-label text-label-sm" data-design-text-token="label-sm">Propiedad de Digital Valencia</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Events Strip -->
+      <section id="eventos" class="px-page-margin-mobile flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-lg-mobile text-light-primary dark:text-dark-primary" data-design-text-token="headline-lg-mobile">Próximos eventos</h2>
+        <article class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-col items-center justify-center w-12 h-12 rounded bg-light-primary text-light-on-primary shrink-0 tabular-nums">
+            <span class="font-title text-title-md leading-none" data-design-text-token="title-md">14</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">ENE</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">SEO local para comercios</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Las Naves · Gratis</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="px-page-margin-mobile">
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-primary dark:text-dark-primary" data-design-text-token="headline-md">Boletín Digital Valencia</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Precios actualizados y eventos locales cada quince días.</p>
+          <input type="email" placeholder="tu@empresa.es" class="w-full min-h-[44px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+          <button type="button" class="w-full min-h-[44px] rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Suscribirme</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin-mobile py-gutter-lg flex flex-col gap-gutter-md">
+      <span class="font-headline text-title-lg text-light-primary dark:text-dark-primary" data-design-text-token="title-lg">Digital Valencia</span>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="#seo" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">SEO en Valencia</a>
+          <a href="#precios" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Precios 2027</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="#directorio" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Directorio</a>
+          <a href="#kit-digital" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kit Digital</a>
+        </div>
+      </div>
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 Digital Valencia · Valencia, España.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      var themeBtn = document.getElementById('theme-toggle-mobile');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          document.documentElement.classList.toggle('dark');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
