@@ -2,6 +2,8 @@ export const metadata = {
   title: 'Digital Valencia',
   description: 'Digital Valencia — próximamente.',
   robots: { index: false, follow: false },
+  // Search-engine ownership verification (public codes, keep after launch)
+  verification: { other: { 'msvalidate.01': 'E272FFC669ED9DC1DECA4D58A67CE372' } },
 }
 
 export default function RootLayout({ children }) {
