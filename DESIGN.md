@@ -1,10 +1,10 @@
 ---
-version: "2027.1"
+version: "2027.2.0"
 name: "Digital Valencia"
 description: "Mediterranean editorial design system for Digital Valencia 2027: Crema Sol surfaces, Blau Marí ink and structure, Aigua de Mar for data, and one Taronger Viu CTA per viewport."
 ---
 
-> Source: Digital Valencia brand book & 2027 design system generated in Google AI Studio (prompt: `design/prompts/ai-studio-brand-2027.md`), merged 2026-12-18 over Stitch v1 (`design/stitch/v1/`). Brand-book capture: `design/brand-2027/`. Implementation: CSS variables in `app/globals.css`; fonts via `next/font` in `app/layout.js`. Owner: web-designer agent. Contrast ratios below were recomputed (WCAG 2.2); several ratios printed in the AI Studio output were wrong and are not used.
+> Source: Mike's Brand Book & Design System v2.0.0 (functional tokens, components, accessibility), the 2027 brand boards in `design/brand-2027/` (logo, brand palette) and the brand book generated in Google AI Studio (prompt: `design/prompts/ai-studio-brand-2027.md`), merged 2026-12-18 over Stitch v1 (`design/stitch/v1/`). Brand-book capture: `design/brand-2027/`. Implementation: CSS variables in `app/globals.css`; fonts via `next/font` in `app/layout.js`. Owner: web-designer agent. Contrast ratios below were recomputed (WCAG 2.2); several ratios printed in the AI Studio output were wrong and are not used.
 
 ## Brand
 
@@ -21,7 +21,7 @@ description: "Mediterranean editorial design system for Digital Valencia 2027: C
 
 Concept: a geometric "D" + "V" emblem read as an open sail / Mediterranean sunrise, in Taronger Viu and Blau Marí, beside the "Digital Valencia" wordmark (horizontal lockup, stacked lockup, emblem alone, favicon).
 
-- **Files:** `public/brand/` — `logo-horizontal.svg`, `logo-stacked.svg`, `logo-symbol.svg`, `favicon.svg` (also `app/icon.svg`, the browser-tab icon), `logo-mono-dark.svg`, `logo-mono-light.svg`. Redrawn by hand from the brand-book board (`design/brand-2027/ai-studio-brand-board.jpg`); the SVG code AI Studio exported did not match its own board and was not used. Header: emblem + "Digital Valencia" in Lato bold (HTML text). Social card: `app/og-card.js`.
+- **Files:** `public/brand/`: `logo-horizontal.svg` / `logo-horizontal-en.svg`, `logo-mono-dark(-en).svg`, `logo-mono-light(-en).svg` (ES tagline "Lo digital en Valencia, explicado y comparado", EN tagline "Digital in Valencia, explained and compared"), `logo-stacked.svg` (no tagline, both languages), `logo-symbol.svg`, `favicon.svg` (also `app/icon.svg`). Emblem traced from Mike's master logo `design/brand-2027/logo-reference.jpg` (orange `#FF6B1A`, amber `#FF9E1B`, navy `#0E1E38`); AI Studio's exported SVG code was not used. Header: emblem + "Digital Valencia" in Lato bold (HTML text). Social card: `app/og-card.js`.
 - **Clear space:** 1 × the cap height of the wordmark "D" on all sides.
 - **Minimum size:** horizontal 140px (38 mm print), stacked 90px, emblem 24px (8 mm print), favicon 16/32px.
 - **Colour versions:** full colour on Crema Sol or white; mono Blau Marí on light backgrounds; mono white (or white + Taronger Viu) on Blau Marí.
@@ -51,23 +51,25 @@ The 2027 visual language is **warm, bright Mediterranean editorial**: Crema Sol 
 
 ## Colors
 
-Six brand colours from the 2027 capture, plus text-safe "ink" variants where a brand colour is too light for text on Crema Sol.
+Two layers. **Brand palette** (logo, illustration, charts) from the 2027 boards, and **functional tokens** (backgrounds, text, links, states) from Design System v2.0.0. Contrast ratios recomputed (WCAG 2.2); the ratios printed in the boards and in v2 are not used where they differ.
 
 | Name | Hex | Role | Contrast (checked) |
 |---|---|---|---|
-| Taronger Viu | `#FF6B1A` | Primary CTA fill, emblem, highlights | 5.8:1 with Blau Marí text · **2.9:1 with white (never)** |
-| Blau Marí | `#0E1E38` | Body text, headings, header/footer, dark sections | 15.8:1 on Crema Sol |
-| Aigua de Mar | `#00A499` | Chart fills, icons, borders, badges (fill only) | 3.0:1 on Crema Sol: **not for text** |
-| Aigua de Mar ink | `#00756B` | Links, secondary text, Kit Digital labels | 5.3:1 on Crema Sol |
-| Horta Fresca | `#107C41` | Open calls, success, positive states | 5.0:1 on Crema Sol · 5.3:1 white on it |
-| Crema Sol | `#FFF9E6` | Page background | — |
-| Albufera Sunset | `#FF9E1B` | Secondary highlight fills, chart category (fill only) | 8.1:1 with Blau Marí text · 2.1:1 white (never) |
-| Gris textos | `#3B4856` | Secondary text, metadata, sources | 8.9:1 on Crema Sol |
+| Crema Sol | `#FFFBF2` | Page background (`bg-primary`) | — |
+| Gris de l'Albufera | `#F1F4F8` | Tables, secondary blocks (`bg-secondary`) | — |
+| Blanco | `#FFFFFF` | Cards (`bg-card`) | — |
+| Blau Marí | `#0E1E38` | Text, headings, header/footer | 16.1:1 on Crema Sol |
+| Gris textos | `#3B4856` | Secondary text, metadata, sources | 9.1:1 on Crema Sol |
+| Taronger Viu | `#FF6B1A` | Primary CTA, accents, emblem | 5.8:1 with Blau Marí text · **2.9:1 with white: never white text** |
+| Albufera Sunset (hover) | `#E06000` | CTA hover | 4.6:1 with Blau Marí text · 3.6:1 with white (never for normal text) |
+| Aigua de Mar (info) | `#008276` | Links, badges, Kit Digital labels | 4.6:1 on Crema Sol, 4.7:1 on white · 4.3:1 on `#F1F4F8`: no small link text on grey blocks |
+| Horta Fresca (success) | `#12733C` | Verified, open calls, success | 5.7:1 on Crema Sol · 5.9:1 white on it |
+| Gris borde | `#DCE3EB` | Borders, dividers (decorative) | — |
+| Brand only: Aigua de Mar bright `#00A499`, Horta Fresca `#107C41`, Albufera amber `#FF9E1B`, Crema `#FFF9E6` | | Logo (amber petal), illustrations, chart fills | Not for text |
 
-- **Accent (Taronger Viu):** at most **one element per viewport**, always with Blau Marí text (`on-accent`). Never white text on orange or on Albufera Sunset.
-- **Text** is Blau Marí or Gris textos. Aigua de Mar and Albufera Sunset are never used for text; use `secondary` (Aigua de Mar ink) instead.
-- **Answer box:** white card, 4px Taronger Viu left border, Blau Marí text (decorative border, so it does not count as the viewport's one orange element).
-- **Dark mode** is derived from Blau Marí (deep navy surfaces), not charcoal.
+- **Accent:** at most **one Taronger Viu CTA per viewport**, always with Blau Marí text (`on-accent`).
+- **Focus:** v2 asks for `outline: 2px solid #FF6B1A`. Orange alone is 2.8:1 on Crema Sol, below the 3:1 WCAG needs for a focus indicator, so the ring is orange **plus** a 2px Blau Marí inner ring (`box-shadow`), which keeps the orange look and passes.
+- **Dark mode:** v2 dark tokens (deep Blau Marí surfaces).
 
 ```yaml
 colors:
@@ -78,66 +80,31 @@ colors:
     horta-fresca: "#107C41"
     crema-sol: "#FFF9E6"
     albufera-sunset: "#FF9E1B"
-  accent: "#FF6B1A"
-  on-accent: "#0E1E38"
-  accent-hover: "#FF8A45"
-  success: "#107C41"
-  on-success: "#FFFFFF"
-  highlight: "#FF9E1B"
-  on-highlight: "#0E1E38"
-  warning: "#A84300"
-  on-warning: "#FFFFFF"
   light:
-    primary: "#0E1E38"
-    on-primary: "#FFFFFF"
-    primary-container: "#1A3A5C"
-    on-primary-container: "#E6EDF6"
-    blue-soft: "#E6EDF6"
-    on-blue-soft: "#0E1E38"
-    secondary: "#00756B"
-    secondary-fill: "#00A499"
-    on-secondary: "#FFFFFF"
-    secondary-container: "#D5F3EF"
-    on-secondary-container: "#00332E"
-    error: "#BA1A1A"
-    on-error: "#FFFFFF"
-    background: "#FFF9E6"
-    surface: "#FFF9E6"
-    surface-container-lowest: "#FFFFFF"
-    surface-container-low: "#FBF3DA"
-    surface-container: "#F5ECD0"
-    surface-container-high: "#EFE5C6"
-    on-surface: "#0E1E38"
-    on-surface-variant: "#3B4856"
-    outline: "#6B7785"
-    outline-variant: "#E2D9BE"
-    inverse-surface: "#0E1E38"
-    inverse-on-surface: "#FFF9E6"
+    bg-primary: "#FFFBF2"
+    bg-secondary: "#F1F4F8"
+    bg-card: "#FFFFFF"
+    text-primary: "#0E1E38"
+    text-secondary: "#3B4856"
+    accent-primary: "#FF6B1A"
+    on-accent: "#0E1E38"
+    accent-hover: "#E06000"
+    success: "#12733C"
+    info: "#008276"
+    border: "#DCE3EB"
+    border-focus: "#FF6B1A"
   dark:
-    primary: "#A9C8F0"
-    on-primary: "#0E1E38"
-    primary-container: "#1A3A5C"
-    on-primary-container: "#E6EDF6"
-    blue-soft: "#16294A"
-    on-blue-soft: "#E6EDF6"
-    secondary: "#4FD1C2"
-    secondary-fill: "#00A499"
-    on-secondary: "#00332E"
-    secondary-container: "#00504A"
-    on-secondary-container: "#D5F3EF"
-    error: "#FFB4AB"
-    background: "#0A1628"
-    surface: "#0A1628"
-    surface-container-lowest: "#07101E"
-    surface-container-low: "#0E1E38"
-    surface-container: "#132644"
-    surface-container-high: "#1A3050"
-    on-surface: "#F3EEDD"
-    on-surface-variant: "#B9C3CF"
-    outline: "#7D8897"
-    outline-variant: "#26395A"
-    inverse-surface: "#FFF9E6"
-    inverse-on-surface: "#0E1E38"
+    bg-primary: "#0A1424"
+    bg-secondary: "#121F33"
+    bg-card: "#16263D"
+    text-primary: "#F8FAFC"
+    text-secondary: "#94A3B8"
+    accent-primary: "#FF7D33"
+    on-accent: "#0E1E38"
+    accent-hover: "#FF914D"
+    success: "#1DB954"
+    info: "#00B4A4"
+    border: "#263952"
 ```
 
 ## Typography
@@ -148,6 +115,8 @@ Roles confirmed by the 2027 brand book: Cormorant Garamond = editorial headlines
 
 - **Tabular Figures:** All price ranges, table figures, dates, and Kit Digital amounts must apply `tabular-nums` so columns align cleanly.
 - **Line Length & Wrapping:** Body copy stays between 45 and 75 characters per line. Headings use balanced wrapping; buttons and chips never wrap mid-label.
+
+**Scale (v2):** h1 40px / 1.2 Cormorant Garamond Bold · h2 30px / 1.25 SemiBold · h3 24px / 1.3 Medium · body-lg 18px / 1.6 Lato · body 16px / 1.6 · small 14px / 1.5 · tabular 14px / 1.4 Source Code Pro. The yaml below keeps the detailed roles; where sizes differ, the v2 scale wins.
 
 ```yaml
 typography:
@@ -252,15 +221,26 @@ spacing:
   section: 64px
   page-margin: 24px
   page-margin-mobile: 16px
+  xxl: 48px
 ```
 
 ## Elevation & Depth
 
 Hierarchy is established primarily through **tonal sand layering** (`surface` → `surface-container-low` → `surface-container-lowest`) and crisp `1px` `outline-variant` hairline borders. Heavy drop shadows are avoided; only sticky headers and floating mobile CTAs use a subtle ambient shadow to separate from scrolling content.
 
+```yaml
+elevation:
+  none: none
+  sm: "0 1px 3px rgba(14, 30, 56, 0.06)"
+  md: "0 4px 12px rgba(14, 30, 56, 0.08)"
+  lg: "0 12px 24px rgba(14, 30, 56, 0.12)"
+```
+
+Cards and directory cards use `sm`; hovered cards `lg`.
+
 ## Shapes
 
-Corners are crisp and editorial—subtle enough to feel journalistic, soft enough to feel approachable. Cards and answer boxes use `12px` (`md`), inputs and buttons use `8px` (`DEFAULT`), and status/filter chips use `full` pill radii.
+Corners are crisp and editorial—subtle enough to feel journalistic, soft enough to feel approachable. Cards use `8px` (`DEFAULT`) on white with a subtle shadow (2027 components board), answer boxes `12px` (`md`), inputs and buttons `8px`, and status/filter chips use `full` pill radii.
 
 ```yaml
 rounded:
@@ -274,18 +254,18 @@ rounded:
 
 ## Motion & Micro-interaction
 
-Motion is restrained and purposeful. Interactive state changes (button hover, focus rings, chip toggles) respond in `120ms`. Focus states are always visibly rendered with a `2px` Mediterranean blue ring (`outline-offset: 2px`) for keyboard accessibility.
+Motion is restrained and purposeful. Interactive state changes (button hover, focus rings, chip toggles) respond in `150ms` (v2 `fast`; `normal` 250ms, easing `cubic-bezier(0.4, 0, 0.2, 1)`). Focus: `outline: 2px solid #FF6B1A; outline-offset: 2px` plus a 2px Blau Marí inner ring. `prefers-reduced-motion: reduce` disables animations and transitions.
 
 ```yaml
 motion:
   state-change:
-    duration: 120ms
+    duration: 150ms
     delay: 0ms
-    timingFunction: ease-out
+    timingFunction: cubic-bezier(0.4, 0, 0.2, 1)
   surface-enter:
-    duration: 220ms
+    duration: 250ms
     delay: 0ms
-    timingFunction: cubic-bezier(0.2, 0, 0, 1)
+    timingFunction: cubic-bezier(0.4, 0, 0.2, 1)
 ```
 
 ## Data visualisation
@@ -306,6 +286,8 @@ motion:
 
 ## Components
 
+> Reference boards: `design/brand-2027/palette-typography.jpg` (same six colours and three typefaces as above; its printed contrast ratios are wrong, use the table in Colors) and `design/brand-2027/components.jpg`. From the components board: cards on white, 8px radius, subtle shadow; price chart in Aigua de Mar shades with grey for unknown; event calendar with the selected day in Taronger Viu. Not adopted: the Kit Digital programme logo (it belongs to the Government / Red.es and would suggest an official link; use a neutral icon and the text "Kit Digital"), the "K" mark on the social card (use the Digital Valencia emblem), "agencias locales verificadas" (only with logged verification), "Low / High" range bars without real data.
+
 Implemented as CSS classes in `app/globals.css` and React pieces in `app/components/`:
 
 - **Header**: logo left, nav (Precios, Agencias, Ayudas, Eventos), ES/EN switcher (`aria-label="Idioma / Language"`, `aria-current`), one Taronger Viu CTA.
@@ -318,13 +300,23 @@ Implemented as CSS classes in `app/globals.css` and React pieces in `app/compone
 - **Chip / badge**: `.chip`, `.badge-verified`, `.badge-own`, `.badge-sample`.
 - **Table**, **Input**, `<Breadcrumbs>`, `<Faq>`, `<AuthorBox>` (real authors only), `.timeline`, `.event` + `.date-block`, `.bars`, `.band`, `.sticky-cta`.
 
+### v2 component spec (Mike, Design System 2.0.0)
+
+- **Header:** logo → `/`; target navigation **Guías, Directorio, Subvenciones, Eventos**; ES | EN toggle with visible focus; one CTA. v2's CTA "Buscar Guías" needs site search (pagefind) first; until then the CTA stays "Pide presupuesto". The nav switch drops "Precios" and "Kit Digital" from the top bar: pending Mike's go-ahead.
+- **Answer box:** under the H1, Crema Sol background (on white cards where the page is Crema), 4px Taronger Viu left border, 18px answer, "Actualizado" badge.
+- **Price table:** figures in Source Code Pro, tabular. v2's range bar with "media del mercado" is **not used**: the price data are published offers, not a market sample (see Data visualisation). Each table shows sample size and check date.
+- **Directory card:** 8px radius, `sm` shadow, service filters, price range only from sourced data, secondary action. "Verificado <mes año>" in Horta Fresca `#12733C` only when the check is logged in the dataset.
+- **Every price, aid and directory component shows its "última verificación" date.** Kit Digital, IVACE and LABORA aid are re-checked every quarter.
+- **Independence:** Digital Valencia is a project of BeTranslated SL (stated in the legal notice). It does not sell agency services and the group does not influence price tables or rankings. Do not write "100% independiente del grupo" or "la única guía"; say "guía editorial independiente".
+- **Not adopted from v2:** `established: 2003` as a brand claim (2003 is the domain's age, not this project's), contrast ratios printed in v2 that do not match the colours, "Comprobar mi Kit Digital" as a CTA while no call is open.
+
 ## Do's and Don'ts
 
 - **Do** limit Taronger Viu to **one element per viewport**, always with Blau Marí text.
 - **Do** keep all text at ≥ 4.5:1 (≥ 3:1 for text ≥ 24px or 18.66px bold). Use the ink variants, never Aigua de Mar or Albufera Sunset, for text.
 - **Do** place the answer box immediately under the H1 on guide pages.
 - **Do** apply `tabular-nums` to prices, ranges, dates and table columns.
-- **Do** keep visible focus rings (2px Blau Marí, `outline-offset: 2px`; light colour in dark mode).
+- **Do** keep visible focus rings (2px Taronger Viu outline + 2px Blau Marí inner ring, `outline-offset: 2px`).
 - **Do** respect `prefers-reduced-motion` (no reveal animations, no transitions).
 - **Don't** use raw hex values in components; use the CSS variables.
 - **Don't** name real agencies as ranked "best".
