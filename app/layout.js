@@ -1,3 +1,6 @@
+import GoogleAnalytics from './GoogleAnalytics'
+import ConsentBanner from './ConsentBanner'
+
 export const metadata = {
   title: 'Digital Valencia',
   description: 'Digital Valencia — próximamente.',
@@ -9,8 +12,12 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="es">
+      <head>
+        <GoogleAnalytics />
+      </head>
       <body style={{ margin: 0, fontFamily: 'system-ui, sans-serif', background: '#0b1220', color: '#f5f7fa' }}>
         {children}
+        <ConsentBanner lang="es" />
       </body>
     </html>
   )

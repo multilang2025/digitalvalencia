@@ -8,10 +8,11 @@ One line per action, newest last. Times CET. Never log passwords, API secrets or
 | 2026-12-18 | GA4 | Created property "Digital Valencia (digitalvalencia.com)" in an existing GA account (which one: see `private/`) | Property ID **570886793** · Spain time (GMT+1) · EUR · Business & Industrial · Small · objectives: Generate leads + Understand web traffic | Claude |
 | 2026-12-18 | GA4 | Created web data stream "digitalvalencia.com - web" (https://digitalvalencia.com), Enhanced measurement ON | Stream ID 16579006194 · **Measurement ID G-CHE8C2CHZH** | Claude |
 | 2026-12-18 | GA4 | Tag not installed yet: needs a cookie-consent banner (GDPR, Consent Mode v2) and a build-time variable | #paintpoint issue for itsdeco: https://github.com/multilang2025/digitalvalencia/issues/2 | Claude |
+| 2026-12-18 | GA4 | Tag + self-built ES/EN/VA cookie-consent banner (Consent Mode v2, analytics_storage denied by default, granted on accept) wired into `app/layout.js`; gated behind `NEXT_PUBLIC_GA_MEASUREMENT_ID` so builds without it load nothing. `.env.example` updated, Docker build arg set on the VPS. | Measurement ID **G-CHE8C2CHZH** wired as the server's build arg for `digitalvalencia`. Issue #2 closed. | itsdeco |
 | 2026-12-18 | Bing Webmaster Tools | Opened, rejected optional cookies, reached sign-in choice (Microsoft / Google / Facebook) | **Waiting for Mike to sign in**; then add site via "Import from Google Search Console" (after GSC is verified) or XML file verification | Claude |
 
 ## Open
 - [ ] Mike: Verify in Search Console (URL-prefix or domain property).
 - [ ] Mike: sign in to Bing Webmaster Tools; Claude continues with site add + verification + sitemap.
-- [ ] itsdeco: GA4 tag + consent banner (issue linked above).
+- [x] itsdeco: GA4 tag + consent banner (issue #2, closed).
 - [ ] Later (seo-technical): submit sitemap to GSC and Bing at launch; IndexNow key (recipe in docs/07).
