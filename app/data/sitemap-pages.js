@@ -39,6 +39,8 @@ export const SITEMAP_CATEGORIES = [
     pages: [
       { es: ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual'], en: ['/en/ecosystem/grants/kit-digital/', 'Kit Digital: amounts and current status'], priority: 0.8, freq: 'monthly' },
       { es: ['/ecosistema/startups-valencia/', 'El ecosistema de startups de Valencia'], en: ['/en/ecosystem/startups-valencia/', 'Startup ecosystem in Valencia'], priority: 0.8, freq: 'monthly' },
+      { es: ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia'], en: ['/en/ecosystem/accelerators/', 'Startup accelerators in Valencia'], priority: 0.8, freq: 'monthly' },
+      { es: ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme'], en: ['/en/ecosystem/grants/', 'Grants to digitalise your SME'], priority: 0.8, freq: 'monthly' },
     ],
   },
   {

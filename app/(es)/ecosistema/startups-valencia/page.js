@@ -66,7 +66,7 @@ export default function StartupsValencia() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Sigue leyendo' items={[['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'Visibilidad online para tu empresa.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.'], ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual', 'Qué fue el programa y cómo quedó.'], ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 y 21 de octubre de 2027.']]} />
+          <RelatedLinks title='Sigue leyendo' items={[['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'Visibilidad online para tu empresa.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Kit Digital e IVACE Digitaliza.'], ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 y 21 de octubre de 2027.']]} />
         </div>
       </section>
     </main>

@@ -14,6 +14,8 @@ export const PAIRS = [
   ['/eventos/', '/en/events/'],
   ['/eventos/valencia-digital-summit/', '/en/events/valencia-digital-summit/'],
   ['/ecosistema/startups-valencia/', '/en/ecosystem/startups-valencia/'],
+  ['/ecosistema/aceleradoras/', '/en/ecosystem/accelerators/'],
+  ['/ecosistema/ayudas-subvenciones/', '/en/ecosystem/grants/'],
   ['/guias/', '/en/guides/'],
   ['/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
   ['/guias/publicidad/google-ads/', '/en/guides/advertising/google-ads/'],

@@ -1,0 +1,96 @@
+import Link from 'next/link'
+import { hreflang } from '../../../data/i18n'
+import Cta from '../../../components/Cta'
+import { ClipboardCheck } from 'lucide-react'
+import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
+
+export const metadata = {
+  alternates: { canonical: '/ecosistema/ayudas-subvenciones/', languages: hreflang('/ecosistema/ayudas-subvenciones/') },
+  title: { absolute: 'Ayudas para digitalizar tu pyme en Valencia: estado actual' },
+  description: 'Kit Digital (cerrado en octubre de 2025) e IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren, plazos de la última convocatoria y dónde mirar la siguiente.',
+}
+
+// Checked 2026-12-20 against the DOGV extract, the Cámara de Comercio de València summary and Valencia News. No open call is confirmed: the next one must be read on ivace.es.
+const STATUS = [
+  ['Kit Digital', 'Cerrado', 'Terminó el plazo de solicitud a finales de octubre de 2025.', '/ecosistema/ayudas-subvenciones/kit-digital/'],
+  ['IVACE Digitaliza-CV', 'Última convocatoria cerrada', 'Solicitudes del 15 de enero al 3 de marzo de 2026, para pymes industriales y de servicios industriales de la Comunitat Valenciana.', ''],
+]
+
+const DETAILS = [
+  ['Quién puede pedirla', 'Pymes de los sectores industrial y de servicios industriales con sede social o establecimiento de producción en la Comunitat Valenciana.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52246_es.pdf', 'DOGV, 26 de diciembre de 2025'],
+  ['Cuánto cubre', 'El 45 % del coste elegible en pequeñas empresas y el 35 % en medianas, hasta 175.000 € por beneficiario, con un presupuesto subvencionable a partir de 20.000 €.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
+  ['Qué proyectos cubre', 'Inversiones en tecnologías de la información, comunicaciones y electrónica para implantar la Industria 4.0.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
+  ['Plazo de ejecución', 'Del 1 de enero de 2025 al 31 de diciembre de 2026.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
+  ['Anticipo', 'La convocatoria incorporó la posibilidad de pedir un anticipo del 75 % de la ayuda.', 'https://valencianews.es/economia/ayudas-digitaliza-ivace-pymes-anticipo-2026/', 'Valencia News, 27 de diciembre de 2025'],
+]
+
+const FAQ = [
+  ['¿Hay ahora mismo una ayuda abierta para digitalizar mi pyme?', 'No hay una convocatoria abierta confirmada que podamos citar. El Kit Digital está cerrado y el plazo de IVACE Digitaliza-CV terminó el 3 de marzo de 2026. Consulta ivace.es, que publica cada nueva línea.'],
+  ['¿Una agencia puede tramitar mi ayuda?', 'Puede acompañarte con la parte digital del proyecto. La solicitud la firma tu empresa con certificado digital en la sede electrónica de la administración convocante.'],
+  ['¿Mi proyecto de SEO o de web encaja en IVACE Digitaliza-CV?', 'La línea se dirige a inversiones de digitalización industrial. Compara tu proyecto con las bases de la convocatoria antes de contar con la ayuda, y consulta al IVACE si tienes dudas.'],
+  ['¿Cuántos proyectos financió la última convocatoria?', 'El Ivace+i informó de 7,1 millones de euros concedidos a 231 proyectos de digitalización de pymes, según Valencia News (4 de diciembre de 2026).'],
+]
+
+export default function Ayudas() {
+  return (
+    <main>
+      <ArticleJsonLd headline={'Ayudas para digitalizar tu pyme en Valencia: estado actual'} description={'Estado actual del Kit Digital y de IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren y dónde consultar la siguiente convocatoria.'} path={'/ecosistema/ayudas-subvenciones/'} lang={'es'} />
+      <div className="container" style={{ maxWidth: 960 }}>
+        <Breadcrumbs items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Ayudas']]} />
+        <div className="section" style={{ paddingTop: 24 }}>
+          <h1>Ayudas para digitalizar tu pyme en Valencia: estado actual</h1>
+          <AnswerBox updated="diciembre 2026">
+            <p>
+              Ahora mismo no hay una ayuda abierta confirmada: el <Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital</Link> cerró en octubre de 2025 y
+              la última convocatoria de <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> estuvo abierta del 15 de enero al 3 de marzo de 2026.
+              Si tu empresa es industrial o de servicios industriales, prepara el proyecto ahora y revisa ivace.es para actuar en cuanto se publique la siguiente.
+            </p>
+          </AnswerBox>
+
+          <h2>Estado de cada ayuda</h2>
+          <div className="stack">
+            {STATUS.map(([n, state, desc, href]) => (
+              <div key={n} className="card">
+                <span className="chip" aria-pressed="false">{state}</span>
+                <p className="title-md" style={{ marginTop: 12 }}>{n}</p>
+                <p className="small muted">{desc}</p>
+                {href ? <Link href={href} className="small">Ver importes y proceso</Link> : null}
+              </div>
+            ))}
+          </div>
+
+          <h2>IVACE Digitaliza-CV: lo que dice la última convocatoria</h2>
+          <div className="table-wrap">
+            <table>
+              <thead><tr><th>Tema</th><th>Condición</th><th>Fuente</th></tr></thead>
+              <tbody>
+                {DETAILS.map(([t, d, url, src]) => (
+                  <tr key={t}><td><strong>{t}</strong></td><td>{d}</td><td className="small"><a href={url} rel="noopener" target="_blank">{src}</a></td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="source">Datos de la convocatoria cerrada en marzo de 2026. La siguiente puede cambiar importes, porcentajes y requisitos.</p>
+
+          <h2>Qué puedes hacer mientras esperas la siguiente</h2>
+          <div className="card stack">
+            <p style={{ margin: 0 }}>
+              Un proyecto con diagnóstico, objetivos y presupuesto ordenados llega a la convocatoria con ventaja. Parte de una auditoría gratuita de tu web y tu visibilidad, y revisa los{' '}
+              <Link href="/precios/precio-pagina-web-valencia/">precios de SEO desde 300 € al mes</Link> para dimensionar la parte digital.
+            </p>
+            <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
+          </div>
+
+          <h2>Preguntas frecuentes</h2>
+          <Faq items={FAQ} />
+        </div>
+      </div>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks title='Sigue leyendo' items={[['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual', 'Qué fue el programa y cómo quedó.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.']]} />
+        </div>
+      </section>
+    </main>
+  )
+}

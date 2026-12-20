@@ -39,7 +39,7 @@ export default function KitDigital() {
     <main>
       <ArticleJsonLd headline={'Kit Digital: importes por segmento y estado actual'} description={'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa y qué hacer ahora.'} path={'/ecosistema/ayudas-subvenciones/kit-digital/'} lang={'es'} />
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Ayudas'], ['', 'Kit Digital']]} />
+        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Kit Digital: importes por segmento y estado actual</h1>
           <AnswerBox updated="diciembre 2026">
@@ -112,7 +112,7 @@ export default function KitDigital() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Sigue leyendo' items={[['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.'], ['/servicios/', 'Servicios de marketing digital', 'SEO, SEO para IA, Google Ads y analítica.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.'], ['/ecosistema/startups-valencia/', 'Ecosistema de startups de Valencia', 'Aceleradoras, espacios y eventos.']]} />
+          <RelatedLinks title='Sigue leyendo' items={[['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.'], ['/servicios/', 'Servicios de marketing digital', 'SEO, SEO para IA, Google Ads y analítica.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Estado actual de Kit Digital e IVACE Digitaliza.']]} />
         </div>
       </section>
     </main>

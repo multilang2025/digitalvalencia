@@ -72,11 +72,11 @@ Hub `/ecosistema/` ⬜
 
 | URL | Main query | Status | Needs |
 |---|---|---|---|
-| /ecosistema/ayudas-subvenciones/ (hub) | ayudas digitalización valencia | ⬜ | B3 |
+| /ecosistema/ayudas-subvenciones/ (hub) | ayudas digitalización valencia | ✅ 2026-12-20 (IVACE Digitaliza-CV inside the hub; re-check ivace.es for the next call) | B3 |
 | /ecosistema/ayudas-subvenciones/kit-digital/ | kit digital valencia | 🟡 (amounts to verify) | B3 |
-| /ecosistema/ayudas-subvenciones/ivace-digitaliza/ | ayudas ivace digitalización | ⬜ | B3 |
+| /ecosistema/ayudas-subvenciones/ivace-digitaliza/ | ayudas ivace digitalización | ⬜ (own page once a new call is published) | B3 |
 | /ecosistema/startups-valencia/ | startups valencia | 🟡 (descriptions to verify) | B4 |
-| /ecosistema/aceleradoras/ | aceleradoras valencia | ⬜ | B4 |
+| /ecosistema/aceleradoras/ | aceleradoras valencia | ✅ 2026-12-20 (Lanzadera, Demium, VIC 2025 programmes; re-check calls yearly) | B4 |
 | /ecosistema/coworkings-valencia/ | coworking valencia | ⬜ | B4 |
 | /ecosistema/formacion/ | máster marketing digital valencia | ⬜ | B7 |
 
