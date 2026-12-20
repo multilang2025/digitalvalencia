@@ -33,5 +33,4 @@ French (`/fr/`) is planned later; Valencian (`/va/`) stays deferred. Don't build
 `/en/` home, `/en/services/` hub, 6 service pages (translated slugs, content in `app/data/services-en.js`), `/en/quote/`.
 hreflang pairs in `app/data/i18n.js` (es-ES, en, x-default = Spanish). Header, footer, consent banner and prototype bar follow the URL.
 Not translated yet: legal pages, guides, Kit Digital, prices, events (Spanish-only by design; EN footer links to the Spanish legal pages).
-Known limit (paintpoint for itsdeco): `<html lang>` is "es" in the server HTML for `/en/` pages and is switched to "en" by an inline script.
-Fix = route groups `(es)` / `(en)` with one root layout each.
+Structure: route groups `app/(es)` and `app/(en)`, each with its own root layout (`<html lang>` correct in the server HTML). Shared shell in `app/components/RootShell.js`, metadata in `app/data/siteMetadata.js`. EN social images live in `app/(en)/en/`.
