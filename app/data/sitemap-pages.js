@@ -38,7 +38,7 @@ export const SITEMAP_CATEGORIES = [
     title: { es: 'Ecosistema digital de Valencia', en: 'Valencia digital ecosystem' },
     pages: [
       { es: ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual'], en: ['/en/ecosystem/grants/kit-digital/', 'Kit Digital: amounts and current status'], priority: 0.8, freq: 'monthly' },
-      { es: ['/ecosistema/startups-valencia/', 'El ecosistema de startups de Valencia'], priority: 0.8, freq: 'monthly' },
+      { es: ['/ecosistema/startups-valencia/', 'El ecosistema de startups de Valencia'], en: ['/en/ecosystem/startups-valencia/', 'Startup ecosystem in Valencia'], priority: 0.8, freq: 'monthly' },
     ],
   },
   {
@@ -52,8 +52,8 @@ export const SITEMAP_CATEGORIES = [
   {
     title: { es: 'Eventos', en: 'Events' },
     pages: [
-      { es: ['/eventos/', 'Agenda de eventos digitales en Valencia'], priority: 0.8, freq: 'weekly' },
-      { es: ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit'], priority: 0.7, freq: 'monthly' },
+      { es: ['/eventos/', 'Eventos digitales en Valencia'], en: ['/en/events/', 'Digital events in Valencia'], priority: 0.8, freq: 'weekly' },
+      { es: ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit'], en: ['/en/events/valencia-digital-summit/', 'Valencia Digital Summit'], priority: 0.7, freq: 'monthly' },
     ],
   },
   {

@@ -1,8 +1,9 @@
 import Link from 'next/link'
+import { hreflang } from '../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq } from '../../../components/ui'
 
 export const metadata = {
-  alternates: { canonical: '/ecosistema/startups-valencia/' },
+  alternates: { canonical: '/ecosistema/startups-valencia/', languages: hreflang('/ecosistema/startups-valencia/') },
   title: { absolute: 'Startups en Valencia: aceleradoras, espacios y eventos' },
   description: 'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves, Marina de Empresas y los principales eventos.',
 }

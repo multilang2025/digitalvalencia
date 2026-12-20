@@ -1,8 +1,9 @@
 import Link from 'next/link'
+import { hreflang } from '../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq } from '../../../components/ui'
 
 export const metadata = {
-  alternates: { canonical: '/eventos/valencia-digital-summit/' },
+  alternates: { canonical: '/eventos/valencia-digital-summit/', languages: hreflang('/eventos/valencia-digital-summit/') },
   title: { absolute: 'Valencia Digital Summit 2027: fechas, sede y entradas' },
   description: 'VDS 2027 se celebra el 20 y 21 de octubre de 2027 en la Ciudad de las Artes y las Ciencias de Valencia. Qué es, para quién es, temáticas y entradas.',
 }

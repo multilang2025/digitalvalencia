@@ -22,6 +22,7 @@ const COLS_EN = [
       ['/en/pricing/website-cost-valencia/', 'SEO and website prices'],
       ['/en/ecosystem/grants/kit-digital/', 'Kit Digital'],
       ['/en/guides/', 'Guides'],
+      ['/en/events/', 'Events'],
     ],
   },
   {

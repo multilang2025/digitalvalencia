@@ -1,10 +1,11 @@
 import Link from 'next/link'
+import { hreflang } from '../../data/i18n'
 import { Breadcrumbs, AnswerBox, Icon } from '../../components/ui'
 import { EVENTS } from '../../data/events'
 import { OWNER } from '../../data/legal'
 
 export const metadata = {
-  alternates: { canonical: '/eventos/' },
+  alternates: { canonical: '/eventos/', languages: hreflang('/eventos/') },
   title: { absolute: 'Eventos digitales en Valencia: próximas citas' },
   description: 'Eventos de tecnología, startups y marketing digital en Valencia con fecha confirmada por la organización.',
 }
