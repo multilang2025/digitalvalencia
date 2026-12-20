@@ -26,7 +26,7 @@ export default function HeroArt({ label }) {
         <circle className="ha-ring" cx="440" cy="40" r="7" fill="none" stroke="#FF9E1B" strokeWidth="2" />
         <g className="ha-chip" transform="translate(40 24)">
           <rect width="150" height="36" rx="18" fill="currentColor" fillOpacity="0.09" />
-          <circle cx="20" cy="18" r="6" fill="#2CD3C1" />
+          <circle cx="20" cy="18" r="6" fill="#8F6BFF" />
           <rect x="34" y="12" width="90" height="5" rx="2.5" fill="currentColor" fillOpacity="0.5" />
           <rect x="34" y="21" width="60" height="4" rx="2" fill="currentColor" fillOpacity="0.28" />
         </g>

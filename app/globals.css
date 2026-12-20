@@ -4,6 +4,7 @@
   --accent: #FF6B1A;
   --on-accent: #160E26;
   --accent-hover: #E85A0C;
+  --accent-text: #D94F00;
   --amber: #FF9E1B;
   --success: #12733C;
   --highlight: #FF9E1B;
@@ -15,11 +16,11 @@
   --on-primary-container: #F1EAFF;
   --blue-soft: #EFE8FD;
   --on-blue-soft: #2A1650;
-  --secondary: #00796F;
-  --secondary-fill: #00A499;
+  --secondary: #5B34B0;
+  --secondary-fill: #7C57D6;
   --on-secondary: #FFFFFF;
-  --secondary-container: #D3F4EE;
-  --on-secondary-container: #00332E;
+  --secondary-container: #EFE8FD;
+  --on-secondary-container: #2A1650;
   --error: #BA1A1A;
   --background: #FFFFFF;
   --surface: #FFFFFF;
@@ -34,8 +35,8 @@
   --inverse-surface: #160E26;
   --inverse-on-surface: #F4EEFF;
 
-  /* Pastel card tints (light mode): lavender, mint, peach, sky, rose, butter */
-  --tint-1: #EEE7FF; --tint-2: #DDF6EE; --tint-3: #FFE9DA; --tint-4: #DFF0FF; --tint-5: #FFE4EE; --tint-6: #FFF4CF;
+  /* Pastel card tints (light mode), restrained: lavender, apricot, warm cream, blue-violet (then repeat) */
+  --tint-1: #EEE7FF; --tint-2: #FFEBDD; --tint-3: #F6F1EA; --tint-4: #E7E8FF; --tint-5: #F2ECFF; --tint-6: #FFF0E4;
   --btn-fill: #160E26;
   --btn-text: #FFFFFF;
   --cta-bg: #0D0818; --cta-text: #FFFFFF; --cta-hover: #2A1650; --cta-glow: rgb(13 8 24 / 0.55); --cta-shine: rgb(255 255 255 / 0.22);
@@ -70,14 +71,15 @@
     --on-primary-container: #F1EAFF;
     --blue-soft: #2A1B4D;
     --on-blue-soft: #EBE1FF;
-    --secondary: #2CD3C1;
+    --secondary: #B9A2FF;
     --accent: #FF7A29;
+    --accent-text: #FF7A29;
     --on-accent: #160E26;
     --accent-hover: #FF9547;
     --success: #34D27B;
-    --on-secondary: #00332E;
-    --secondary-container: #0B4B47;
-    --on-secondary-container: #D3F4EE;
+    --on-secondary: #160E26;
+    --secondary-container: #33215E;
+    --on-secondary-container: #EBE1FF;
     --error: #FFB4AB;
     --background: #160E26;
     --surface: #160E26;
@@ -91,8 +93,8 @@
     --outline-variant: #35264F;
     --inverse-surface: #F4EEFF;
     --inverse-on-surface: #160E26;
-    --tint-1: rgb(150 110 255 / 0.16); --tint-2: rgb(44 211 193 / 0.13); --tint-3: rgb(255 122 41 / 0.15);
-    --tint-4: rgb(90 170 255 / 0.14); --tint-5: rgb(255 105 160 / 0.14); --tint-6: rgb(255 200 60 / 0.12);
+    --tint-1: rgb(150 110 255 / 0.16); --tint-2: rgb(255 122 41 / 0.12); --tint-3: rgb(255 255 255 / 0.05);
+    --tint-4: rgb(110 120 255 / 0.15); --tint-5: rgb(150 110 255 / 0.11); --tint-6: rgb(255 122 41 / 0.09);
     --btn-fill: #1F1336;
     --btn-text: #FFFFFF;
     --cta-bg: #FFFFFF; --cta-text: #160E26; --cta-hover: #E9DEFF; --cta-glow: rgb(255 255 255 / 0.45); --cta-shine: rgb(22 14 38 / 0.14);
@@ -119,14 +121,15 @@
     --on-primary-container: #F1EAFF;
     --blue-soft: #2A1B4D;
     --on-blue-soft: #EBE1FF;
-    --secondary: #2CD3C1;
+    --secondary: #B9A2FF;
     --accent: #FF7A29;
+    --accent-text: #FF7A29;
     --on-accent: #160E26;
     --accent-hover: #FF9547;
     --success: #34D27B;
-    --on-secondary: #00332E;
-    --secondary-container: #0B4B47;
-    --on-secondary-container: #D3F4EE;
+    --on-secondary: #160E26;
+    --secondary-container: #33215E;
+    --on-secondary-container: #EBE1FF;
     --error: #FFB4AB;
     --background: #160E26;
     --surface: #160E26;
@@ -140,8 +143,8 @@
     --outline-variant: #35264F;
     --inverse-surface: #F4EEFF;
     --inverse-on-surface: #160E26;
-    --tint-1: rgb(150 110 255 / 0.16); --tint-2: rgb(44 211 193 / 0.13); --tint-3: rgb(255 122 41 / 0.15);
-    --tint-4: rgb(90 170 255 / 0.14); --tint-5: rgb(255 105 160 / 0.14); --tint-6: rgb(255 200 60 / 0.12);
+    --tint-1: rgb(150 110 255 / 0.16); --tint-2: rgb(255 122 41 / 0.12); --tint-3: rgb(255 255 255 / 0.05);
+    --tint-4: rgb(110 120 255 / 0.15); --tint-5: rgb(150 110 255 / 0.11); --tint-6: rgb(255 122 41 / 0.09);
     --btn-fill: #1F1336;
     --btn-text: #FFFFFF;
     --cta-bg: #FFFFFF; --cta-text: #160E26; --cta-hover: #E9DEFF; --cta-glow: rgb(255 255 255 / 0.45); --cta-shine: rgb(22 14 38 / 0.14);
@@ -237,7 +240,7 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 .logo .emblem, .logo img { display: block; flex: none; filter: var(--emblem-glow); transition: transform var(--t-normal), filter var(--t-normal); }
 .logo:hover .emblem { transform: rotate(-6deg) scale(1.06); }
 .logo-text { font-family: var(--font-body), system-ui, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.3px; color: var(--header-fg); }
-.logo-text span { color: var(--accent); }
+.logo-text span { color: var(--accent-text); }
 .nav { display: flex; gap: var(--g-lg); margin-left: var(--g-md); }
 .nav a { color: var(--header-fg); text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 0; position: relative; }
 .nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; background: var(--accent); border-radius: 2px; transform: scaleX(0); transform-origin: left; transition: transform var(--t-normal); }
@@ -613,3 +616,4 @@ h3 { font-size: 22px; line-height: 28px; font-weight: 700; }
 /* Always-dark surfaces: the primary CTA is white there */
 .drawer, .band { --cta-bg: #FFFFFF; --cta-text: #160E26; --cta-hover: #E9DEFF; --cta-glow: rgb(255 255 255 / 0.4); --cta-shine: rgb(22 14 38 / 0.14); }
 .mobile-bar a svg, .drawer-phone svg { color: #fff; }
+.drawer .logo-text span { color: var(--amber); }

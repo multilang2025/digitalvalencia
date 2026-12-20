@@ -114,8 +114,8 @@ export default function ConsentBanner({ lang = 'es' }) {
           }}
           style={{
             padding: '0.5rem 1rem',
-            background: 'var(--secondary)',
-            color: 'var(--on-secondary)',
+            background: 'var(--cta-bg)',
+            color: 'var(--cta-text)',
             border: 'none',
             borderRadius: 6,
             cursor: 'pointer',
