@@ -75,7 +75,7 @@ export default function GoogleTagManagerEn() {
           <div style={{ marginTop: 32 }}><AuthorBox lang="en" /></div>
                   <RelatedLinks
             title='Keep reading'
-            items={[['/en/services/web-analytics-valencia/', 'Web analytics service', 'GA4, Tag Manager and conversions measured through to your CRM.'], ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia', 'How to start with search campaigns.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.']]}
+            items={[['/en/services/web-analytics-valencia/', 'Web analytics service', 'GA4, Tag Manager and conversions measured through to your CRM.'], ['/en/guides/web-analytics/ga4/', 'Set up Google Analytics 4', 'Account, property, data stream and key events.'], ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia', 'How to start with search campaigns.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.']]}
           />
         </article>
       </div>

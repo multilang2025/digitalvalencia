@@ -47,6 +47,10 @@ export const SITEMAP_CATEGORIES = [
       { es: ['/guias/', 'Guías de marketing digital'], en: ['/en/guides/', 'Digital marketing guides'], priority: 0.7, freq: 'monthly' },
       { es: ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo'], en: ['/en/guides/web-analytics/google-tag-manager/', 'Google Tag Manager: what it is and how to set it up'], priority: 0.7, freq: 'yearly' },
       { es: ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia'], en: ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/seo/seo-local/', 'SEO local: cómo aparecer cuando te buscan cerca'], en: ['/en/guides/seo/local-seo/', 'Local SEO: how to show up when customers search nearby'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/seo/google-business-profile/', 'Google Business Profile: cómo optimizar tu ficha'], en: ['/en/guides/seo/google-business-profile/', 'Google Business Profile: how to optimise your listing'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/web/core-web-vitals/', 'Core Web Vitals: qué son y qué valores debe tener tu web'], en: ['/en/guides/web/core-web-vitals/', 'Core Web Vitals: what they are and what values to aim for'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/analitica-web/ga4/', 'Configurar Google Analytics 4: pasos para tu web'], en: ['/en/guides/web-analytics/ga4/', 'Set up Google Analytics 4: steps for your website'], priority: 0.7, freq: 'yearly' },
     ],
   },
   {

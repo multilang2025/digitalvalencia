@@ -76,7 +76,7 @@ export default function GoogleAdsEn() {
           <div style={{ marginTop: 32 }}><AuthorBox lang="en" /></div>
                   <RelatedLinks
             title='Keep reading'
-            items={[['/en/services/google-ads-valencia/', 'Google Ads / SEM service', 'Campaigns tracked through to the qualified enquiry.'], ['/en/guides/web-analytics/google-tag-manager/', 'Google Tag Manager: what it is and how to set it up', 'Measure real conversions before bidding.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.']]}
+            items={[['/en/services/google-ads-valencia/', 'Google Ads / SEM service', 'Campaigns tracked through to the qualified enquiry.'], ['/en/guides/web-analytics/ga4/', 'Set up Google Analytics 4', 'Key events to measure your conversions.'], ['/en/guides/web-analytics/google-tag-manager/', 'Google Tag Manager: what it is and how to set it up', 'Measure real conversions before bidding.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.']]}
           />
         </article>
       </div>

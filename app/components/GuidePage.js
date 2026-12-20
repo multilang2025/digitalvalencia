@@ -1,0 +1,64 @@
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from './ui'
+import Cta from './Cta'
+import { GUIDES } from '../data/guides'
+
+const T = {
+  es: { home: ['/', 'Inicio'], hub: ['/guias/', 'Guías'], crumbs: 'Migas de pan', updated: 'diciembre 2026', label: 'Actualizado', mistakes: 'Errores habituales', faq: 'Preguntas frecuentes', more: 'Sigue leyendo', source: 'Fuente', lang: 'es' },
+  en: { home: ['/en/', 'Home'], hub: ['/en/guides/', 'Guides'], crumbs: 'Breadcrumbs', updated: 'December 2026', label: 'Updated', mistakes: 'Common mistakes', faq: 'Frequently asked questions', more: 'Keep reading', source: 'Source', lang: 'en' },
+}
+
+// Data-driven guide (app/data/guides.js): client-first answer, sourced sections, mistakes, FAQ, related links and a link to the service.
+export default function GuidePage({ guide, lang = 'es' }) {
+  const g = GUIDES[guide][lang]
+  const t = T[lang]
+  return (
+    <main>
+      <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} />
+      <div className="container" style={{ maxWidth: 880 }}>
+        <Breadcrumbs label={t.crumbs} items={[t.home, t.hub, ['', g.title.split(':')[0]]]} />
+        <article className="section" style={{ paddingTop: 24 }}>
+          <h1>{g.h1}</h1>
+          <AnswerBox updated={t.updated} label={t.label}><p>{g.answer}</p></AnswerBox>
+
+          {g.sections.map((sec) => (
+            <section key={sec.h2}>
+              <h2>{sec.h2}</h2>
+              {sec.intro && <p>{sec.intro}</p>}
+              {sec.items && (
+                <div className="grid grid-3">
+                  {sec.items.map(([term, text]) => (
+                    <div key={term} className="card"><p className="title-md">{term}</p><p className="small muted" style={{ margin: 0 }}>{text}</p></div>
+                  ))}
+                </div>
+              )}
+              {sec.steps && <ol>{sec.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
+              {sec.note && <p style={{ marginTop: 16 }}>{sec.note}</p>}
+              {sec.source && (
+                <p className="source">{t.source}: <a href={sec.source[1]} rel="noopener" target="_blank">{sec.source[0]}</a>.</p>
+              )}
+            </section>
+          ))}
+
+          <h2>{t.mistakes}</h2>
+          <ul>{g.mistakes.map((m) => <li key={m}>{m}</li>)}</ul>
+
+          <h2>{t.faq}</h2>
+          <Faq items={g.faq} />
+
+          <div style={{ marginTop: 32 }}><Cta href={g.service[0]} variant="outline">{g.service[1]}</Cta></div>
+          <RelatedLinks title={t.more} items={g.related} />
+          <div style={{ marginTop: 32 }}><AuthorBox lang={lang} /></div>
+        </article>
+      </div>
+    </main>
+  )
+}
+
+export function guideMetadata(guide, lang, esPath) {
+  const g = GUIDES[guide][lang]
+  return {
+    alternates: { canonical: g.path, languages: { 'es-ES': esPath, en: GUIDES[guide].en.path, 'x-default': esPath } },
+    title: { absolute: g.title },
+    description: g.description,
+  }
+}

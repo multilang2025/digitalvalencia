@@ -111,7 +111,7 @@ Content lives in `app/data/services.js`, rendered by `app/components/ServicePage
 | URL | Main keyword (vol / KD) | Also targets |
 |---|---|---|
 | /servicios/ | marketing digital valencia (350 / 40) | hub |
-| /servicios/seo-valencia/ | agencia seo valencia (2,600 / 5) | seo valencia 500, consultor seo valencia 300 / 4, posicionamiento seo valencia 500 / 32, seo local valencia 600 / 42, auditoría seo gratis 250 / 27 |
+| /servicios/seo-valencia/ | servicio seo valencia (head term 'agencia seo valencia' 2,600 / 5 now belongs to the HOME, see 12-editorial-style.md) | seo valencia 500, consultor seo valencia 300 / 4, posicionamiento seo valencia 500 / 32, seo local valencia 600 / 42, auditoría seo gratis 250 / 27 |
 | /servicios/seo-tecnico/ | seo técnico (250 / 1) | auditoría técnica, migraciones |
 | /servicios/seo-para-ia-geo/ | posicionamiento en chatgpt (700 / 0) | geo seo 450 / 6, seo para ia 300 |
 | /servicios/seo-internacional/ | seo internacional (250 / 0) | seo multilingüe 80 |
@@ -119,3 +119,18 @@ Content lives in `app/data/services.js`, rendered by `app/components/ServicePage
 | /servicios/analitica-web-valencia/ | analítica web valencia (80) | configurar ga4 150 / 2 |
 
 Open: diseño web, redes sociales and IA consulting pages are not built (not confirmed as services). Prices are not published until Mike supplies "desde" tariffs. Case studies are unnamed or public ones from mikebastin.com, no figures.
+
+
+## Guides built 2026-12-20 (cluster D, ES + EN, from Google's own documentation)
+
+Data: `app/data/guides.js`, rendered by `app/components/GuidePage.js`. Each fact links to the official source where it sits.
+
+| ES URL | EN URL | Source checked |
+|---|---|---|
+| /guias/seo/seo-local/ | /en/guides/seo/local-seo/ | Google Business Profile help, "Improve your local ranking" |
+| /guias/seo/google-business-profile/ | /en/guides/seo/google-business-profile/ | same |
+| /guias/web/core-web-vitals/ | /en/guides/web/core-web-vitals/ | web.dev, "Web Vitals" (LCP 2.5 s, INP 200 ms, CLS 0.1, 75th percentile) |
+| /guias/analitica-web/ga4/ | /en/guides/web-analytics/ga4/ | Google Analytics help: set up for a website, key events |
+
+Next in the backlog (no sourcing needed): Meta Ads, SEO para IA (guide; the service page already owns "posicionamiento en chatgpt"), consent mode v2 (needs legal sources), IVACE ayudas (needs B3), coworkings and aceleradoras (need B4).
+Every new guide: add the pair in `i18n.js`, the row in `sitemap-pages.js`, the card in the `/guias/` hubs, and link it from its service in `GUIDE_FOR` (ServicePage.js).

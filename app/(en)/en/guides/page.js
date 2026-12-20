@@ -9,9 +9,14 @@ export const metadata = {
 }
 
 const GUIDES = [
+  ['/en/guides/seo/local-seo/', 'SEO', 'Local SEO: how to show up when customers search nearby'],
+  ['/en/guides/seo/google-business-profile/', 'SEO', 'Google Business Profile: how to optimise your listing'],
+  ['/en/guides/web/core-web-vitals/', 'Web', 'Core Web Vitals: what they are and what values to aim for'],
+  ['/en/guides/web-analytics/ga4/', 'Web analytics', 'Set up Google Analytics 4: steps for your website'],
   ['/en/guides/web-analytics/google-tag-manager/', 'Web analytics', 'Google Tag Manager: what it is and how to set it up'],
   ['/en/guides/advertising/google-ads/', 'Advertising', 'Google Ads for businesses in Valencia'],
   ['/en/ecosystem/grants/kit-digital/', 'Grants', 'Kit Digital: grant amounts and current status'],
+  ['/en/ecosystem/startups-valencia/', 'Ecosystem', 'Startup ecosystem in Valencia'],
 ]
 
 export default function GuidesEn() {

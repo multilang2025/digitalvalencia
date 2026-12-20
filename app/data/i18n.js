@@ -17,6 +17,10 @@ export const PAIRS = [
   ['/guias/', '/en/guides/'],
   ['/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
   ['/guias/publicidad/google-ads/', '/en/guides/advertising/google-ads/'],
+  ['/guias/seo/seo-local/', '/en/guides/seo/local-seo/'],
+  ['/guias/seo/google-business-profile/', '/en/guides/seo/google-business-profile/'],
+  ['/guias/web/core-web-vitals/', '/en/guides/web/core-web-vitals/'],
+  ['/guias/analitica-web/ga4/', '/en/guides/web-analytics/ga4/'],
   ...SERVICES_EN.map((s) => [`/servicios/${s.es}/`, `/en/services/${s.slug}/`]),
 ]
 

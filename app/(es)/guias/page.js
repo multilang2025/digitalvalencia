@@ -9,10 +9,14 @@ export const metadata = {
 }
 
 const GUIDES = [
+  ['/guias/seo/seo-local/', 'SEO', 'SEO local: cómo aparecer cuando te buscan cerca'],
+  ['/guias/seo/google-business-profile/', 'SEO', 'Google Business Profile: cómo optimizar tu ficha'],
+  ['/guias/web/core-web-vitals/', 'Web', 'Core Web Vitals: qué son y qué valores debe tener tu web'],
+  ['/guias/analitica-web/ga4/', 'Analítica web', 'Configurar Google Analytics 4: pasos para tu web'],
   ['/guias/analitica-web/google-tag-manager/', 'Analítica web', 'Google Tag Manager: qué es y cómo configurarlo'],
   ['/guias/publicidad/google-ads/', 'Publicidad', 'Google Ads para negocios de Valencia'],
+  ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Ayudas', 'Kit Digital: importes y estado actual'],
   ['/ecosistema/startups-valencia/', 'Ecosistema', 'El ecosistema de startups de Valencia'],
-  ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Ayudas', 'Kit Digital: requisitos e importes'],
 ]
 
 export default function Guias() {

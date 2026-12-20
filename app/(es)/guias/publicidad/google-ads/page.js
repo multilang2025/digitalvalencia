@@ -81,7 +81,7 @@ export default function GoogleAds() {
           <div style={{ marginTop: 32 }}><AuthorBox /></div>
                   <RelatedLinks
             title='Sigue leyendo'
-            items={[['/servicios/google-ads-valencia/', 'Servicio de Google Ads / SEM', 'Campañas con seguimiento hasta la consulta cualificada.'], ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo', 'Mide conversiones reales antes de pujar.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.']]}
+            items={[['/servicios/google-ads-valencia/', 'Servicio de Google Ads / SEM', 'Campañas con seguimiento hasta la consulta cualificada.'], ['/guias/analitica-web/ga4/', 'Configurar Google Analytics 4', 'Eventos clave para medir tus conversiones.'], ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo', 'Mide conversiones reales antes de pujar.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.']]}
           />
         </article>
       </div>

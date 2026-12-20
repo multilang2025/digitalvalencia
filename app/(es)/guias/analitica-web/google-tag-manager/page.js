@@ -82,7 +82,7 @@ export default function GoogleTagManager() {
           <div style={{ marginTop: 32 }}><AuthorBox /></div>
                   <RelatedLinks
             title='Sigue leyendo'
-            items={[['/servicios/analitica-web-valencia/', 'Servicio de analítica web', 'GA4, Tag Manager y conversiones medidas hasta tu CRM.'], ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia', 'Cómo empezar con campañas de búsqueda.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.']]}
+            items={[['/servicios/analitica-web-valencia/', 'Servicio de analítica web', 'GA4, Tag Manager y conversiones medidas hasta tu CRM.'], ['/guias/analitica-web/ga4/', 'Configurar Google Analytics 4', 'Cuenta, propiedad, flujo de datos y eventos clave.'], ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia', 'Cómo empezar con campañas de búsqueda.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.']]}
           />
         </article>
       </div>
