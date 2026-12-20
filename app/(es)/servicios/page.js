@@ -35,8 +35,10 @@ export default function Servicios() {
           <div className="grid grid-3">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
-                <ServiceIcon slug={s.slug} />
-                <h3>{s.short}</h3>
+                <div className="card-head">
+                  <ServiceIcon slug={s.slug} />
+                  <h3>{s.short}</h3>
+                </div>
                 <p className="muted">{s.card}</p>
                 <span className="more">Ver el servicio <ArrowRight size={16} aria-hidden="true" /></span>
               </Link>

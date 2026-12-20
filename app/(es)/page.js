@@ -3,6 +3,8 @@ import Image from 'next/image'
 import { WEB_PRICES, EVENTS, eur } from '../data/sample'
 import { SERVICES } from '../data/services'
 import { hreflang } from '../data/i18n'
+import HeroBackdrop from '../components/HeroBackdrop'
+import HeroArt from '../components/HeroArt'
 import Cta from '../components/Cta'
 import ServiceIcon from '../components/ServiceIcon'
 import { ClipboardCheck, CalendarDays } from 'lucide-react'
@@ -18,6 +20,7 @@ export default function Home() {
     <main>
       {/* Hero */}
       <section className="section hero">
+        <HeroBackdrop />
         <div className="container hero-grid">
           <div>
             <p className="eyebrow">Agencia de marketing digital · Valencia</p>
@@ -39,6 +42,7 @@ export default function Home() {
               placeholder="blur"
               sizes="(max-width: 1023px) 100vw, 600px"
             />
+            <HeroArt label="Gráfico animado de posiciones y visitas en crecimiento" />
           </div>
         </div>
       </section>
@@ -53,8 +57,10 @@ export default function Home() {
           <div className="grid grid-3">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
-                <ServiceIcon slug={s.slug} />
-                <h3>{s.short}</h3>
+                <div className="card-head">
+                  <ServiceIcon slug={s.slug} />
+                  <h3>{s.short}</h3>
+                </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
             ))}

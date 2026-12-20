@@ -2,6 +2,8 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { SERVICES_EN, WAY_OF_WORKING_EN } from '../../data/services-en'
 import { hreflang } from '../../data/i18n'
+import HeroBackdrop from '../../components/HeroBackdrop'
+import HeroArt from '../../components/HeroArt'
 import Cta from '../../components/Cta'
 import ServiceIcon from '../../components/ServiceIcon'
 import { Icon } from '../../components/ui'
@@ -20,6 +22,7 @@ export default function HomeEn() {
   return (
     <main>
       <section className="section hero">
+        <HeroBackdrop />
         <div className="container hero-grid">
           <div>
             <p className="eyebrow">Digital marketing agency · Valencia, Spain</p>
@@ -41,6 +44,7 @@ export default function HomeEn() {
               placeholder="blur"
               sizes="(max-width: 1023px) 100vw, 600px"
             />
+            <HeroArt label="Animated chart of rankings and visits growing" />
           </div>
         </div>
       </section>
@@ -54,8 +58,10 @@ export default function HomeEn() {
           <div className="grid grid-3">
             {SERVICES_EN.map((s) => (
               <Link key={s.slug} href={`/en/services/${s.slug}/`} className="card card-link">
-                <ServiceIcon slug={s.es} />
-                <h3>{s.short}</h3>
+                <div className="card-head">
+                  <ServiceIcon slug={s.es} />
+                  <h3>{s.short}</h3>
+                </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
             ))}
