@@ -12,7 +12,7 @@ const ES_SERVICES = [
   ['analitica', 'Analítica', 'GA4, Tag Manager, cuadros de mando'],
   ['otro', 'Otro', 'Branding, IA, apps, consultoría…'],
 ]
-const ES_TIMING = ['Lo antes posible', 'En 1–3 meses', 'En 3–6 meses', 'Solo estoy mirando']
+const ES_TIMING = ['Lo antes posible', 'En 1-3 meses', 'En 3-6 meses', 'Solo estoy mirando']
 const ES_STEPS = ['Servicio', 'Presupuesto', 'Contacto']
 const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' €'
 
@@ -25,7 +25,7 @@ const EN = {
     ['analitica', 'Analytics', 'GA4, Tag Manager, dashboards'],
     ['otro', 'Other', 'Branding, AI, apps, consulting…'],
   ],
-  timing: ['As soon as possible', 'In 1–3 months', 'In 3–6 months', 'Just looking'],
+  timing: ['As soon as possible', 'In 1-3 months', 'In 3-6 months', 'Just looking'],
   steps: ['Service', 'Budget', 'Contact'],
   t: {
     errService: 'Choose a service to continue.', errTiming: 'Tell us when you want to start.', errName: 'Enter your name.',

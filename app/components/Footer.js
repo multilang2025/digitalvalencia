@@ -24,6 +24,7 @@ const COLS_EN = [
       ['/en/legal-notice/', 'Legal notice'],
       ['/en/privacy-policy/', 'Privacy policy'],
       ['/en/cookie-policy/', 'Cookie policy'],
+      ['/en/sitemap/', 'Sitemap'],
     ],
   },
 ]
@@ -56,6 +57,7 @@ const COLS = [
       ['/aviso-legal/', 'Aviso legal'],
       ['/politica-de-privacidad/', 'Política de privacidad'],
       ['/politica-de-cookies/', 'Política de cookies'],
+      ['/mapa-del-sitio/', 'Mapa del sitio'],
     ],
   },
 ]

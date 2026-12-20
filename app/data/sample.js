@@ -4,7 +4,7 @@
 
 export const WEB_PRICES = [
   { type: 'Landing page', from: 400, typical: 900, to: 1800, note: '1 página, plantilla adaptada, formulario' },
-  { type: 'Web corporativa', from: 1200, typical: 2500, to: 5000, note: '5–15 páginas, diseño a medida, CMS' },
+  { type: 'Web corporativa', from: 1200, typical: 2500, to: 5000, note: '5-15 páginas, diseño a medida, CMS' },
   { type: 'Tienda online', from: 2500, typical: 5000, to: 12000, note: 'Catálogo, pagos, envíos, integraciones' },
   { type: 'Web a medida', from: 6000, typical: 12000, to: 30000, note: 'Funcionalidades propias, áreas privadas, API' },
 ]

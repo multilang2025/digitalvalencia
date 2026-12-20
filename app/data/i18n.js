@@ -8,6 +8,7 @@ export const PAIRS = [
   ['/aviso-legal/', '/en/legal-notice/'],
   ['/politica-de-privacidad/', '/en/privacy-policy/'],
   ['/politica-de-cookies/', '/en/cookie-policy/'],
+  ['/mapa-del-sitio/', '/en/sitemap/'],
   ...SERVICES_EN.map((s) => [`/servicios/${s.es}/`, `/en/services/${s.slug}/`]),
 ]
 

@@ -21,6 +21,11 @@ const nextConfig = {
       r('/directorio/', '/servicios/seo-valencia/'),
       r('/directorio/:path*', '/servicios/seo-valencia/'),
       r('/noticias/:path*', '/'),
+      // Old event pages that were never recreated: anything under /eventos/ except the pages that exist today.
+      r('/eventos/:slug((?!valencia-digital-summit)[^/]+)/', '/eventos/'),
+      // Old HTML sitemap addresses.
+      r('/sitemap/', '/mapa-del-sitio/'),
+      r('/mapa-del-sitio.html', '/mapa-del-sitio/'),
     ]
   },
 }

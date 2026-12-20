@@ -4,7 +4,7 @@ import { useState } from 'react'
 
 const QUESTIONS = [
   { id: 'type', q: '¿Qué eres?', options: [['pyme', 'Pyme'], ['autonomo', 'Autónomo'], ['grande', 'Gran empresa (250+)']] },
-  { id: 'size', q: '¿Cuántos empleados tienes?', options: [['0-2', '0–2'], ['3-9', '3–9'], ['10-49', '10–49'], ['50-99', '50–99'], ['100-249', '100–249']] },
+  { id: 'size', q: '¿Cuántos empleados tienes?', options: [['0-2', '0-2'], ['3-9', '3-9'], ['10-49', '10-49'], ['50-99', '50-99'], ['100-249', '100-249']] },
   { id: 'debts', q: '¿Estás al corriente con Hacienda y la Seguridad Social?', options: [['si', 'Sí'], ['no', 'No']] },
 ]
 

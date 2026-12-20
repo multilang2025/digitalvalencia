@@ -20,15 +20,15 @@ const FACTORS = [
 ]
 
 const MAINTENANCE = [
-  { item: 'Hosting y dominio', range: '60 € – 300 €/año' },
-  { item: 'Mantenimiento técnico (actualizaciones, copias)', range: '30 € – 150 €/mes' },
-  { item: 'Cambios de contenido por horas', range: '35 € – 60 €/hora' },
+  { item: 'Hosting y dominio', range: '60 € - 300 €/año' },
+  { item: 'Mantenimiento técnico (actualizaciones, copias)', range: '30 € - 150 €/mes' },
+  { item: 'Cambios de contenido por horas', range: '35 € - 60 €/hora' },
 ]
 
 const FAQ = [
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
   ['¿Puedo pagar la web con el Kit Digital?', 'El Kit Digital ha incluido la categoría “sitio web y presencia en internet”. Revisa requisitos y plazos vigentes en la guía del Kit Digital.'],
-  ['¿Cuánto tarda en hacerse una web?', 'Una landing, 1–2 semanas; una corporativa, 4–8 semanas; una tienda online, 6–12 semanas.'],
+  ['¿Cuánto tarda en hacerse una web?', 'Una landing, 1-2 semanas; una corporativa, 4-8 semanas; una tienda online, 6-12 semanas.'],
 ]
 
 export default function PrecioWeb() {
@@ -80,7 +80,7 @@ export default function PrecioWeb() {
                 <div className="bar-track">
                   <div className="bar-fill" style={{ left: `${(p.from / MAX) * 100}%`, width: `${Math.max(((p.to - p.from) / MAX) * 100, 2)}%` }} />
                 </div>
-                <span className="num small muted">{eur(p.from)} – {eur(p.to)}</span>
+                <span className="num small muted">{eur(p.from)} - {eur(p.to)}</span>
               </div>
             ))}
           </div>

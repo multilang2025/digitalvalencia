@@ -67,3 +67,6 @@ gh issue create -R multilang2025/digitalvalencia --label paintpoint --assignee I
 
 Then keep working on whatever is not blocked, and tell Mike in one plain-language line ("filed a technical ticket for itsdeco about X").
 Check for an open duplicate first (`gh issue list -R multilang2025/digitalvalencia --label paintpoint`). Never put secret values in an issue.
+
+## Editorial style and lessons (2026-12-20)
+Writing rules, FAQ style, page recipe, sitemap and redirect rules taken from ValenciaMove: `docs/12-editorial-style.md`. Lessons: `docs/LESSONS-2026-12-20.md`. Read both before writing or editing copy.

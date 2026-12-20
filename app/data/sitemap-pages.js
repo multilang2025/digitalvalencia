@@ -1,0 +1,87 @@
+// SINGLE SOURCE OF TRUTH for the pages listed for search engines (/sitemap.xml) and for people (HTML sitemap).
+// A new page is added here and nowhere else. Same rule as ValenciaMove (its rule 35): XML and HTML sitemaps
+// are built from one registry, in every language the page ships.
+// `es` / `en` are [path, label]; a page that exists in one language only leaves the other out.
+// Language pairs for hreflang come from app/data/i18n.js (PAIRS), not from here.
+import { SERVICES } from './services'
+import { SERVICES_EN } from './services-en'
+
+const serviceEn = (esSlug) => SERVICES_EN.find((s) => s.es === esSlug)
+
+export const SITEMAP_CATEGORIES = [
+  {
+    title: { es: 'Digital Valencia', en: 'Digital Valencia' },
+    pages: [
+      { es: ['/', 'Inicio'], en: ['/en/', 'Home'], priority: 1.0, freq: 'weekly' },
+      { es: ['/presupuesto/', 'Pide presupuesto o auditoría gratuita'], en: ['/en/quote/', 'Get a quote or a free audit'], priority: 0.5, freq: 'yearly' },
+    ],
+  },
+  {
+    title: { es: 'Servicios', en: 'Services' },
+    pages: [
+      { es: ['/servicios/', 'Todos los servicios'], en: ['/en/services/', 'All services'], priority: 0.9, freq: 'monthly' },
+      ...SERVICES.map((s) => ({
+        es: [`/servicios/${s.slug}/`, s.h1],
+        en: serviceEn(s.slug) ? [`/en/services/${serviceEn(s.slug).slug}/`, serviceEn(s.slug).h1] : undefined,
+        priority: s.slug === 'seo-valencia' ? 0.9 : 0.8,
+        freq: 'monthly',
+      })),
+    ],
+  },
+  {
+    title: { es: 'Precios', en: 'Pricing' },
+    pages: [
+      { es: ['/precios/precio-pagina-web-valencia/', 'Precio de una página web en Valencia'], priority: 0.9, freq: 'monthly' },
+    ],
+  },
+  {
+    title: { es: 'Ecosistema digital de Valencia', en: 'Valencia digital ecosystem' },
+    pages: [
+      { es: ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: requisitos e importes'], priority: 0.8, freq: 'monthly' },
+      { es: ['/ecosistema/startups-valencia/', 'El ecosistema de startups de Valencia'], priority: 0.8, freq: 'monthly' },
+    ],
+  },
+  {
+    title: { es: 'Guías', en: 'Guides' },
+    pages: [
+      { es: ['/guias/', 'Guías de marketing digital'], priority: 0.7, freq: 'monthly' },
+      { es: ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia'], priority: 0.7, freq: 'yearly' },
+    ],
+  },
+  {
+    title: { es: 'Eventos', en: 'Events' },
+    pages: [
+      { es: ['/eventos/', 'Agenda de eventos digitales en Valencia'], priority: 0.8, freq: 'weekly' },
+      { es: ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit'], priority: 0.7, freq: 'monthly' },
+    ],
+  },
+  {
+    title: { es: 'Información legal', en: 'Legal information' },
+    pages: [
+      { es: ['/aviso-legal/', 'Aviso legal'], en: ['/en/legal-notice/', 'Legal notice'], priority: 0.1, freq: 'yearly' },
+      { es: ['/politica-de-privacidad/', 'Política de privacidad'], en: ['/en/privacy-policy/', 'Privacy policy'], priority: 0.1, freq: 'yearly' },
+      { es: ['/politica-de-cookies/', 'Política de cookies'], en: ['/en/cookie-policy/', 'Cookie policy'], priority: 0.1, freq: 'yearly' },
+      { es: ['/mapa-del-sitio/', 'Mapa del sitio'], en: ['/en/sitemap/', 'Sitemap'], priority: 0.1, freq: 'yearly' },
+    ],
+  },
+]
+
+// Pages of one language for the HTML sitemap: [{ title, links: [[href, label]] }], empty categories dropped.
+export function htmlSitemap(lang) {
+  return SITEMAP_CATEGORIES.map((c) => ({
+    title: c.title[lang],
+    links: c.pages.map((p) => p[lang]).filter(Boolean),
+  })).filter((c) => c.links.length && c.title)
+}
+
+// Flat list for sitemap.xml: every page in every language it ships.
+export function xmlEntries() {
+  const out = []
+  for (const c of SITEMAP_CATEGORIES) {
+    for (const p of c.pages) {
+      for (const lang of ['es', 'en']) if (p[lang]) out.push({ path: p[lang][0], priority: p.priority, freq: p.freq })
+    }
+  }
+  return out
+}

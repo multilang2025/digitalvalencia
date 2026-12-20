@@ -7,6 +7,9 @@ from,to,status,notes
 /noticias/taller-seo-valencia/,/servicios/seo-valencia/,301,
 /digital-valencia/taller-seo-valencia-abril/,/servicios/seo-valencia/,301,
 /eventos/marketing-digital-en-realidad-virtual-y-startups/,/ecosistema/startups-valencia/,301,
-/eventos/*,/eventos/,301,catch-all
+/eventos/*,/eventos/,301,catch-all except /eventos/valencia-digital-summit/ (negative lookahead in next.config.js)
 /noticias/*,/,301,catch-all (/actualidad/ not built yet; repoint when it exists)
 /organizadores/*,/eventos/,301,do NOT recreate people pages for former organisers
+/directorio/*,/servicios/seo-valencia/,301,directory removed 2026-12-20 (site is our own agency)
+/sitemap/,/mapa-del-sitio/,301,old HTML sitemap address
+/mapa-del-sitio.html,/mapa-del-sitio/,301,
