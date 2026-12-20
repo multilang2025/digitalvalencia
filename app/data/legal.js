@@ -5,9 +5,12 @@ export const OWNER = {
   tradeName: 'Digital Valencia',
   nif: 'B40654865',
   address: 'Calle del Doctor Ferran, 13, 46021 Valencia (España)',
-  email: 'hello@betranslated.es',
+  email: 'hello@digitalvalencia.com',
   phone: '+34 962 02 22 22',
   phoneHref: 'tel:+34962022222',
+  // WhatsApp is a different number from the landline (same one as betranslated.es, checked 2026-12-20).
+  whatsapp: '+34 651 309 024',
+  whatsappHref: 'https://wa.me/34651309024',
   group: 'grupo BeTranslated',
   groupUrl: 'https://betranslated.es/',
 }
