@@ -9,6 +9,11 @@ export const PAIRS = [
   ['/politica-de-privacidad/', '/en/privacy-policy/'],
   ['/politica-de-cookies/', '/en/cookie-policy/'],
   ['/mapa-del-sitio/', '/en/sitemap/'],
+  ['/precios/precio-pagina-web-valencia/', '/en/pricing/website-cost-valencia/'],
+  ['/ecosistema/ayudas-subvenciones/kit-digital/', '/en/ecosystem/grants/kit-digital/'],
+  ['/guias/', '/en/guides/'],
+  ['/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
+  ['/guias/publicidad/google-ads/', '/en/guides/advertising/google-ads/'],
   ...SERVICES_EN.map((s) => [`/servicios/${s.es}/`, `/en/services/${s.slug}/`]),
 ]
 

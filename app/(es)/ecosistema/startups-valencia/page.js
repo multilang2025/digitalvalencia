@@ -7,19 +7,19 @@ export const metadata = {
   description: 'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves, Marina de Empresas y los principales eventos.',
 }
 
-// Neutral one-line descriptions only. Verify each against its official site before launch (docs/08-sources-of-truth.md).
+// One-line descriptions, checked 2026-12-20 against El Referente, Valencia Plaza, Emprendedores and the Ayuntamiento de València / Las Naves pages.
 const ORGS = [
   ['Startup Valencia', 'Asociación', 'Asociación que impulsa el ecosistema emprendedor tecnológico de la Comunidad Valenciana y organiza Valencia Digital Summit.', 'https://startupvalencia.org/'],
-  ['Lanzadera', 'Aceleradora', 'Aceleradora e incubadora de empresas con sede en Marina de Empresas, en la Marina de València.', 'https://lanzadera.es/'],
-  ['Demium', 'Startup studio', 'Startup studio nacido en Valencia que crea empresas junto a equipos fundadores desde la idea.', 'https://www.demium.com/'],
-  ['Las Naves', 'Centro de innovación', 'Centro de innovación urbana del Ayuntamiento de València.', 'https://www.lasnaves.com/'],
-  ['Marina de Empresas', 'Polo emprendedor', 'Complejo de la Marina de València que reúne aceleración, formación e inversión.', 'https://marinadeempresas.es/'],
+  ['Lanzadera', 'Aceleradora', 'Aceleradora de empresas impulsada por Juan Roig, enmarcada en Marina de Empresas.', 'https://lanzadera.es/'],
+  ['Demium', 'Incubadora', 'Incubadora de startups valenciana, creada en 2013.', 'https://www.demium.com/'],
+  ['Las Naves', 'Centro de innovación', 'Entidad pública dependiente del Ayuntamiento de València que promueve la innovación urbana.', 'https://www.lasnaves.com/'],
+  ['Marina de Empresas', 'Polo emprendedor', 'Polo emprendedor del puerto de València que reúne a Lanzadera, la escuela EDEM y la sociedad de inversión Angels.', 'https://marinadeempresas.es/'],
 ]
 
 const FAQ = [
   ['¿Por dónde empiezo si tengo una idea?', 'Valida primero el problema con clientes reales. Después, revisa las convocatorias de aceleradoras y los programas públicos de apoyo al emprendimiento; muchos son gratuitos.'],
-  ['¿Qué ayudas digitales hay para empresas nuevas?', 'Además de los programas de aceleración, el Kit Digital financia soluciones digitales para pymes y autónomos. Lo explicamos en nuestra guía.'],
-  ['¿Dónde encuentro eventos para emprendedores?', 'En nuestra agenda de eventos recogemos jornadas, meetups y congresos digitales en Valencia.'],
+  ['¿Qué ayudas digitales hay para empresas nuevas?', 'Además de los programas de aceleración, el Kit Digital financió soluciones digitales para pymes y autónomos, pero el plazo de solicitud terminó en octubre de 2025. Lo explicamos en nuestra guía.'],
+  ['¿Dónde encuentro eventos para emprendedores?', 'En nuestra agenda de eventos publicamos las citas digitales de Valencia con fecha confirmada.'],
 ]
 
 export default function StartupsValencia() {
@@ -48,11 +48,11 @@ export default function StartupsValencia() {
               </div>
             ))}
           </div>
-          <p className="source">Descripciones pendientes de verificar con cada organización antes del lanzamiento.</p>
+          <p className="source">Descripciones contrastadas con prensa económica y fuentes públicas; los datos de cada programa los publica cada organización en su web.</p>
 
           <h2>Sigue aprendiendo</h2>
           <ul>
-            <li><Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital: requisitos e importes</Link></li>
+            <li><Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital: importes y estado actual</Link></li>
             <li><Link href="/eventos/valencia-digital-summit/">Valencia Digital Summit (VDS) 2027</Link></li>
             <li><Link href="/eventos/">Agenda de eventos digitales en Valencia</Link></li>
             <li><Link href="/servicios/seo-valencia/">SEO y visibilidad online para tu empresa</Link></li>

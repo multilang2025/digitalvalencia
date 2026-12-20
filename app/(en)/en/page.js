@@ -5,6 +5,7 @@ import { hreflang } from '../../data/i18n'
 import HeroBackdrop from '../../components/HeroBackdrop'
 import HeroArt from '../../components/HeroArt'
 import Cta from '../../components/Cta'
+import { SEO_FROM, eurEn } from '../../data/pricing'
 import ServiceIcon from '../../components/ServiceIcon'
 import { Icon } from '../../components/ui'
 import { ClipboardCheck } from 'lucide-react'
@@ -66,6 +67,24 @@ export default function HomeEn() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container">
+          <h2>SEO prices: from {eurEn(SEO_FROM[0])} a month</h2>
+          <div className="grid grid-3">
+            {SEO_FROM.map((n) => (
+              <div key={n} className="card">
+                <p className="title-md">From</p>
+                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eurEn(n)}<span className="small muted"> /month</span></p>
+                <p className="small muted" style={{ margin: 0 }}>Written plan, monthly report and no lock-in.</p>
+              </div>
+            ))}
+          </div>
+          <Link href="/en/pricing/website-cost-valencia/" className="btn btn-outline" style={{ marginTop: 24 }}>
+            See SEO and website prices
+          </Link>
         </div>
       </section>
 

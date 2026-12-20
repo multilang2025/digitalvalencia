@@ -1,8 +1,9 @@
 import Link from 'next/link'
+import { hreflang } from '../../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../components/ui'
 
 export const metadata = {
-  alternates: { canonical: '/guias/analitica-web/google-tag-manager/' },
+  alternates: { canonical: '/guias/analitica-web/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
   title: { absolute: 'Google Tag Manager: qué es y cómo configurarlo' },
   description: 'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.',
 }

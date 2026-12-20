@@ -1,8 +1,9 @@
 import Link from 'next/link'
+import { hreflang } from '../../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../components/ui'
 
 export const metadata = {
-  alternates: { canonical: '/guias/publicidad/google-ads/' },
+  alternates: { canonical: '/guias/publicidad/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
   title: { absolute: 'Google Ads en Valencia: cómo funciona y cómo empezar' },
   description: 'Guía práctica de Google Ads (antes Google AdWords): tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.',
 }

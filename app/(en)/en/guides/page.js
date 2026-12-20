@@ -1,0 +1,39 @@
+import Link from 'next/link'
+import { Breadcrumbs } from '../../../components/ui'
+import { hreflang } from '../../../data/i18n'
+
+export const metadata = {
+  alternates: { canonical: '/en/guides/', languages: hreflang('/guias/') },
+  title: 'Digital marketing guides for Valencia businesses',
+  description: 'Practical guides to web analytics, online advertising and public grants for companies in Valencia, Spain.',
+}
+
+const GUIDES = [
+  ['/en/guides/web-analytics/google-tag-manager/', 'Web analytics', 'Google Tag Manager: what it is and how to set it up'],
+  ['/en/guides/advertising/google-ads/', 'Advertising', 'Google Ads for businesses in Valencia'],
+  ['/en/ecosystem/grants/kit-digital/', 'Grants', 'Kit Digital: grant amounts and current status'],
+]
+
+export default function GuidesEn() {
+  return (
+    <main>
+      <div className="container">
+        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Guides']]} />
+        <div className="section" style={{ paddingTop: 24 }}>
+          <h1>Digital marketing guides</h1>
+          <p className="muted" style={{ maxWidth: 720 }}>
+            Practical guides to decide and execute better: analytics, advertising and grants, written for companies in Valencia.
+          </p>
+          <div className="grid grid-2" style={{ marginTop: 32 }}>
+            {GUIDES.map(([href, tag, title]) => (
+              <Link key={href} href={href} className="card card-link">
+                <span className="chip" aria-pressed="false">{tag}</span>
+                <p className="title-md" style={{ marginTop: 12 }}>{title}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    </main>
+  )
+}

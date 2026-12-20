@@ -17,6 +17,14 @@ const COLS_EN = [
     ],
   },
   {
+    title: 'Resources',
+    links: [
+      ['/en/pricing/website-cost-valencia/', 'SEO and website prices'],
+      ['/en/ecosystem/grants/kit-digital/', 'Kit Digital'],
+      ['/en/guides/', 'Guides'],
+    ],
+  },
+  {
     title: 'Digital Valencia',
     links: [
       ['/en/quote/', 'Book a free audit'],
@@ -44,7 +52,7 @@ const COLS = [
   {
     title: 'Recursos',
     links: [
-      ['/precios/precio-pagina-web-valencia/', 'Precio página web'],
+      ['/precios/precio-pagina-web-valencia/', 'Precios SEO y web'],
       ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital'],
       ['/guias/', 'Guías'],
       ['/eventos/', 'Eventos'],

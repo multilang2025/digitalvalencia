@@ -1,37 +1,37 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, Icon } from '../../../../components/ui'
-import EligibilityChecker from './EligibilityChecker'
 import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
+import { hreflang } from '../../../../data/i18n'
 
 export const metadata = {
-  alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/' },
-  title: { absolute: 'Kit Digital en Valencia: requisitos e importes' },
-  description: 'Qué es el Kit Digital, cuánto da según el tamaño de tu empresa, requisitos y agentes digitalizadores en Valencia.',
+  alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
+  title: { absolute: 'Kit Digital: importes por segmento y estado actual' },
+  description: 'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa, cómo funcionaba y qué hacer ahora.',
 }
 
-// To verify against Red.es / acelerapyme.gob.es before launch (docs/08-sources-of-truth.md).
+// Figures and status checked 2026-12-20 against the official sources linked in each row (BOE, digital.gob.es, espanadigital.gob.es).
 const AMOUNTS = [
-  { seg: 'Segmento III', size: '0 a menos de 3 empleados', amount: '2.000 €' },
-  { seg: 'Segmento II', size: '3 a menos de 10 empleados', amount: '6.000 €' },
-  { seg: 'Segmento I', size: '10 a menos de 50 empleados', amount: '12.000 €' },
-  { seg: 'Segmento IV', size: '50 a menos de 100 empleados', amount: '25.000 €' },
-  { seg: 'Segmento V', size: '100 a menos de 250 empleados', amount: '29.000 €' },
+  { seg: 'Segmento III', size: '0 a menos de 3 empleados', amount: '3.000 €', url: 'https://www.boe.es/boe/dias/2024/05/11/pdfs/BOE-A-2024-9523.pdf', src: 'BOE, mayo de 2024 (subida de 2.000 a 3.000 €)' },
+  { seg: 'Segmento II', size: '3 a menos de 10 empleados', amount: '6.000 €', url: 'https://www.ferchau.com/cdn/fe/documents/v5/es/print/customer/Kit_Digital_ES.pdf', src: 'Guía de Ferchau (documento de terceros)' },
+  { seg: 'Segmento I', size: '10 a menos de 50 empleados', amount: '12.000 €', url: 'https://boe.gob.es/boe/dias/2022/02/26/pdfs/BOE-B-2022-6065.pdf', src: 'BOE, convocatoria de 2022' },
+  { seg: 'Segmento IV', size: '50 a menos de 100 empleados', amount: '25.000 €', url: 'https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2024/12/2024-12-09/NdPkitdigitalmedianas.pdf', src: 'Ministerio para la Transformación Digital, diciembre de 2024' },
+  { seg: 'Segmento V', size: '100 a menos de 250 empleados', amount: '29.000 €', url: 'https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2024/12/2024-12-09/NdPkitdigitalmedianas.pdf', src: 'Ministerio para la Transformación Digital, diciembre de 2024' },
 ]
 
 const STEPS = [
-  ['user', 'Regístrate en Acelera pyme', 'Crea tu cuenta y completa el test de diagnóstico digital.'],
-  ['doc', 'Solicita el bono digital', 'Presenta la solicitud en la sede electrónica de Red.es con certificado digital.'],
-  ['search', 'Elige agente digitalizador', 'Escoge un agente adherido y las soluciones que encajan con tu negocio.'],
-  ['send', 'Firma el acuerdo', 'El agente presenta el acuerdo de prestación y Red.es lo valida.'],
-  ['check', 'Implanta y justifica', 'El agente implanta la solución y justifica la ayuda; tú no adelantas el importe subvencionado.'],
+  ['user', 'Registro en Acelera pyme', 'La empresa creaba su cuenta y completaba el test de diagnóstico digital.'],
+  ['doc', 'Solicitud del bono digital', 'Se presentaba la solicitud en la sede electrónica de Red.es con certificado digital.'],
+  ['search', 'Elección del agente digitalizador', 'La empresa escogía un agente adherido y las soluciones que encajaban con su negocio.'],
+  ['send', 'Acuerdo de prestación', 'El agente presentaba el acuerdo de prestación de soluciones y Red.es lo validaba.'],
+  ['check', 'Implantación y justificación', 'El agente implantaba la solución y justificaba la ayuda.'],
 ]
 
 const FAQ = [
-  ['¿El Kit Digital sigue abierto?', 'Las convocatorias y plazos cambian: consulta la convocatoria vigente en acelerapyme.gob.es antes de solicitarlo. Actualizaremos esta guía en cada cambio.'],
-  ['¿Tengo que adelantar el dinero?', 'No el importe subvencionado: el bono se aplica directamente. Sí pagas el IVA de la factura.'],
-  ['¿Puedo elegir cualquier agencia?', 'Solo agentes digitalizadores adheridos al programa. Puedes comprobarlo en la lista oficial de Acelera pyme antes de contratar.'],
-  ['¿Qué soluciones cubre?', 'Entre otras: sitio web, comercio electrónico, redes sociales, gestión de clientes, factura electrónica y ciberseguridad.'],
+  ['¿El Kit Digital sigue abierto?', 'No. A finales de octubre de 2025 terminó el plazo de las dos últimas convocatorias abiertas, y con ello el periodo de solicitudes del programa. Quien ya tiene un bono concedido debe seguir las condiciones de su resolución en acelerapyme.gob.es.'],
+  ['¿Cuánto daba el Kit Digital?', 'Entre 3.000 € y 29.000 € de bono digital, según el número de empleados de la empresa. La tabla de esta página recoge el importe de cada segmento.'],
+  ['¿Qué soluciones cubría?', 'Entre otras: sitio web y presencia básica en internet, comercio electrónico y gestión de redes sociales.'],
+  ['¿Habrá una ayuda parecida?', 'No hay una convocatoria equivalente confirmada que podamos citar. Consulta acelerapyme.gob.es y la sede de Red.es, y si aparece una nueva, actualizaremos esta guía.'],
 ]
 
 export default function KitDigital() {
@@ -40,39 +40,44 @@ export default function KitDigital() {
       <div className="container">
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Kit Digital en Valencia: requisitos, importes y agentes digitalizadores</h1>
+          <h1>Kit Digital: importes por segmento y estado actual</h1>
           <AnswerBox updated="diciembre 2026">
             <p>
-              El Kit Digital es una ayuda pública que da a pymes y autónomos un bono de entre 2.000 € y 29.000 €,
-              según el número de empleados, para contratar soluciones digitales con un agente digitalizador
-              adherido. Comprueba abajo si puedes pedirlo y cuánto te correspondería.
+              El Kit Digital cerró su periodo de solicitudes: a finales de octubre de 2025 terminó el plazo de las dos últimas
+              convocatorias (<a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital" rel="noopener" target="_blank">España Digital</a>). Fue una ayuda pública de Red.es que daba a
+              pymes y autónomos un bono digital de entre 3.000 € y 29.000 €, según el número de empleados, para contratar
+              soluciones digitales con un agente digitalizador adherido.
             </p>
           </AnswerBox>
-          <EligibilityChecker />
         </div>
       </div>
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Importes por tamaño de empresa</h2>
+          <h2>Importes del bono digital por tamaño de empresa</h2>
           <div className="table-wrap">
             <table>
-              <thead><tr><th>Segmento</th><th>Tamaño</th><th className="r">Bono digital</th></tr></thead>
+              <thead><tr><th>Segmento</th><th>Tamaño</th><th className="r">Bono digital</th><th>Fuente</th></tr></thead>
               <tbody>
                 {AMOUNTS.map((a) => (
-                  <tr key={a.seg}><td><strong>{a.seg}</strong></td><td>{a.size}</td><td className="r"><strong>{a.amount}</strong></td></tr>
+                  <tr key={a.seg}>
+                    <td><strong>{a.seg}</strong></td>
+                    <td>{a.size}</td>
+                    <td className="r"><strong>{a.amount}</strong></td>
+                    <td className="small"><a href={a.url} rel="noopener" target="_blank">{a.src}</a></td>
+                  </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="source">Fuente: Red.es (importes de convocatorias anteriores; pendiente de verificar con la convocatoria vigente).</p>
+          <p className="source">Importes máximos del bono. Cada convocatoria fijaba además los máximos por categoría de solución.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>Cómo se pide, paso a paso</h2>
+            <h2>Cómo funcionaba el proceso</h2>
             <ol className="timeline">
               {STEPS.map(([icon, t, d]) => (
                 <li key={t}>
@@ -90,7 +95,7 @@ export default function KitDigital() {
             <div className="card stack">
               <p style={{ margin: 0 }}>
                 Te ayudamos a decidir qué soluciones digitales te convienen (web, SEO, publicidad, analítica) y a
-                ponerlas en marcha. Cuéntanos tu caso y te decimos qué es viable y cuánto costaría.
+                ponerlas en marcha. Empezamos con una auditoría gratuita y tienes nuestros <Link href="/precios/precio-pagina-web-valencia/">precios desde 300 € al mes</Link>.
               </p>
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
             </div>

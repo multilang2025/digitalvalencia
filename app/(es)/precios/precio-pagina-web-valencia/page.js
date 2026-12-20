@@ -1,17 +1,18 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../components/ui'
-import { WEB_PRICES, eur } from '../../../data/sample'
+import Cta from '../../../components/Cta'
+import { ClipboardCheck } from 'lucide-react'
+import { SEO_FROM, WEB_MARKET, SOURCES, eur } from '../../../data/pricing'
+import { hreflang } from '../../../data/i18n'
 
 export const metadata = {
-  alternates: { canonical: '/precios/precio-pagina-web-valencia/' },
-  title: { absolute: '¿Cuánto cuesta una página web en Valencia en 2027?' },
-  description: 'Precios de páginas web en Valencia por tipo: landing, corporativa, tienda online y a medida, más mantenimiento.',
+  alternates: { canonical: '/precios/precio-pagina-web-valencia/', languages: hreflang('/precios/precio-pagina-web-valencia/') },
+  title: { absolute: 'Precios de SEO y de páginas web en Valencia' },
+  description: 'SEO mensual desde 300, 600 y 1.200 € al mes, y cuánto cuesta una página web en España según el tipo: landing, corporativa, tienda online y a medida.',
 }
 
-const MAX = Math.max(...WEB_PRICES.map((p) => p.to))
-
 const FACTORS = [
-  ['Diseño a medida o plantilla', 'Un diseño propio puede duplicar el precio frente a una plantilla adaptada.'],
+  ['Diseño a medida o plantilla', 'Un diseño propio cuesta más que una plantilla adaptada.'],
   ['Número de páginas e idiomas', 'Cada idioma añade traducción, revisión y SEO internacional (hreflang).'],
   ['Funcionalidades', 'Reservas, pagos, áreas privadas o integraciones con ERP/CRM suben el coste.'],
   ['Contenidos y fotos', 'Redacción, fotografía y vídeo suelen presupuestarse aparte.'],
@@ -19,71 +20,63 @@ const FACTORS = [
   ['Quién la hace', 'Freelance, estudio o agencia: cambian precio, plazos y soporte.'],
 ]
 
-const MAINTENANCE = [
-  { item: 'Hosting y dominio', range: '60 € - 300 €/año' },
-  { item: 'Mantenimiento técnico (actualizaciones, copias)', range: '30 € - 150 €/mes' },
-  { item: 'Cambios de contenido por horas', range: '35 € - 60 €/hora' },
-]
-
 const FAQ = [
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
-  ['¿Puedo pagar la web con el Kit Digital?', 'El Kit Digital ha incluido la categoría “sitio web y presencia en internet”. Revisa requisitos y plazos vigentes en la guía del Kit Digital.'],
-  ['¿Cuánto tarda en hacerse una web?', 'Una landing, 1-2 semanas; una corporativa, 4-8 semanas; una tienda online, 6-12 semanas.'],
+  ['¿Puedo pagar la web con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en nuestra guía del Kit Digital.'],
+  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Empezamos con una auditoría gratuita de 20 minutos.'],
 ]
 
+const range = (m) => (m.to ? `${eur(m.from)} - ${eur(m.to)}` : `desde ${eur(m.from)}`)
+
 export default function PrecioWeb() {
-  const corp = WEB_PRICES.find((p) => p.type === 'Web corporativa')
   return (
     <main>
       <div className="container">
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>¿Cuánto cuesta una página web en Valencia en 2027?</h1>
+          <h1>Precios de SEO y de páginas web en Valencia</h1>
           <AnswerBox updated="diciembre 2026">
             <p>
-              Una página web en Valencia cuesta entre <strong className="num">{eur(400)}</strong> (landing sencilla) y
-              más de <strong className="num">{eur(30000)}</strong> (desarrollo a medida). Una web corporativa típica
-              ronda los <strong className="num">{eur(corp.typical)}</strong>, más {MAINTENANCE[1].range} de mantenimiento.
+              Nuestro SEO mensual empieza <strong className="num">desde {eur(SEO_FROM[0])} al mes</strong>, con niveles de
+              {' '}<strong className="num">{eur(SEO_FROM[1])}</strong> y <strong className="num">{eur(SEO_FROM[2])}</strong> al mes
+              según el alcance. Una página web en España cuesta, según el tipo, de unos {eur(300)} (landing) a más de {eur(3000)} (proyecto a medida).
             </p>
           </AnswerBox>
 
-          <h2>Precio por tipo de web</h2>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr><th>Tipo</th><th>Qué incluye</th><th className="r">Desde</th><th className="r">Típico</th><th className="r">Hasta</th></tr>
-              </thead>
-              <tbody>
-                {WEB_PRICES.map((p) => (
-                  <tr key={p.type}>
-                    <td><strong>{p.type}</strong></td>
-                    <td className="muted">{p.note}</td>
-                    <td className="r">{eur(p.from)}</td>
-                    <td className="r"><strong>{eur(p.typical)}</strong></td>
-                    <td className="r">{eur(p.to)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <h2>SEO mensual: desde 300, 600 y 1.200 € al mes</h2>
+          <div className="grid grid-3">
+            {SEO_FROM.map((n) => (
+              <div key={n} className="card">
+                <p className="title-md">Desde</p>
+                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eur(n)}<span className="small muted"> /mes</span></p>
+                <p className="small muted" style={{ margin: 0 }}>Plan por escrito, informe mensual y sin permanencia.</p>
+              </div>
+            ))}
           </div>
-          <p className="source">Datos de ejemplo. Fuente prevista: estudio de precios Digital Valencia 2027.</p>
+          <p className="source">El nivel se decide en la auditoría gratuita de 20 minutos, según el alcance de tu proyecto. <Link href="/servicios/seo-valencia/">Ver el servicio de SEO</Link>.</p>
         </div>
       </div>
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Comparativa de rangos</h2>
-          <div className="card bars" role="img" aria-label="Rangos de precio por tipo de web, de 400 € a 30.000 €">
-            {WEB_PRICES.map((p) => (
-              <div key={p.type} className="bar-row">
-                <span><strong>{p.type}</strong></span>
-                <div className="bar-track">
-                  <div className="bar-fill" style={{ left: `${(p.from / MAX) * 100}%`, width: `${Math.max(((p.to - p.from) / MAX) * 100, 2)}%` }} />
-                </div>
-                <span className="num small muted">{eur(p.from)} - {eur(p.to)}</span>
-              </div>
-            ))}
+          <h2>Cuánto cuesta una página web en España: rangos de mercado</h2>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Tipo de web</th><th className="r">Rango de mercado</th><th>Fuente</th></tr>
+              </thead>
+              <tbody>
+                {WEB_MARKET.map((m) => (
+                  <tr key={m.es}>
+                    <td><strong>{m.es}</strong></td>
+                    <td className="r num">{range(m)}</td>
+                    <td className="small"><a href={SOURCES[m.src].url} rel="noopener" target="_blank">{SOURCES[m.src].es}</a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+          <p className="source">Rangos publicados por terceros para el mercado español; sirven de referencia y no son nuestra tarifa. Para un precio de tu proyecto, pide presupuesto.</p>
         </div>
       </section>
 
@@ -102,23 +95,11 @@ export default function PrecioWeb() {
       </section>
 
       <section className="section section-alt">
-        <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
-          <div>
-            <h2>Coste de mantenimiento</h2>
-            <div className="table-wrap">
-              <table>
-                <tbody>
-                  {MAINTENANCE.map((m) => (
-                    <tr key={m.item}><td>{m.item}</td><td className="r"><strong>{m.range}</strong></td></tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
+        <div className="container">
           <div className="band">
-            <h3>¿Quieres precios reales para tu proyecto?</h3>
+            <h3>¿Quieres un precio para tu proyecto?</h3>
             <p>Describe lo que necesitas y te enviamos un presupuesto a medida.</p>
-            <Link href="/presupuesto/?servicio=web" className="btn btn-outline">Pide presupuesto</Link>
+            <Cta href="/presupuesto/?servicio=web" icon={ClipboardCheck}>Pide presupuesto</Cta>
           </div>
         </div>
       </section>

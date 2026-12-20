@@ -1,0 +1,79 @@
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../../components/ui'
+import { hreflang } from '../../../../../data/i18n'
+
+export const metadata = {
+  alternates: { canonical: '/en/guides/web-analytics/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
+  title: { absolute: 'Google Tag Manager: what it is and how to set it up' },
+  description: 'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.',
+}
+
+const PARTS = [
+  ['Container', 'The code snippet you install once on the website. Everything else is managed from the GTM dashboard without touching the code.'],
+  ['Tags', 'What runs: the Google tag (GA4), Google Ads conversions, the Meta pixel or any measurement script.'],
+  ['Triggers', 'When each tag runs: on page load, on a click, on a form submission or when an event reaches the dataLayer.'],
+  ['Variables', 'The data tags and triggers use: the URL, the text of a button, the amount of a purchase or a measurement ID.'],
+]
+
+const STEPS = [
+  'Create an account and a web container at tagmanager.google.com.',
+  'Install the two container snippets on every page (in the <head> and right after <body>).',
+  'Set up consent mode before any measurement tag: in the European Economic Area it is required to use Google audiences and conversions.',
+  'Add the Google tag with your GA4 ID and fire it on all pages.',
+  'Create the key events (submitted forms, clicks on phone or WhatsApp, purchases) with their triggers.',
+  'Check everything in Preview mode (Tag Assistant) before publishing the version.',
+]
+
+const FAQ = [
+  ['Does GTM replace Google Analytics?', 'No. Tag Manager is the tool that installs and manages tags; Google Analytics 4 collects and analyses the data. The two are normally used together.'],
+  ['Does it slow the website down?', 'The container itself is light. What can slow a site down is piling up many third-party tags: review and remove the ones you no longer use.'],
+  ['What is the dataLayer?', 'A JavaScript object where the website leaves structured data (for example, an order amount) so GTM can read it reliably without depending on the page design.'],
+  ['Do I need server-side tagging?', 'Not to start with. Server-side tagging improves data control and accuracy but adds cost and maintenance; it makes sense once measurement is critical for the business.'],
+]
+
+export default function GoogleTagManagerEn() {
+  return (
+    <main>
+      <div className="container" style={{ maxWidth: 880 }}>
+        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Tag Manager']]} />
+        <article className="section" style={{ paddingTop: 24 }}>
+          <h1>Google Tag Manager: what it is, what it is for and how to set it up</h1>
+          <AnswerBox updated="December 2026" label="Updated">
+            <p>
+              Google Tag Manager (GTM) is a free Google tool to install and manage a website's measurement and advertising tags
+              from one dashboard, without editing the code each time. You install a container once and from then on you add
+              tags, triggers and variables.
+            </p>
+          </AnswerBox>
+
+          <h2>The four pieces of GTM</h2>
+          <div className="grid grid-2">
+            {PARTS.map(([t, d]) => (
+              <div key={t} className="card">
+                <p className="title-md">{t}</p>
+                <p className="small muted" style={{ margin: 0 }}>{d}</p>
+              </div>
+            ))}
+          </div>
+
+          <h2>Basic setup, step by step</h2>
+          <ol>
+            {STEPS.map((s) => <li key={s}>{s}</li>)}
+          </ol>
+
+          <h2>Common mistakes</h2>
+          <ul>
+            <li>Installing GA4 twice (in the code and in GTM) and doubling the visits.</li>
+            <li>Publishing without testing in Preview.</li>
+            <li>Firing tags before the user gives consent.</li>
+            <li>Measuring clicks instead of real form submissions.</li>
+          </ul>
+
+          <h2>Frequently asked questions</h2>
+          <Faq items={FAQ} />
+
+          <div style={{ marginTop: 32 }}><AuthorBox lang="en" /></div>
+        </article>
+      </div>
+    </main>
+  )
+}

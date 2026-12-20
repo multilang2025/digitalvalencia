@@ -1,8 +1,9 @@
 import Link from 'next/link'
+import { hreflang } from '../../data/i18n'
 import { Breadcrumbs } from '../../components/ui'
 
 export const metadata = {
-  alternates: { canonical: '/guias/' },
+  alternates: { canonical: '/guias/', languages: hreflang('/guias/') },
   title: 'Guías de marketing digital',
   description: 'Guías prácticas de analítica web, publicidad online y SEO para empresas de Valencia.',
 }

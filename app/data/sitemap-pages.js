@@ -31,22 +31,22 @@ export const SITEMAP_CATEGORIES = [
   {
     title: { es: 'Precios', en: 'Pricing' },
     pages: [
-      { es: ['/precios/precio-pagina-web-valencia/', 'Precio de una página web en Valencia'], priority: 0.9, freq: 'monthly' },
+      { es: ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web en Valencia'], en: ['/en/pricing/website-cost-valencia/', 'SEO and website prices in Valencia'], priority: 0.9, freq: 'monthly' },
     ],
   },
   {
     title: { es: 'Ecosistema digital de Valencia', en: 'Valencia digital ecosystem' },
     pages: [
-      { es: ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: requisitos e importes'], priority: 0.8, freq: 'monthly' },
+      { es: ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual'], en: ['/en/ecosystem/grants/kit-digital/', 'Kit Digital: amounts and current status'], priority: 0.8, freq: 'monthly' },
       { es: ['/ecosistema/startups-valencia/', 'El ecosistema de startups de Valencia'], priority: 0.8, freq: 'monthly' },
     ],
   },
   {
     title: { es: 'Guías', en: 'Guides' },
     pages: [
-      { es: ['/guias/', 'Guías de marketing digital'], priority: 0.7, freq: 'monthly' },
-      { es: ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo'], priority: 0.7, freq: 'yearly' },
-      { es: ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/', 'Guías de marketing digital'], en: ['/en/guides/', 'Digital marketing guides'], priority: 0.7, freq: 'monthly' },
+      { es: ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo'], en: ['/en/guides/web-analytics/google-tag-manager/', 'Google Tag Manager: what it is and how to set it up'], priority: 0.7, freq: 'yearly' },
+      { es: ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia'], en: ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia'], priority: 0.7, freq: 'yearly' },
     ],
   },
   {

@@ -38,11 +38,11 @@ export function Breadcrumbs({ items, label = 'Migas de pan' }) {
   )
 }
 
-export function AnswerBox({ children, updated }) {
+export function AnswerBox({ children, updated, label = 'Actualizado' }) {
   return (
     <div className="answer">
       {children}
-      {updated && <p className="small muted" style={{ marginTop: 12 }}>Actualizado: {updated}</p>}
+      {updated && <p className="small muted" style={{ marginTop: 12 }}>{label}: {updated}</p>}
     </div>
   )
 }
@@ -67,19 +67,18 @@ export function Faq({ items }) {
   )
 }
 
-export function SampleBadge() {
-  return <span className="badge badge-sample">Ficha de ejemplo</span>
-}
-
-// Author slot: no invented people. Shows a placeholder until a real author page exists.
-export function AuthorBox() {
+// Author box: Mike Bastin (founder of BeTranslated, multilingual search). Bio facts as on ServicePage.js and mikebastin.com.
+export function AuthorBox({ lang = 'es' }) {
+  const en = lang === 'en'
   return (
-    <aside className="card author" aria-label="Autor">
-      <div className="avatar" aria-hidden="true">Foto</div>
+    <aside className="card author" aria-label={en ? 'Author' : 'Autor'}>
+      <div className="avatar" aria-hidden="true">MB</div>
       <div>
-        <p className="title-md">Autor pendiente</p>
+        <p className="title-md">Mike Bastin</p>
         <p className="small muted" style={{ margin: 0 }}>
-          Aquí irá la persona real que firma esta página, con su experiencia y enlace a su ficha en /autores/.
+          {en
+            ? <>Founder of <a href="https://betranslated.es/" rel="noopener" target="_blank">BeTranslated</a>, with more than two decades in multilingual search. More at <a href="https://mikebastin.com/" rel="noopener" target="_blank">mikebastin.com</a>.</>
+            : <>Fundador de <a href="https://betranslated.es/" rel="noopener" target="_blank">BeTranslated</a>, con más de dos décadas en búsqueda multilingüe. Más información en <a href="https://mikebastin.com/" rel="noopener" target="_blank">mikebastin.com</a>.</>}
         </p>
       </div>
     </aside>

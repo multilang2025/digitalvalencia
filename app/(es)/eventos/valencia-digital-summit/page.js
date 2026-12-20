@@ -35,7 +35,7 @@ const FAQ = [
   ['¿Dónde se celebra?', 'En la Ciudad de las Artes y las Ciencias de Valencia.'],
   ['¿Quién organiza VDS?', 'Startup Valencia, la asociación que impulsa el ecosistema emprendedor tecnológico de la Comunitat Valenciana.'],
   ['¿Cómo se compran las entradas?', 'En vds.tech. Hay pases distintos para asistentes, perfiles de negocio e inversores; los precios y condiciones los publica la organización.'],
-  ['¿Merece la pena para una pyme o una agencia de marketing?', 'Sobre todo si buscas contactos con startups, corporaciones o inversores, o clientes tecnológicos. Para formación práctica de marketing digital hay jornadas más pequeñas en nuestra agenda de eventos.'],
+  ['¿Merece la pena para una pyme o una agencia de marketing?', 'Sobre todo si buscas contactos con startups, corporaciones o inversores, o clientes tecnológicos. Para formación práctica de marketing digital suelen ser más útiles las jornadas pequeñas; las que tengan fecha confirmada las publicamos en nuestra agenda de eventos.'],
 ]
 
 const jsonLd = {
@@ -115,7 +115,7 @@ export default function VDS() {
           <ul>
             <li><Link href="/ecosistema/startups-valencia/">Ecosistema de startups en Valencia</Link></li>
             <li><Link href="/eventos/">Agenda de eventos digitales en Valencia</Link></li>
-            <li><Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital: requisitos e importes</Link></li>
+            <li><Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital: importes y estado actual</Link></li>
           </ul>
         </article>
       </div>

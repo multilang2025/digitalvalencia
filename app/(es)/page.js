@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { WEB_PRICES, EVENTS, eur } from '../data/sample'
+import { SEO_FROM, eur } from '../data/pricing'
+import { EVENTS } from '../data/events'
 import { SERVICES } from '../data/services'
 import { hreflang } from '../data/i18n'
 import HeroBackdrop from '../components/HeroBackdrop'
@@ -74,8 +75,8 @@ export default function Home() {
           <div className="band row between" style={{ gap: 24 }}>
             <div style={{ maxWidth: 640 }}>
               <p className="eyebrow" style={{ color: 'var(--on-primary)', opacity: 0.8 }}>Ayudas</p>
-              <h2>Kit Digital en Valencia</h2>
-              <p style={{ margin: 0 }}>Requisitos, importes por tamaño de empresa y cómo pedir la ayuda para digitalizar tu empresa.</p>
+              <h2>Kit Digital: estado actual e importes</h2>
+              <p style={{ margin: 0 }}>El Kit Digital cerró sus solicitudes en octubre de 2025. Consulta los importes por tamaño de empresa y qué hacer ahora.</p>
             </div>
             <Link href="/ecosistema/ayudas-subvenciones/kit-digital/" className="btn btn-outline">
               Ver la guía del Kit Digital
@@ -84,74 +85,47 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Price table preview */}
+      {/* Prices */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Precios 2027: página web en Valencia</h2>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr><th>Tipo de web</th><th className="r">Desde</th><th className="r">Típico</th><th className="r">Hasta</th></tr>
-              </thead>
-              <tbody>
-                {WEB_PRICES.map((p) => (
-                  <tr key={p.type}>
-                    <td>{p.type}</td>
-                    <td className="r">{eur(p.from)}</td>
-                    <td className="r"><strong>{eur(p.typical)}</strong></td>
-                    <td className="r">{eur(p.to)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <h2>Precios de SEO: desde {eur(SEO_FROM[0])} al mes</h2>
+          <div className="grid grid-3">
+            {SEO_FROM.map((n) => (
+              <div key={n} className="card">
+                <p className="title-md">Desde</p>
+                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eur(n)}<span className="small muted"> /mes</span></p>
+                <p className="small muted" style={{ margin: 0 }}>Plan por escrito, informe mensual y sin permanencia.</p>
+              </div>
+            ))}
           </div>
-          <p className="source">Datos de ejemplo: se sustituirán por nuestras tarifas «desde».</p>
-          <Link href="/precios/precio-pagina-web-valencia/" className="btn btn-outline" style={{ marginTop: 16 }}>
-            Ver la guía de precios completa
+          <Link href="/precios/precio-pagina-web-valencia/" className="btn btn-outline" style={{ marginTop: 24 }}>
+            Ver precios de SEO y de páginas web
           </Link>
         </div>
       </section>
 
       {/* Events strip */}
-      <section className="section section-alt">
+      <section className="section">
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Próximos eventos</h2>
-            <Cta href="/eventos/" variant="ghost" icon={CalendarDays}>Ver calendario</Cta>
+            <h2 style={{ margin: 0 }}>Próximo evento digital</h2>
+            <Cta href="/eventos/" variant="ghost" icon={CalendarDays}>Ver eventos</Cta>
           </div>
-          <div className="grid grid-3">
-            {EVENTS.slice(0, 3).map((e) => (
-              <div key={e.title} className="card row" style={{ alignItems: 'flex-start', flexWrap: 'nowrap', gap: 16 }}>
-                <div className="date-block" style={{ minWidth: 64 }}>
-                  <div className="d num">{e.day}</div>
-                  <div className="m">{e.month.slice(0, 3)}</div>
-                </div>
-                <div>
-                  <p className="title-md">{e.title}</p>
-                  <p className="small muted" style={{ margin: 0 }}>{e.venue}</p>
-                </div>
+          {EVENTS.slice(0, 1).map((e) => (
+            <Link key={e.title} href={e.slug} className="card card-link event">
+              <div className="date-block">
+                <div className="d num">{e.day}</div>
+                <div className="m">{e.month.slice(0, 3)}</div>
               </div>
-            ))}
-          </div>
+              <div>
+                <p className="title-md">{e.title}</p>
+                <p className="small muted" style={{ margin: 0 }}>{e.venue} · hasta el {e.until}</p>
+              </div>
+            </Link>
+          ))}
         </div>
       </section>
 
-      {/* Newsletter */}
-      <section className="section">
-        <div className="container">
-          <div className="card grid grid-2" style={{ alignItems: 'center', padding: 32 }}>
-            <div>
-              <h2>El boletín digital de Valencia</h2>
-              <p className="muted" style={{ margin: 0 }}>Precios, ayudas y eventos del mes, en un correo. Sin spam.</p>
-            </div>
-            <form className="row" style={{ flexWrap: 'nowrap' }}>
-              <label htmlFor="nl" className="sr-only">Correo electrónico</label>
-              <input id="nl" type="email" className="input" placeholder="tu@empresa.es" disabled />
-              <button className="btn btn-primary" type="button" disabled title="Próximamente">Suscribirme</button>
-            </form>
-          </div>
-        </div>
-      </section>
     </main>
   )
 }

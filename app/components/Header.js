@@ -22,7 +22,9 @@ export const NAV = {
   ],
   en: [
     { href: '/en/services/', label: 'Services', sub: true },
-    { href: '/en/quote/', label: 'Free audit' },
+    { href: '/en/pricing/website-cost-valencia/', label: 'Pricing' },
+    { href: '/en/ecosystem/grants/kit-digital/', label: 'Kit Digital' },
+    { href: '/en/guides/', label: 'Guides' },
   ],
 }
 const T = {
