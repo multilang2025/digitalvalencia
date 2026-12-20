@@ -7,17 +7,24 @@ import HeroArt from '../../components/HeroArt'
 import Cta from '../../components/Cta'
 import { SEO_FROM, eurEn } from '../../data/pricing'
 import ServiceIcon from '../../components/ServiceIcon'
-import { Icon } from '../../components/ui'
+import { Icon, Faq } from '../../components/ui'
 import { ClipboardCheck } from 'lucide-react'
 import hero from '../../../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
-  title: { absolute: 'Digital Valencia: digital marketing and SEO agency in Valencia, Spain' },
+  title: { absolute: 'SEO agency in Valencia, Spain: free audit, SEO from €300' },
   description:
-    'Digital marketing agency in Valencia, Spain. SEO, SEO for AI, Google Ads and web analytics for companies, with a free audit, a written plan and no lock-in.',
+    'SEO agency in Valencia, Spain: free 20-minute audit, written plan, local, technical and AI SEO, monthly report and no lock-in. From €300 a month.',
   alternates: { canonical: '/en/', languages: hreflang('/') },
   openGraph: { locale: 'en_GB' },
 }
+
+const FAQ = [
+  ['How much does an SEO agency in Valencia cost?', 'Our monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. We start with a free 20-minute audit.'],
+  ['What does the SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
+  ['Is there a lock-in contract?', 'No lock-in: either side can end the service with 30 days\' notice.'],
+  ['Do you also do SEO for AI?', 'Yes. We prepare pages so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
+]
 
 export default function HomeEn() {
   return (
@@ -26,11 +33,12 @@ export default function HomeEn() {
         <HeroBackdrop />
         <div className="container hero-grid">
           <div>
-            <p className="eyebrow">Digital marketing agency · Valencia, Spain</p>
-            <h1>Digital transformation and SEO for companies in Valencia</h1>
+            <p className="eyebrow">SEO and digital marketing · Valencia, Spain</p>
+            <h1>SEO agency in Valencia</h1>
             <p className="lead">
-              We help you win more customers online: SEO, advertising and analytics, with a clear plan and results you
-              can measure. Multilingual work in Spanish, English, French and Dutch.
+              We are an <Link href="/en/services/seo-valencia/">SEO agency in Valencia</Link> for companies that want more customers from
+              Google and from AI answers. We start with a free 20-minute audit and work with a written plan and a monthly report,
+              with no lock-in, from €300 a month. Multilingual work in Spanish, English, French and Dutch.
             </p>
             <div className="row">
               <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
@@ -53,7 +61,7 @@ export default function HomeEn() {
       <section className="section section-alt">
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Our services</h2>
+            <h2 style={{ margin: 0 }}>SEO and digital marketing services in Valencia</h2>
             <Cta href="/en/services/" variant="ghost">All services</Cta>
           </div>
           <div className="grid grid-3">
@@ -61,7 +69,7 @@ export default function HomeEn() {
               <Link key={s.slug} href={`/en/services/${s.slug}/`} className="card card-link">
                 <div className="card-head">
                   <ServiceIcon slug={s.es} />
-                  <h3>{s.short}</h3>
+                  <h3>{s.slug === 'seo-valencia' ? 'SEO agency in Valencia' : s.short}</h3>
                 </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
@@ -114,6 +122,13 @@ export default function HomeEn() {
             </div>
             <Cta href="/en/quote/" variant="outline">Book the free audit</Cta>
           </div>
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container" style={{ maxWidth: 880 }}>
+          <h2>SEO agency in Valencia: frequently asked questions</h2>
+          <Faq items={FAQ} />
         </div>
       </section>
     </main>

@@ -7,14 +7,24 @@ import { hreflang } from '../data/i18n'
 import HeroBackdrop from '../components/HeroBackdrop'
 import HeroArt from '../components/HeroArt'
 import Cta from '../components/Cta'
+import { Faq } from '../components/ui'
 import ServiceIcon from '../components/ServiceIcon'
 import { ClipboardCheck, CalendarDays } from 'lucide-react'
 import hero from '../../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
-  title: { absolute: 'Digital Valencia: agencia de marketing digital y SEO en Valencia' },
+  title: { absolute: 'Agencia SEO en Valencia: auditoría gratis y SEO desde 300 €' },
+  description:
+    'Agencia SEO en Valencia: auditoría gratuita de 20 minutos, plan por escrito, SEO local, técnico y para IA, informe mensual y sin permanencia. Desde 300 €/mes.',
   alternates: { canonical: '/', languages: hreflang('/') },
 }
+
+const FAQ = [
+  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'Nuestro SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Empezamos con una auditoría gratuita de 20 minutos.'],
+  ['¿Qué incluye el servicio de SEO?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
+  ['¿Hay permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio con 30 días de preaviso.'],
+  ['¿Trabajáis también el SEO para IA?', 'Sí. Preparamos las páginas para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
+]
 
 export default function Home() {
   return (
@@ -24,11 +34,12 @@ export default function Home() {
         <HeroBackdrop />
         <div className="container hero-grid">
           <div>
-            <p className="eyebrow">Agencia de marketing digital · Valencia</p>
-            <h1>Transformación digital y SEO para empresas de Valencia</h1>
+            <p className="eyebrow">SEO y marketing digital · Valencia</p>
+            <h1>Agencia SEO en Valencia</h1>
             <p className="lead">
-              Te ayudamos a conseguir más clientes online: web, SEO, publicidad y analítica, con un plan claro y
-              resultados que se miden.
+              Somos una <Link href="/servicios/seo-valencia/">agencia SEO en Valencia</Link> para empresas que quieren más clientes
+              desde Google y desde las respuestas de IA. Empezamos con una auditoría gratuita de 20 minutos, trabajamos con un
+              plan por escrito y un informe mensual, sin permanencia, desde 300 € al mes.
             </p>
             <div className="row">
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
@@ -52,7 +63,7 @@ export default function Home() {
       <section className="section section-alt">
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Nuestros servicios</h2>
+            <h2 style={{ margin: 0 }}>Servicios SEO y de marketing digital en Valencia</h2>
             <Cta href="/servicios/" variant="ghost">Ver todos los servicios</Cta>
           </div>
           <div className="grid grid-3">
@@ -60,7 +71,7 @@ export default function Home() {
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
                 <div className="card-head">
                   <ServiceIcon slug={s.slug} />
-                  <h3>{s.short}</h3>
+                  <h3>{s.slug === 'seo-valencia' ? 'Agencia SEO en Valencia' : s.short}</h3>
                 </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
@@ -126,6 +137,14 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* FAQ */}
+      <section className="section section-alt">
+        <div className="container" style={{ maxWidth: 880 }}>
+          <h2>Agencia SEO en Valencia: preguntas frecuentes</h2>
+          <Faq items={FAQ} />
+        </div>
+      </section>
     </main>
   )
 }
