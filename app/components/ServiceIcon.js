@@ -1,20 +1,21 @@
-import { MapPin, Wrench, Sparkles, Globe, Megaphone, ChartNoAxesCombined } from 'lucide-react'
+import { MapPinArea, GearSix, Sparkle, GlobeHemisphereWest, Target, ChartLineUp } from '@phosphor-icons/react/dist/ssr'
 
+// Phosphor duotone icons: two-tone glyphs read as illustrations rather than generic line icons.
 const MAP = {
-  'seo-valencia': MapPin,
-  'seo-tecnico': Wrench,
-  'seo-para-ia-geo': Sparkles,
-  'seo-internacional': Globe,
-  'google-ads-valencia': Megaphone,
-  'analitica-web-valencia': ChartNoAxesCombined,
+  'seo-valencia': MapPinArea,
+  'seo-tecnico': GearSix,
+  'seo-para-ia-geo': Sparkle,
+  'seo-internacional': GlobeHemisphereWest,
+  'google-ads-valencia': Target,
+  'analitica-web-valencia': ChartLineUp,
 }
 
 // Icon tile. Always sits on the same line as the card title (.card-head); the glyph moves on hover.
-export default function ServiceIcon({ slug, size = 22 }) {
-  const Glyph = MAP[slug] || MapPin
+export default function ServiceIcon({ slug, size = 28 }) {
+  const Glyph = MAP[slug] || MapPinArea
   return (
     <span className="icon-tile" aria-hidden="true">
-      <Glyph size={size} strokeWidth={1.9} />
+      <Glyph size={size} weight="duotone" />
     </span>
   )
 }

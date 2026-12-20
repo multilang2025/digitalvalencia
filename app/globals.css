@@ -620,3 +620,28 @@ h3 { font-size: 22px; line-height: 28px; font-weight: 700; }
 
 .avatar { background: linear-gradient(135deg, var(--primary-container), var(--primary)); color: var(--on-primary); border: 0; font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: 20px; }
 @media (max-width: 767px) { .table-wrap table { min-width: 620px; } }
+
+/* Small phones (320-400px): the logo and the three header buttons must fit on one line; no sideways scroll anywhere */
+html, body { overflow-x: clip; }
+.site-header .container > * { min-width: 0; }
+@media (max-width: 400px) {
+  .site-header .container { gap: 8px; }
+  .site-header .logo { gap: 6px; }
+  .site-header .logo .emblem { width: 30px; height: 30px; }
+  .site-header .logo-text { font-size: 18px; }
+  .mobile-actions { gap: 6px; }
+  .icon-btn { width: 38px; height: 38px; }
+}
+
+/* Service icons: larger tile with a soft gradient, duotone glyph that pops and tilts on hover */
+.icon-tile {
+  width: 52px; height: 52px; border-radius: var(--r-lg);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--surface-lowest) 92%, transparent), color-mix(in srgb, var(--primary) 12%, transparent));
+  color: var(--secondary);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--primary) 14%, transparent), inset 0 1px 0 rgb(255 255 255 / 0.5);
+}
+.icon-tile svg { transition: transform 350ms cubic-bezier(.34,1.56,.64,1); }
+.card-link:hover .icon-tile { background: linear-gradient(145deg, #FF8A3D, #FF6B1A); color: #160E26; box-shadow: 0 8px 20px -6px rgb(255 107 26 / 0.6); }
+.card-link:hover .icon-tile svg { transform: scale(1.18) rotate(-8deg); }
+.drawer-sub svg { color: var(--amber); }
+@media (prefers-reduced-motion: reduce) { .icon-tile svg, .card-link:hover .icon-tile svg { transform: none; transition: none; } }

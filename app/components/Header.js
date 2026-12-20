@@ -106,7 +106,7 @@ export default function Header() {
                 <div className="drawer-sub">
                   {services.map(([href, label, slug]) => {
                     const Glyph = SERVICE_ICONS[slug]
-                    return <Link key={href} href={href}>{Glyph && <Glyph size={18} strokeWidth={1.9} aria-hidden="true" />}<span>{label}</span></Link>
+                    return <Link key={href} href={href}>{Glyph && <Glyph size={22} weight="duotone" aria-hidden="true" />}<span>{label}</span></Link>
                   })}
                   <Link href={n.href} className="drawer-all"><span>{t.all}</span></Link>
                 </div>
