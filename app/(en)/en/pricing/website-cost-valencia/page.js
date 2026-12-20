@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { SEO_FROM, WEB_MARKET, SOURCES, eurEn } from '../../../../data/pricing'
@@ -31,6 +31,7 @@ const range = (m) => (m.to ? `${eurEn(m.from)} - ${eurEn(m.to)}` : `from ${eurEn
 export default function PricingEn() {
   return (
     <main>
+      <ArticleJsonLd headline={'SEO and website prices in Valencia'} description={'Monthly SEO from €300, €600 and €1,200 a month, and market ranges for a website in Spain.'} path={'/en/pricing/website-cost-valencia/'} lang={'en'} />
       <div className="container">
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Pricing'], ['', 'Website cost']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -111,6 +112,12 @@ export default function PricingEn() {
             <Faq items={FAQ} />
           </div>
           <AuthorBox lang="en" />
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks title='Related services and grants' items={[['/en/services/seo-valencia/', 'SEO service in Valencia', 'Written plan, monthly report and no lock-in.'], ['/en/services/technical-seo/', 'Technical SEO', 'Crawling, indexing and speed fixes.'], ['/en/services/google-ads-valencia/', 'Google Ads / SEM', 'Campaigns tracked through to the qualified enquiry.'], ['/en/ecosystem/grants/kit-digital/', 'Kit Digital: grant amounts and status', 'What the programme was and how it ended.']]} />
         </div>
       </section>
     </main>

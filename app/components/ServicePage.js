@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, Icon } from './ui'
+import { Breadcrumbs, AnswerBox, Faq, Icon, RelatedLinks } from './ui'
 import { SERVICES, CASES, WAY_OF_WORKING, bySlug } from '../data/services'
 import { SERVICES_EN, CASES_EN, WAY_OF_WORKING_EN, bySlugEn } from '../data/services-en'
 import { hreflang } from '../data/i18n'
@@ -8,20 +8,30 @@ import { ClipboardCheck } from 'lucide-react'
 
 const SITE = 'https://digitalvalencia.com'
 
+// Guide that supports each service: [es label, en label, es path, en path]
+const GUIDE_FOR = {
+  'google-ads-valencia': ['Guía: Google Ads para negocios de Valencia', 'Guide: Google Ads for businesses in Valencia', '/guias/publicidad/google-ads/', '/en/guides/advertising/google-ads/'],
+  'analitica-web-valencia': ['Guía: Google Tag Manager, qué es y cómo configurarlo', 'Guide: Google Tag Manager, what it is and how to set it up', '/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
+}
+
 const UI = {
   es: {
     home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'Qué incluye', how: 'Cómo es el proceso',
     get: 'Qué recibes', cases: 'Casos reales', faq: 'Preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
     who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
-    quote: '/presupuesto/', base: '/servicios/',
+    quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', home: '/',
+    partOf: 'Este servicio forma parte de Digital Valencia, la agencia SEO en Valencia.',
+    more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y rangos de mercado para una web.', guidesLabel: 'Guías de marketing digital',
   },
   en: {
     home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'What is included', how: 'How the process works',
     get: 'What you get', cases: 'Real cases', faq: 'Frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
     who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
-    quote: '/en/quote/', base: '/en/services/',
+    quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', home: '/en/',
+    partOf: 'This service is part of Digital Valencia, the SEO agency in Valencia.',
+    more: 'Learn more', pricingLabel: 'SEO and website prices', pricingDesc: 'Monthly SEO from €300 and market ranges for a website.', guidesLabel: 'Digital marketing guides',
   },
 }
 
@@ -42,6 +52,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
   const CASE_LIST = en ? CASES_EN : CASES
   const WAY = en ? WAY_OF_WORKING_EN : WAY_OF_WORKING
   const find = en ? bySlugEn : bySlug
+  const esKey = en ? s.es : s.slug
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -51,7 +62,11 @@ export default function ServicePage({ slug, lang = 'es' }) {
     url: `${SITE}${u.base}${s.slug}/`,
     inLanguage: lang,
     areaServed: { '@type': 'City', name: 'Valencia' },
-    provider: { '@type': 'Organization', name: 'Digital Valencia', url: SITE },
+    provider: { '@id': `${SITE}/#organization` },
+    mainEntityOfPage: `${SITE}${u.base}${s.slug}/`,
+    ...(s.slug === 'seo-valencia'
+      ? { offers: { '@type': 'Offer', priceCurrency: 'EUR', priceSpecification: { '@type': 'PriceSpecification', minPrice: 300, priceCurrency: 'EUR', unitText: 'MONTH' }, url: `${SITE}${u.pricing}` } }
+      : {}),
   }
   const cta = `${u.quote}?${en ? 'service' : 'servicio'}=${s.ctaService}`
 
@@ -68,6 +83,10 @@ export default function ServicePage({ slug, lang = 'es' }) {
           <div className="row" style={{ marginTop: 24 }}>
             <Cta href={cta} icon={ClipboardCheck}>{s.ctaLabel}</Cta>
           </div>
+          <p className="small muted" style={{ marginTop: 16 }}>
+            {u.partOf.split(/(agencia SEO en Valencia|SEO agency in Valencia)/).map((t, i) =>
+              /agencia SEO en Valencia|SEO agency in Valencia/.test(t) ? <Link key={i} href={u.home}>{t}</Link> : t)}
+          </p>
         </div>
       </div>
 
@@ -142,6 +161,18 @@ export default function ServicePage({ slug, lang = 'es' }) {
               )
             })}
           </div>
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks
+            title={u.more}
+            items={[
+              [u.pricing, u.pricingLabel, u.pricingDesc],
+              ...(GUIDE_FOR[esKey] ? [[GUIDE_FOR[esKey][en ? 3 : 2], GUIDE_FOR[esKey][en ? 1 : 0]]] : [[en ? '/en/guides/' : '/guias/', u.guidesLabel]]),
+            ]}
+          />
         </div>
       </section>
 

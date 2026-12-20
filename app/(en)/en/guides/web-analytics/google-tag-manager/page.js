@@ -1,4 +1,4 @@
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../../components/ui'
 import { hreflang } from '../../../../../data/i18n'
 
 export const metadata = {
@@ -33,6 +33,7 @@ const FAQ = [
 export default function GoogleTagManagerEn() {
   return (
     <main>
+      <ArticleJsonLd headline={'Google Tag Manager: what it is, what it is for and how to set it up'} description={'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.'} path={'/en/guides/web-analytics/google-tag-manager/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>
@@ -72,6 +73,10 @@ export default function GoogleTagManagerEn() {
           <Faq items={FAQ} />
 
           <div style={{ marginTop: 32 }}><AuthorBox lang="en" /></div>
+                  <RelatedLinks
+            title='Keep reading'
+            items={[['/en/services/web-analytics-valencia/', 'Web analytics service', 'GA4, Tag Manager and conversions measured through to your CRM.'], ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia', 'How to start with search campaigns.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.']]}
+          />
         </article>
       </div>
     </main>

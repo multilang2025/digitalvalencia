@@ -36,10 +36,9 @@ export default function HomeEn() {
             <p className="eyebrow">SEO and digital marketing · Valencia, Spain</p>
             <h1>SEO agency in Valencia</h1>
             <p className="lead">
-              Is your website not bringing the customers you expect from Google and AI answers? With an{' '}
-              <Link href="/en/services/seo-valencia/">SEO agency in Valencia</Link> you start with a free 20-minute audit, work with a
-              written plan and get a monthly report, with no lock-in, from €300 a month. Multilingual work in Spanish, English,
-              French and Dutch.
+              Is your website not bringing the customers you expect from Google and AI answers? With an SEO agency in Valencia you start
+              with a free 20-minute audit, work with a written plan and get a monthly report, with no lock-in, from €300 a month
+              (<Link href="/en/services/seo-valencia/">see the SEO service</Link>). Multilingual work in Spanish, English, French and Dutch.
             </p>
             <div className="row">
               <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
@@ -70,11 +69,25 @@ export default function HomeEn() {
               <Link key={s.slug} href={`/en/services/${s.slug}/`} className="card card-link">
                 <div className="card-head">
                   <ServiceIcon slug={s.es} />
-                  <h3>{s.slug === 'seo-valencia' ? 'SEO agency in Valencia' : s.short}</h3>
+                  <h3>{s.short}</h3>
                 </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="row between" style={{ marginBottom: 24 }}>
+            <h2 style={{ margin: 0 }}>Guides to decide better</h2>
+            <Cta href="/en/guides/" variant="ghost">See all guides</Cta>
+          </div>
+          <div className="grid grid-3">
+            <Link href="/en/guides/web-analytics/google-tag-manager/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Tag Manager</p><p className="small muted" style={{ margin: '4px 0 0' }}>What it is and how to set it up.</p></Link>
+            <Link href="/en/guides/advertising/google-ads/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Ads for your business</p><p className="small muted" style={{ margin: '4px 0 0' }}>Campaign types and where to start.</p></Link>
+            <Link href="/en/ecosystem/grants/kit-digital/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Kit Digital</p><p className="small muted" style={{ margin: '4px 0 0' }}>Grant amounts and current status.</p></Link>
           </div>
         </div>
       </section>

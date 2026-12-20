@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox } from '../../../components/ui'
+import { Breadcrumbs, AnswerBox, ItemListJsonLd } from '../../../components/ui'
 import { SERVICES_EN, CASES_EN } from '../../../data/services-en'
 import { hreflang } from '../../../data/i18n'
 import Cta from '../../../components/Cta'
@@ -17,6 +17,7 @@ export const metadata = {
 export default function Services() {
   return (
     <main>
+      <ItemListJsonLd items={SERVICES_EN.map((x) => [`/en/services/${x.slug}/`, x.h1])} />
       <div className="container">
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Services']]} />
         <div className="section" style={{ paddingTop: 24 }}>

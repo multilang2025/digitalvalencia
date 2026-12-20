@@ -37,9 +37,9 @@ export default function Home() {
             <p className="eyebrow">SEO y marketing digital · Valencia</p>
             <h1>Agencia SEO en Valencia</h1>
             <p className="lead">
-              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Con una{' '}
-              <Link href="/servicios/seo-valencia/">agencia SEO en Valencia</Link> empiezas con una auditoría gratuita de 20 minutos,
-              trabajas con un plan por escrito y recibes un informe mensual, sin permanencia, desde 300 € al mes.
+              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Con una agencia SEO en Valencia
+              empiezas con una auditoría gratuita de 20 minutos, trabajas con un plan por escrito y recibes un informe mensual,
+              sin permanencia, desde 300 € al mes (<Link href="/servicios/seo-valencia/">ver el servicio de SEO</Link>).
             </p>
             <div className="row">
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
@@ -71,11 +71,26 @@ export default function Home() {
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
                 <div className="card-head">
                   <ServiceIcon slug={s.slug} />
-                  <h3>{s.slug === 'seo-valencia' ? 'Agencia SEO en Valencia' : s.short}</h3>
+                  <h3>{s.short}</h3>
                 </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Guides */}
+      <section className="section">
+        <div className="container">
+          <div className="row between" style={{ marginBottom: 24 }}>
+            <h2 style={{ margin: 0 }}>Guías para decidir mejor</h2>
+            <Cta href="/guias/" variant="ghost">Ver todas las guías</Cta>
+          </div>
+          <div className="grid grid-3">
+            <Link href="/guias/analitica-web/google-tag-manager/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Tag Manager</p><p className="small muted" style={{ margin: '4px 0 0' }}>Qué es y cómo configurarlo.</p></Link>
+            <Link href="/guias/publicidad/google-ads/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Ads para tu negocio</p><p className="small muted" style={{ margin: '4px 0 0' }}>Tipos de campaña y por dónde empezar.</p></Link>
+            <Link href="/ecosistema/ayudas-subvenciones/kit-digital/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Kit Digital</p><p className="small muted" style={{ margin: '4px 0 0' }}>Importes y estado actual del programa.</p></Link>
           </div>
         </div>
       </section>

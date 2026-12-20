@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, Icon } from '../../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, Icon, ArticleJsonLd, RelatedLinks } from '../../../../../components/ui'
 import Cta from '../../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../../data/i18n'
@@ -37,6 +37,7 @@ const FAQ = [
 export default function KitDigitalEn() {
   return (
     <main>
+      <ArticleJsonLd headline={'Kit Digital: grant amounts by company size and current status'} description={'Kit Digital stopped taking applications in October 2025. Voucher amounts by company size and what to do now.'} path={'/en/ecosystem/grants/kit-digital/'} lang={'en'} />
       <div className="container">
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Ecosystem'], ['', 'Grants'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -106,6 +107,12 @@ export default function KitDigitalEn() {
         <div className="container" style={{ maxWidth: 880 }}>
           <h2>Frequently asked questions</h2>
           <Faq items={FAQ} />
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks title='Keep reading' items={[['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.'], ['/en/services/', 'Digital marketing services', 'SEO, SEO for AI, Google Ads and analytics.'], ['/en/guides/', 'Digital marketing guides', 'Analytics, advertising and SEO step by step.'], ['/en/ecosystem/startups-valencia/', 'Startup ecosystem in Valencia', 'Accelerators, spaces and events.']]} />
         </div>
       </section>
     </main>

@@ -48,3 +48,18 @@ A new page is added there in the same change, in every language it ships. `app/d
 ## Redirects
 Every removed or renamed URL gets a 301 (never `permanent: true`, which is a 308) to the closest live page, in one hop, listed in
 `next.config.js` and `seo/legacy-redirects.csv`. A removed page is never left as a 404 when it had links.
+
+## One keyword, one page (cannibalisation rule, owner, 2026-12-20)
+Two pages must never target the same head term. Current map (change it here first):
+| Page | Head term | Notes |
+|---|---|---|
+| `/` and `/en/` | agencia SEO Valencia / SEO agency Valencia | H1, title, meta and OG card say it. Links to the service use a descriptive anchor ("ver el servicio de SEO"), never the head term. |
+| `/servicios/seo-valencia/` | servicio de SEO en Valencia | Links back to the home with the head term as anchor ("agencia SEO en Valencia"). |
+| `/servicios/seo-tecnico/`, `/seo-para-ia-geo/`, `/seo-internacional/`, `/google-ads-valencia/`, `/analitica-web-valencia/` | their own terms | Do not repeat "agencia SEO" in their H1 or title. |
+| `/precios/...` | precio SEO / precio página web Valencia | |
+Check before every new page: grep the title, H1 and anchors for the head term of another row.
+
+## Structured data and social cards
+- Site-wide graph (`OrganizationJsonLd`): Organization + ProfessionalService (Digital Valencia), Person (Mike Bastin, author of every Article), parent Organization (BeTranslated SL), WebSite. Service pages add Service (SEO adds the 300 EUR/month offer), hubs add ItemList, guides and informational pages add Article (`ArticleJsonLd`), VDS adds Event, every page BreadcrumbList.
+- Social cards: one per key page (`opengraph-image.js` next to the page, built by `og-card.js` with the page's own title, kicker and language). A page without its own card inherits the nearest parent's. New page = new card file.
+- Internal links: every guide, price and grant page ends with `RelatedLinks` (services, guides, prices); each service page links to its guide, to the prices and back to the home.

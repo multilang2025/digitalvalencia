@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { hreflang } from '../../../../data/i18n'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 
 export const metadata = {
   alternates: { canonical: '/guias/publicidad/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
@@ -32,6 +32,7 @@ const FAQ = [
 export default function GoogleAds() {
   return (
     <main>
+      <ArticleJsonLd headline={'Google Ads para negocios de Valencia: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
@@ -78,6 +79,10 @@ export default function GoogleAds() {
             </p>
           </div>
           <div style={{ marginTop: 32 }}><AuthorBox /></div>
+                  <RelatedLinks
+            title='Sigue leyendo'
+            items={[['/servicios/google-ads-valencia/', 'Servicio de Google Ads / SEM', 'Campañas con seguimiento hasta la consulta cualificada.'], ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo', 'Mide conversiones reales antes de pujar.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.']]}
+          />
         </article>
       </div>
     </main>

@@ -8,7 +8,7 @@ const COLS_EN = [
   {
     title: 'Services',
     links: [
-      ['/en/services/seo-valencia/', 'SEO in Valencia'],
+      ['/en/services/seo-valencia/', 'SEO service'],
       ['/en/services/technical-seo/', 'Technical SEO'],
       ['/en/services/ai-seo-geo/', 'SEO for AI (GEO)'],
       ['/en/services/international-seo/', 'International SEO'],
@@ -42,7 +42,7 @@ const COLS = [
   {
     title: 'Servicios',
     links: [
-      ['/servicios/seo-valencia/', 'SEO en Valencia'],
+      ['/servicios/seo-valencia/', 'Servicio de SEO'],
       ['/servicios/seo-tecnico/', 'SEO técnico'],
       ['/servicios/seo-para-ia-geo/', 'SEO para IA (GEO)'],
       ['/servicios/seo-internacional/', 'SEO internacional'],

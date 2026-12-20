@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox } from '../../components/ui'
+import { Breadcrumbs, AnswerBox, ItemListJsonLd } from '../../components/ui'
 import { SERVICES, CASES } from '../../data/services'
 import { hreflang } from '../../data/i18n'
 import Cta from '../../components/Cta'
@@ -10,12 +10,13 @@ export const metadata = {
   alternates: { canonical: '/servicios/', languages: hreflang('/servicios/') },
   title: { absolute: 'Marketing digital en Valencia: SEO, Google Ads y analítica' },
   description:
-    'Agencia de marketing digital en Valencia: SEO, SEO para IA, Google Ads y analítica web. Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.',
+    'Servicios de marketing digital en Valencia: SEO, SEO para IA, Google Ads y analítica web. Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.',
 }
 
 export default function Servicios() {
   return (
     <main>
+      <ItemListJsonLd items={SERVICES.map((x) => [`/servicios/${x.slug}/`, x.h1])} />
       <div className="container">
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Servicios']]} />
         <div className="section" style={{ paddingTop: 24 }}>

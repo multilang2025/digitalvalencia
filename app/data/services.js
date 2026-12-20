@@ -35,11 +35,11 @@ export const SERVICES = [
   {
     slug: 'seo-valencia',
     short: 'SEO',
-    mainKeyword: 'agencia seo valencia',
-    title: 'Agencia SEO en Valencia: auditoría gratis y SEO mensual',
+    mainKeyword: 'servicio seo valencia',  // the head term 'agencia seo valencia' belongs to the home page
+    title: 'Servicio de SEO en Valencia: local, técnico y contenidos',
     description:
-      'Agencia SEO en Valencia: auditoría gratuita de 20 minutos, plan por escrito, SEO local, técnico y de contenidos, informe mensual y sin permanencia.',
-    h1: 'Agencia SEO en Valencia',
+      'Servicio mensual de SEO en Valencia: SEO local, técnico y de contenidos, con plan por escrito, informe mensual y sin permanencia. Empiezas con una auditoría gratuita.',
+    h1: 'Servicio de SEO en Valencia',
     card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
       '¿Tu web no te trae las consultas que esperas desde Google? Con una auditoría gratuita de 20 minutos ves dónde están las mayores ganancias, recibes por escrito qué se va a hacer y trabajas mes a mes, sin permanencia: puedes terminar con 30 días de preaviso.',

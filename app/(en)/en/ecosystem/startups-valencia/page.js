@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq } from '../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import { hreflang } from '../../../../data/i18n'
 
 export const metadata = {
@@ -26,6 +26,7 @@ const FAQ = [
 export default function StartupsValenciaEn() {
   return (
     <main>
+      <ArticleJsonLd headline={'Startup ecosystem in Valencia: accelerators, spaces and events'} description={'Map of the Valencia startup ecosystem: Startup Valencia, Lanzadera, Demium, Las Naves and Marina de Empresas.'} path={'/en/ecosystem/startups-valencia/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Ecosystem'], ['', 'Startups in Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -50,18 +51,16 @@ export default function StartupsValenciaEn() {
           </div>
           <p className="source">Descriptions checked against business press and public sources; each organisation publishes the details of its programmes on its own website.</p>
 
-          <h2>Keep learning</h2>
-          <ul>
-            <li><Link href="/en/ecosystem/grants/kit-digital/">Kit Digital: amounts and current status</Link></li>
-            <li><Link href="/en/events/valencia-digital-summit/">Valencia Digital Summit (VDS) 2027</Link></li>
-            <li><Link href="/en/events/">Digital events in Valencia</Link></li>
-            <li><Link href="/en/services/seo-valencia/">SEO and online visibility for your company</Link></li>
-          </ul>
-
           <h2>Frequently asked questions</h2>
           <Faq items={FAQ} />
         </div>
       </div>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks title='Keep reading' items={[['/en/services/seo-valencia/', 'SEO service in Valencia', 'Online visibility for your company.'], ['/en/guides/', 'Digital marketing guides', 'Analytics, advertising and SEO step by step.'], ['/en/ecosystem/grants/kit-digital/', 'Kit Digital: grant amounts and status', 'What the programme was and how it ended.'], ['/en/events/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 and 21 October 2027.']]} />
+        </div>
+      </section>
     </main>
   )
 }

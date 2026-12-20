@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { hreflang } from '../../../../data/i18n'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 
 export const metadata = {
   alternates: { canonical: '/guias/analitica-web/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
@@ -34,6 +34,7 @@ const FAQ = [
 export default function GoogleTagManager() {
   return (
     <main>
+      <ArticleJsonLd headline={'Google Tag Manager: qué es, para qué sirve y cómo configurarlo'} description={'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.'} path={'/guias/analitica-web/google-tag-manager/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>
@@ -79,6 +80,10 @@ export default function GoogleTagManager() {
             </p>
           </div>
           <div style={{ marginTop: 32 }}><AuthorBox /></div>
+                  <RelatedLinks
+            title='Sigue leyendo'
+            items={[['/servicios/analitica-web-valencia/', 'Servicio de analítica web', 'GA4, Tag Manager y conversiones medidas hasta tu CRM.'], ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia', 'Cómo empezar con campañas de búsqueda.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.']]}
+          />
         </article>
       </div>
     </main>

@@ -33,10 +33,10 @@ export const SERVICES_EN = [
     slug: 'seo-valencia',
     es: 'seo-valencia',
     short: 'SEO',
-    title: 'SEO agency in Valencia: free audit and monthly SEO',
+    title: 'SEO service in Valencia: local, technical and content SEO',
     description:
-      'SEO agency in Valencia, Spain: free 20-minute audit, written plan, local, technical and content SEO, monthly report and no lock-in.',
-    h1: 'SEO agency in Valencia',
+      'Monthly SEO service in Valencia, Spain: local, technical and content SEO, with a written plan, a monthly report and no lock-in. You start with a free audit.',
+    h1: 'SEO service in Valencia',
     card: 'Is your website not bringing enquiries from Google? A written plan, a monthly report and no lock-in.',
     answer: [
       'Is your website not bringing the enquiries you expect from Google? A free 20-minute audit shows you where the biggest gains are, you get in writing what will be done and you work month to month with no lock-in: you can end it with 30 days’ notice.',

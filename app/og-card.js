@@ -1,5 +1,5 @@
 // Shared 1200×630 social card (DESIGN.md → Social & Open Graph). Used by opengraph-image.js and twitter-image.js.
-export const ogAlt = 'Digital Valencia: lo digital en Valencia, explicado y comparado'
+export const ogAlt = 'Digital Valencia: agencia SEO en Valencia'
 export const ogSize = { width: 1200, height: 630 }
 
 function Emblem({ size = 84 }) {
@@ -13,19 +13,25 @@ function Emblem({ size = 84 }) {
   )
 }
 
-export function OgCard() {
+const FOOT = {
+  es: 'Agencia SEO y marketing digital en Valencia · digitalvalencia.com',
+  en: 'SEO agency and digital marketing in Valencia · digitalvalencia.com',
+}
+
+// One card per page: the page's own title (font size follows its length), a short kicker and the site line in the page's language.
+export function OgCard({ title = 'Agencia SEO en Valencia', kicker = 'Auditoría gratuita · SEO desde 300 € al mes', lang = 'es' } = {}) {
+  const size = title.length <= 28 ? 88 : title.length <= 48 ? 70 : 58
   return (
-    <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#F7F4FD', padding: '64px 80px', borderLeft: '24px solid #FF6B1A' }}>
+    <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: 'linear-gradient(135deg, #FFFFFF 0%, #EFE8FD 100%)', padding: '56px 80px', borderLeft: '24px solid #FF6B1A' }}>
       <div style={{ display: 'flex', alignItems: 'center' }}>
         <Emblem />
         <div style={{ display: 'flex', fontSize: 44, fontWeight: 700, color: '#2A1650', marginLeft: 24, letterSpacing: -1 }}>Digital Valencia</div>
       </div>
       <div style={{ display: 'flex', flexDirection: 'column' }}>
-        <div style={{ display: 'flex', fontSize: 76, fontWeight: 700, color: '#2A1650', lineHeight: 1.08, maxWidth: 1000 }}>
-          Transformación digital y SEO para empresas de Valencia
-        </div>
+        <div style={{ display: 'flex', fontSize: 30, fontWeight: 700, color: '#D94F00', letterSpacing: 1, textTransform: 'uppercase', marginBottom: 18 }}>{kicker}</div>
+        <div style={{ display: 'flex', fontSize: size, fontWeight: 700, color: '#2A1650', lineHeight: 1.08, maxWidth: 1020 }}>{title}</div>
       </div>
-      <div style={{ display: 'flex', fontSize: 26, color: '#4C4262' }}>Lo digital en Valencia, explicado y comparado · digitalvalencia.com</div>
+      <div style={{ display: 'flex', fontSize: 26, color: '#4C4262' }}>{FOOT[lang]}</div>
     </div>
   )
 }

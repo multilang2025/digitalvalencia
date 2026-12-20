@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
 import Cta from '../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { SEO_FROM, WEB_MARKET, SOURCES, eur } from '../../../data/pricing'
@@ -31,6 +31,7 @@ const range = (m) => (m.to ? `${eur(m.from)} - ${eur(m.to)}` : `desde ${eur(m.fr
 export default function PrecioWeb() {
   return (
     <main>
+      <ArticleJsonLd headline={'Precios de SEO y de páginas web en Valencia'} description={'SEO mensual desde 300, 600 y 1.200 € al mes, y rangos de mercado de una página web en España.'} path={'/precios/precio-pagina-web-valencia/'} lang={'es'} />
       <div className="container">
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -111,6 +112,12 @@ export default function PrecioWeb() {
             <Faq items={FAQ} />
           </div>
           <AuthorBox />
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks title='Servicios y ayudas relacionados' items={[['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'Plan por escrito, informe mensual y sin permanencia.'], ['/servicios/seo-tecnico/', 'SEO técnico', 'Correcciones de rastreo, indexación y velocidad.'], ['/servicios/google-ads-valencia/', 'Google Ads / SEM', 'Campañas con seguimiento hasta la consulta cualificada.'], ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual', 'Qué fue el programa y cómo quedó.']]} />
         </div>
       </section>
     </main>

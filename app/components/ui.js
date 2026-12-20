@@ -3,7 +3,7 @@ import { Check, FileText, UserRound, Euro, Search, CalendarDays, MapPin, Send } 
 
 const SITE = 'https://digitalvalencia.com'
 
-function JsonLd({ data }) {
+export function JsonLd({ data }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
 }
 
@@ -90,4 +90,53 @@ const ICONS = { check: Check, doc: FileText, user: UserRound, euro: Euro, search
 export function Icon({ name, size = 22 }) {
   const Glyph = ICONS[name]
   return Glyph ? <Glyph size={size} strokeWidth={1.75} aria-hidden="true" /> : null
+}
+
+// Article markup for guides and informational pages. Author is the Person node defined in OrganizationJsonLd (Mike Bastin).
+export function ArticleJsonLd({ headline, description, path, lang = 'es', dateModified = '2026-12-20' }) {
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline,
+        description,
+        inLanguage: lang,
+        dateModified,
+        mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + path },
+        author: { '@id': SITE + '/#mike-bastin' },
+        publisher: { '@id': SITE + '/#organization' },
+      }}
+    />
+  )
+}
+
+// ItemList for hub pages (services, guides): one entry per child page.
+export function ItemListJsonLd({ items }) {
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        itemListElement: items.map(([path, name], i) => ({ '@type': 'ListItem', position: i + 1, name, url: SITE + path })),
+      }}
+    />
+  )
+}
+
+// Contextual "keep reading" cards: every guide, price and grant page points to the services and guides it supports.
+export function RelatedLinks({ title, items }) {
+  return (
+    <div style={{ marginTop: 40 }}>
+      <h2>{title}</h2>
+      <div className="grid grid-2">
+        {items.map(([href, label, desc]) => (
+          <Link key={href} href={href} className="card card-link">
+            <p className="title-md" style={{ margin: 0 }}>{label}</p>
+            {desc && <p className="small muted" style={{ margin: '4px 0 0' }}>{desc}</p>}
+          </Link>
+        ))}
+      </div>
+    </div>
+  )
 }

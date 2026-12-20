@@ -2,7 +2,7 @@
 // Slugs mirror app/data/services.js (ES) and services-en.js (EN); change them in all three places.
 export const NAV_SERVICES = {
   es: [
-    ['/servicios/seo-valencia/', 'SEO en Valencia', 'seo-valencia'],
+    ['/servicios/seo-valencia/', 'Servicio de SEO', 'seo-valencia'],
     ['/servicios/seo-tecnico/', 'SEO técnico', 'seo-tecnico'],
     ['/servicios/seo-para-ia-geo/', 'SEO para IA (GEO)', 'seo-para-ia-geo'],
     ['/servicios/seo-internacional/', 'SEO internacional', 'seo-internacional'],
@@ -10,7 +10,7 @@ export const NAV_SERVICES = {
     ['/servicios/analitica-web-valencia/', 'Analítica web', 'analitica-web-valencia'],
   ],
   en: [
-    ['/en/services/seo-valencia/', 'SEO in Valencia', 'seo-valencia'],
+    ['/en/services/seo-valencia/', 'SEO service', 'seo-valencia'],
     ['/en/services/technical-seo/', 'Technical SEO', 'seo-tecnico'],
     ['/en/services/ai-seo-geo/', 'SEO for AI (GEO)', 'seo-para-ia-geo'],
     ['/en/services/international-seo/', 'International SEO', 'seo-internacional'],

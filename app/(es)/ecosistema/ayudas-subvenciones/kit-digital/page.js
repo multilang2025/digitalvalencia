@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, Icon } from '../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, Icon, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../data/i18n'
@@ -37,6 +37,7 @@ const FAQ = [
 export default function KitDigital() {
   return (
     <main>
+      <ArticleJsonLd headline={'Kit Digital: importes por segmento y estado actual'} description={'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa y qué hacer ahora.'} path={'/ecosistema/ayudas-subvenciones/kit-digital/'} lang={'es'} />
       <div className="container">
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -106,6 +107,12 @@ export default function KitDigital() {
         <div className="container" style={{ maxWidth: 880 }}>
           <h2>Preguntas frecuentes</h2>
           <Faq items={FAQ} />
+        </div>
+      </section>
+
+      <section className="section section-alt">
+        <div className="container">
+          <RelatedLinks title='Sigue leyendo' items={[['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.'], ['/servicios/', 'Servicios de marketing digital', 'SEO, SEO para IA, Google Ads y analítica.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.'], ['/ecosistema/startups-valencia/', 'Ecosistema de startups de Valencia', 'Aceleradoras, espacios y eventos.']]} />
         </div>
       </section>
     </main>

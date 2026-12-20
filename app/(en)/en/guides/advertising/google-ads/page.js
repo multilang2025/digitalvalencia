@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../../../../components/ui'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../../components/ui'
 import Cta from '../../../../../components/Cta'
 import { hreflang } from '../../../../../data/i18n'
 
@@ -33,6 +33,7 @@ const FAQ = [
 export default function GoogleAdsEn() {
   return (
     <main>
+      <ArticleJsonLd headline={'Google Ads for businesses in Valencia: how it works and where to start'} description={'Practical Google Ads guide: campaign types, local targeting, bidding and measurement for businesses in Valencia.'} path={'/en/guides/advertising/google-ads/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
@@ -73,6 +74,10 @@ export default function GoogleAdsEn() {
           </div>
 
           <div style={{ marginTop: 32 }}><AuthorBox lang="en" /></div>
+                  <RelatedLinks
+            title='Keep reading'
+            items={[['/en/services/google-ads-valencia/', 'Google Ads / SEM service', 'Campaigns tracked through to the qualified enquiry.'], ['/en/guides/web-analytics/google-tag-manager/', 'Google Tag Manager: what it is and how to set it up', 'Measure real conversions before bidding.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.']]}
+          />
         </article>
       </div>
     </main>
