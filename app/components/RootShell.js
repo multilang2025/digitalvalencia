@@ -1,7 +1,6 @@
 import { Bricolage_Grotesque, Onest, Geist_Mono } from 'next/font/google'
 import GoogleAnalytics from '../GoogleAnalytics'
 import ConsentByLang from './ConsentByLang'
-import ProtoBar from './ProtoBar'
 import Header from './Header'
 import Footer from './Footer'
 import MobileBar from './MobileBar'
@@ -38,7 +37,6 @@ export default function RootShell({ lang, children }) {
         <OrganizationJsonLd />
       </head>
       <body>
-        <ProtoBar />
         <Header />
         {children}
         <Footer />
