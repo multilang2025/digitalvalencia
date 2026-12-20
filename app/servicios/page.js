@@ -1,6 +1,9 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox } from '../components/ui'
 import { SERVICES, CASES } from '../data/services'
+import Cta from '../components/Cta'
+import ServiceIcon from '../components/ServiceIcon'
+import { ClipboardCheck, ArrowRight } from 'lucide-react'
 
 export const metadata = {
   alternates: { canonical: '/servicios/' },
@@ -31,9 +34,10 @@ export default function Servicios() {
           <div className="grid grid-3">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
+                <ServiceIcon slug={s.slug} />
                 <h3>{s.short}</h3>
                 <p className="muted">{s.card}</p>
-                <span className="small">Ver el servicio →</span>
+                <span className="more">Ver el servicio <ArrowRight size={16} aria-hidden="true" /></span>
               </Link>
             ))}
           </div>
@@ -52,7 +56,7 @@ export default function Servicios() {
             ))}
           </div>
           <div className="row" style={{ marginTop: 24 }}>
-            <Link href="/presupuesto/" className="btn btn-accent">Pedir la auditoría gratuita</Link>
+            <Cta href="/presupuesto/" icon={ClipboardCheck}>Pedir la auditoría gratuita</Cta>
           </div>
         </div>
       </section>

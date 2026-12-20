@@ -47,8 +47,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="es" className={`${cormorant.variable} ${lato.variable} ${sourceCode.variable}`}>
+    <html lang="es" suppressHydrationWarning className={`${cormorant.variable} ${lato.variable} ${sourceCode.variable}`}>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('dv-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}" }} />
         <GoogleAnalytics />
         <OrganizationJsonLd />
       </head>

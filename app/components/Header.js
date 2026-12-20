@@ -1,4 +1,8 @@
 import Link from 'next/link'
+import { Menu, FileText } from 'lucide-react'
+import Logo from './Logo'
+import ThemeToggle from './ThemeToggle'
+import Cta from './Cta'
 
 export const NAV = [
   { href: '/servicios/', label: 'Servicios' },
@@ -22,8 +26,8 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container">
-        <Link href="/" className="logo">
-          <img src="/brand/logo-symbol.svg" alt="" width="36" height="36" />
+        <Link href="/" className="logo" aria-label="Digital Valencia, inicio">
+          <Logo size={38} />
           <span className="logo-text">Digital <span>Valencia</span></span>
         </Link>
         <nav className="nav" aria-label="Principal">
@@ -34,12 +38,14 @@ export default function Header() {
           ))}
         </nav>
         <LangSwitcher />
-        <Link href="/presupuesto/" className="btn btn-accent">
+        <ThemeToggle />
+        <Cta href="/presupuesto/" icon={FileText} arrow={false}>
           Pide presupuesto
-        </Link>
+        </Cta>
         <details className="mobile-menu">
           <summary className="btn btn-outline menu-btn" aria-label="Abrir menú">
-            Menú
+            <Menu size={18} strokeWidth={2} aria-hidden="true" />
+            <span>Menú</span>
           </summary>
           <nav className="mobile-nav" aria-label="Móvil">
             {NAV.map((n) => (
@@ -48,6 +54,7 @@ export default function Header() {
               </Link>
             ))}
             <Link href="/presupuesto/">Pide presupuesto</Link>
+            <div className="mobile-theme"><span className="small muted">Apariencia</span><ThemeToggle /></div>
           </nav>
         </details>
       </div>

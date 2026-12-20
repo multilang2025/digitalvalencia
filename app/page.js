@@ -2,6 +2,9 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { WEB_PRICES, EVENTS, eur } from './data/sample'
 import { SERVICES } from './data/services'
+import Cta from './components/Cta'
+import ServiceIcon from './components/ServiceIcon'
+import { ClipboardCheck, CalendarDays } from 'lucide-react'
 import hero from '../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
@@ -23,8 +26,8 @@ export default function Home() {
               resultados que se miden.
             </p>
             <div className="row">
-              <Link href="/presupuesto/" className="btn btn-accent">Pide una auditoría gratuita</Link>
-              <Link href="/servicios/" className="btn btn-outline">Ver servicios</Link>
+              <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
+              <Cta href="/servicios/" variant="outline" arrow>Ver servicios</Cta>
             </div>
           </div>
           <div className="hero-img">
@@ -44,11 +47,12 @@ export default function Home() {
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
             <h2 style={{ margin: 0 }}>Nuestros servicios</h2>
-            <Link href="/servicios/" className="btn btn-ghost">Ver todos los servicios</Link>
+            <Cta href="/servicios/" variant="ghost">Ver todos los servicios</Cta>
           </div>
           <div className="grid grid-3">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
+                <ServiceIcon slug={s.slug} />
                 <h3>{s.short}</h3>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
@@ -106,7 +110,7 @@ export default function Home() {
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
             <h2 style={{ margin: 0 }}>Próximos eventos</h2>
-            <Link href="/eventos/" className="btn btn-ghost">Ver calendario</Link>
+            <Cta href="/eventos/" variant="ghost" icon={CalendarDays}>Ver calendario</Cta>
           </div>
           <div className="grid grid-3">
             {EVENTS.slice(0, 3).map((e) => (

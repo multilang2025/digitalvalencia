@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, Icon } from '../../../components/ui'
 import EligibilityChecker from './EligibilityChecker'
+import Cta from '../../../components/Cta'
+import { ClipboardCheck } from 'lucide-react'
 
 export const metadata = {
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/' },
@@ -90,7 +92,7 @@ export default function KitDigital() {
                 Te ayudamos a decidir qué soluciones digitales te convienen (web, SEO, publicidad, analítica) y a
                 ponerlas en marcha. Cuéntanos tu caso y te decimos qué es viable y cuánto costaría.
               </p>
-              <Link href="/presupuesto/" className="btn btn-accent">Pide una auditoría gratuita</Link>
+              <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
             </div>
           </div>
         </div>

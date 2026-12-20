@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, Icon } from './ui'
 import { SERVICES, CASES, WAY_OF_WORKING, bySlug } from '../data/services'
+import Cta from './Cta'
+import { ClipboardCheck } from 'lucide-react'
 
 const SITE = 'https://digitalvalencia.com'
 
@@ -38,7 +40,7 @@ export default function ServicePage({ slug }) {
             {s.answer.map((p) => <p key={p}>{p}</p>)}
           </AnswerBox>
           <div className="row" style={{ marginTop: 24 }}>
-            <Link href={cta} className="btn btn-accent">{s.ctaLabel}</Link>
+            <Cta href={cta} icon={ClipboardCheck}>{s.ctaLabel}</Cta>
           </div>
         </div>
       </div>
@@ -128,7 +130,7 @@ export default function ServicePage({ slug }) {
               <h2>Empieza con una auditoría gratuita</h2>
               <p style={{ margin: 0 }}>Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.</p>
             </div>
-            <Link href={cta} className="btn btn-outline">{s.ctaLabel}</Link>
+            <Cta href={cta} variant="outline">{s.ctaLabel}</Cta>
           </div>
         </div>
       </section>
