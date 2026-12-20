@@ -22,7 +22,6 @@ const COLS = [
   {
     title: 'Ecosistema',
     links: [
-      ['/directorio/', 'Directorio de agencias'],
       ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital'],
       ['/eventos/', 'Eventos'],
       ['/guias/', 'Guías'],

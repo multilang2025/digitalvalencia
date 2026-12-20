@@ -32,9 +32,8 @@ export default function AvisoLegal() {
 
           <h2>Qué es Digital Valencia</h2>
           <p>
-            Digital Valencia es una guía sobre servicios digitales, ayudas, formación y eventos en Valencia. Publicamos guías,
-            datos de precios, un directorio de empresas y una agenda de eventos. Cuando una empresa del directorio pertenece al
-            mismo grupo que esta web, lo indicamos con la etiqueta «Propiedad de Digital Valencia».
+            Digital Valencia es un proyecto de BeTranslated SL que ayuda a las empresas de Valencia en su transformación digital
+            y ofrece servicios de SEO y marketing digital. Publicamos además guías, datos de precios y una agenda de eventos.
           </p>
 
           <h2>Condiciones de uso</h2>
@@ -50,9 +49,8 @@ export default function AvisoLegal() {
             informativos y no constituyen asesoramiento legal, fiscal ni profesional.
           </p>
           <p>
-            Las fichas del directorio y la agenda recogen información pública de las propias empresas y organizadores. Su
-            inclusión no implica recomendación ni garantía sobre sus servicios. Si eres responsable de una ficha y quieres
-            corregirla o retirarla, escríbenos a <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
+            La agenda recoge información pública de los organizadores. Su inclusión no implica recomendación ni garantía.
+            Si eres responsable de un evento y quieres corregirlo o retirarlo, escríbenos a <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
           </p>
 
           <h2>Enlaces a otras webs</h2>

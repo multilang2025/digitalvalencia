@@ -1,5 +1,8 @@
 # 10 — Cluster plan: every P1 page, its query, links and data needs
 
+> **Note 2026-12-20:** the vision changed (see CLAUDE.md → Vision). Directory and competitor-comparison pages are dropped; this plan is to be rewritten around our own services, tariffs and case studies. Sections about the directory, `mejores agencias` queries and B1 are obsolete.
+
+
 Owner: seo-content. Source: `02-topical-map.md` (structure), `research/ahrefs-serp-es-digital-valencia.md` + `research/gemini-user-intent-digital-valencia.md` (brand-query intents), `05-keyword-competitor-research.md` (demand), `08-sources-of-truth.md` (data).
 This is the production backlog. A page is **built** only when its data rows exist in `data/sourced/` (see `11-sourcing-briefs.md`).
 

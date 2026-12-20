@@ -1,11 +1,10 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { SERVICES, WEB_PRICES, PROVIDERS, EVENTS, eur } from './data/sample'
-import { SampleBadge, Icon } from './components/ui'
+import { SERVICES, WEB_PRICES, EVENTS, eur } from './data/sample'
 import hero from '../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
-  title: { absolute: 'Digital Valencia: precios, agencias y ayudas digitales' },
+  title: { absolute: 'Digital Valencia: agencia de marketing digital y SEO en Valencia' },
   alternates: { canonical: '/' },
 }
 
@@ -16,19 +15,16 @@ export default function Home() {
       <section className="section hero">
         <div className="container hero-grid">
           <div>
-            <p className="eyebrow">Guía independiente · Valencia</p>
-            <h1>Todo lo digital en Valencia, explicado y comparado</h1>
+            <p className="eyebrow">Agencia de marketing digital · Valencia</p>
+            <h1>Transformación digital y SEO para empresas de Valencia</h1>
             <p className="lead">
-              Precios reales, agencias verificadas, Kit Digital y eventos: lo que necesitas para decidir sin
-              depender del comercial de turno.
+              Te ayudamos a conseguir más clientes online: web, SEO, publicidad y analítica, con un plan claro y
+              resultados que se miden.
             </p>
-            <form className="search" action="/directorio/" role="search">
-              <label htmlFor="q" className="sr-only">¿Qué necesitas?</label>
-              <input id="q" name="q" className="input" placeholder="¿Qué necesitas? (SEO, web, ads…)" />
-              <button className="btn btn-primary" type="submit">
-                <Icon name="search" size={18} /> Buscar
-              </button>
-            </form>
+            <div className="row">
+              <Link href="/presupuesto/" className="btn btn-accent">Pide una auditoría gratuita</Link>
+              <Link href="/servicios/seo-valencia/" className="btn btn-outline">Ver servicios</Link>
+            </div>
           </div>
           <div className="hero-img">
             <Image
@@ -46,7 +42,7 @@ export default function Home() {
       <section className="section section-alt">
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Servicios y precios orientativos</h2>
+            <h2 style={{ margin: 0 }}>Nuestros servicios</h2>
             <Link href="/servicios/seo-valencia/" className="btn btn-ghost">Ver todos los servicios</Link>
           </div>
           <div className="grid grid-3">
@@ -70,7 +66,7 @@ export default function Home() {
             <div style={{ maxWidth: 640 }}>
               <p className="eyebrow" style={{ color: 'var(--on-primary)', opacity: 0.8 }}>Ayudas</p>
               <h2>Kit Digital en Valencia</h2>
-              <p style={{ margin: 0 }}>Requisitos, importes por tamaño de empresa y cómo elegir agente digitalizador.</p>
+              <p style={{ margin: 0 }}>Requisitos, importes por tamaño de empresa y cómo pedir la ayuda para digitalizar tu empresa.</p>
             </div>
             <Link href="/ecosistema/ayudas-subvenciones/kit-digital/" className="btn btn-outline">
               Ver la guía del Kit Digital
@@ -100,38 +96,10 @@ export default function Home() {
               </tbody>
             </table>
           </div>
-          <p className="source">Datos de ejemplo. Fuente prevista: estudio de precios Digital Valencia 2027.</p>
+          <p className="source">Datos de ejemplo: se sustituirán por nuestras tarifas «desde».</p>
           <Link href="/precios/precio-pagina-web-valencia/" className="btn btn-outline" style={{ marginTop: 16 }}>
             Ver la guía de precios completa
           </Link>
-        </div>
-      </section>
-
-      {/* Directory teaser */}
-      <section className="section">
-        <div className="container">
-          <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Directorio de agencias</h2>
-            <Link href="/directorio/" className="btn btn-ghost">Ver el directorio</Link>
-          </div>
-          <div className="grid grid-3">
-            {PROVIDERS.slice(0, 3).map((p) => (
-              <Link key={p.slug} href={`/directorio/${p.slug}/`} className="card card-link stack">
-                <div className="row">
-                  <div className="logo-box">{p.initials}</div>
-                  <div>
-                    <p className="title-md" style={{ margin: 0 }}>{p.name}</p>
-                    <span className="small muted">{p.barrio}</span>
-                  </div>
-                </div>
-                <div className="row">{p.services.map((s) => <span key={s} className="chip">{s}</span>)}</div>
-                <div className="row between">
-                  <span className="num small">{p.range}</span>
-                  <SampleBadge />
-                </div>
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 

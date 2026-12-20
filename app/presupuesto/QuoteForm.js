@@ -131,7 +131,7 @@ export default function QuoteForm() {
           </div>
           <label className="row small" style={{ alignItems: 'flex-start', flexWrap: 'nowrap', minHeight: 44 }}>
             <input type="checkbox" checked={data.consent} onChange={(e) => set('consent', e.target.checked)} style={{ width: 20, height: 20, marginTop: 2 }} />
-            <span>Acepto que Digital Valencia comparta mi solicitud con hasta 3 agencias para que me envíen presupuesto, según la política de privacidad.</span>
+            <span>Acepto que Digital Valencia (BeTranslated SL) use mis datos para responder a mi solicitud y enviarme un presupuesto, según la política de privacidad.</span>
           </label>
           {errors.consent && <p className="error-text" role="alert">{errors.consent}</p>}
         </div>

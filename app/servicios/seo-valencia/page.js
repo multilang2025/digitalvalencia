@@ -1,12 +1,11 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox, SampleBadge } from '../../components/ui'
-import { SEO_PRICES, PROVIDERS } from '../../data/sample'
-import ProviderFilters from './ProviderFilters'
+import { Breadcrumbs, AnswerBox, Faq, AuthorBox } from '../../components/ui'
+import { SEO_PRICES } from '../../data/sample'
 
 export const metadata = {
   alternates: { canonical: '/servicios/seo-valencia/' },
-  title: { absolute: 'Agencia SEO en Valencia: precios y cómo elegir' },
-  description: 'Cuánto cuesta el SEO en Valencia, qué pedir a una agencia y cómo comparar propuestas antes de contratar.',
+  title: { absolute: 'Agencia SEO en Valencia: servicios y precios' },
+  description: 'Servicio de SEO para empresas de Valencia: auditoría gratuita, SEO local, técnico y de contenidos. Cuánto cuesta y cómo trabajamos.',
 }
 
 const CHECKLIST = [
@@ -31,12 +30,12 @@ export default function SeoValencia() {
       <div className="container">
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Servicios'], ['', 'SEO en Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Agencia SEO en Valencia: precios, cómo elegir y agencias verificadas</h1>
+          <h1>Agencia SEO en Valencia: servicio, precios y primer paso</h1>
           <AnswerBox updated="diciembre 2026">
             <p>
               Una agencia SEO en Valencia cobra normalmente entre 300 € y 1.500 € al mes; la mayoría de pymes paga
-              entre 600 € y 900 €. Antes de contratar, pide un plan para el primer trimestre y casos con datos
-              reales. Abajo comparas agencias verificadas por servicio, barrio y presupuesto.
+              entre 600 € y 900 €. Empezamos con una auditoría gratuita y un plan para el primer trimestre, con
+              datos reales de tu web.
             </p>
           </AnswerBox>
 
@@ -52,10 +51,10 @@ export default function SeoValencia() {
                   </tbody>
                 </table>
               </div>
-              <p className="source">Datos de ejemplo. Fuente prevista: estudio de precios Digital Valencia 2027.</p>
+              <p className="source">Datos de ejemplo: se sustituirán por nuestras tarifas «desde».</p>
             </div>
             <div>
-              <h2>Cómo elegir agencia SEO</h2>
+              <h2>Qué debe incluir un buen servicio de SEO</h2>
               <ul className="check">{CHECKLIST.map((c) => <li key={c}>{c}</li>)}</ul>
             </div>
           </div>
@@ -64,8 +63,11 @@ export default function SeoValencia() {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Agencias SEO en Valencia</h2>
-          <ProviderFilters providers={PROVIDERS} />
+          <h2>Empieza con una auditoría gratuita</h2>
+          <p className="muted" style={{ maxWidth: 640 }}>
+            Revisamos tu web, tu visibilidad en Google y en asistentes de IA, y te decimos qué corregir primero.
+          </p>
+          <Link href="/presupuesto/?servicio=seo" className="btn btn-accent">Pedir la auditoría</Link>
         </div>
       </section>
 
@@ -80,9 +82,7 @@ export default function SeoValencia() {
             <div className="card">
               <p className="title-md">Fuentes</p>
               <ul className="small muted" style={{ paddingLeft: 18, margin: 0 }}>
-                <li>Estudio de precios Digital Valencia 2027 (en preparación)</li>
                 <li>Google Search Central: guía de SEO para principiantes</li>
-                <li><Link href="/metodologia/">Cómo verificamos agencias</Link></li>
               </ul>
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function SeoValencia() {
       </section>
 
       <div className="sticky-cta">
-        <Link href="/presupuesto/?servicio=seo" className="btn btn-accent">Compara presupuestos</Link>
+        <Link href="/presupuesto/?servicio=seo" className="btn btn-accent">Pide tu auditoría gratuita</Link>
       </div>
     </main>
   )

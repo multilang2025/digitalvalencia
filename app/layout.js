@@ -33,7 +33,7 @@ export const metadata = {
     template: '%s | Digital Valencia',
   },
   description:
-    'Guía independiente para hacer negocio digital en Valencia: precios, agencias, Kit Digital y eventos.',
+    'Agencia de marketing digital en Valencia: te ayudamos en la transformación digital de tu empresa con SEO, web, publicidad y analítica.',
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',

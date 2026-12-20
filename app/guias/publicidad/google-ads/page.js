@@ -66,7 +66,7 @@ export default function GoogleAds() {
 
           <div className="band" style={{ marginTop: 32 }}>
             <h2 style={{ marginTop: 0 }}>¿Prefieres que lo lleve un profesional?</h2>
-            <p>Cuéntanos tu caso y te ponemos en contacto con agencias de Valencia especializadas en Google Ads.</p>
+            <p>Cuéntanos tu caso y te proponemos cómo plantear tus campañas de Google Ads.</p>
             <Link href="/presupuesto/" className="btn btn-outline">Pedir presupuesto</Link>
           </div>
 

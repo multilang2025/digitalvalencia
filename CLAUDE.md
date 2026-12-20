@@ -6,6 +6,18 @@ Guidance for Claude Code (or any agent) working in this repo.
 
 Next.js site for `digitalvalencia.com`. Deploys automatically to production on every push to `main` via a webhook on the hosting VPS — there is no manual deploy step and this repo has no access to, and should never need access to, the production server.
 
+## Vision (updated 2026-12-20, Mike's decision)
+
+Digital Valencia is **our own digital marketing agency site**, not a comparison guide. Goal: help companies in Valencia with their
+digital transformation and sell the SEO / digital marketing services we already offer (see mikebastin.com and the BeTranslated sites).
+- **No directory, no ranking or promotion of competing agencies.** `/directorio/` was removed (301 to `/servicios/seo-valencia/`).
+- Any list of competitors (B1) is private business intelligence: never commit it to this public repo; keep it in `private/`.
+- Published prices are **our own "desde" tariffs** (Mike to supply the real figures). Market price data (B2) is an internal benchmark only.
+- Case studies come from mikebastin.com, reused only with the client's agreement.
+- Guides, aids (Kit Digital), events and startups pages stay as supporting content that leads to the quote / free-audit form.
+- Split with mikebastin.com: that site is international / multilingual SEO; this one is local (Valencia SMEs), Spanish first, then English.
+- Copy must never claim independence, neutrality or "verified agencies".
+
 ## Hard constraints
 
 - **Never commit secrets.** Real API keys, DB URLs, etc. are not stored in this repo. Local dev values go in `.env.local` (gitignored); production values live on the server and are managed by itsdeco outside of git.

@@ -20,6 +20,8 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 This is a **public** repo and every push to `main` deploys to production. Read `CLAUDE.md` for the project rules.
 
+**Vision (2026-12-20):** this is our own agency site, so never list or promote competitors in this repo (brief B1 is cancelled).
+
 **Sourcing work (the usual job for Codex/Manus here):** follow the work order in [`docs/sourcing/README.md`](docs/sourcing/README.md).
 Pick an open brief, follow its RULES block, write the CSV + method file to `data/sourced/`, update the status table. Nothing else.
 

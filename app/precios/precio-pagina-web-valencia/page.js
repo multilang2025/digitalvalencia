@@ -117,7 +117,7 @@ export default function PrecioWeb() {
           </div>
           <div className="band">
             <h3>¿Quieres precios reales para tu proyecto?</h3>
-            <p>Describe lo que necesitas y te enviamos hasta 3 presupuestos de agencias verificadas.</p>
+            <p>Describe lo que necesitas y te enviamos un presupuesto a medida.</p>
             <Link href="/presupuesto/?servicio=web" className="btn btn-outline">Pide presupuesto</Link>
           </div>
         </div>

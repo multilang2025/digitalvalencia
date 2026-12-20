@@ -21,7 +21,7 @@ You are collecting **source-of-truth data** for digitalvalencia.com. You do not 
 ## Briefs
 | ID | File | Best tool | Status |
 |---|---|---|---|
-| B1 | [B1-agencias-manus.md](B1-agencias-manus.md) | Manus (browsing, list building) | in progress (Codex, 2026-12-18) |
+| B1 | [B1-agencias-manus.md](B1-agencias-manus.md) | Manus (browsing, list building) | cancelled (2026-12-20: no directory; competitor data stays private, never in this repo) |
 | B2 | [B2-precios-chatgpt.md](B2-precios-chatgpt.md) | Deep research | done (2026-12-18, 18 rows) |
 | B3 | [B3-ayudas-chatgpt.md](B3-ayudas-chatgpt.md) | Deep research | needs fix (investigación parcial; ver B3_2026-12-18_method.md) |
 | B4 | [B4-ecosistema-startups-manus.md](B4-ecosistema-startups-manus.md) | Manus | needs fix (falta PDF oficial; ver B4_2026-12-18_method.md) |
@@ -33,4 +33,4 @@ You are collecting **source-of-truth data** for digitalvalencia.com. You do not 
 ## Production briefs (Skywork: no research, no website changes)
 | ID | File | Tool | Status |
 |---|---|---|---|
-| S1 | [S1-skywork-precios-workbook.md](S1-skywork-precios-workbook.md) | Skywork | open (draft until B2 approved by Mike) |
+| S1 | [S1-skywork-precios-workbook.md](S1-skywork-precios-workbook.md) | Skywork | on hold (2026-12-20: to be redone on our own tariffs) |

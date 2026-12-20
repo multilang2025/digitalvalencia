@@ -1,5 +1,8 @@
 # 02 — Topical map & semantic content network (Koray Tuğberk GÜBÜR method)
 
+> **Note 2026-12-20:** the vision changed (see CLAUDE.md → Vision). Directory and competitor-comparison pages are dropped; this plan is to be rewritten around our own services, tariffs and case studies. Sections about the directory, `mejores agencias` queries and B1 are obsolete.
+
+
 Status: **proposal: Mike must confirm the Source Context (§1) before content production starts.**
 Owner: seo-content agent. Reviewers: marketing, seo-technical.
 

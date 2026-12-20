@@ -1,6 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, Icon, SampleBadge } from '../../../components/ui'
-import { PROVIDERS } from '../../../data/sample'
+import { Breadcrumbs, AnswerBox, Faq, Icon } from '../../../components/ui'
 import EligibilityChecker from './EligibilityChecker'
 
 export const metadata = {
@@ -29,7 +28,7 @@ const STEPS = [
 const FAQ = [
   ['¿El Kit Digital sigue abierto?', 'Las convocatorias y plazos cambian: consulta la convocatoria vigente en acelerapyme.gob.es antes de solicitarlo. Actualizaremos esta guía en cada cambio.'],
   ['¿Tengo que adelantar el dinero?', 'No el importe subvencionado: el bono se aplica directamente. Sí pagas el IVA de la factura.'],
-  ['¿Puedo elegir cualquier agencia?', 'Solo agentes digitalizadores adheridos al programa. En el directorio marcamos cuáles lo son.'],
+  ['¿Puedo elegir cualquier agencia?', 'Solo agentes digitalizadores adheridos al programa. Puedes comprobarlo en la lista oficial de Acelera pyme antes de contratar.'],
   ['¿Qué soluciones cubre?', 'Entre otras: sitio web, comercio electrónico, redes sociales, gestión de clientes, factura electrónica y ciberseguridad.'],
 ]
 
@@ -85,19 +84,13 @@ export default function KitDigital() {
             </ol>
           </div>
           <div>
-            <h2>Agentes digitalizadores en Valencia</h2>
-            <div className="stack">
-              {PROVIDERS.filter((p) => p.verified).slice(0, 4).map((p) => (
-                <Link key={p.slug} href={`/directorio/${p.slug}/`} className="card card-link row" style={{ flexWrap: 'nowrap' }}>
-                  <div className="logo-box">{p.initials}</div>
-                  <div style={{ flex: 1 }}>
-                    <p className="title-md" style={{ margin: 0 }}>{p.name}</p>
-                    <span className="small muted">{p.services.join(' · ')}</span>
-                  </div>
-                  <SampleBadge />
-                </Link>
-              ))}
-              <Link href="/directorio/" className="btn btn-outline">Ver todos en el directorio</Link>
+            <h2>¿Quieres digitalizar tu empresa?</h2>
+            <div className="card stack">
+              <p style={{ margin: 0 }}>
+                Te ayudamos a decidir qué soluciones digitales te convienen (web, SEO, publicidad, analítica) y a
+                ponerlas en marcha. Cuéntanos tu caso y te decimos qué es viable y cuánto costaría.
+              </p>
+              <Link href="/presupuesto/" className="btn btn-accent">Pide una auditoría gratuita</Link>
             </div>
           </div>
         </div>

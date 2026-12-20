@@ -22,7 +22,7 @@ export function OgCard() {
       </div>
       <div style={{ display: 'flex', flexDirection: 'column' }}>
         <div style={{ display: 'flex', fontSize: 76, fontWeight: 700, color: '#0E1E38', lineHeight: 1.08, maxWidth: 1000 }}>
-          Precios, agencias, ayudas y eventos digitales en Valencia
+          Transformación digital y SEO para empresas de Valencia
         </div>
       </div>
       <div style={{ display: 'flex', fontSize: 26, color: '#3B4856' }}>Lo digital en Valencia, explicado y comparado · digitalvalencia.com</div>

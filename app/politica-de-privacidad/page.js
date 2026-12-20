@@ -46,14 +46,8 @@ export default function Privacidad() {
                 <tr>
                   <td>Nos escribes por correo o teléfono</td>
                   <td>Nombre, datos de contacto y lo que nos cuentes</td>
-                  <td>Responderte y atender tu petición, incluida la corrección o retirada de una ficha del directorio</td>
+                  <td>Responderte y atender tu petición</td>
                   <td>Tu solicitud y nuestro interés legítimo en responderla</td>
-                </tr>
-                <tr>
-                  <td>Aparece tu empresa en el directorio</td>
-                  <td>Datos públicos de la empresa: nombre, web, zona, servicios</td>
-                  <td>Informar sobre la oferta de servicios digitales en Valencia</td>
-                  <td>Interés legítimo; puedes oponerte en cualquier momento</td>
                 </tr>
               </tbody>
             </table>
