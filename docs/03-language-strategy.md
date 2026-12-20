@@ -28,3 +28,10 @@ French (`/fr/`) is planned later; Valencian (`/va/`) stays deferred. Don't build
 - `<html lang>` matches: `es`, `en`, `ca-ES-valencia`.
 - Separate sitemaps per language (`/sitemap-es.xml`, `/sitemap-en.xml`, `/sitemap-va.xml`) in a sitemap index.
 - Audit with the `hreflang-audit` skill before every language launch.
+
+## EN built 2026-12-20
+`/en/` home, `/en/services/` hub, 6 service pages (translated slugs, content in `app/data/services-en.js`), `/en/quote/`.
+hreflang pairs in `app/data/i18n.js` (es-ES, en, x-default = Spanish). Header, footer, consent banner and prototype bar follow the URL.
+Not translated yet: legal pages, guides, Kit Digital, prices, events (Spanish-only by design; EN footer links to the Spanish legal pages).
+Known limit (paintpoint for itsdeco): `<html lang>` is "es" in the server HTML for `/en/` pages and is switched to "en" by an inline script.
+Fix = route groups `(es)` / `(en)` with one root layout each.

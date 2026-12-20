@@ -2,10 +2,12 @@
 
 import { useEffect, useState } from 'react'
 import { Sun, Moon } from 'lucide-react'
+import useLang from './useLang'
 
 // Light / dark switch. Default follows the system; a manual choice is stored in localStorage (wrapped: it can throw).
 export default function ThemeToggle() {
   const [theme, setTheme] = useState(null)
+  const lang = useLang()
 
   useEffect(() => {
     const set = document.documentElement.dataset.theme
@@ -25,8 +27,8 @@ export default function ThemeToggle() {
       type="button"
       className="theme-toggle"
       onClick={toggle}
-      aria-label={dark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
-      title={dark ? 'Modo claro' : 'Modo oscuro'}
+      aria-label={lang === 'en' ? (dark ? 'Switch to light mode' : 'Switch to dark mode') : (dark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro')}
+      title={lang === 'en' ? (dark ? 'Light mode' : 'Dark mode') : (dark ? 'Modo claro' : 'Modo oscuro')}
     >
       {theme && (dark ? <Sun size={18} strokeWidth={1.9} aria-hidden="true" /> : <Moon size={18} strokeWidth={1.9} aria-hidden="true" />)}
     </button>

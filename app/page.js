@@ -2,6 +2,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { WEB_PRICES, EVENTS, eur } from './data/sample'
 import { SERVICES } from './data/services'
+import { hreflang } from './data/i18n'
 import Cta from './components/Cta'
 import ServiceIcon from './components/ServiceIcon'
 import { ClipboardCheck, CalendarDays } from 'lucide-react'
@@ -9,7 +10,7 @@ import hero from '../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
   title: { absolute: 'Digital Valencia: agencia de marketing digital y SEO en Valencia' },
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', languages: hreflang('/') },
 }
 
 export default function Home() {

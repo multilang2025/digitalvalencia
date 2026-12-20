@@ -1,6 +1,7 @@
 import { Cormorant_Garamond, Lato, Source_Code_Pro } from 'next/font/google'
 import GoogleAnalytics from './GoogleAnalytics'
-import ConsentBanner from './ConsentBanner'
+import ConsentByLang from './components/ConsentByLang'
+import ProtoBar from './components/ProtoBar'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import OrganizationJsonLd from './components/OrganizationJsonLd'
@@ -49,18 +50,16 @@ export default function RootLayout({ children }) {
   return (
     <html lang="es" suppressHydrationWarning className={`${cormorant.variable} ${lato.variable} ${sourceCode.variable}`}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('dv-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}" }} />
+        <script dangerouslySetInnerHTML={{ __html: "if(location.pathname.indexOf('/en/')===0||location.pathname==='/en')document.documentElement.lang='en';try{var t=localStorage.getItem('dv-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}" }} />
         <GoogleAnalytics />
         <OrganizationJsonLd />
       </head>
       <body>
-        <div className="proto-bar" role="note">
-          Prototipo de diseño: los datos, precios y fichas que ves son de ejemplo y aún no están verificados.
-        </div>
+        <ProtoBar />
         <Header />
         {children}
         <Footer />
-        <ConsentBanner lang="es" />
+        <ConsentByLang />
         <ScrollReveal />
       </body>
     </html>

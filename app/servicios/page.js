@@ -1,12 +1,13 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox } from '../components/ui'
 import { SERVICES, CASES } from '../data/services'
+import { hreflang } from '../data/i18n'
 import Cta from '../components/Cta'
 import ServiceIcon from '../components/ServiceIcon'
 import { ClipboardCheck, ArrowRight } from 'lucide-react'
 
 export const metadata = {
-  alternates: { canonical: '/servicios/' },
+  alternates: { canonical: '/servicios/', languages: hreflang('/servicios/') },
   title: { absolute: 'Marketing digital en Valencia: SEO, Google Ads y analítica' },
   description:
     'Agencia de marketing digital en Valencia: SEO, SEO para IA, Google Ads y analítica web. Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.',

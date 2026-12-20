@@ -1,39 +1,65 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, Icon } from './ui'
 import { SERVICES, CASES, WAY_OF_WORKING, bySlug } from '../data/services'
+import { SERVICES_EN, CASES_EN, WAY_OF_WORKING_EN, bySlugEn } from '../data/services-en'
+import { hreflang } from '../data/i18n'
 import Cta from './Cta'
 import { ClipboardCheck } from 'lucide-react'
 
 const SITE = 'https://digitalvalencia.com'
 
-export function serviceMetadata(slug) {
-  const s = bySlug(slug)
+const UI = {
+  es: {
+    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'Qué incluye', how: 'Cómo trabajamos',
+    get: 'Qué recibes', cases: 'Dónde lo hemos aplicado', faq: 'Preguntas frecuentes', related: 'Servicios relacionados',
+    band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
+    who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
+    quote: '/presupuesto/', base: '/servicios/',
+  },
+  en: {
+    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'What is included', how: 'How we work',
+    get: 'What you get', cases: 'Where we have applied it', faq: 'Frequently asked questions', related: 'Related services',
+    band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
+    who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
+    quote: '/en/quote/', base: '/en/services/',
+  },
+}
+
+export function serviceMetadata(slug, lang = 'es') {
+  const s = lang === 'en' ? bySlugEn(slug) : bySlug(slug)
+  const esSlug = lang === 'en' ? s.es : s.slug
   return {
-    alternates: { canonical: `/servicios/${s.slug}/` },
+    alternates: { canonical: `${UI[lang].base}${s.slug}/`, languages: hreflang(`/servicios/${esSlug}/`) },
     title: { absolute: s.title },
     description: s.description,
   }
 }
 
-export default function ServicePage({ slug }) {
-  const s = bySlug(slug)
+export default function ServicePage({ slug, lang = 'es' }) {
+  const en = lang === 'en'
+  const u = UI[lang]
+  const s = en ? bySlugEn(slug) : bySlug(slug)
+  const CASE_LIST = en ? CASES_EN : CASES
+  const WAY = en ? WAY_OF_WORKING_EN : WAY_OF_WORKING
+  const find = en ? bySlugEn : bySlug
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: s.h1,
     serviceType: s.short,
     description: s.description,
-    url: `${SITE}/servicios/${s.slug}/`,
+    url: `${SITE}${u.base}${s.slug}/`,
+    inLanguage: lang,
     areaServed: { '@type': 'City', name: 'Valencia' },
     provider: { '@type': 'Organization', name: 'Digital Valencia', url: SITE },
   }
-  const cta = `/presupuesto/?servicio=${s.ctaService}`
+  const cta = `${u.quote}?${en ? 'service' : 'servicio'}=${s.ctaService}`
 
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['/servicios/', 'Servicios'], ['', s.short]]} />
+        <Breadcrumbs label={u.crumbs} items={[[en ? '/en/' : '/', u.home], [u.base, u.services], ['', s.short]]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>{s.h1}</h1>
           <AnswerBox>
@@ -47,7 +73,7 @@ export default function ServicePage({ slug }) {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Qué incluye</h2>
+          <h2>{u.includes}</h2>
           <p className="muted" style={{ maxWidth: 720 }}>{s.forWho}</p>
           <div className="grid grid-3">
             {s.includes.map(([t, d]) => (
@@ -63,9 +89,9 @@ export default function ServicePage({ slug }) {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>Cómo trabajamos</h2>
+            <h2>{u.how}</h2>
             <ol className="timeline">
-              {WAY_OF_WORKING.map(([icon, t, d]) => (
+              {WAY.map(([icon, t, d]) => (
                 <li key={t}>
                   <span className="ico"><Icon name={icon} /></span>
                   <div>
@@ -77,22 +103,18 @@ export default function ServicePage({ slug }) {
             </ol>
           </div>
           <div>
-            <h2>Qué recibes</h2>
+            <h2>{u.get}</h2>
             <ul className="check">{s.deliverables.map((d) => <li key={d}>{d}</li>)}</ul>
-            <p className="small muted" style={{ marginTop: 16 }}>
-              Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}
-              <a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}
-              <a href="https://mikebastin.com/">mikebastin.com</a>.
-            </p>
+            <p className="small muted" style={{ marginTop: 16 }}>{u.who}</p>
           </div>
         </div>
       </section>
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Dónde lo hemos aplicado</h2>
+          <h2>{u.cases}</h2>
           <div className="grid grid-2">
-            {CASES.map((c) => (
+            {CASE_LIST.map((c) => (
               <div key={c.name} className="card">
                 <h3>{c.name}</h3>
                 <p className="muted" style={{ margin: 0 }}>{c.text}</p>
@@ -105,15 +127,15 @@ export default function ServicePage({ slug }) {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>Preguntas frecuentes</h2>
+            <h2>{u.faq}</h2>
             <Faq items={s.faq} />
           </div>
           <div className="stack">
-            <h2>Servicios relacionados</h2>
+            <h2>{u.related}</h2>
             {s.related.map((r) => {
-              const x = bySlug(r)
+              const x = find(r)
               return (
-                <Link key={r} href={`/servicios/${r}/`} className="card card-link">
+                <Link key={r} href={`${u.base}${r}/`} className="card card-link">
                   <p className="title-md" style={{ margin: 0 }}>{x.short}</p>
                   <p className="small muted" style={{ margin: 0 }}>{x.card}</p>
                 </Link>
@@ -127,8 +149,8 @@ export default function ServicePage({ slug }) {
         <div className="container">
           <div className="band row between" style={{ gap: 24 }}>
             <div style={{ maxWidth: 640 }}>
-              <h2>Empieza con una auditoría gratuita</h2>
-              <p style={{ margin: 0 }}>Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.</p>
+              <h2>{u.band}</h2>
+              <p style={{ margin: 0 }}>{u.bandText}</p>
             </div>
             <Cta href={cta} variant="outline">{s.ctaLabel}</Cta>
           </div>

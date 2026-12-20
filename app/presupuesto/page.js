@@ -1,9 +1,10 @@
 import { Suspense } from 'react'
 import { Breadcrumbs } from '../components/ui'
+import { hreflang } from '../data/i18n'
 import QuoteForm from './QuoteForm'
 
 export const metadata = {
-  alternates: { canonical: '/presupuesto/' },
+  alternates: { canonical: '/presupuesto/', languages: hreflang('/presupuesto/') },
   title: 'Pide presupuesto o una auditoría gratuita',
   description: 'Cuéntanos tu proyecto digital en Valencia en tres pasos: tipo de servicio, presupuesto orientativo y plazos.',
 }

@@ -8,7 +8,7 @@ function JsonLd({ data }) {
 }
 
 // Crumbs with an empty href render as plain text (hub page not built yet) and are left out of the schema.
-export function Breadcrumbs({ items }) {
+export function Breadcrumbs({ items, label = 'Migas de pan' }) {
   const listed = items.filter(([href], i) => href || i === items.length - 1)
   const schema = {
     '@context': 'https://schema.org',
@@ -21,7 +21,7 @@ export function Breadcrumbs({ items }) {
     })),
   }
   return (
-    <nav className="crumbs" aria-label="Migas de pan">
+    <nav className="crumbs" aria-label={label}>
       <JsonLd data={schema} />
       <ol>
         {items.map(([href, label], i) => (

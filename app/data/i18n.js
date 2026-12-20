@@ -1,0 +1,25 @@
+// ES <-> EN page pairs (docs/03: translated slugs). Used for hreflang and the language switcher.
+import { SERVICES_EN } from './services-en'
+
+export const PAIRS = [
+  ['/', '/en/'],
+  ['/servicios/', '/en/services/'],
+  ['/presupuesto/', '/en/quote/'],
+  ...SERVICES_EN.map((s) => [`/servicios/${s.es}/`, `/en/services/${s.slug}/`]),
+]
+
+export const langOf = (pathname = '/') => (pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'es')
+
+// Path of the same page in the other language; falls back to the other language's home.
+export function altPath(pathname) {
+  const l = langOf(pathname)
+  const hit = PAIRS.find((p) => p[l === 'es' ? 0 : 1] === pathname)
+  if (hit) return hit[l === 'es' ? 1 : 0]
+  return l === 'es' ? '/en/' : '/'
+}
+
+// metadata.alternates for a page, given its Spanish path (always the first element of a pair).
+export function hreflang(esPath) {
+  const en = PAIRS.find((p) => p[0] === esPath)[1]
+  return { 'es-ES': esPath, en, 'x-default': esPath }
+}

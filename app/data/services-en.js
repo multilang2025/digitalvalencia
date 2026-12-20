@@ -1,0 +1,267 @@
+// English version of the service content (services.js is the Spanish source of truth; keep claims identical).
+// Slugs are translated (docs/03): /en/services/<enSlug>/. `es` is the Spanish slug used for hreflang pairs.
+
+export const CASES_EN = [
+  {
+    name: 'Law firm in Valencia',
+    text: 'Four-language website with separate search campaigns per language and SEO per market. It receives regular enquiries from commercial searches and is cited in AI Overviews, AI Mode and Perplexity.',
+  },
+  {
+    name: 'Century 21 Perdomo',
+    text: 'Dominican real estate agency with a four-language website built on headless WordPress, WPML and WooCommerce.',
+  },
+  {
+    name: 'BeTranslated',
+    text: 'Ten country domains with consistent organic rankings across several European markets.',
+  },
+  {
+    name: 'ValenciaMove',
+    text: 'Relocation website for people moving to Valencia, in five languages.',
+  },
+]
+
+export const WAY_OF_WORKING_EN = [
+  ['search', 'Free 20-minute audit', 'We review your situation and show you where the biggest gains are, with no commitment.'],
+  ['doc', 'Written scope', 'You get a document with pages, deliverables and who does what, ordered by value.'],
+  ['check', 'Delivery', 'We start with what adds the most value and check every change once it is live.'],
+  ['cal', 'Monthly report', 'Every month you get a report on what was done, the results and what comes next.'],
+  ['send', 'Month to month', 'No lock-in: either side can end it with 30 days’ notice.'],
+]
+
+export const SERVICES_EN = [
+  {
+    slug: 'seo-valencia',
+    es: 'seo-valencia',
+    short: 'SEO',
+    title: 'SEO agency in Valencia: free audit and monthly SEO',
+    description:
+      'SEO agency in Valencia, Spain: free 20-minute audit, written plan, local, technical and content SEO, monthly report and no lock-in.',
+    h1: 'SEO agency in Valencia',
+    card: 'Show up on Google and in AI answers with a written plan, a monthly report and no lock-in.',
+    answer: [
+      'We are an SEO agency in Valencia. We start with a free 20-minute audit, set out in writing what we will do and work month to month with no lock-in: either side can end it with 30 days’ notice.',
+      'Every month you get a report with rankings, the AI answers that cite you and the enquiries you received.',
+    ],
+    forWho:
+      'Companies in and around Valencia that want their website to generate enquiries from Google and AI assistants, and prefer a clear, measurable plan to promises.',
+    includes: [
+      ['Audit and plan', 'We review your site and your visibility on Google and in AI assistants, and give you a written plan ordered by value.'],
+      ['Keywords by intent', 'We research what your customer searches at each stage, focusing on commercial and local searches.'],
+      ['Technical SEO', 'Crawling, indexing, speed, redirects, sitemaps and structured data fixed and verified.'],
+      ['Content', 'Service pages and articles written to answer what your customer is looking for.'],
+      ['Local SEO', 'Google Business Profile, reviews and local citations, plus pages by service and area where it applies.'],
+      ['AI tracking', 'We measure whether ChatGPT, Claude, Perplexity and Google’s AI Overviews cite you, and which enquiries that brings.'],
+    ],
+    deliverables: [
+      'Audit report with fixes ordered by value',
+      'Written scope with pages, deliverables and owners',
+      'Keyword and page map',
+      'Monthly report on rankings, AI answers and enquiries',
+    ],
+    faq: [
+      ['How long does SEO take to work?', 'Usually 3 to 6 months to see a trend, depending on competition and the state of the site. The first things you will see are the order of fixes and the monthly report.'],
+      ['How much does SEO cost?', 'It depends on the scope: pages, markets and technical work. We set it in writing after the free audit, and we work month to month with 30 days’ notice.'],
+      ['Is there a lock-in contract?', 'No. The work is month to month and either side can end it with 30 days’ notice.'],
+      ['How is local SEO different from general SEO?', 'Local SEO works on your Google Business Profile, reviews, local citations and pages by service and area, so you appear when your customer searches near you.'],
+      ['Do you also work on visibility in ChatGPT and Google AI?', 'Yes. It is part of the monthly tracking and has its own service: SEO for AI (GEO).'],
+    ],
+    related: ['technical-seo', 'ai-seo-geo', 'google-ads-valencia'],
+    ctaService: 'seo',
+    ctaLabel: 'Book the free SEO audit',
+  },
+  {
+    slug: 'technical-seo',
+    es: 'seo-tecnico',
+    short: 'Technical SEO',
+    title: 'Technical SEO: audit and fixes for your website',
+    description:
+      'Technical SEO from Valencia: written audit, fixes on WordPress, Shopify or Webflow, migrations with verified redirects and monthly monitoring.',
+    h1: 'Technical SEO: we audit, fix and monitor your website',
+    card: 'Crawling, indexing, speed, redirects and structured data, with the fixes done and verified.',
+    answer: [
+      'Technical SEO is everything behind your website that lets Google crawl, index and understand it. We give you a written audit with fixes ordered by value, make them directly on your site (or hand them to your developers) and check each change once it is live.',
+    ],
+    forWho:
+      'Websites that underperform, companies about to change platform, domain or URLs, and businesses with a multilingual site that want every version to work.',
+    includes: [
+      ['Written audit', 'Hreflang, canonicals, redirects, sitemaps, indexing, speed and structured data, reviewed in Search Console and with a full site crawl.'],
+      ['Fixes done', 'We apply them on WordPress (with WPML, Polylang, TranslatePress or Weglot), Shopify or Webflow, or pass them to your development team, and check every change.'],
+      ['Monthly monitoring', 'Crawling, indexing and rankings watched every month, with a report per language if your site has several.'],
+      ['Migrations', 'Changing platform, domain or URLs: every old address is mapped to the new one and redirects are checked before and after launch.'],
+    ],
+    deliverables: [
+      'Written audit with every fix ordered by value',
+      'Fixes applied and verified once live',
+      'Migration plan with a redirect map, if you change platform, domain or URLs',
+      'Monthly report on crawling, indexing and rankings',
+    ],
+    faq: [
+      ['What is technical SEO?', 'It is the work on the technical side of a website (crawling, indexing, speed, redirects, structured data) so search engines can read it properly.'],
+      ['Do you make the fixes or only the audit?', 'Both. We apply them directly on your site or hand them over in writing to your development team, as you prefer.'],
+      ['Which platforms do you work with?', 'WordPress (with WPML, Polylang, TranslatePress or Weglot), Shopify and Webflow.'],
+      ['I am changing my site or domain: how do I avoid losing rankings?', 'We map every old URL to its new address and check the redirects before and after launch.'],
+    ],
+    related: ['seo-valencia', 'web-analytics-valencia', 'international-seo'],
+    ctaService: 'seo',
+    ctaLabel: 'Book a free technical audit',
+  },
+  {
+    slug: 'ai-seo-geo',
+    es: 'seo-para-ia-geo',
+    short: 'SEO for AI (GEO)',
+    title: 'SEO for AI (GEO): get cited in ChatGPT and Google AI',
+    description:
+      'Rank in ChatGPT, Perplexity and Google AI Overviews: free GEO audit, pages rewritten to be cited and monthly citation tracking.',
+    h1: 'SEO for AI (GEO): get cited by ChatGPT, Perplexity and Google',
+    card: 'Pages built so ChatGPT, Perplexity and AI Overviews name you, without losing your Google rankings.',
+    answer: [
+      'SEO for AI, or GEO (generative engine optimisation), means preparing your pages so ChatGPT, Perplexity and Google’s AI Overviews name you when someone asks about what you sell, without losing your Google rankings.',
+      'We start with a free GEO audit: which of your customers’ questions AI answers today, which sources it cites and where your pages could be included.',
+    ],
+    forWho:
+      'Companies that want to be named in AI answers in their customers’ language: professional services, real estate, retail and B2B.',
+    includes: [
+      ['GEO audit', 'Which buyer questions AI answers, which sources it cites and where your pages can get in.'],
+      ['Rewritten pages', 'Clear, citable claims, named authors and a visible update date.'],
+      ['Consistent names', 'Your company, services and claims are named the same way on your site, in profiles and on your market’s platforms.'],
+      ['Structured data', 'Validated schema, limited to what the page really states.'],
+      ['Media mentions', 'Earned coverage in publications in your market.'],
+      ['Monthly tracking', 'We measure citations in ChatGPT, Claude, Perplexity and AI Overviews and relate them to the enquiries you receive.'],
+    ],
+    deliverables: [
+      'GEO audit',
+      'Written scope with pages, platforms and buyer questions, ordered by value',
+      'Key pages rewritten with structured data',
+      'Monthly report on citations and enquiries',
+    ],
+    faq: [
+      ['What is GEO?', 'GEO stands for generative engine optimisation: preparing your content so ChatGPT, Perplexity or Google’s AI Overviews use it and cite it in their answers.'],
+      ['Is it the same as SEO?', 'Not the same, but it builds on it. We keep working on your Google rankings and add pages designed to be cited.'],
+      ['Can you guarantee ChatGPT will name me?', 'Nobody can. What we do is audit where you can get in, prepare the pages and measure every month whether you are cited.'],
+      ['Which languages do you work in?', 'Spanish, English, French and Dutch in-house. German, Italian, Portuguese and others with native writers from the BeTranslated network.'],
+    ],
+    related: ['seo-valencia', 'international-seo', 'technical-seo'],
+    ctaService: 'seo',
+    ctaLabel: 'Book the free GEO audit',
+  },
+  {
+    slug: 'international-seo',
+    es: 'seo-internacional',
+    short: 'International SEO',
+    title: 'International and multilingual SEO for companies',
+    description:
+      'International SEO from Valencia: one plan for all your markets, with native keywords and copy per language, hreflang and domain structure.',
+    h1: 'International and multilingual SEO from Valencia',
+    card: 'One plan for all your markets, with native keywords and copy in every language.',
+    answer: [
+      'International SEO is a single plan for every European market you sell in. Each language gets its own keyword research and native copywriting, and the whole site shares a common structure so every new language fits the existing ones.',
+      'We start with a free 20-minute audit of your site in each language.',
+    ],
+    forWho:
+      'Companies that already sell abroad and want their other-language versions to generate enquiries, or that are deciding which markets to enter first.',
+    includes: [
+      ['Candidate markets', 'A ranked list of markets (usually 8 to 12), scored on search volume, competition, commercial fit, localisation cost and regulatory burden.'],
+      ['Domain structure', 'We advise on country domains, subdomains or subdirectories.'],
+      ['Technical setup', 'Hreflang, sitemaps per language and localised structured data.'],
+      ['Native content', 'Keywords, currency, legal references and trust signals adapted to each market.'],
+      ['Local links and citations', 'Local links and citation tracking in ChatGPT, Claude, Perplexity and AI Overviews.'],
+      ['Launch in waves', 'We enter three or four markets first and keep a second wave as a test.'],
+    ],
+    deliverables: [
+      'Ranked list of candidate markets',
+      'Domain structure recommendation',
+      'Hreflang, sitemaps per language and localised schema',
+      'Monthly report per market: rankings, AI answers and enquiries',
+    ],
+    faq: [
+      ['Which languages do you cover?', 'English, French, Spanish and Dutch are written in-house. German, Italian, Portuguese and others are written by natives from the BeTranslated network.'],
+      ['Country domain, subdomain or subdirectory?', 'We decide with you based on your markets and current site. It is one of the decisions made at the start of the plan.'],
+      ['How many markets should I open at once?', 'We recommend entering three or four first and keeping a second wave as a test.'],
+      ['Is translating my site the same as international SEO?', 'No. Each language needs its own keyword research and native copywriting; plain translation rarely captures what buyers in each market search for.'],
+    ],
+    related: ['technical-seo', 'ai-seo-geo', 'google-ads-valencia'],
+    ctaService: 'seo',
+    ctaLabel: 'Book the free audit',
+  },
+  {
+    slug: 'google-ads-valencia',
+    es: 'google-ads-valencia',
+    short: 'Google Ads / SEM',
+    title: 'SEM and Google Ads agency in Valencia',
+    description:
+      'SEM agency in Valencia: Google Ads, Microsoft Ads, Meta and LinkedIn campaigns tracked through to the qualified enquiry, with a monthly report.',
+    h1: 'SEM and Google Ads agency in Valencia',
+    card: 'Search campaigns tracked through to the qualified enquiry, with cost per enquiry measured every month.',
+    answer: [
+      'We manage your search advertising on Google Ads, Microsoft Advertising, Meta and LinkedIn, tracked through to the qualified enquiry so you know what each enquiry costs.',
+      'Ad spend is paid directly to Google, Microsoft or Meta. Our management is a separate fee.',
+    ],
+    forWho:
+      'B2B and B2C companies that want to win customers with search ads, in one language or several, and know which campaign brings real enquiries.',
+    includes: [
+      ['Accounts and campaigns', 'One account or campaign per market and language, each with its own budget and bids.'],
+      ['Native ads', 'Keywords, headlines and landing pages written natively in each language.'],
+      ['Tracking to the enquiry', 'GA4, Google Tag Manager and a CRM connection, to measure the cost per qualified enquiry.'],
+      ['Monthly optimisation', 'Search terms, keywords, negatives and bids, with a report every month.'],
+      ['When it makes sense', 'We tell you whether to start with advertising, SEO or both together.'],
+    ],
+    deliverables: [
+      'Review of your current accounts, or a plan to get started',
+      'Written scope with markets, platforms, campaigns, landing pages and recommended budget',
+      'Accounts, ads and tracking through to the qualified enquiry',
+      'Monthly report with cost per qualified enquiry',
+    ],
+    faq: [
+      ['How much does a Google Ads agency cost?', 'There are two costs: ad spend, which you pay directly to Google, and our management fee, which we set in writing after the free audit based on the scope.'],
+      ['What minimum budget do I need?', 'We recommend a budget per market in the written scope, after reviewing your case and your competition.'],
+      ['Do you only work on Google Ads?', 'We also work on Microsoft Advertising, Meta and LinkedIn.'],
+      ['How do I know the campaigns work?', 'We set up tracking through to the qualified enquiry and report the cost per enquiry every month.'],
+      ['Is there a lock-in contract?', 'No. The work is month to month, with 30 days’ notice.'],
+    ],
+    related: ['web-analytics-valencia', 'seo-valencia', 'international-seo'],
+    ctaService: 'ads',
+    ctaLabel: 'Book an audit of your ads',
+  },
+  {
+    slug: 'web-analytics-valencia',
+    es: 'analitica-web-valencia',
+    short: 'Web analytics',
+    title: 'Web analytics in Valencia: GA4 and conversion tracking',
+    description:
+      'Web analytics from Valencia: GA4, Google Tag Manager and conversion tracking with CRM, consent mode and a monthly report per market.',
+    h1: 'Web analytics and conversion tracking from Valencia',
+    card: 'GA4, Tag Manager and conversions measured through to your CRM, so you know which channel and language bring customers.',
+    answer: [
+      'We set up GA4 and Google Tag Manager so you know which channel, which page and, if you sell in several languages, which market brings you enquiries and sales.',
+      'Key events (forms, downloads, calls, cart actions) are defined once and applied in every language, and Google Ads conversions use the same definitions so the reports match.',
+    ],
+    forWho:
+      'Companies that do not know where their enquiries come from, whose Google Ads and Analytics numbers do not match, or that sell in several languages and markets.',
+    includes: [
+      ['GA4 and Tag Manager', 'Setup with key events defined once and applied in every language.'],
+      ['Google Ads conversions', 'Tied to the same definitions, so campaigns and analytics count the same things.'],
+      ['Offline conversions', 'Results from your CRM flow back into GA4 and Google Ads, so bids reflect real value.'],
+      ['Consent mode', 'Consent Mode per market, with consent rates in the report.'],
+      ['Conversion definition', 'Agreed with you and with sales: we filter out spam, tests and job applications.'],
+      ['Monthly report', 'Which markets convert and which only bring traffic.'],
+    ],
+    deliverables: [
+      'Review of your current setup',
+      'Written scope with events, markets, accounts, reports and conversion definition',
+      'Tracking installed and tested before we report',
+      'Monthly report with consent rates and budget recommendations',
+    ],
+    faq: [
+      ['What is conversion tracking?', 'It means measuring the actions you care about (an enquiry, a call, a purchase) and which channel, campaign or language they come from.'],
+      ['What about cookie consent?', 'We set up Consent Mode for each market and report consent rates alongside the results.'],
+      ['Can I measure sales I close outside the website?', 'Yes. We connect your CRM to send the results to GA4 and Google Ads.'],
+      ['Do you work with online shops?', 'Yes. We also measure cart actions.'],
+    ],
+    related: ['google-ads-valencia', 'technical-seo', 'seo-valencia'],
+    ctaService: 'analitica',
+    ctaLabel: 'Book a free review',
+  },
+]
+
+export const bySlugEn = (slug) => SERVICES_EN.find((s) => s.slug === slug)
+export const enSlugFor = (esSlug) => SERVICES_EN.find((s) => s.es === esSlug)?.slug
