@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import useLang from './useLang'
+import { OWNER } from '../data/legal'
 
 const COLS_EN = [
   {
@@ -20,8 +21,9 @@ const COLS_EN = [
     links: [
       ['/en/quote/', 'Book a free audit'],
       ['/', 'Español'],
-      ['/aviso-legal/', 'Legal notice (ES)'],
-      ['/politica-de-privacidad/', 'Privacy (ES)'],
+      ['/en/legal-notice/', 'Legal notice'],
+      ['/en/privacy-policy/', 'Privacy policy'],
+      ['/en/cookie-policy/', 'Cookie policy'],
     ],
   },
 ]
@@ -52,6 +54,8 @@ const COLS = [
     links: [
       ['/presupuesto/', 'Pide una auditoría gratuita'],
       ['/aviso-legal/', 'Aviso legal'],
+      ['/politica-de-privacidad/', 'Política de privacidad'],
+      ['/politica-de-cookies/', 'Política de cookies'],
     ],
   },
 ]
@@ -78,12 +82,14 @@ export default function Footer() {
         </div>
         <div className="footer-bottom row between">
           <span>
-            © {new Date().getFullYear()} Digital Valencia · {lang === 'en' ? 'A project of the' : 'Un proyecto del'} <a href="https://betranslated.es/">{lang === 'en' ? 'BeTranslated group' : 'grupo BeTranslated'}</a>
+            © {new Date().getFullYear()} {OWNER.tradeName} · {lang === 'en' ? 'Trade name of' : 'Nombre comercial de'} {OWNER.name} · CIF {OWNER.nif}
+            <br />
+            {OWNER.address} · <a href={OWNER.phoneHref}>{OWNER.phone}</a> · <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>
           </span>
           <span className="row" style={{ gap: 16 }}>
-            <Link href="/aviso-legal/">{lang === 'en' ? 'Legal notice' : 'Aviso legal'}</Link>
-            <Link href="/politica-de-privacidad/">{lang === 'en' ? 'Privacy' : 'Privacidad'}</Link>
-            <Link href="/politica-de-cookies/">Cookies</Link>
+            <Link href={lang === 'en' ? '/en/legal-notice/' : '/aviso-legal/'}>{lang === 'en' ? 'Legal notice' : 'Aviso legal'}</Link>
+            <Link href={lang === 'en' ? '/en/privacy-policy/' : '/politica-de-privacidad/'}>{lang === 'en' ? 'Privacy' : 'Privacidad'}</Link>
+            <Link href={lang === 'en' ? '/en/cookie-policy/' : '/politica-de-cookies/'}>Cookies</Link>
           </span>
           <span>ES · EN</span>
         </div>

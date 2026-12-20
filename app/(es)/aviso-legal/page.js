@@ -20,11 +20,11 @@ export default function AvisoLegal() {
           <h2>Quién es el titular de esta web</h2>
           <p>
             En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE),
-            te informamos de que digitalvalencia.com es un proyecto del <a href={OWNER.groupUrl}>{OWNER.group}</a> y su titular es:
+            te informamos de que digitalvalencia.com es un sitio web que opera bajo el nombre comercial {OWNER.tradeName}, perteneciente al <a href={OWNER.groupUrl}>{OWNER.group}</a>. Su titular es:
           </p>
           <ul>
-            <li><strong>Titular:</strong> {OWNER.name}</li>
-            <li><strong>NIF:</strong> {OWNER.nif}</li>
+            <li><strong>Titular:</strong> {OWNER.name} (nombre comercial: {OWNER.tradeName})</li>
+            <li><strong>NIF/CIF:</strong> {OWNER.nif}</li>
             <li><strong>Domicilio:</strong> {OWNER.address}</li>
             <li><strong>Correo electrónico:</strong> <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></li>
             <li><strong>Teléfono:</strong> <a href={OWNER.phoneHref}>{OWNER.phone}</a></li>
@@ -32,7 +32,7 @@ export default function AvisoLegal() {
 
           <h2>Qué es Digital Valencia</h2>
           <p>
-            Digital Valencia es un proyecto de BeTranslated SL que ayuda a las empresas de Valencia en su transformación digital
+            Digital Valencia es el nombre comercial con el que BeTranslated SL ayuda a las empresas de Valencia en su transformación digital
             y ofrece servicios de SEO y marketing digital. Publicamos además guías, datos de precios y una agenda de eventos.
           </p>
 

@@ -2,6 +2,7 @@
 // Change only from BeTranslated's own legal documents, never from memory.
 export const OWNER = {
   name: 'BeTranslated SL',
+  tradeName: 'Digital Valencia',
   nif: 'B40654865',
   address: 'Calle del Doctor Ferran, 13, 46021 Valencia (España)',
   email: 'hello@betranslated.es',
@@ -10,4 +11,6 @@ export const OWNER = {
   group: 'grupo BeTranslated',
   groupUrl: 'https://betranslated.es/',
 }
-export const LEGAL_UPDATED = '18 de diciembre de 2026'
+// Registro Mercantil data (tomo, folio, hoja) is NOT published yet: add it here from BeTranslated SL's own documents, never from memory.
+export const LEGAL_UPDATED = '20 de diciembre de 2026'
+export const LEGAL_UPDATED_EN = '20 December 2026'

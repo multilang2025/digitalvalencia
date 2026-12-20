@@ -30,6 +30,9 @@ const PAGES = [
   ['/aviso-legal/', 0.1, 'yearly'],
   ['/politica-de-privacidad/', 0.1, 'yearly'],
   ['/politica-de-cookies/', 0.1, 'yearly'],
+  ['/en/legal-notice/', 0.1, 'yearly'],
+  ['/en/privacy-policy/', 0.1, 'yearly'],
+  ['/en/cookie-policy/', 0.1, 'yearly'],
 ]
 
 export default function sitemap() {

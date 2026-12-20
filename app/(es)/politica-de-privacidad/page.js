@@ -22,7 +22,7 @@ export default function Privacidad() {
           <h2>Responsable del tratamiento</h2>
           <p>
             El responsable de los datos personales que se tratan en digitalvalencia.com es {OWNER.name} (NIF {OWNER.nif}),
-            {' '}{OWNER.address}, empresa del {OWNER.group}. Para cualquier cuestión sobre tus datos escríbenos a{' '}
+            {' '}{OWNER.address}, que opera esta web bajo el nombre comercial {OWNER.tradeName}. Para cualquier cuestión sobre tus datos escríbenos a{' '}
             <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a> o llámanos al <a href={OWNER.phoneHref}>{OWNER.phone}</a>.
           </p>
 

@@ -15,7 +15,7 @@ const COPY = {
     accept: 'Accept',
     reject: 'Reject',
     more: 'More information',
-    href: '/politica-de-cookies/',
+    href: '/en/cookie-policy/',
   },
   va: {
     text: 'Fem servir cookies d\u2019anàlisi per entendre com s\u2019utilitza el lloc. Pots acceptar-les o rebutjar-les.',
