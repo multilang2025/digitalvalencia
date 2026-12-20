@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { SERVICES, WEB_PRICES, EVENTS, eur } from './data/sample'
+import { WEB_PRICES, EVENTS, eur } from './data/sample'
+import { SERVICES } from './data/services'
 import hero from '../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
@@ -23,7 +24,7 @@ export default function Home() {
             </p>
             <div className="row">
               <Link href="/presupuesto/" className="btn btn-accent">Pide una auditoría gratuita</Link>
-              <Link href="/servicios/seo-valencia/" className="btn btn-outline">Ver servicios</Link>
+              <Link href="/servicios/" className="btn btn-outline">Ver servicios</Link>
             </div>
           </div>
           <div className="hero-img">
@@ -43,16 +44,13 @@ export default function Home() {
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
             <h2 style={{ margin: 0 }}>Nuestros servicios</h2>
-            <Link href="/servicios/seo-valencia/" className="btn btn-ghost">Ver todos los servicios</Link>
+            <Link href="/servicios/" className="btn btn-ghost">Ver todos los servicios</Link>
           </div>
           <div className="grid grid-3">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
-                <h3>{s.name}</h3>
-                <p className="muted">{s.desc}</p>
-                <p className="num title-md" style={{ color: 'var(--secondary)', margin: 0 }}>
-                  {eur(s.from)} – {eur(s.to)} <span className="small muted">{s.unit}</span>
-                </p>
+                <h3>{s.short}</h3>
+                <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
             ))}
           </div>

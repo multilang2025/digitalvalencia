@@ -5,35 +5,27 @@ const COLS = [
     title: 'Servicios',
     links: [
       ['/servicios/seo-valencia/', 'SEO en Valencia'],
-      ['/servicios/diseno-web-valencia/', 'Diseño web'],
+      ['/servicios/seo-tecnico/', 'SEO técnico'],
+      ['/servicios/seo-para-ia-geo/', 'SEO para IA (GEO)'],
+      ['/servicios/seo-internacional/', 'SEO internacional'],
       ['/servicios/google-ads-valencia/', 'Google Ads'],
-      ['/servicios/redes-sociales-valencia/', 'Redes sociales'],
+      ['/servicios/analitica-web-valencia/', 'Analítica web'],
     ],
   },
   {
-    title: 'Precios',
+    title: 'Recursos',
     links: [
       ['/precios/precio-pagina-web-valencia/', 'Precio página web'],
-      ['/precios/precio-seo/', 'Precio SEO'],
-      ['/precios/precio-google-ads/', 'Precio Google Ads'],
-      ['/precios/precio-tienda-online/', 'Precio tienda online'],
-    ],
-  },
-  {
-    title: 'Ecosistema',
-    links: [
       ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital'],
-      ['/eventos/', 'Eventos'],
       ['/guias/', 'Guías'],
+      ['/eventos/', 'Eventos'],
     ],
   },
   {
     title: 'Digital Valencia',
     links: [
-      ['/sobre-nosotros/', 'Sobre nosotros'],
-      ['/metodologia/', 'Metodología'],
-      ['/contacto/', 'Contacto'],
-      ['/presupuesto/', 'Pide presupuesto'],
+      ['/presupuesto/', 'Pide una auditoría gratuita'],
+      ['/aviso-legal/', 'Aviso legal'],
     ],
   },
 ]

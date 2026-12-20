@@ -101,3 +101,21 @@ Hub `/ecosistema/` ⬜
 4. Directory with real agencies (B1).
 5. Guides that need no sourcing (GA4, SEO local, GBP, Core Web Vitals) — fill gaps between data drops.
 6. E-E-A-T pages as soon as Mike gives author details.
+
+---
+
+## Services built 2026-12-20 (real content, from mikebastin.com/services/*)
+
+Content lives in `app/data/services.js`, rendered by `app/components/ServicePage.js`. Volumes: Ahrefs, Spain, 2026-12-20 (CPC in USD).
+
+| URL | Main keyword (vol / KD) | Also targets |
+|---|---|---|
+| /servicios/ | marketing digital valencia (350 / 40) | hub |
+| /servicios/seo-valencia/ | agencia seo valencia (2,600 / 5) | seo valencia 500, consultor seo valencia 300 / 4, posicionamiento seo valencia 500 / 32, seo local valencia 600 / 42, auditoría seo gratis 250 / 27 |
+| /servicios/seo-tecnico/ | seo técnico (250 / 1) | auditoría técnica, migraciones |
+| /servicios/seo-para-ia-geo/ | posicionamiento en chatgpt (700 / 0) | geo seo 450 / 6, seo para ia 300 |
+| /servicios/seo-internacional/ | seo internacional (250 / 0) | seo multilingüe 80 |
+| /servicios/google-ads-valencia/ | agencia sem valencia (250 / 0, CPC $8) | agencia ads valencia 300 |
+| /servicios/analitica-web-valencia/ | analítica web valencia (80) | configurar ga4 150 / 2 |
+
+Open: diseño web, redes sociales and IA consulting pages are not built (not confirmed as services). Prices are not published until Mike supplies "desde" tariffs. Case studies are unnamed or public ones from mikebastin.com, no figures.

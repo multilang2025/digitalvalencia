@@ -1,7 +1,7 @@
 import Link from 'next/link'
 
 export const NAV = [
-  { href: '/servicios/seo-valencia/', label: 'Servicios' },
+  { href: '/servicios/', label: 'Servicios' },
   { href: '/precios/precio-pagina-web-valencia/', label: 'Precios' },
   { href: '/ecosistema/ayudas-subvenciones/kit-digital/', label: 'Kit Digital' },
   { href: '/guias/', label: 'Guías' },

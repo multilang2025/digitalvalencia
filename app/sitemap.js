@@ -3,7 +3,13 @@ const SITE = 'https://digitalvalencia.com'
 const PAGES = [
   ['/', 1.0, 'weekly'],
   ['/precios/precio-pagina-web-valencia/', 0.9, 'monthly'],
+  ['/servicios/', 0.9, 'monthly'],
   ['/servicios/seo-valencia/', 0.9, 'monthly'],
+  ['/servicios/seo-tecnico/', 0.8, 'monthly'],
+  ['/servicios/seo-para-ia-geo/', 0.8, 'monthly'],
+  ['/servicios/seo-internacional/', 0.8, 'monthly'],
+  ['/servicios/google-ads-valencia/', 0.8, 'monthly'],
+  ['/servicios/analitica-web-valencia/', 0.8, 'monthly'],
   ['/ecosistema/ayudas-subvenciones/kit-digital/', 0.8, 'monthly'],
   ['/ecosistema/startups-valencia/', 0.8, 'monthly'],
   ['/eventos/', 0.8, 'weekly'],
@@ -18,6 +24,6 @@ const PAGES = [
 ]
 
 export default function sitemap() {
-  const lastModified = new Date('2026-12-18')
+  const lastModified = new Date('2026-12-20')
   return PAGES.map(([path, priority, changeFrequency]) => ({ url: SITE + path, lastModified, changeFrequency, priority }))
 }
