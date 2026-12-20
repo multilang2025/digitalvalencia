@@ -47,16 +47,10 @@ export function AnswerBox({ children, updated, label = 'Actualizado' }) {
   )
 }
 
+// Visual FAQ only: no FAQPage JSON-LD (Google no longer shows that rich result for business sites; owner, 2026-12-20).
 export function Faq({ items }) {
-  const plain = items.every(([q, a]) => typeof q === 'string' && typeof a === 'string')
-  const schema = plain && {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-  }
   return (
     <div className="faq">
-      {schema && <JsonLd data={schema} />}
       {items.map(([q, a]) => (
         <details key={q}>
           <summary>{q}</summary>

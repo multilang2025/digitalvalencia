@@ -33,7 +33,7 @@ Digital Valencia is a sales site first: every page has a reader who might hire u
 - Section title is an H2 that names the subject ("Auditoría SEO en Valencia: tus preguntas, resueltas"), never a bare "FAQ".
 - A question stands alone, ends with "?", 6 to 15 words, sentence case, no numbering.
 - The answer's first sentence answers (yes, no, a number, a time); 40 to 90 words; at most one internal link; sources inline.
-- No new `FAQPage` JSON-LD (Google limits that rich result). Use `Service`, `Article`, `BreadcrumbList`, `Organization`.
+- No `FAQPage` JSON-LD at all (removed from the `Faq` component, owner, 2026-12-20; Google limits that rich result). Use `Service`, `Article`, `BreadcrumbList`, `Organization`.
 - Use one accordion component for all FAQs; never hand-build a `<details>` card on a page.
 
 ## Page recipe for a service page
