@@ -30,7 +30,7 @@ const data = {
       '@id': `${SITE}#organization`,
       name: 'Digital Valencia',
       url: SITE,
-      description: 'Agencia de marketing digital en Valencia: te ayudamos en la transformación digital de tu empresa con SEO, web, publicidad y analítica.',
+      description: 'Agencia de marketing digital en Valencia: SEO, web, publicidad y analítica para la transformación digital de tu empresa.',
       parentOrganization: { '@id': parent['@id'] },
     },
     parent,

@@ -19,8 +19,8 @@ const ORGS = [
 
 const FAQ = [
   ['¿Por dónde empiezo si tengo una idea?', 'Valida primero el problema con clientes reales. Después, revisa las convocatorias de aceleradoras y los programas públicos de apoyo al emprendimiento; muchos son gratuitos.'],
-  ['¿Qué ayudas digitales hay para empresas nuevas?', 'Además de los programas de aceleración, el Kit Digital financió soluciones digitales para pymes y autónomos, pero el plazo de solicitud terminó en octubre de 2025. Lo explicamos en nuestra guía.'],
-  ['¿Dónde encuentro eventos para emprendedores?', 'En nuestra agenda de eventos publicamos las citas digitales de Valencia con fecha confirmada.'],
+  ['¿Qué ayudas digitales hay para empresas nuevas?', 'Además de los programas de aceleración, el Kit Digital financió soluciones digitales para pymes y autónomos, pero el plazo de solicitud terminó en octubre de 2025. La guía lo explica.'],
+  ['¿Dónde encuentro eventos para emprendedores?', 'En la agenda de eventos publicamos las citas digitales de Valencia con fecha confirmada.'],
 ]
 
 export default function StartupsValencia() {

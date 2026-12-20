@@ -19,8 +19,8 @@ const ORGS = [
 
 const FAQ = [
   ['Where do I start if I have an idea?', 'Validate the problem with real customers first. Then review accelerator calls and public entrepreneurship support programmes; many are free.'],
-  ['What digital grants are there for new companies?', 'Besides accelerator programmes, Kit Digital funded digital solutions for SMEs and self-employed people, but its application period ended in October 2025. We explain it in our guide.'],
-  ['Where can I find events for entrepreneurs?', 'Our events calendar lists digital events in Valencia with a confirmed date.'],
+  ['What digital grants are there for new companies?', 'Besides accelerator programmes, Kit Digital funded digital solutions for SMEs and self-employed people, but its application period ended in October 2025. The guide explains it.'],
+  ['Where can I find events for entrepreneurs?', 'The events calendar lists digital events in Valencia with a confirmed date.'],
 ]
 
 export default function StartupsValenciaEn() {

@@ -20,10 +20,10 @@ export const metadata = {
 }
 
 const FAQ = [
-  ['How much does an SEO agency in Valencia cost?', 'Our monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. We start with a free 20-minute audit.'],
+  ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. It starts with a free 20-minute audit.'],
   ['What does the SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
   ['Is there a lock-in contract?', 'No lock-in: either side can end the service with 30 days\' notice.'],
-  ['Do you also do SEO for AI?', 'Yes. We prepare pages so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
+  ['Do you also do SEO for AI?', 'Yes. Your pages are prepared so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
 ]
 
 export default function HomeEn() {
@@ -36,9 +36,10 @@ export default function HomeEn() {
             <p className="eyebrow">SEO and digital marketing · Valencia, Spain</p>
             <h1>SEO agency in Valencia</h1>
             <p className="lead">
-              We are an <Link href="/en/services/seo-valencia/">SEO agency in Valencia</Link> for companies that want more customers from
-              Google and from AI answers. We start with a free 20-minute audit and work with a written plan and a monthly report,
-              with no lock-in, from €300 a month. Multilingual work in Spanish, English, French and Dutch.
+              Is your website not bringing the customers you expect from Google and AI answers? With an{' '}
+              <Link href="/en/services/seo-valencia/">SEO agency in Valencia</Link> you start with a free 20-minute audit, work with a
+              written plan and get a monthly report, with no lock-in, from €300 a month. Multilingual work in Spanish, English,
+              French and Dutch.
             </p>
             <div className="row">
               <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
@@ -98,7 +99,7 @@ export default function HomeEn() {
 
       <section className="section">
         <div className="container">
-          <h2>How we work</h2>
+          <h2>How the process works</h2>
           <ol className="timeline" style={{ maxWidth: 720 }}>
             {WAY_OF_WORKING_EN.map(([icon, t, d]) => (
               <li key={t}>

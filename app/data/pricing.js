@@ -1,6 +1,6 @@
 // Real pricing data for digitalvalencia.com.
 // SEO monthly "desde" tariffs: given by Mike Bastin on 2026-12-20 (300, 600 and 1,200 EUR per month). Change them here only.
-// Website ranges are MARKET ranges published by third parties in Spain, not our tariffs. Each row names its source; re-check every quarter.
+// Website ranges are MARKET ranges published by third parties in Spain, not a Digital Valencia tariffs. Each row names its source; re-check every quarter.
 export const SEO_FROM = [300, 600, 1200]
 
 export const WEB_MARKET = [

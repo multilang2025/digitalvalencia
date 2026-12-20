@@ -23,8 +23,8 @@ export default function Services() {
           <h1>Digital marketing services in Valencia</h1>
           <AnswerBox>
             <p>
-              We help companies in Valencia win customers online with SEO, SEO for AI, Google advertising and
-              analytics. We start with a free 20-minute audit, set the scope in writing and work month to month, with
+              Is your Valencia company not winning the customers it expects online? With SEO, SEO for AI, Google advertising and
+              analytics you start with a free 20-minute audit, get the scope in writing and work month to month, with
               no lock-in.
             </p>
           </AnswerBox>
@@ -50,7 +50,7 @@ export default function Services() {
 
       <section className="section">
         <div className="container">
-          <h2>Where we have applied it</h2>
+          <h2>Real cases</h2>
           <div className="grid grid-2">
             {CASES_EN.map((c) => (
               <div key={c.name} className="card">

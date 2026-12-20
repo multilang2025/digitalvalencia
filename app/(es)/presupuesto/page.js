@@ -16,7 +16,7 @@ export default function Presupuesto() {
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Pide presupuesto']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Pide presupuesto</h1>
-          <p className="lead">Tres pasos, dos minutos. Te respondemos con una propuesta a medida.</p>
+          <p className="lead">Tres pasos, dos minutos. Recibes una propuesta a medida.</p>
           <Suspense fallback={null}>
             <QuoteForm />
           </Suspense>

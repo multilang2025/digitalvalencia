@@ -10,15 +10,15 @@ const SITE = 'https://digitalvalencia.com'
 
 const UI = {
   es: {
-    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'Qué incluye', how: 'Cómo trabajamos',
-    get: 'Qué recibes', cases: 'Dónde lo hemos aplicado', faq: 'Preguntas frecuentes', related: 'Servicios relacionados',
+    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'Qué incluye', how: 'Cómo es el proceso',
+    get: 'Qué recibes', cases: 'Casos reales', faq: 'Preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
     who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/presupuesto/', base: '/servicios/',
   },
   en: {
-    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'What is included', how: 'How we work',
-    get: 'What you get', cases: 'Where we have applied it', faq: 'Frequently asked questions', related: 'Related services',
+    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'What is included', how: 'How the process works',
+    get: 'What you get', cases: 'Real cases', faq: 'Frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
     who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/en/quote/', base: '/en/services/',

@@ -21,9 +21,9 @@ export const CASES_EN = [
 ]
 
 export const WAY_OF_WORKING_EN = [
-  ['search', 'Free 20-minute audit', 'We review your situation and show you where the biggest gains are, with no commitment.'],
+  ['search', 'Free 20-minute audit', 'You see where the biggest gains are in your situation, with no commitment.'],
   ['doc', 'Written scope', 'You get a document with pages, deliverables and who does what, ordered by value.'],
-  ['check', 'Delivery', 'We start with what adds the most value and check every change once it is live.'],
+  ['check', 'Delivery', 'The work starts with what adds the most value and every change is checked once it is live.'],
   ['cal', 'Monthly report', 'Every month you get a report on what was done, the results and what comes next.'],
   ['send', 'Month to month', 'No lock-in: either side can end it with 30 days’ notice.'],
 ]
@@ -37,9 +37,9 @@ export const SERVICES_EN = [
     description:
       'SEO agency in Valencia, Spain: free 20-minute audit, written plan, local, technical and content SEO, monthly report and no lock-in.',
     h1: 'SEO agency in Valencia',
-    card: 'Show up on Google and in AI answers with a written plan, a monthly report and no lock-in.',
+    card: 'Is your website not bringing enquiries from Google? A written plan, a monthly report and no lock-in.',
     answer: [
-      'We are an SEO agency in Valencia. We start with a free 20-minute audit, set out in writing what we will do and work month to month with no lock-in: either side can end it with 30 days’ notice.',
+      'Is your website not bringing the enquiries you expect from Google? A free 20-minute audit shows you where the biggest gains are, you get in writing what will be done and you work month to month with no lock-in: you can end it with 30 days’ notice.',
       'Every month you get a report with rankings, the AI answers that cite you and the enquiries you received.',
     ],
     forWho:
@@ -77,9 +77,9 @@ export const SERVICES_EN = [
     description:
       'Technical SEO from Valencia: written audit, fixes on WordPress, Shopify or Webflow, migrations with verified redirects and monthly monitoring.',
     h1: 'Technical SEO: we audit, fix and monitor your website',
-    card: 'Crawling, indexing, speed, redirects and structured data, with the fixes done and verified.',
+    card: 'If Google cannot crawl or understand your site, it cannot find you: you get the fixes done and verified.',
     answer: [
-      'Technical SEO is everything behind your website that lets Google crawl, index and understand it. We give you a written audit with fixes ordered by value, make them directly on your site (or hand them to your developers) and check each change once it is live.',
+      'If Google cannot crawl, index and understand your website, your pages do not show up however good they are. You get a written audit with fixes ordered by value, applied directly on your site (or handed to your developers) and checked once they are live.',
     ],
     forWho:
       'Websites that underperform, companies about to change platform, domain or URLs, and businesses with a multilingual site that want every version to work.',
@@ -113,10 +113,10 @@ export const SERVICES_EN = [
     description:
       'Rank in ChatGPT, Perplexity and Google AI Overviews: free GEO audit, pages rewritten to be cited and monthly citation tracking.',
     h1: 'SEO for AI (GEO): get cited by ChatGPT, Perplexity and Google',
-    card: 'Pages built so ChatGPT, Perplexity and AI Overviews name you, without losing your Google rankings.',
+    card: 'Do your customers ask AI and it does not name you? Pages built so ChatGPT, Perplexity and AI Overviews cite you.',
     answer: [
-      'SEO for AI, or GEO (generative engine optimisation), means preparing your pages so ChatGPT, Perplexity and Google’s AI Overviews name you when someone asks about what you sell, without losing your Google rankings.',
-      'We start with a free GEO audit: which of your customers’ questions AI answers today, which sources it cites and where your pages could be included.',
+      'Do your customers ask ChatGPT or Google AI and not get your name? SEO for AI, or GEO (generative engine optimisation), prepares your pages so ChatGPT, Perplexity and Google’s AI Overviews name you when someone asks about what you sell, without losing your Google rankings.',
+      'You start with a free GEO audit: which of your customers’ questions AI answers today, which sources it cites and where your pages could be included.',
     ],
     forWho:
       'Companies that want to be named in AI answers in their customers’ language: professional services, real estate, retail and B2B.',
@@ -152,10 +152,10 @@ export const SERVICES_EN = [
     description:
       'International SEO from Valencia: one plan for all your markets, with native keywords and copy per language, hreflang and domain structure.',
     h1: 'International and multilingual SEO from Valencia',
-    card: 'One plan for all your markets, with native keywords and copy in every language.',
+    card: 'Do you sell abroad but your other-language sites bring no enquiries? One plan for all your markets, with native copy.',
     answer: [
-      'International SEO is a single plan for every European market you sell in. Each language gets its own keyword research and native copywriting, and the whole site shares a common structure so every new language fits the existing ones.',
-      'We start with a free 20-minute audit of your site in each language.',
+      'Do you sell in several countries while your other-language sites generate no enquiries? International SEO is a single plan for every European market you sell in: each language gets its own keyword research and native copywriting, and the whole site shares a common structure so every new language fits the existing ones.',
+      'You start with a free 20-minute audit of your site in each language.',
     ],
     forWho:
       'Companies that already sell abroad and want their other-language versions to generate enquiries, or that are deciding which markets to enter first.',
@@ -191,10 +191,10 @@ export const SERVICES_EN = [
     description:
       'SEM agency in Valencia: Google Ads, Microsoft Ads, Meta and LinkedIn campaigns tracked through to the qualified enquiry, with a monthly report.',
     h1: 'SEM and Google Ads agency in Valencia',
-    card: 'Search campaigns tracked through to the qualified enquiry, with cost per enquiry measured every month.',
+    card: 'Paying for clicks without knowing which campaign brings real enquiries? Tracking through to the qualified enquiry, with cost per enquiry every month.',
     answer: [
-      'We manage your search advertising on Google Ads, Microsoft Advertising, Meta and LinkedIn, tracked through to the qualified enquiry so you know what each enquiry costs.',
-      'Ad spend is paid directly to Google, Microsoft or Meta. Our management is a separate fee.',
+      'Spending on ads without knowing what each enquiry costs? Your search advertising on Google Ads, Microsoft Advertising, Meta and LinkedIn is managed with tracking through to the qualified enquiry, so you know what each one costs.',
+      'Ad spend is paid directly to Google, Microsoft or Meta; management is a separate fee.',
     ],
     forWho:
       'B2B and B2C companies that want to win customers with search ads, in one language or several, and know which campaign brings real enquiries.',
@@ -230,9 +230,9 @@ export const SERVICES_EN = [
     description:
       'Web analytics from Valencia: GA4, Google Tag Manager and conversion tracking with CRM, consent mode and a monthly report per market.',
     h1: 'Web analytics and conversion tracking from Valencia',
-    card: 'GA4, Tag Manager and conversions measured through to your CRM, so you know which channel and language bring customers.',
+    card: 'Not sure where your enquiries come from? GA4, Tag Manager and conversions measured through to your CRM.',
     answer: [
-      'We set up GA4 and Google Tag Manager so you know which channel, which page and, if you sell in several languages, which market brings you enquiries and sales.',
+      'Not sure which channel, which page or, if you sell in several languages, which market brings you enquiries and sales? With GA4 and Google Tag Manager set up properly, you know.',
       'Key events (forms, downloads, calls, cart actions) are defined once and applied in every language, and Google Ads conversions use the same definitions so the reports match.',
     ],
     forWho:

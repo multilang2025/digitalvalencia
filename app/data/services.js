@@ -24,9 +24,9 @@ export const CASES = [
 
 // Shared way of working (same on every service page).
 export const WAY_OF_WORKING = [
-  ['search', 'Auditoría gratuita de 20 minutos', 'Revisamos tu situación y te enseñamos dónde están las mayores ganancias, sin compromiso.'],
-  ['doc', 'Alcance por escrito', 'Te entregamos un documento con páginas, entregables y quién hace cada cosa, ordenado por valor.'],
-  ['check', 'Ejecución', 'Empezamos por lo que más valor aporta y comprobamos cada cambio una vez publicado.'],
+  ['search', 'Auditoría gratuita de 20 minutos', 'Ves dónde están las mayores ganancias en tu situación, sin compromiso.'],
+  ['doc', 'Alcance por escrito', 'Recibes un documento con páginas, entregables y quién hace cada cosa, ordenado por valor.'],
+  ['check', 'Ejecución', 'Se empieza por lo que más valor aporta y cada cambio se comprueba una vez publicado.'],
   ['cal', 'Informe mensual', 'Cada mes recibes un informe con lo hecho, los resultados y lo siguiente.'],
   ['send', 'Mes a mes', 'Sin permanencia: cualquiera de las dos partes puede terminar con 30 días de preaviso.'],
 ]
@@ -40,9 +40,9 @@ export const SERVICES = [
     description:
       'Agencia SEO en Valencia: auditoría gratuita de 20 minutos, plan por escrito, SEO local, técnico y de contenidos, informe mensual y sin permanencia.',
     h1: 'Agencia SEO en Valencia',
-    card: 'Aparece en Google y en las respuestas de IA con un plan por escrito, informe mensual y sin permanencia.',
+    card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
-      'Somos una agencia SEO en Valencia. Empezamos con una auditoría gratuita de 20 minutos, definimos por escrito qué vamos a hacer y trabajamos mes a mes, sin permanencia: cualquiera de las dos partes puede terminar con 30 días de preaviso.',
+      '¿Tu web no te trae las consultas que esperas desde Google? Con una auditoría gratuita de 20 minutos ves dónde están las mayores ganancias, recibes por escrito qué se va a hacer y trabajas mes a mes, sin permanencia: puedes terminar con 30 días de preaviso.',
       'Cada mes recibes un informe con posiciones, respuestas de IA que te citan y consultas recibidas.',
     ],
     forWho:
@@ -80,9 +80,9 @@ export const SERVICES = [
     description:
       'SEO técnico en Valencia: auditoría escrita, correcciones en WordPress, Shopify o Webflow, migraciones con redirecciones verificadas y monitorización mensual.',
     h1: 'SEO técnico: auditamos, corregimos y vigilamos tu web',
-    card: 'Rastreo, indexación, velocidad, redirecciones y datos estructurados, con las correcciones hechas y verificadas.',
+    card: 'Si Google no rastrea ni entiende bien tu web, no te encuentra: recibes las correcciones hechas y verificadas.',
     answer: [
-      'El SEO técnico es lo que hay detrás de tu web para que Google pueda rastrearla, indexarla y entenderla. Te entregamos una auditoría escrita con las correcciones ordenadas por valor, las hacemos directamente en tu web (o las pasamos a tu equipo de desarrollo) y comprobamos cada cambio una vez publicado.',
+      'Si Google no puede rastrear, indexar y entender tu web, tus páginas no aparecen por buenas que sean. Recibes una auditoría escrita con las correcciones ordenadas por valor, aplicadas directamente en tu web (o entregadas a tu equipo de desarrollo) y comprobadas una vez publicadas.',
     ],
     forWho:
       'Webs que no rinden como deberían, empresas que van a cambiar de plataforma, dominio o URLs, y negocios con una web en varios idiomas que quieren que cada versión funcione.',
@@ -116,10 +116,10 @@ export const SERVICES = [
     description:
       'Posicionamiento en ChatGPT, Perplexity y Google AI Overviews: auditoría GEO gratuita, páginas reescritas para ser citadas y seguimiento mensual de citas.',
     h1: 'SEO para IA (GEO): que ChatGPT, Perplexity y Google te citen',
-    card: 'Páginas pensadas para que ChatGPT, Perplexity y los AI Overviews te nombren, sin perder tus posiciones en Google.',
+    card: '¿Tus clientes preguntan a la IA y no te nombra? Páginas pensadas para que ChatGPT, Perplexity y los AI Overviews te citen.',
     answer: [
-      'El SEO para IA, o GEO (optimización para motores generativos), consiste en preparar tus páginas para que ChatGPT, Perplexity y los AI Overviews de Google te nombren cuando alguien pregunta por lo que vendes, sin perder tus posiciones en Google.',
-      'Empezamos con una auditoría GEO gratuita: qué preguntas de tus clientes responden hoy las IA, qué fuentes citan y dónde podrían incluirse tus páginas.',
+      '¿Tus clientes preguntan a ChatGPT o a Google AI y no te nombran? El SEO para IA, o GEO (optimización para motores generativos), prepara tus páginas para que ChatGPT, Perplexity y los AI Overviews de Google te nombren cuando alguien pregunta por lo que vendes, sin perder tus posiciones en Google.',
+      'Empiezas con una auditoría GEO gratuita: qué preguntas de tus clientes responden hoy las IA, qué fuentes citan y dónde podrían incluirse tus páginas.',
     ],
     forWho:
       'Empresas que quieren ser nombradas en las respuestas de IA en el idioma de sus clientes: servicios profesionales, inmobiliarias, comercio y empresas B2B.',
@@ -155,10 +155,10 @@ export const SERVICES = [
     description:
       'SEO internacional desde Valencia: un plan para todos tus mercados, con palabras clave y textos nativos por idioma, hreflang y estructura de dominios.',
     h1: 'SEO internacional y multilingüe desde Valencia',
-    card: 'Un plan para todos tus mercados, con palabras clave y textos nativos en cada idioma.',
+    card: '¿Vendes fuera y tus webs en otros idiomas no traen consultas? Un plan para todos tus mercados, con textos nativos.',
     answer: [
-      'El SEO internacional es un plan único para todos los mercados europeos en los que vendes. Cada idioma tiene su propia investigación de palabras clave y su redacción nativa, y toda la web comparte una estructura común para que cada idioma nuevo encaje con los existentes.',
-      'Empezamos con una auditoría gratuita de 20 minutos de tu web en cada idioma.',
+      '¿Vendes en varios países y las versiones de tu web en otros idiomas no generan consultas? El SEO internacional es un plan único para todos los mercados europeos en los que vendes: cada idioma tiene su propia investigación de palabras clave y su redacción nativa, y toda la web comparte una estructura común para que cada idioma nuevo encaje con los existentes.',
+      'Empiezas con una auditoría gratuita de 20 minutos de tu web en cada idioma.',
     ],
     forWho:
       'Empresas que ya venden fuera y quieren que sus versiones en otros idiomas generen consultas, o que están decidiendo en qué mercados entrar primero.',
@@ -194,10 +194,10 @@ export const SERVICES = [
     description:
       'Agencia SEM en Valencia: campañas de Google Ads, Microsoft Ads, Meta y LinkedIn con seguimiento hasta la consulta cualificada e informe mensual.',
     h1: 'Agencia SEM y Google Ads en Valencia',
-    card: 'Campañas de búsqueda con seguimiento hasta la consulta cualificada y coste por consulta medido cada mes.',
+    card: '¿Pagas por clics sin saber qué campaña trae consultas reales? Seguimiento hasta la consulta cualificada y coste por consulta cada mes.',
     answer: [
-      'Gestionamos tu publicidad de búsqueda en Google Ads, Microsoft Advertising, Meta y LinkedIn, con seguimiento hasta la consulta cualificada para que sepas cuánto te cuesta cada consulta.',
-      'La inversión publicitaria se paga directamente a Google, Microsoft o Meta. Nuestra gestión es una tarifa aparte.',
+      '¿Inviertes en anuncios sin saber cuánto te cuesta cada consulta? Tu publicidad de búsqueda en Google Ads, Microsoft Advertising, Meta y LinkedIn se gestiona con seguimiento hasta la consulta cualificada, para que sepas cuánto te cuesta cada una.',
+      'La inversión publicitaria se paga directamente a Google, Microsoft o Meta; la gestión es una tarifa aparte.',
     ],
     forWho:
       'Empresas B2B y B2C que quieren captar clientes con anuncios de búsqueda, en un idioma o en varios, y saber qué campaña trae consultas reales.',
@@ -233,9 +233,9 @@ export const SERVICES = [
     description:
       'Analítica web en Valencia: GA4, Google Tag Manager y seguimiento de conversiones con CRM, modo de consentimiento e informe mensual por mercado.',
     h1: 'Analítica web y seguimiento de conversiones en Valencia',
-    card: 'GA4, Tag Manager y conversiones medidas hasta tu CRM, para saber qué canal y qué idioma traen clientes.',
+    card: '¿No sabes de dónde vienen tus consultas? GA4, Tag Manager y conversiones medidas hasta tu CRM.',
     answer: [
-      'Configuramos GA4 y Google Tag Manager para que sepas qué canal, qué página y, si vendes en varios idiomas, qué mercado te trae consultas y ventas.',
+      '¿No sabes qué canal, qué página ni, si vendes en varios idiomas, qué mercado te trae consultas y ventas? Con GA4 y Google Tag Manager bien configurados lo sabes.',
       'Los eventos clave (formularios, descargas, llamadas, acciones de carrito) se definen una vez y se aplican en todos los idiomas, y las conversiones de Google Ads usan las mismas definiciones para que los informes coincidan.',
     ],
     forWho:

@@ -6,6 +6,7 @@ Left out on purpose: relocation facts, locale gating (ES/NL/IT), Supabase assets
 Digital Valencia is a sales site first: every page has a reader who might hire us.
 
 ## Writing rules (apply to every page and every locale: ES first, EN second)
+0. **Client first, never "nosotros / nuestros" (owner, 2026-12-20).** Every page opens on the pain point of the reader ("¿Tu web no te trae consultas desde Google?") and says what the reader gets or does, in the second person (tú / you). Avoid "somos, nuestro, empezamos, te ayudamos, we are, our, we help" in headlines, cards, lead paragraphs and CTAs; say what happens for the client ("empiezas con una auditoría gratuita", "recibes un informe mensual"). Legal pages and a person's own bio are the exception.
 1. **No em or en dashes in user-visible text.** Hyphens only, including number ranges ("1-3 meses", "30 € - 150 €").
 2. **Positive wording.** Say what the reader gets, not what a thing is not ("Plan por escrito y sin permanencia", not "no es un
    servicio genérico"). Scope limits the reader must know (what a service excludes) stay, phrased positively where possible.

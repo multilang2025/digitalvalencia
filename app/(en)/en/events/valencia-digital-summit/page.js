@@ -36,7 +36,7 @@ const FAQ = [
   ['Where is it held?', 'At the City of Arts and Sciences in Valencia.'],
   ['Who organises VDS?', 'Startup Valencia, the association that drives the tech entrepreneurial ecosystem of the Valencian Community.'],
   ['How do I buy tickets?', 'On vds.tech. There are different passes for attendees, business profiles and investors; prices and conditions are published by the organiser.'],
-  ['Is it worth it for an SME or a marketing agency?', 'Mostly if you want contacts with startups, corporates or investors, or technology clients. For hands-on digital marketing training, small workshops are usually more useful; those with a confirmed date are listed in our events calendar.'],
+  ['Is it worth it for an SME or a marketing agency?', 'Mostly if you want contacts with startups, corporates or investors, or technology clients. For hands-on digital marketing training, small workshops are usually more useful; those with a confirmed date are listed in the events calendar.'],
 ]
 
 const jsonLd = {

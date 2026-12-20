@@ -36,7 +36,7 @@ const FAQ = [
   ['¿Dónde se celebra?', 'En la Ciudad de las Artes y las Ciencias de Valencia.'],
   ['¿Quién organiza VDS?', 'Startup Valencia, la asociación que impulsa el ecosistema emprendedor tecnológico de la Comunitat Valenciana.'],
   ['¿Cómo se compran las entradas?', 'En vds.tech. Hay pases distintos para asistentes, perfiles de negocio e inversores; los precios y condiciones los publica la organización.'],
-  ['¿Merece la pena para una pyme o una agencia de marketing?', 'Sobre todo si buscas contactos con startups, corporaciones o inversores, o clientes tecnológicos. Para formación práctica de marketing digital suelen ser más útiles las jornadas pequeñas; las que tengan fecha confirmada las publicamos en nuestra agenda de eventos.'],
+  ['¿Merece la pena para una pyme o una agencia de marketing?', 'Sobre todo si buscas contactos con startups, corporaciones o inversores, o clientes tecnológicos. Para formación práctica de marketing digital suelen ser más útiles las jornadas pequeñas; las que tengan fecha confirmada las publicamos en la agenda de eventos.'],
 ]
 
 const jsonLd = {

@@ -94,8 +94,7 @@ export default function KitDigitalEn() {
             <h2>Want to digitalise your business?</h2>
             <div className="card stack">
               <p style={{ margin: 0 }}>
-                We help you decide which digital solutions suit you (web, SEO, advertising, analytics) and put them in place.
-                We start with a free audit, and our <Link href="/en/pricing/website-cost-valencia/">prices start from €300 a month</Link>.
+                Not sure which digital solutions suit you (web, SEO, advertising, analytics) or how to put them in place? You start with a free audit, and <Link href="/en/pricing/website-cost-valencia/">prices start from €300 a month</Link>.
               </p>
               <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
             </div>

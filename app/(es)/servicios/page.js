@@ -22,9 +22,9 @@ export default function Servicios() {
           <h1>Servicios de marketing digital en Valencia</h1>
           <AnswerBox>
             <p>
-              Ayudamos a las empresas de Valencia a conseguir clientes online con SEO, SEO para IA, publicidad en
-              Google y analítica. Empezamos con una auditoría gratuita de 20 minutos, definimos el alcance por escrito y
-              trabajamos mes a mes, sin permanencia.
+              ¿Tu empresa de Valencia no consigue los clientes online que espera? Con SEO, SEO para IA, publicidad en
+              Google y analítica empiezas con una auditoría gratuita de 20 minutos, recibes el alcance por escrito y
+              trabajas mes a mes, sin permanencia.
             </p>
           </AnswerBox>
         </div>
@@ -49,7 +49,7 @@ export default function Servicios() {
 
       <section className="section">
         <div className="container">
-          <h2>Dónde lo hemos aplicado</h2>
+          <h2>Casos reales</h2>
           <div className="grid grid-2">
             {CASES.map((c) => (
               <div key={c.name} className="card">

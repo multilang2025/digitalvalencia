@@ -16,7 +16,7 @@ export default function Quote() {
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Get a quote']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Get a quote</h1>
-          <p className="lead">Three steps, two minutes. We reply with a tailored proposal.</p>
+          <p className="lead">Three steps, two minutes. You get a tailored proposal.</p>
           <Suspense fallback={null}>
             <QuoteForm lang="en" />
           </Suspense>

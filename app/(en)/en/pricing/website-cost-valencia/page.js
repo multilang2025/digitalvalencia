@@ -22,7 +22,7 @@ const FACTORS = [
 
 const FAQ = [
   ['Why do quotes differ so much?', 'Because they do not quote the same thing: compare pages, features, included content and after-sales support.'],
-  ['Can I pay for a website with Kit Digital?', 'No longer: the Kit Digital application period ended in late October 2025. Details are in our Kit Digital guide.'],
+  ['Can I pay for a website with Kit Digital?', 'No longer: the Kit Digital application period ended in late October 2025. Details are in the Kit Digital guide.'],
   ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. We start with a free 20-minute audit.'],
 ]
 
@@ -37,7 +37,7 @@ export default function PricingEn() {
           <h1>SEO and website prices in Valencia</h1>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
-              Our monthly SEO starts <strong className="num">from {eurEn(SEO_FROM[0])} a month</strong>, with levels at
+              Monthly SEO starts <strong className="num">from {eurEn(SEO_FROM[0])} a month</strong>, with levels at
               {' '}<strong className="num">{eurEn(SEO_FROM[1])}</strong> and <strong className="num">{eurEn(SEO_FROM[2])}</strong> a month
               depending on scope. A website in Spain costs, by type, from about {eurEn(300)} (landing page) to more than {eurEn(3000)} (bespoke project).
             </p>
@@ -76,7 +76,7 @@ export default function PricingEn() {
               </tbody>
             </table>
           </div>
-          <p className="source">Ranges published by third parties for the Spanish market. They are a reference, not our tariff. For a price for your project, ask for a quote.</p>
+          <p className="source">Ranges published by third parties for the Spanish market. They are a reference, not a Digital Valencia tariff. For a price for your project, ask for a quote.</p>
         </div>
       </section>
 
@@ -98,7 +98,7 @@ export default function PricingEn() {
         <div className="container">
           <div className="band">
             <h3>Want a price for your project?</h3>
-            <p>Describe what you need and we will send a tailored quote.</p>
+            <p>Describe what you need and get a tailored quote.</p>
             <Cta href="/en/quote/" icon={ClipboardCheck}>Get a quote</Cta>
           </div>
         </div>

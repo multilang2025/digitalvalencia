@@ -20,10 +20,10 @@ export const metadata = {
 }
 
 const FAQ = [
-  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'Nuestro SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Empezamos con una auditoría gratuita de 20 minutos.'],
+  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Se empieza con una auditoría gratuita de 20 minutos.'],
   ['¿Qué incluye el servicio de SEO?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
   ['¿Hay permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio con 30 días de preaviso.'],
-  ['¿Trabajáis también el SEO para IA?', 'Sí. Preparamos las páginas para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
+  ['¿Trabajáis también el SEO para IA?', 'Sí. Tus páginas se preparan para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
 ]
 
 export default function Home() {
@@ -37,9 +37,9 @@ export default function Home() {
             <p className="eyebrow">SEO y marketing digital · Valencia</p>
             <h1>Agencia SEO en Valencia</h1>
             <p className="lead">
-              Somos una <Link href="/servicios/seo-valencia/">agencia SEO en Valencia</Link> para empresas que quieren más clientes
-              desde Google y desde las respuestas de IA. Empezamos con una auditoría gratuita de 20 minutos, trabajamos con un
-              plan por escrito y un informe mensual, sin permanencia, desde 300 € al mes.
+              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Con una{' '}
+              <Link href="/servicios/seo-valencia/">agencia SEO en Valencia</Link> empiezas con una auditoría gratuita de 20 minutos,
+              trabajas con un plan por escrito y recibes un informe mensual, sin permanencia, desde 300 € al mes.
             </p>
             <div className="row">
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>

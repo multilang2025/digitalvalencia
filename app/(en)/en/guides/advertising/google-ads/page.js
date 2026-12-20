@@ -68,7 +68,7 @@ export default function GoogleAdsEn() {
 
           <div className="band" style={{ marginTop: 32 }}>
             <h2 style={{ marginTop: 0 }}>Prefer a professional to run it?</h2>
-            <p>Tell us about your case and we will propose how to set up your Google Ads campaigns.</p>
+            <p>Describe your case and get a proposal for setting up your Google Ads campaigns.</p>
             <Cta href="/en/quote/">Get a quote</Cta>
           </div>
 

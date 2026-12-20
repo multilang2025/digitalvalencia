@@ -22,7 +22,7 @@ const FACTORS = [
 
 const FAQ = [
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
-  ['¿Puedo pagar la web con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en nuestra guía del Kit Digital.'],
+  ['¿Puedo pagar la web con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en la guía del Kit Digital.'],
   ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Empezamos con una auditoría gratuita de 20 minutos.'],
 ]
 
@@ -37,7 +37,7 @@ export default function PrecioWeb() {
           <h1>Precios de SEO y de páginas web en Valencia</h1>
           <AnswerBox updated="diciembre 2026">
             <p>
-              Nuestro SEO mensual empieza <strong className="num">desde {eur(SEO_FROM[0])} al mes</strong>, con niveles de
+              El SEO mensual empieza <strong className="num">desde {eur(SEO_FROM[0])} al mes</strong>, con niveles de
               {' '}<strong className="num">{eur(SEO_FROM[1])}</strong> y <strong className="num">{eur(SEO_FROM[2])}</strong> al mes
               según el alcance. Una página web en España cuesta, según el tipo, de unos {eur(300)} (landing) a más de {eur(3000)} (proyecto a medida).
             </p>
@@ -76,7 +76,7 @@ export default function PrecioWeb() {
               </tbody>
             </table>
           </div>
-          <p className="source">Rangos publicados por terceros para el mercado español; sirven de referencia y no son nuestra tarifa. Para un precio de tu proyecto, pide presupuesto.</p>
+          <p className="source">Rangos publicados por terceros para el mercado español; sirven de referencia y no son una tarifa de Digital Valencia. Para un precio de tu proyecto, pide presupuesto.</p>
         </div>
       </section>
 
@@ -98,7 +98,7 @@ export default function PrecioWeb() {
         <div className="container">
           <div className="band">
             <h3>¿Quieres un precio para tu proyecto?</h3>
-            <p>Describe lo que necesitas y te enviamos un presupuesto a medida.</p>
+            <p>Describe lo que necesitas y recibes un presupuesto a medida.</p>
             <Cta href="/presupuesto/?servicio=web" icon={ClipboardCheck}>Pide presupuesto</Cta>
           </div>
         </div>
