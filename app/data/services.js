@@ -264,6 +264,197 @@ export const SERVICES = [
     ctaService: 'analitica',
     ctaLabel: 'Pedir una revisión gratuita',
   },
+  {
+    "slug": "diseno-web-valencia",
+    "short": "Diseño web",
+    "mainKeyword": "diseño web valencia",
+    "title": "Diseño web en Valencia para autónomos y pymes",
+    "description": "Diseño web en Valencia para autónomos y pymes: web nueva o rediseño, rápida, clara en el móvil y preparada para Google. Alcance y precio por escrito.",
+    "h1": "Diseño web en Valencia",
+    "card": "¿Tu web se ve antigua o no genera consultas? Web nueva o rediseño, con alcance y precio por escrito.",
+    "answer": [
+      "¿Tu web se ve antigua, carga lenta o nadie te escribe desde ella? Consigues una web nueva o un rediseño pensado para que tu cliente entienda qué vendes y te contacte desde el móvil, con la base de SEO puesta desde el primer día.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Autónomos y pymes de Valencia que necesitan su primera web, o que quieren sustituir una que ya no les trae clientes.",
+    "includes": [
+      [
+        "Estructura según lo que busca tu cliente",
+        "Las páginas se deciden a partir de tus servicios y de las búsquedas reales."
+      ],
+      [
+        "Diseño para móvil",
+        "Lectura cómoda, botones fáciles de pulsar y formulario corto."
+      ],
+      [
+        "Textos claros",
+        "Cada página explica qué ofreces, para quién y cómo contactarte."
+      ],
+      [
+        "Base de SEO",
+        "Títulos, datos estructurados, sitemap y redirecciones desde la web anterior."
+      ],
+      [
+        "Velocidad",
+        "Imágenes y código ligeros, comprobados con las métricas Core Web Vitals."
+      ],
+      [
+        "Medición",
+        "Analítica configurada para saber de dónde llegan las consultas."
+      ]
+    ],
+    "deliverables": [
+      "Alcance y precio por escrito",
+      "Web publicada y comprobada en móvil y ordenador",
+      "Redirecciones 301 desde las direcciones antiguas",
+      "Accesos e instrucciones para gestionar la web"
+    ],
+    "faq": [
+      [
+        "¿Cuánto cuesta una página web en Valencia?",
+        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Puedes orientarte con los rangos de mercado de la página de precios y recibes una cifra cerrada por escrito antes de empezar."
+      ],
+      [
+        "¿Puedo conservar mi posicionamiento al cambiar de web?",
+        "Sí, si se planifica antes. Se revisan las páginas que ya reciben visitas y cada dirección antigua se redirige con un 301 a su equivalente nueva."
+      ],
+      [
+        "¿La web puede estar en varios idiomas?",
+        "Sí. Cada idioma tiene sus propias páginas y etiquetas hreflang, para que Google muestre la versión correcta a cada persona."
+      ],
+      [
+        "¿Qué necesito preparar antes de empezar?",
+        "Una lista de tus servicios, tus datos de contacto, el logotipo si lo tienes y fotos reales de tu trabajo. El resto se define en la primera conversación."
+      ]
+    ],
+    "related": [
+      "seo-valencia",
+      "seo-tecnico",
+      "analitica-web-valencia"
+    ],
+    "ctaService": "web",
+    "ctaLabel": "Pedir presupuesto para tu web",
+    "way": [
+      [
+        "search",
+        "Primera conversación",
+        "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
+      ],
+      [
+        "doc",
+        "Alcance y precio por escrito",
+        "Recibes páginas o módulos, entregables, plazos y precio antes de empezar."
+      ],
+      [
+        "check",
+        "Construcción y revisión",
+        "Ves el avance en un entorno de pruebas y apruebas antes de publicar."
+      ],
+      [
+        "send",
+        "Publicación y relevo",
+        "Se publica, se comprueba y recibes los accesos y las instrucciones."
+      ]
+    ],
+    "caseNames": [
+      "Century 21 Perdomo",
+      "ValenciaMove"
+    ]
+  },
+  {
+    "slug": "odoo-valencia",
+    "short": "Odoo",
+    "mainKeyword": "odoo valencia",
+    "title": "Odoo en Valencia: implantación y mantenimiento",
+    "description": "Implantación y mantenimiento de Odoo en Valencia: módulos, migración de datos, formación, actualizaciones y soporte, con alcance y precio por escrito.",
+    "h1": "Odoo en Valencia: implantación y mantenimiento",
+    "card": "¿Facturas, clientes y stock en hojas sueltas? Odoo configurado y mantenido, con alcance por escrito.",
+    "answer": [
+      "¿Llevas clientes, facturas y stock en hojas sueltas, o tienes un Odoo que nadie mantiene? Consigues Odoo configurado para tu forma de trabajar, tus datos migrados y tu equipo formado, con mantenimiento para que siga funcionando.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Pymes y autónomos de Valencia que quieren ordenar ventas, facturación o inventario, o que ya usan Odoo y necesitan quien lo cuide.",
+    "includes": [
+      [
+        "Análisis de procesos",
+        "Se revisa cómo vendes, compras y facturas para elegir solo los módulos que necesitas."
+      ],
+      [
+        "Instalación y configuración",
+        "Usuarios, permisos, impuestos, plantillas y flujos de trabajo."
+      ],
+      [
+        "Migración de datos",
+        "Clientes, productos y saldos importados y comprobados."
+      ],
+      [
+        "Integraciones",
+        "Conexión con tu web, tienda online o herramientas actuales cuando es viable."
+      ],
+      [
+        "Formación",
+        "Sesiones para que tu equipo trabaje con sus propios casos."
+      ],
+      [
+        "Mantenimiento",
+        "Copias de seguridad, actualizaciones, resolución de incidencias y pequeños cambios."
+      ]
+    ],
+    "deliverables": [
+      "Alcance y precio por escrito",
+      "Odoo configurado con tus datos",
+      "Guía de uso para tu equipo",
+      "Plan de mantenimiento con lo que cubre"
+    ],
+    "faq": [
+      [
+        "¿Qué es Odoo?",
+        "Odoo es un programa de gestión modular que reúne ventas, CRM, facturación, inventario, proyectos y web en un mismo sistema. Activas las aplicaciones que necesitas y puedes añadir otras más adelante."
+      ],
+      [
+        "¿Odoo es gratuito?",
+        "La edición Community es de código abierto y sin licencia. La edición Enterprise se paga por usuario a Odoo. Alojamiento, configuración y mantenimiento son costes aparte en ambos casos."
+      ],
+      [
+        "¿Podéis mantener un Odoo que ya está instalado?",
+        "Sí. Primero se revisan la versión, los módulos, las personalizaciones y las copias de seguridad, y recibes por escrito qué conviene corregir."
+      ],
+      [
+        "¿Cuánto tarda una implantación de Odoo?",
+        "Depende de los módulos, los datos y las integraciones. El plazo se fija por escrito junto con el alcance, y se puede empezar por un solo proceso."
+      ]
+    ],
+    "related": [
+      "diseno-web-valencia",
+      "analitica-web-valencia"
+    ],
+    "ctaService": "odoo",
+    "ctaLabel": "Pedir presupuesto de Odoo",
+    "way": [
+      [
+        "search",
+        "Primera conversación",
+        "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
+      ],
+      [
+        "doc",
+        "Alcance y precio por escrito",
+        "Recibes páginas o módulos, entregables, plazos y precio antes de empezar."
+      ],
+      [
+        "check",
+        "Construcción y revisión",
+        "Ves el avance en un entorno de pruebas y apruebas antes de publicar."
+      ],
+      [
+        "send",
+        "Publicación y relevo",
+        "Se publica, se comprueba y recibes los accesos y las instrucciones."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
 ]
 
 export const bySlug = (slug) => SERVICES.find((s) => s.slug === slug)

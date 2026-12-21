@@ -8,6 +8,8 @@ export const NAV_SERVICES = {
     ['/servicios/seo-internacional/', 'SEO internacional', 'seo-internacional'],
     ['/servicios/google-ads-valencia/', 'Google Ads / SEM', 'google-ads-valencia'],
     ['/servicios/analitica-web-valencia/', 'Analítica web', 'analitica-web-valencia'],
+    ['/servicios/diseno-web-valencia/', 'Diseño web', 'diseno-web-valencia'],
+    ['/servicios/odoo-valencia/', 'Odoo', 'odoo-valencia'],
   ],
   en: [
     ['/en/services/seo-valencia/', 'SEO service', 'seo-valencia'],
@@ -16,5 +18,7 @@ export const NAV_SERVICES = {
     ['/en/services/international-seo/', 'International SEO', 'seo-internacional'],
     ['/en/services/google-ads-valencia/', 'Google Ads / SEM', 'google-ads-valencia'],
     ['/en/services/web-analytics-valencia/', 'Web analytics', 'analitica-web-valencia'],
+    ['/en/services/web-design-valencia/', 'Web design', 'diseno-web-valencia'],
+    ['/en/services/odoo-valencia/', 'Odoo', 'odoo-valencia'],
   ],
 }

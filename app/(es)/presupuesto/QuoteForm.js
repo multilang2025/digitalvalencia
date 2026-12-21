@@ -10,6 +10,7 @@ const ES_SERVICES = [
   ['ads', 'Publicidad', 'Google Ads, Meta Ads, LinkedIn Ads'],
   ['redes', 'Redes sociales', 'Gestión de perfiles y contenidos'],
   ['analitica', 'Analítica', 'GA4, Tag Manager, cuadros de mando'],
+  ['odoo', 'Odoo', 'Implantación o mantenimiento de Odoo'],
   ['otro', 'Otro', 'Branding, IA, apps, consultoría…'],
 ]
 const ES_TIMING = ['Lo antes posible', 'En 1-3 meses', 'En 3-6 meses', 'Solo estoy mirando']
@@ -23,6 +24,7 @@ const EN = {
     ['ads', 'Advertising', 'Google Ads, Meta Ads, LinkedIn Ads'],
     ['redes', 'Social media', 'Profile and content management'],
     ['analitica', 'Analytics', 'GA4, Tag Manager, dashboards'],
+    ['odoo', 'Odoo', 'Odoo setup or maintenance'],
     ['otro', 'Other', 'Branding, AI, apps, consulting…'],
   ],
   timing: ['As soon as possible', 'In 1-3 months', 'In 3-6 months', 'Just looking'],

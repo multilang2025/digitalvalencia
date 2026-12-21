@@ -261,6 +261,197 @@ export const SERVICES_EN = [
     ctaService: 'analitica',
     ctaLabel: 'Book a free review',
   },
+  {
+    "slug": "web-design-valencia",
+    "es": "diseno-web-valencia",
+    "short": "Web design",
+    "title": "Web design in Valencia for freelancers and small firms",
+    "description": "Web design in Valencia for freelancers and small businesses: a new site or redesign that is fast, clear on mobile and ready for Google. Price in writing.",
+    "h1": "Web design in Valencia",
+    "card": "Does your website look dated or bring no enquiries? A new site or redesign, with scope and price in writing.",
+    "answer": [
+      "Does your website look dated, load slowly or bring no messages? You get a new site or a redesign built so your customer understands what you sell and contacts you from a phone, with the SEO basics in place from day one.",
+      "Scope and price are set in writing before work starts."
+    ],
+    "forWho": "Freelancers and small businesses in Valencia that need a first website, or want to replace one that no longer brings customers.",
+    "includes": [
+      [
+        "Structure built on what customers search",
+        "Pages are decided from your services and from real searches."
+      ],
+      [
+        "Mobile design",
+        "Comfortable reading, easy buttons and a short form."
+      ],
+      [
+        "Clear copy",
+        "Each page says what you offer, who it is for and how to get in touch."
+      ],
+      [
+        "SEO basics",
+        "Titles, structured data, sitemap and redirects from the old site."
+      ],
+      [
+        "Speed",
+        "Light images and code, checked against Core Web Vitals."
+      ],
+      [
+        "Measurement",
+        "Analytics set up so you know where enquiries come from."
+      ]
+    ],
+    "deliverables": [
+      "Scope and price in writing",
+      "Website live and checked on phone and desktop",
+      "301 redirects from old addresses",
+      "Access details and instructions to manage the site"
+    ],
+    "faq": [
+      [
+        "How much does a website cost in Valencia?",
+        "It depends on the number of pages, languages and features such as bookings or a shop. The pricing page shows market ranges, and you get a fixed figure in writing before work starts."
+      ],
+      [
+        "Can I keep my rankings when I change website?",
+        "Yes, if it is planned first. Pages that already get visits are reviewed and every old address gets a 301 redirect to its new equivalent."
+      ],
+      [
+        "Can the website be in several languages?",
+        "Yes. Each language has its own pages and hreflang tags, so Google shows the right version to each person."
+      ],
+      [
+        "What do I need to prepare before starting?",
+        "A list of your services, your contact details, your logo if you have one and real photos of your work. The rest is defined in the first conversation."
+      ]
+    ],
+    "related": [
+      "seo-valencia",
+      "technical-seo",
+      "web-analytics-valencia"
+    ],
+    "ctaService": "web",
+    "ctaLabel": "Get a quote for your website",
+    "way": [
+      [
+        "search",
+        "First conversation",
+        "You explain what you sell, who buys and what fails today, with no commitment."
+      ],
+      [
+        "doc",
+        "Scope and price in writing",
+        "You get pages or modules, deliverables, timing and price before work starts."
+      ],
+      [
+        "check",
+        "Build and review",
+        "You see progress on a test site and approve it before it goes live."
+      ],
+      [
+        "send",
+        "Launch and handover",
+        "It goes live, gets checked and you receive the access details and instructions."
+      ]
+    ],
+    "caseNames": [
+      "Century 21 Perdomo",
+      "ValenciaMove"
+    ]
+  },
+  {
+    "slug": "odoo-valencia",
+    "es": "odoo-valencia",
+    "short": "Odoo",
+    "title": "Odoo setup and maintenance in Valencia",
+    "description": "Odoo setup and maintenance in Valencia: modules, data migration, training, updates and support, with scope and price in writing.",
+    "h1": "Odoo setup and maintenance in Valencia",
+    "card": "Customers, invoices and stock in loose spreadsheets? Odoo set up and maintained, with a written scope.",
+    "answer": [
+      "Are your customers, invoices and stock spread across spreadsheets, or do you have an Odoo nobody maintains? You get Odoo set up around the way you work, your data migrated and your team trained, with maintenance to keep it running.",
+      "Scope and price are set in writing before work starts."
+    ],
+    "forWho": "Small businesses and freelancers in Valencia that want to organise sales, invoicing or stock, or already use Odoo and need someone to look after it.",
+    "includes": [
+      [
+        "Process review",
+        "How you sell, buy and invoice is reviewed so you only use the modules you need."
+      ],
+      [
+        "Installation and setup",
+        "Users, permissions, taxes, templates and workflows."
+      ],
+      [
+        "Data migration",
+        "Customers, products and balances imported and checked."
+      ],
+      [
+        "Integrations",
+        "Connection to your website, online shop or current tools where viable."
+      ],
+      [
+        "Training",
+        "Sessions where your team works on its own cases."
+      ],
+      [
+        "Maintenance",
+        "Backups, updates, issue fixing and small changes."
+      ]
+    ],
+    "deliverables": [
+      "Scope and price in writing",
+      "Odoo set up with your data",
+      "User guide for your team",
+      "Maintenance plan stating what it covers"
+    ],
+    "faq": [
+      [
+        "What is Odoo?",
+        "Odoo is modular business software that brings sales, CRM, invoicing, stock, projects and website into one system. You turn on the apps you need and can add others later."
+      ],
+      [
+        "Is Odoo free?",
+        "The Community edition is open source with no licence fee. The Enterprise edition is paid per user to Odoo. Hosting, setup and maintenance are separate costs in both cases."
+      ],
+      [
+        "Can you maintain an Odoo that is already installed?",
+        "Yes. The version, modules, customisations and backups are reviewed first, and you get in writing what should be fixed."
+      ],
+      [
+        "How long does an Odoo setup take?",
+        "It depends on modules, data and integrations. The timing is set in writing with the scope, and you can start with a single process."
+      ]
+    ],
+    "related": [
+      "web-design-valencia",
+      "web-analytics-valencia"
+    ],
+    "ctaService": "odoo",
+    "ctaLabel": "Get an Odoo quote",
+    "way": [
+      [
+        "search",
+        "First conversation",
+        "You explain what you sell, who buys and what fails today, with no commitment."
+      ],
+      [
+        "doc",
+        "Scope and price in writing",
+        "You get pages or modules, deliverables, timing and price before work starts."
+      ],
+      [
+        "check",
+        "Build and review",
+        "You see progress on a test site and approve it before it goes live."
+      ],
+      [
+        "send",
+        "Launch and handover",
+        "It goes live, gets checked and you receive the access details and instructions."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
 ]
 
 export const bySlugEn = (slug) => SERVICES_EN.find((s) => s.slug === slug)
