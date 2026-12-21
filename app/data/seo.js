@@ -39,10 +39,13 @@ const PUBLISHED = {
   '/en/pricing/website-cost-valencia/': '2026-12-20',
 }
 
+// Google asks for a full ISO date-time with its offset (+01:00 is Valencia in winter, +02:00 in summer).
+const at = (day) => `${day}T09:00:00${day.slice(5) > '03-28' && day.slice(5) < '10-25' ? '+02:00' : '+01:00'}`
+
 // { published, modified } of an article page, or null for any other page.
 export function articleDates(path) {
   const published = PUBLISHED[path]
-  return published ? { published, modified: published > MODIFIED ? published : MODIFIED } : null
+  return published ? { published: at(published), modified: at(published > MODIFIED ? published : MODIFIED) } : null
 }
 
 export const cardUrl = (path) => SITE + cardFor(path).url
