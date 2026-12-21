@@ -39,7 +39,6 @@ const COLS_EN = [
     title: 'Resources',
     links: [
       ['/en/pricing/website-cost-valencia/', 'SEO and website prices'],
-      ['/en/ecosystem/grants/kit-digital/', 'Kit Digital'],
       ['/en/guides/', 'Guides'],
       ['/en/events/', 'Events'],
       ['/en/about/', 'About'],
@@ -83,7 +82,6 @@ const COLS = [
     title: 'Recursos',
     links: [
       ['/precios/precio-pagina-web-valencia/', 'Precios SEO y web'],
-      ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital'],
       ['/guias/', 'Guías'],
       ['/eventos/', 'Eventos'],
       ['/sobre-nosotros/', 'Sobre nosotros'],
