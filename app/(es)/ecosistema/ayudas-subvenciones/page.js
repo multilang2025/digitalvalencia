@@ -88,7 +88,7 @@ export default function Ayudas() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Sigue leyendo' items={[['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual', 'Qué fue el programa y cómo quedó.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.']]} />
+          <RelatedLinks title='Sigue leyendo' items={[['/guias/tramites/certificado-digital-valencia/', 'Certificado digital en Valencia', 'Cómo sacarlo para firmar tu solicitud.'], ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Kit Digital: importes y estado actual', 'Qué fue el programa y cómo quedó.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.']]} />
         </div>
       </section>
     </main>

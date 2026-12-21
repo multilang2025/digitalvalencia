@@ -19,6 +19,7 @@ export default function GuidePage({ guide, lang = 'es' }) {
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>{g.h1}</h1>
           <AnswerBox updated={t.updated} label={t.label}><p>{g.answer}</p></AnswerBox>
+          {g.checked && <p className="source">{g.checked}</p>}
 
           {g.sections.map((sec) => (
             <section key={sec.h2}>
@@ -33,16 +34,18 @@ export default function GuidePage({ guide, lang = 'es' }) {
               )}
               {sec.steps && <ol>{sec.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
               {sec.note && <p style={{ marginTop: 16 }}>{sec.note}</p>}
-              {sec.source && (
-                <p className="source">{t.source}: <a href={sec.source[1]} rel="noopener" target="_blank">{sec.source[0]}</a>.</p>
+              {(sec.sources || (sec.source && [sec.source])) && (
+                <p className="source">{t.source}: {(sec.sources || [sec.source]).map(([label, url], i) => (
+                  <span key={label}>{i > 0 && ' · '}<a href={url} rel="noopener" target="_blank">{label}</a></span>
+                ))}.</p>
               )}
             </section>
           ))}
 
-          <h2>{t.mistakes}</h2>
+          <h2>{g.mistakesTitle || t.mistakes}</h2>
           <ul>{g.mistakes.map((m) => <li key={m}>{m}</li>)}</ul>
 
-          <h2>{t.faq}</h2>
+          <h2>{g.faqTitle || t.faq}</h2>
           <Faq items={g.faq} />
 
           <div style={{ marginTop: 32 }}><Cta href={g.service[0]} variant="outline">{g.service[1]}</Cta></div>
@@ -57,7 +60,7 @@ export default function GuidePage({ guide, lang = 'es' }) {
 export function guideMetadata(guide, lang, esPath) {
   const g = GUIDES[guide][lang]
   return {
-    alternates: { canonical: g.path, languages: { 'es-ES': esPath, en: GUIDES[guide].en.path, 'x-default': esPath } },
+    alternates: { canonical: g.path, ...(esPath && { languages: { 'es-ES': esPath, en: GUIDES[guide].en.path, 'x-default': esPath } }) },
     title: { absolute: g.title },
     description: g.description,
   }

@@ -88,7 +88,7 @@ export default function GrantsEn() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Keep reading' items={[['/en/ecosystem/grants/kit-digital/', 'Kit Digital: amounts and current status', 'What the programme was and how it ended.'], ['/en/ecosystem/accelerators/', 'Startup accelerators in Valencia', 'How to choose by stage.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300.'], ['/en/guides/', 'Digital marketing guides', 'Analytics, advertising and SEO step by step.']]} />
+          <RelatedLinks title='Keep reading' items={[['/en/guides/admin/digital-certificate-valencia/', 'Digital certificate in Valencia', 'How to get one to sign your application.'], ['/en/ecosystem/grants/kit-digital/', 'Kit Digital: amounts and current status', 'What the programme was and how it ended.'], ['/en/ecosystem/accelerators/', 'Startup accelerators in Valencia', 'How to choose by stage.'], ['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300.'], ['/en/guides/', 'Digital marketing guides', 'Analytics, advertising and SEO step by step.']]} />
         </div>
       </section>
     </main>
