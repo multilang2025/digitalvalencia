@@ -52,7 +52,7 @@ You (the agent) cannot and should not attempt to reach the production server dir
 - **This repo is PUBLIC.** Never commit private business data (own-site network lists, outreach partners, client info, lead data). Keep it in `private/` (gitignored).
 - `docs/rfc/0002-guardrails-best-practices.md`: guardrails, owned by itsdeco
 - Subagents live in `.claude/agents/`. Agents merge to `main` only when a human asks in the session.
-- The site is **noindex** until launch (next.config.js header + layout metadata). Only Mike removes it.
+- The site is **indexable** since 2026-12-21 (Mike removed noindex): `robots: { index: true, follow: true }` in `app/data/siteMetadata.js`, `app/robots.js` allows all, no `X-Robots-Tag` header. Do not reintroduce noindex without Mike.
 
 ## #paintpoint: technical blockers go to itsdeco, not Mike
 

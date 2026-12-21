@@ -8,7 +8,7 @@ import Cta from '../../components/Cta'
 import { SEO_FROM, eurEn } from '../../data/pricing'
 import ServiceIcon from '../../components/ServiceIcon'
 import { Icon, Faq } from '../../components/ui'
-import { ClipboardCheck } from 'lucide-react'
+import { ClipboardCheck, Wallet, Store, Wrench, MousePointerClick } from 'lucide-react'
 import hero from '../../../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
@@ -18,6 +18,20 @@ export const metadata = {
   alternates: { canonical: '/en/', languages: hreflang('/') },
   openGraph: { locale: 'en_GB' },
 }
+
+const PROOF = [
+  ['20 min', 'free audit'],
+  ['€300', 'SEO from, per month'],
+  ['30 days', 'notice, no lock-in'],
+  ['1 report', 'every month, in writing'],
+]
+
+const LENSES = [
+  [Wallet, 'The balance sheet', 'What it costs, what it returns and how it is measured in enquiries and sales.'],
+  [Store, 'The local business', 'How customers find you in your neighbourhood and on Google Maps.'],
+  [Wrench, 'The site under the hood', 'Speed, indexing and structured data that hold up.'],
+  [MousePointerClick, 'The customer\'s screen', 'Whether people understand the page and take the step to contact you.'],
+]
 
 const FAQ = [
   ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. It starts with a free 20-minute audit.'],
@@ -33,6 +47,7 @@ export default function HomeEn() {
         <HeroBackdrop />
         <div className="container hero-grid">
           <div>
+            <p className="status-line"><span className="status-dot" aria-hidden="true" />Open · free audits available this week</p>
             <p className="eyebrow">SEO and digital marketing · Valencia, Spain</p>
             <h1>SEO agency in Valencia</h1>
             <p className="lead">
@@ -58,6 +73,17 @@ export default function HomeEn() {
         </div>
       </section>
 
+      <section className="section proof-section" aria-label="How we work, in numbers">
+        <div className="container">
+          <dl className="proof">
+            {PROOF.map(([n, l]) => (
+              <div key={l} className="proof-item"><dt className="num">{n}</dt><dd>{l}</dd></div>
+            ))}
+          </dl>
+          <p className="geo mono" aria-hidden="true">39.47°N 0.38°W · VALÈNCIA</p>
+        </div>
+      </section>
+
       <section className="section section-alt">
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
@@ -73,6 +99,21 @@ export default function HomeEn() {
                 </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <p className="eyebrow">How we think</p>
+          <h2>Four ways of looking at your site, <em className="accent-em">one plan</em></h2>
+          <div className="grid lenses">
+            {LENSES.map(([Icon, t, d]) => (
+              <div key={t} className="card lens">
+                <div className="card-head"><Icon size={22} strokeWidth={1.75} aria-hidden="true" /><h3>{t}</h3></div>
+                <p className="muted" style={{ margin: 0 }}>{d}</p>
+              </div>
             ))}
           </div>
         </div>
