@@ -2,14 +2,14 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { SEO_FROM, eur } from '../data/pricing'
 import { EVENTS } from '../data/events'
+import { PILLARS, STEPS, RESOURCES } from '../data/home'
 import { SERVICES } from '../data/services'
 import { hreflang } from '../data/i18n'
-import HeroBackdrop from '../components/HeroBackdrop'
 import HeroArt from '../components/HeroArt'
 import Cta from '../components/Cta'
 import { Faq } from '../components/ui'
-import ServiceIcon from '../components/ServiceIcon'
-import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick } from 'lucide-react'
+import PillarArt from '../components/PillarArt'
+import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick, MapPin, Megaphone, Workflow, FileSearch, Map, Settings, LineChart, Landmark, BookOpen, HandCoins, ArrowRight } from 'lucide-react'
 import hero from '../../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
@@ -18,6 +18,10 @@ export const metadata = {
     'Agencia SEO en Valencia: auditoría gratuita de 20 minutos, plan por escrito, SEO local, técnico y para IA, informe mensual y sin permanencia. Desde 300 €/mes.',
   alternates: { canonical: '/', languages: hreflang('/') },
 }
+
+const PILLAR_ICONS = { local: MapPin, marketing: Megaphone, transformacion: Workflow }
+const STEP_ICONS = { auditoria: FileSearch, plan: Map, ejecucion: Settings, seguimiento: LineChart }
+const RESOURCE_ICONS = { kit: Landmark, guias: BookOpen, ayudas: HandCoins }
 
 const PROOF = [
   ['20 min', 'auditoría gratuita'],
@@ -44,33 +48,27 @@ export default function Home() {
   return (
     <main>
       {/* Hero */}
-      <section className="section hero">
-        <HeroBackdrop />
-        <div className="container hero-grid">
+      <section className="home-hero">
+        <Image src={hero} alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" fill priority placeholder="blur" sizes="100vw" className="home-hero-photo" />
+        <div className="home-hero-veil" aria-hidden="true" />
+        <div className="container home-hero-grid">
           <div>
             <p className="status-line"><span className="status-dot" aria-hidden="true" />Abiertos · auditoría gratuita esta semana</p>
-            <p className="eyebrow">SEO y marketing digital · Valencia</p>
-            <h1>Agencia SEO en Valencia</h1>
+            <h1>
+              <span className="h1-kicker">Agencia SEO en Valencia</span>{' '}
+              Haz visible tu negocio en Valencia
+            </h1>
             <p className="lead">
-              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Con una agencia SEO en Valencia
-              empiezas con una auditoría gratuita de 20 minutos, trabajas con un plan por escrito y recibes un informe mensual,
-              sin permanencia, desde 300 € al mes (<Link href="/servicios/seo-valencia/">ver el servicio de SEO</Link>).
+              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Empiezas con una auditoría
+              gratuita de 20 minutos, trabajas con un plan por escrito y recibes un informe mensual, sin permanencia, desde
+              300 € al mes (<Link href="/servicios/seo-valencia/">ver el servicio de SEO</Link>).
             </p>
             <div className="row">
-              <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
+              <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide tu auditoría gratuita</Cta>
               <Cta href="/servicios/" variant="outline" arrow>Ver servicios</Cta>
             </div>
           </div>
-          <div className="hero-img">
-            <Image
-              src={hero}
-              alt="Ciutat de les Arts i les Ciències de Valencia al atardecer"
-              priority
-              placeholder="blur"
-              sizes="(max-width: 1023px) 100vw, 600px"
-            />
-            <HeroArt label="Gráfico animado de posiciones y visitas en crecimiento" />
-          </div>
+          <HeroArt label="Gráfico animado de posiciones y visitas en crecimiento" />
         </div>
       </section>
 
@@ -87,23 +85,46 @@ export default function Home() {
       </section>
 
       {/* Services */}
-      <section className="section section-alt">
+      <section className="section home-grid-bg">
         <div className="container">
-          <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Servicios SEO y de marketing digital en Valencia</h2>
-            <Cta href="/servicios/" variant="ghost">Ver todos los servicios</Cta>
+          <div className="pillars">
+            <h2 className="pillars-title">Impulsa tu <span className="accent-text">presencia digital</span></h2>
+            {PILLARS.map((p) => {
+              const Icon = PILLAR_ICONS[p.key]
+              return (
+                <Link key={p.key} href={p.href} className={`card card-link pillar pillar-${p.key}`}>
+                  <div className="card-head"><Icon size={24} strokeWidth={1.75} aria-hidden="true" /><h3>{p.title}</h3></div>
+                  <p className="muted">{p.text}</p>
+                  <PillarArt kind={p.key} />
+                  <span className="more">{p.link}<ArrowRight size={16} aria-hidden="true" /></span>
+                </Link>
+              )
+            })}
           </div>
-          <div className="grid grid-3">
+          <ul className="all-services" aria-label="Todos los servicios">
             {SERVICES.map((s) => (
-              <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
-                <div className="card-head">
-                  <ServiceIcon slug={s.slug} />
-                  <h3>{s.short}</h3>
-                </div>
-                <p className="muted" style={{ margin: 0 }}>{s.card}</p>
-              </Link>
+              <li key={s.slug}><Link href={`/servicios/${s.slug}/`} className="chip">{s.short}</Link></li>
             ))}
-          </div>
+          </ul>
+        </div>
+      </section>
+
+      {/* Method */}
+      <section className="section section-alt home-grid-bg">
+        <div className="container">
+          <h2>Un método claro, paso a paso</h2>
+          <ol className="steps">
+            {STEPS.map((st) => {
+              const Icon = STEP_ICONS[st.key]
+              return (
+                <li key={st.key} className="card step">
+                  <Icon size={28} strokeWidth={1.75} aria-hidden="true" />
+                  <h3>{st.title}</h3>
+                  <p className="muted">{st.text}</p>
+                </li>
+              )
+            })}
+          </ol>
         </div>
       </section>
 
@@ -119,37 +140,6 @@ export default function Home() {
                 <p className="muted" style={{ margin: 0 }}>{d}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Guides */}
-      <section className="section">
-        <div className="container">
-          <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Guías para decidir mejor</h2>
-            <Cta href="/guias/" variant="ghost">Ver todas las guías</Cta>
-          </div>
-          <div className="grid grid-3">
-            <Link href="/guias/analitica-web/google-tag-manager/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Tag Manager</p><p className="small muted" style={{ margin: '4px 0 0' }}>Qué es y cómo configurarlo.</p></Link>
-            <Link href="/guias/publicidad/google-ads/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Ads para tu negocio</p><p className="small muted" style={{ margin: '4px 0 0' }}>Tipos de campaña y por dónde empezar.</p></Link>
-            <Link href="/ecosistema/ayudas-subvenciones/kit-digital/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Kit Digital</p><p className="small muted" style={{ margin: '4px 0 0' }}>Importes y estado actual del programa.</p></Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Kit Digital banner */}
-      <section className="section">
-        <div className="container">
-          <div className="band row between" style={{ gap: 24 }}>
-            <div style={{ maxWidth: 640 }}>
-              <p className="eyebrow" style={{ color: 'var(--on-primary)', opacity: 0.8 }}>Ayudas</p>
-              <h2>Kit Digital: estado actual e importes</h2>
-              <p style={{ margin: 0 }}>El Kit Digital cerró sus solicitudes en octubre de 2025. Consulta los importes por tamaño de empresa y qué hacer ahora.</p>
-            </div>
-            <Link href="/ecosistema/ayudas-subvenciones/kit-digital/" className="btn btn-outline">
-              Ver la guía del Kit Digital
-            </Link>
           </div>
         </div>
       </section>
@@ -173,34 +163,53 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Events strip */}
-      <section className="section">
-        <div className="container">
-          <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Próximo evento digital</h2>
-            <Cta href="/eventos/" variant="ghost" icon={CalendarDays}>Ver eventos</Cta>
+      {/* Resources */}
+      <section className="section home-grid-bg">
+        <div className="container resources">
+          <div>
+            <h2>Guías y ayudas <span className="accent-text">para digitalizarte</span></h2>
+            <div className="resource-list">
+              {RESOURCES.map((r) => {
+                const Icon = RESOURCE_ICONS[r.key]
+                return (
+                  <Link key={r.key} href={r.href} className="card card-link resource">
+                    <Icon size={26} strokeWidth={1.75} aria-hidden="true" />
+                    <span><span className="title-md">{r.title}</span><span className="small muted">{r.text}</span></span>
+                    <ArrowRight size={18} aria-hidden="true" />
+                  </Link>
+                )
+              })}
+            </div>
+            {EVENTS.slice(0, 1).map((e) => (
+              <p key={e.title} className="small muted resource-event">
+                <CalendarDays size={16} aria-hidden="true" /> Próximo evento: <Link href={e.slug}>{e.title}</Link> (hasta el {e.until})
+              </p>
+            ))}
           </div>
-          {EVENTS.slice(0, 1).map((e) => (
-            <Link key={e.title} href={e.slug} className="card card-link event">
-              <div className="date-block">
-                <div className="d num">{e.day}</div>
-                <div className="m">{e.month.slice(0, 3)}</div>
-              </div>
-              <div>
-                <p className="title-md">{e.title}</p>
-                <p className="small muted" style={{ margin: 0 }}>{e.venue} · hasta el {e.until}</p>
-              </div>
-            </Link>
-          ))}
+          <div className="resources-photo">
+            <Image src={hero} alt="" fill sizes="(max-width: 1023px) 100vw, 560px" />
+          </div>
         </div>
       </section>
-
 
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container" style={{ maxWidth: 880 }}>
           <h2>Agencia SEO en Valencia: preguntas frecuentes</h2>
           <Faq items={FAQ} />
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="home-contact">
+        <Image src={hero} alt="" fill sizes="100vw" className="home-hero-photo" />
+        <div className="home-hero-veil" aria-hidden="true" />
+        <div className="container home-contact-grid">
+          <h2>¿Hablamos de tu proyecto?</h2>
+          <div className="card contact-panel">
+            <p>Cuenta qué necesitas y recibe un presupuesto por escrito, sin permanencia.</p>
+            <Cta href="/presupuesto/" className="btn-block">Pide presupuesto</Cta>
+          </div>
         </div>
       </section>
     </main>
