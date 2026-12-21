@@ -10,7 +10,9 @@ const ES_SERVICES = [
   ['ads', 'Publicidad', 'Google Ads, Meta Ads, LinkedIn Ads'],
   ['redes', 'Redes sociales', 'Gestión de perfiles y contenidos'],
   ['analitica', 'Analítica', 'GA4, Tag Manager, cuadros de mando'],
-  ['otro', 'Otro', 'Branding, IA, apps, consultoría…'],
+  ['ia', 'IA y automatización', 'Consultoría de IA, automatización de procesos'],
+  ['software', 'Software a medida', 'Aplicaciones web, herramientas internas, integraciones'],
+  ['otro', 'Otro', 'Branding, formación, otra consulta…'],
 ]
 const ES_TIMING = ['Lo antes posible', 'En 1-3 meses', 'En 3-6 meses', 'Solo estoy mirando']
 const ES_STEPS = ['Servicio', 'Presupuesto', 'Contacto']
@@ -23,7 +25,9 @@ const EN = {
     ['ads', 'Advertising', 'Google Ads, Meta Ads, LinkedIn Ads'],
     ['redes', 'Social media', 'Profile and content management'],
     ['analitica', 'Analytics', 'GA4, Tag Manager, dashboards'],
-    ['otro', 'Other', 'Branding, AI, apps, consulting…'],
+    ['ia', 'AI and automation', 'AI consulting, process automation'],
+    ['software', 'Custom software', 'Web apps, internal tools, integrations'],
+    ['otro', 'Other', 'Branding, training, any other enquiry…'],
   ],
   timing: ['As soon as possible', 'In 1-3 months', 'In 3-6 months', 'Just looking'],
   steps: ['Service', 'Budget', 'Contact'],

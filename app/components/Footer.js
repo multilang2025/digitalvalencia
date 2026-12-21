@@ -14,6 +14,10 @@ const COLS_EN = [
       ['/en/services/international-seo/', 'International SEO'],
       ['/en/services/google-ads-valencia/', 'Google Ads'],
       ['/en/services/web-analytics-valencia/', 'Web analytics'],
+      ['/en/services/local-seo-valencia/', 'Local SEO'],
+      ['/en/services/ai-consulting-valencia/', 'AI consulting'],
+      ['/en/services/process-automation/', 'Process automation'],
+      ['/en/services/custom-software-valencia/', 'Custom software'],
     ],
   },
   {
@@ -48,6 +52,10 @@ const COLS = [
       ['/servicios/seo-internacional/', 'SEO internacional'],
       ['/servicios/google-ads-valencia/', 'Google Ads'],
       ['/servicios/analitica-web-valencia/', 'Analítica web'],
+      ['/servicios/seo-local-valencia/', 'SEO local'],
+      ['/servicios/consultoria-ia-valencia/', 'Consultoría de IA'],
+      ['/servicios/automatizacion-de-procesos/', 'Automatización de procesos'],
+      ['/servicios/desarrollo-software-a-medida-valencia/', 'Software a medida'],
     ],
   },
   {

@@ -1,4 +1,4 @@
-import { MapPinArea, GearSix, Sparkle, GlobeHemisphereWest, Target, ChartLineUp } from '@phosphor-icons/react/dist/ssr'
+import { MapPinArea, GearSix, Sparkle, GlobeHemisphereWest, Target, ChartLineUp, Brain, Lightning, CodeBlock, Storefront } from '@phosphor-icons/react/dist/ssr'
 
 // Phosphor duotone icons: two-tone glyphs read as illustrations rather than generic line icons.
 const MAP = {
@@ -8,6 +8,10 @@ const MAP = {
   'seo-internacional': GlobeHemisphereWest,
   'google-ads-valencia': Target,
   'analitica-web-valencia': ChartLineUp,
+  'consultoria-ia-valencia': Brain,
+  'automatizacion-de-procesos': Lightning,
+  'desarrollo-software-a-medida-valencia': CodeBlock,
+  'seo-local-valencia': Storefront,
 }
 
 // Icon tile. Always sits on the same line as the card title (.card-head); the glyph moves on hover.

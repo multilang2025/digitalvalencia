@@ -118,7 +118,7 @@ Content lives in `app/data/services.js`, rendered by `app/components/ServicePage
 | /servicios/google-ads-valencia/ | agencia sem valencia (250 / 0, CPC $8) | agencia ads valencia 300 |
 | /servicios/analitica-web-valencia/ | analítica web valencia (80) | configurar ga4 150 / 2 |
 
-Open: diseño web, redes sociales and IA consulting pages are not built (not confirmed as services). Prices are not published until Mike supplies "desde" tariffs. Case studies are unnamed or public ones from mikebastin.com, no figures.
+Built 2026-12-21 (ES + EN, content from mikebastin.com/es and globaprom.com/es, no prices published): `/servicios/seo-local-valencia/` (seo local 1600 / seo local valencia 600), `/servicios/automatizacion-de-procesos/` (automatización de procesos con ia 900 / sin ia 600), `/servicios/desarrollo-software-a-medida-valencia/` (software a medida 800 / desarrollo de software a medida 450 / ... valencia 60), `/servicios/consultoria-ia-valencia/` (consultoría inteligencia artificial 200, consultoría ia 90, ... valencia 50). Ahrefs Spain, checked 2026-12-21. Open: diseño web (diseño web valencia 700) and redes sociales pages are not built (not confirmed as services). Prices are not published until Mike supplies "desde" tariffs. Case studies are unnamed or public ones from mikebastin.com, no figures.
 
 
 ## Guides built 2026-12-20 (cluster D, ES + EN, from Google's own documentation)

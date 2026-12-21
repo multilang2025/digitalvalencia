@@ -12,6 +12,7 @@ const SITE = 'https://digitalvalencia.com'
 const GUIDE_FOR = {
   'seo-valencia': ['Guía: SEO local, cómo aparecer cuando te buscan cerca', 'Guide: local SEO, how to show up when customers search nearby', '/guias/seo/seo-local/', '/en/guides/seo/local-seo/'],
   'seo-tecnico': ['Guía: Core Web Vitals, qué son y qué valores debe tener tu web', 'Guide: Core Web Vitals, what they are and what values to aim for', '/guias/web/core-web-vitals/', '/en/guides/web/core-web-vitals/'],
+  'seo-local-valencia': ['Guía: Google Business Profile, cómo optimizar tu ficha', 'Guide: Google Business Profile, how to optimise your listing', '/guias/seo/google-business-profile/', '/en/guides/seo/google-business-profile/'],
   'google-ads-valencia': ['Guía: Google Ads para negocios de Valencia', 'Guide: Google Ads for businesses in Valencia', '/guias/publicidad/google-ads/', '/en/guides/advertising/google-ads/'],
   'analitica-web-valencia': ['Guía: Google Tag Manager, qué es y cómo configurarlo', 'Guide: Google Tag Manager, what it is and how to set it up', '/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
 }

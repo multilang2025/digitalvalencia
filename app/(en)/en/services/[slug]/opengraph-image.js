@@ -29,6 +29,22 @@ const CARDS = {
   "web-analytics-valencia": {
     "title": "Web analytics: GA4 and Tag Manager",
     "kicker": "Analytics · Service"
+  },
+  "ai-consulting-valencia": {
+    "title": "AI consulting in Valencia",
+    "kicker": "AI consulting · Service"
+  },
+  "process-automation": {
+    "title": "Process automation with AI",
+    "kicker": "Automation · Service"
+  },
+  "custom-software-valencia": {
+    "title": "Custom software in Valencia",
+    "kicker": "Custom software · Service"
+  },
+  "local-seo-valencia": {
+    "title": "Local SEO in Valencia",
+    "kicker": "Local SEO · Service"
   }
 }
 
