@@ -97,7 +97,7 @@ export default function Aceleradoras() {
               Una aceleradora te da método y contactos, y tus clientes siguen buscándote en Google. Con el <Link href="/guias/seo/seo-local/">SEO local</Link> y un perfil de empresa bien trabajado apareces cuando te buscan cerca, y el
               {' '}<Link href="/precios/precio-pagina-web-valencia/">SEO mensual empieza desde 300 €</Link>.
             </p>
-            <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
+            <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>
 
           <h2>Preguntas frecuentes</h2>

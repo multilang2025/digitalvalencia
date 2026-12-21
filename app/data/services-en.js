@@ -103,7 +103,7 @@ export const SERVICES_EN = [
     ],
     related: ['seo-valencia', 'web-analytics-valencia', 'international-seo'],
     ctaService: 'seo',
-    ctaLabel: 'Book a free technical audit',
+    ctaLabel: 'Free technical audit',
   },
   {
     slug: 'ai-seo-geo',
@@ -220,7 +220,7 @@ export const SERVICES_EN = [
     ],
     related: ['web-analytics-valencia', 'seo-valencia', 'international-seo'],
     ctaService: 'ads',
-    ctaLabel: 'Book an audit of your ads',
+    ctaLabel: 'Audit my ads',
   },
   {
     slug: 'web-analytics-valencia',
@@ -339,7 +339,7 @@ export const SERVICES_EN = [
     ],
     related: ['digital-transformation-valencia', 'ai-consulting-valencia', 'custom-software-valencia'],
     ctaService: 'ia',
-    ctaLabel: 'Ask for an automation proposal',
+    ctaLabel: 'Ask for a proposal',
   },
   {
     slug: 'custom-software-valencia',
@@ -422,7 +422,7 @@ export const SERVICES_EN = [
     ],
     related: ['seo-valencia', 'google-ads-valencia', 'web-analytics-valencia'],
     ctaService: 'seo',
-    ctaLabel: 'Book the free local audit',
+    ctaLabel: 'Free local audit',
   },
   {
     "slug": "web-design-valencia",
@@ -493,7 +493,7 @@ export const SERVICES_EN = [
       "web-analytics-valencia"
     ],
     "ctaService": "web",
-    "ctaLabel": "Get a quote for your website",
+    "ctaLabel": "Get a website quote",
     "way": [
       [
         "search",
@@ -696,7 +696,7 @@ export const SERVICES_EN = [
       "web-analytics-valencia"
     ],
     "ctaService": "redes",
-    "ctaLabel": "Ask for a social media proposal",
+    "ctaLabel": "Ask for a proposal",
     "caseNames": [],
     "noPricing": true
   },
@@ -824,7 +824,7 @@ export const SERVICES_EN = [
       "web-design-valencia"
     ],
     "ctaService": "ads",
-    "ctaLabel": "Ask for a campaign proposal",
+    "ctaLabel": "Ask for a proposal",
     "caseNames": [],
     "noPricing": true
   },
@@ -888,7 +888,7 @@ export const SERVICES_EN = [
       "google-ads-valencia"
     ],
     "ctaService": "web",
-    "ctaLabel": "Ask for a quote for your shop",
+    "ctaLabel": "Get a shop quote",
     "way": [
       [
         "search",
@@ -974,7 +974,7 @@ export const SERVICES_EN = [
       "web-analytics-valencia"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Ask for a lead generation plan",
+    "ctaLabel": "Get a lead plan",
     "caseNames": [],
     "noPricing": true
   },
@@ -1186,7 +1186,7 @@ export const SERVICES_EN = [
       "web-analytics-valencia"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Ask for an email proposal",
+    "ctaLabel": "Get an email proposal",
     "caseNames": [],
     "noPricing": true
   },

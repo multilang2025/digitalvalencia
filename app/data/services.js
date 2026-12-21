@@ -70,7 +70,7 @@ export const SERVICES = [
     ],
     related: ['seo-tecnico', 'seo-para-ia-geo', 'google-ads-valencia'],
     ctaService: 'seo',
-    ctaLabel: 'Pedir la auditoría SEO gratuita',
+    ctaLabel: 'Auditoría SEO gratis',
   },
   {
     slug: 'seo-tecnico',
@@ -106,7 +106,7 @@ export const SERVICES = [
     ],
     related: ['seo-valencia', 'analitica-web-valencia', 'seo-internacional'],
     ctaService: 'seo',
-    ctaLabel: 'Pedir una auditoría técnica gratuita',
+    ctaLabel: 'Auditoría técnica gratis',
   },
   {
     slug: 'seo-para-ia-geo',
@@ -145,7 +145,7 @@ export const SERVICES = [
     ],
     related: ['seo-valencia', 'seo-internacional', 'seo-tecnico'],
     ctaService: 'seo',
-    ctaLabel: 'Pedir la auditoría GEO gratuita',
+    ctaLabel: 'Auditoría GEO gratis',
   },
   {
     slug: 'seo-internacional',
@@ -184,7 +184,7 @@ export const SERVICES = [
     ],
     related: ['seo-tecnico', 'seo-para-ia-geo', 'google-ads-valencia'],
     ctaService: 'seo',
-    ctaLabel: 'Pedir la auditoría gratuita',
+    ctaLabel: 'Auditoría gratuita',
   },
   {
     slug: 'google-ads-valencia',
@@ -223,7 +223,7 @@ export const SERVICES = [
     ],
     related: ['analitica-web-valencia', 'seo-valencia', 'seo-internacional'],
     ctaService: 'ads',
-    ctaLabel: 'Pedir la auditoría de tus anuncios',
+    ctaLabel: 'Auditar mis anuncios',
   },
   {
     slug: 'analitica-web-valencia',
@@ -262,7 +262,7 @@ export const SERVICES = [
     ],
     related: ['google-ads-valencia', 'seo-tecnico', 'seo-valencia'],
     ctaService: 'analitica',
-    ctaLabel: 'Pedir una revisión gratuita',
+    ctaLabel: 'Revisión gratuita',
   },
   {
     slug: 'consultoria-ia-valencia',
@@ -302,7 +302,7 @@ export const SERVICES = [
     ],
     related: ['seo-para-ia-geo', 'automatizacion-de-procesos', 'desarrollo-software-a-medida-valencia'],
     ctaService: 'ia',
-    ctaLabel: 'Pedir la auditoría de IA gratuita',
+    ctaLabel: 'Auditoría de IA gratis',
   },
   {
     slug: 'automatizacion-de-procesos',
@@ -342,7 +342,7 @@ export const SERVICES = [
     ],
     related: ['consultoria-ia-valencia', 'desarrollo-software-a-medida-valencia', 'analitica-web-valencia'],
     ctaService: 'ia',
-    ctaLabel: 'Pedir una propuesta de automatización',
+    ctaLabel: 'Pedir propuesta',
   },
   {
     slug: 'desarrollo-software-a-medida-valencia',
@@ -425,7 +425,7 @@ export const SERVICES = [
     ],
     related: ['seo-valencia', 'google-ads-valencia', 'analitica-web-valencia'],
     ctaService: 'seo',
-    ctaLabel: 'Pedir la auditoría local gratuita',
+    ctaLabel: 'Auditoría local gratis',
   },
   {
     "slug": "diseno-web-valencia",
@@ -496,7 +496,7 @@ export const SERVICES = [
       "analitica-web-valencia"
     ],
     "ctaService": "web",
-    "ctaLabel": "Pedir presupuesto para tu web",
+    "ctaLabel": "Presupuesto de web",
     "way": [
       [
         "search",
@@ -592,7 +592,7 @@ export const SERVICES = [
       "analitica-web-valencia"
     ],
     "ctaService": "odoo",
-    "ctaLabel": "Pedir presupuesto de Odoo",
+    "ctaLabel": "Presupuesto de Odoo",
     "way": [
       [
         "search",
@@ -678,7 +678,7 @@ export const SERVICES = [
       "google-ads-valencia"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Pedir la auditoría gratuita",
+    "ctaLabel": "Auditoría gratuita",
     "caseNames": [],
     "noPricing": true
   },
@@ -754,7 +754,7 @@ export const SERVICES = [
       "consultoria-ia-valencia"
     ],
     "ctaService": "ia",
-    "ctaLabel": "Pedir una primera revisión",
+    "ctaLabel": "Primera revisión",
     "way": [
       [
         "search",
@@ -840,7 +840,7 @@ export const SERVICES = [
       "diseno-web-valencia"
     ],
     "ctaService": "ads",
-    "ctaLabel": "Pedir una propuesta de campaña",
+    "ctaLabel": "Pedir propuesta",
     "caseNames": [],
     "noPricing": true
   },
@@ -904,7 +904,7 @@ export const SERVICES = [
       "google-ads-valencia"
     ],
     "ctaService": "web",
-    "ctaLabel": "Pedir presupuesto para tu tienda",
+    "ctaLabel": "Presupuesto de tienda",
     "way": [
       [
         "search",
@@ -990,7 +990,7 @@ export const SERVICES = [
       "analitica-web-valencia"
     ],
     "ctaService": "redes",
-    "ctaLabel": "Pedir una propuesta de redes",
+    "ctaLabel": "Propuesta de redes",
     "caseNames": [],
     "noPricing": true
   },
@@ -1054,7 +1054,7 @@ export const SERVICES = [
       "analitica-web-valencia"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Pedir un plan de captación",
+    "ctaLabel": "Plan de captación",
     "caseNames": [],
     "noPricing": true
   },
@@ -1117,7 +1117,7 @@ export const SERVICES = [
       "seo-valencia"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Pedir presupuesto de marca",
+    "ctaLabel": "Presupuesto de marca",
     "way": [
       [
         "search",
@@ -1203,7 +1203,7 @@ export const SERVICES = [
       "seo-tecnico"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Pedir un plan de contenidos",
+    "ctaLabel": "Plan de contenidos",
     "caseNames": [],
     "noPricing": true
   },
@@ -1266,7 +1266,7 @@ export const SERVICES = [
       "analitica-web-valencia"
     ],
     "ctaService": "otro",
-    "ctaLabel": "Pedir una propuesta de email",
+    "ctaLabel": "Propuesta de email",
     "caseNames": [],
     "noPricing": true
   },

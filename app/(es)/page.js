@@ -69,7 +69,7 @@ export default function Home() {
               300 € al mes (<Link href="/servicios/seo-valencia/">ver el servicio de SEO</Link>).
             </p>
             <div className="row">
-              <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide tu auditoría gratuita</Cta>
+              <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
               <Cta href="/servicios/" variant="outline" arrow>Ver servicios</Cta>
             </div>
           </div>
@@ -166,7 +166,7 @@ export default function Home() {
             ))}
           </div>
           <Link href="/precios/precio-pagina-web-valencia/" className="btn btn-outline" style={{ marginTop: 24 }}>
-            Ver precios de SEO y de páginas web
+            Ver precios
           </Link>
         </div>
       </section>

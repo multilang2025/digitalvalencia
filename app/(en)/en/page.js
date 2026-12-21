@@ -141,7 +141,7 @@ export default function HomeEn() {
             ))}
           </div>
           <Link href="/en/pricing/website-cost-valencia/" className="btn btn-outline" style={{ marginTop: 24 }}>
-            See SEO and website prices
+            See prices
           </Link>
         </div>
       </section>

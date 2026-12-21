@@ -52,7 +52,7 @@ export default function Servicios() {
             ))}
           </div>
           <div className="row" style={{ marginTop: 24 }}>
-            <Cta href="/presupuesto/" icon={ClipboardCheck}>Pedir la auditoría gratuita</Cta>
+            <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>
         </div>
       </section>

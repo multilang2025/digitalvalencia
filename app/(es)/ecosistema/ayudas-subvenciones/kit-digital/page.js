@@ -100,7 +100,7 @@ export default function KitDigital() {
               <p style={{ margin: 0 }}>
                 ¿No sabes qué soluciones digitales te convienen (web, SEO, publicidad, analítica) ni cómo ponerlas en marcha? Empiezas con una auditoría gratuita y tienes <Link href="/precios/precio-pagina-web-valencia/">precios desde 300 € al mes</Link>.
               </p>
-              <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
+              <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
             </div>
           </div>
         </div>

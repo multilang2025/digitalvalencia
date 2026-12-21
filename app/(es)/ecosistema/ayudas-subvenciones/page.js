@@ -81,7 +81,7 @@ export default function Ayudas() {
               Un proyecto con diagnóstico, objetivos y presupuesto ordenados llega a la convocatoria con ventaja. Parte de una auditoría gratuita de tu web y tu visibilidad, y revisa los{' '}
               <Link href="/precios/precio-pagina-web-valencia/">precios de SEO desde 300 € al mes</Link> para dimensionar la parte digital.
             </p>
-            <Cta href="/presupuesto/" icon={ClipboardCheck}>Pide una auditoría gratuita</Cta>
+            <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>
 
           <h2>Preguntas frecuentes</h2>

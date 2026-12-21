@@ -231,7 +231,7 @@ export const GUIDES = {
         ['¿Qué pasa si ya me ha caducado?', 'Pides uno nuevo. En la FNMT repites la solicitud y acreditas tu identidad. En la ACCV puedes volver a un Punto de Registro. Renovar antes de la fecha de caducidad te ahorra pasos.'],
       ],
       related: [['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Las solicitudes se firman con certificado digital.'], ['/guias/seo/google-business-profile/', 'Google Business Profile: optimiza tu ficha', 'El siguiente paso para que te encuentren en Valencia.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.']],
-      service: ['/presupuesto/', 'Pedir una auditoría gratuita de tu web'],
+      service: ['/presupuesto/', 'Auditoría gratuita'],
     },
     en: {
       path: '/en/guides/admin/digital-certificate-valencia/',
