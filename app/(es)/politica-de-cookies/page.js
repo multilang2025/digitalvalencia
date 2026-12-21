@@ -1,10 +1,11 @@
 import Link from 'next/link'
 import { Breadcrumbs } from '../../components/ui'
+import { hreflang } from '../../data/i18n'
 import { OWNER, LEGAL_UPDATED } from '../../data/legal'
 import CookieSettings from './CookieSettings'
 
 export const metadata = {
-  alternates: { canonical: '/politica-de-cookies/' },
+  alternates: { canonical: '/politica-de-cookies/', languages: hreflang('/politica-de-cookies/') },
   title: 'Política de cookies',
   description: 'Qué cookies y almacenamiento del navegador usa digitalvalencia.com, para qué y cómo cambiar tu elección.',
 }

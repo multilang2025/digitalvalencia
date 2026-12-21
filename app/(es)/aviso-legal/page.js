@@ -1,9 +1,10 @@
 import Link from 'next/link'
 import { Breadcrumbs } from '../../components/ui'
+import { hreflang } from '../../data/i18n'
 import { OWNER, LEGAL_UPDATED } from '../../data/legal'
 
 export const metadata = {
-  alternates: { canonical: '/aviso-legal/' },
+  alternates: { canonical: '/aviso-legal/', languages: hreflang('/aviso-legal/') },
   title: 'Aviso legal',
   description: 'Titular, condiciones de uso, propiedad intelectual y responsabilidad de digitalvalencia.com, proyecto del grupo BeTranslated.',
 }
