@@ -24,6 +24,13 @@ const COLS_EN = [
       ['/en/services/web-analytics-valencia/', 'Web analytics'],
       ['/en/services/web-design-valencia/', 'Web design'],
       ['/en/services/social-media-valencia/', 'Social media'],
+      ['/en/services/digital-marketing-consulting-valencia/', 'Marketing consulting'],
+      ['/en/services/online-advertising-valencia/', 'Online advertising'],
+      ['/en/services/online-shop-valencia/', 'Online shop'],
+      ['/en/services/lead-generation-valencia/', 'Lead generation'],
+      ['/en/services/branding-valencia/', 'Branding'],
+      ['/en/services/content-marketing-valencia/', 'Content marketing'],
+      ['/en/services/email-marketing-valencia/', 'Email marketing'],
     ],
   },
   {

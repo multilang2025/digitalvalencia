@@ -300,4 +300,164 @@ export const PAIN_EN = {
       ],
     ],
   },
+  "consultoria-marketing-digital-valencia": {
+    "h2": "You try a bit of everything in marketing and nothing quite sticks",
+    "blocks": [
+      [
+        "Every supplier recommends exactly what they sell",
+        "Whoever makes ads suggests more ads. Whoever runs social media, more posts. Whoever sells websites, a new website. They may all be partly right, but nobody looks at the whole picture and the decision falls on you, who already have a company to run.",
+        "A diagnosis starts somewhere else: how your customers buy from you today, what each one is worth and where those who never arrive drop off. With that on the table, choosing a channel is much simpler."
+      ],
+      [
+        "You start keen and three months later it fades",
+        "A blog with four articles, a campaign tried at Christmas, a newsletter that went out twice. The intention was there; what was missing was an order that fitted your team’s real week.",
+        "That is why priorities are chosen by effort as well as value. A plan with three actions that get done gives more information, and more customers, than one with fifteen abandoned in spring."
+      ],
+      [
+        "The figures you are shown look nothing like your bank account",
+        "Followers, reach, impressions: everything goes up and turnover stays flat. When indicators are not linked to enquiries and sales, you cannot tell whether you are doing well or just busy.",
+        "You leave with a report, a plan with priorities and budget, and a few indicators you can check on your own. Your team or your current supplier can carry it out, or it can be included in the scope. The first step is to [describe your case](/en/quote/?service=otro)."
+      ]
+    ]
+  },
+  "agencia-publicidad-valencia": {
+    "h2": "Advertising gets expensive when nobody records where the customer came from",
+    "blocks": [
+      [
+        "You repeat last year’s campaign out of habit",
+        "The radio spot, the magazine ad, the poster, a few euros online. You book it because you always have, or because the competition does. If someone asks what it brought back, the honest answer is that nobody knows.",
+        "Online advertising lets you record something more: which ad the person saw, which page they opened and whether they called or filled in the form. With that record, the next campaign is decided with your own data."
+      ],
+      [
+        "Everyone likes the ad and nobody calls",
+        "A nice picture and a clever slogan can leave the basics unanswered: what you offer, in which area, what the person gains by choosing you and what to do now. It gets talked about in the office, shared among friends and the phone stays quiet.",
+        "A useful ad speaks to a specific person at a specific moment. The message changes depending on whether they are already searching for the service or do not yet know they need it, which is why search, display and YouTube get different pieces."
+      ],
+      [
+        "The campaign ends and you are left with nothing",
+        "When the account is in someone else’s name, changing supplier means losing the history: what was tried, what worked and which audiences responded. You pay again to learn the same thing.",
+        "Here campaigns are set up in your own account and you pay the ad budget straight to the platform. Before anything is switched on you have the goal, the audience, the area and the investment in writing. Say what you want to sell and [ask for a campaign proposal](/en/quote/?service=ads)."
+      ]
+    ]
+  },
+  "tienda-online-valencia": {
+    "h2": "You sell by message and every order costs you half a conversation",
+    "blocks": [
+      [
+        "You answer \"is it still available?\" at eleven at night",
+        "People like the product and ask on Instagram, WhatsApp or by phone. Price, size, delivery time, shipping cost, account number. By the time you have answered it all, some of those buyers have already paid at another shop.",
+        "An online shop answers those questions for you at any hour. The product page shows what there is, shipping is calculated by itself and payment is done while you serve at the counter or rest."
+      ],
+      [
+        "They fill the cart and vanish at the last step",
+        "If you already have a shop, you may know this other frustration. Visitors come in, choose and leave when they see an unexpected shipping cost, a compulsory sign-up or a payment method they do not use. It is the closest sale and the one that hurts most to lose.",
+        "Recording the step where they drop out lets you fix it with judgement. Often you gain more by fixing that final stretch than by bringing more visitors to a shop that lets them slip away."
+      ],
+      [
+        "Every change to the catalogue becomes a lost afternoon",
+        "Adding one item means filling in twenty fields, shop stock goes one way and web stock another, and something ends up sold that is no longer there. A shop that is hard to maintain is soon abandoned.",
+        "That is why the shop is tested with test orders before opening and you get a guide to manage products and orders without help. If you work with management software, the connection is studied when the scope is defined. Explain what you sell and how you ship it today, and [ask for a quote for your shop](/en/quote/?service=web)."
+      ]
+    ]
+  },
+  "generacion-leads-valencia": {
+    "h2": "Your sales team chases contacts who were never going to buy",
+    "blocks": [
+      [
+        "You prepare quotes that nobody answers",
+        "A visit, an afternoon of sums, a careful document and then silence. When it happens once, it is part of the job. When it is the norm, the problem starts earlier: that contact only wanted a price reference, or was far from what you do.",
+        "Asking just enough in the first form saves much of that work. What they need, by when, in which area and who decides are details a serious enquirer gives without trouble."
+      ],
+      [
+        "Some months there is too much work and others nothing comes in",
+        "While there are jobs or projects, nobody looks for customers. When they end, you have to go out in a hurry, drop prices and accept orders you would have turned down at another time. It is an exhausting cycle, very common in companies that live on recommendations.",
+        "A capture system smooths those ups and downs because it keeps working while you are busy. It takes a while to settle and needs adjusting, so the best moment to set it up is just when it seems unnecessary."
+      ],
+      [
+        "The contact arrived but stayed in a notebook",
+        "Someone called, the name was noted and the week got complicated. In business sales the decision can take months, and whoever remembers to call back has the edge.",
+        "Recording each contact, where it came from and how it ended serves two purposes: stopping it from going cold and knowing which channel brings the people who end up signing. With that information the plan is corrected every month. Say which kind of company you want to reach and [ask for a lead generation plan](/en/quote/?service=otro)."
+      ]
+    ]
+  },
+  "branding-valencia": {
+    "h2": "Your company has changed and your brand is still telling the old story",
+    "blocks": [
+      [
+        "You are compared on price because you look like everyone else",
+        "The same adjectives, the same stock photos, the same promise of quality and trust. If a customer puts your proposal next to two others and all three sound alike, the only thing left to look at is the figure at the bottom.",
+        "What sets you apart exists, and your regular customers usually explain it better than your website. The work is finding it, saying it in one sentence anyone understands and keeping it up everywhere."
+      ],
+      [
+        "Each person on your team describes the company differently",
+        "Sales says one thing, the website another and the quote carries a stretched logo someone rescued from an old email. Separately they are slips; together they make someone about to trust you with money hesitate.",
+        "A short guide, read in one go and actually used, does more than a hundred-page manual. Colours, typefaces, tone and base sentences, with examples from your own documents."
+      ],
+      [
+        "You worry about losing what your customers already recognise",
+        "You have had that name on the front for years and it is natural that a change of image feels daunting. In many cases it is better to keep the logo and tidy up what surrounds it, so the usual customer recognises you and the new one understands you.",
+        "It starts from what you use today and what you want people to remember about you. Put your business card, a quote and a screenshot of your social profiles side by side and, if they look like three different companies, [ask for a brand quote](/en/quote/?service=otro)."
+      ]
+    ]
+  },
+  "marketing-contenidos-valencia": {
+    "h2": "You explain the same things to every customer and your website stays silent",
+    "blocks": [
+      [
+        "Half the meeting goes on basic questions",
+        "What is included, how long it takes, what the difference is between one option and another, what happens if something goes wrong. You have said it hundreds of times and know it by heart. Meanwhile, people who do not know you yet search for those answers and find them signed by another company.",
+        "Each of those questions can be a page. It works for you before the first call, and whoever gets in touch arrives with clearer ideas."
+      ],
+      [
+        "The blog opened, filled with news and stopped",
+        "The opening, the trade fair, a Christmas greeting. Texts that interest whoever writes them and that nobody types into a search engine. As they brought no visits, they stopped being published, and the conclusion was that the blog did not work.",
+        "Choosing topics from what your customer searches for changes the starting point. Each piece has a question behind it, a place on the site and a link to the service that solves it, so reading leads somewhere."
+      ],
+      [
+        "You commissioned copy and it could be anyone’s",
+        "Correct paragraphs that would do just as well for a clinic in Valencia or a hardware shop in Burgos. A buyer notices at once, and someone who knows the trade notices even sooner.",
+        "What makes a text useful is what only you know: the mistake you see every week, the case where you advise waiting, the detail that makes a job more expensive. That knowledge is gathered in short conversations, and you approve every text before it is published. If you want to know which questions to start with, [ask for a content plan](/en/quote/?service=otro)."
+      ]
+    ]
+  },
+  "email-marketing-valencia": {
+    "h2": "You have hundreds of customers on file and hardly ever write to them",
+    "blocks": [
+      [
+        "You look for new customers while the old ones forget you",
+        "They bought, were happy and have not heard from you since. When they need the same thing they will search on Google and may pick another company with no ill will: they simply did not remember your name.",
+        "Those contacts have trusted you once. A timely email, with a real reason to write, recovers that relationship without paying again to make yourself known."
+      ],
+      [
+        "The thought of being a nuisance holds you back",
+        "Every morning we all delete emails nobody asked for, and it is natural not to want to be one of them. The nuisance comes when you send everyone the same thing with nothing to say.",
+        "A service reminder, a note that what someone was waiting for has arrived or a guide to getting more from a purchase are read differently. Splitting the list by interest lets you write less and hit the mark more often."
+      ],
+      [
+        "You doubt whether you can use that list",
+        "Cards from a trade fair, addresses from old invoices, a file someone exported years ago. Before sending anything you need to know where each contact came from and what they accepted, because commercial email requires prior consent, except for offering your customers products or services similar to those they already bought, and a simple, free unsubscribe in every email.",
+        "Reviewing the list is the first job, and sometimes it leaves it shorter and much more useful. Then the automated emails you forget today are prepared: the welcome, the follow-up, the reminder. Say which contacts you have and [ask for an email proposal](/en/quote/?service=otro)."
+      ]
+    ]
+  },
+  "redes-sociales-valencia": {
+    "h2": "Your business’s social media is always left for when there is time",
+    "blocks": [
+      [
+        "The latest post wishes a happy Fallas from two years ago",
+        "The profile was opened with enthusiasm, there were good weeks and then the real work arrived. Now whoever looks up your business finds a quiet account and wonders whether you are still open. An abandoned profile says more than it seems.",
+        "Keeping it alive takes consistency more than inspiration. A calendar prepared in advance, with topics from your daily work, spares you wondering what to post on a Sunday night."
+      ],
+      [
+        "You post often and only people you know react",
+        "Fine photos, friendly lines, world days of something. The same twenty likes and no question about what you sell. It is easy to conclude that social media does not work for your sector.",
+        "What is usually missing is a reason for each post: showing how you work, answering the question everyone asks, showing a before and after. When content starts from what your customer wants to know before buying, conversations change tone."
+      ],
+      [
+        "An unanswered message is a customer waiting",
+        "Some people no longer call or fill in forms: they send a private message. If the reply arrives three days later, that person has already solved their problem with someone else.",
+        "Clear reply rules say what gets answered, in what tone and which cases go straight to you. You approve the pieces before they go out and every month you see what worked. To find out which networks deserve your time, [ask for a proposal](/en/quote/?service=redes)."
+      ]
+    ]
+  },
 }

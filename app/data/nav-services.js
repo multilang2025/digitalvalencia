@@ -29,6 +29,13 @@ export const NAV_SERVICES = {
     ['/en/services/web-design-valencia/', 'Web design', 'diseno-web-valencia'],
     ['/en/services/odoo-valencia/', 'Odoo', 'odoo-valencia'],
     ['/en/services/social-media-valencia/', 'Social media', 'redes-sociales-valencia'],
+    ['/en/services/digital-marketing-consulting-valencia/', 'Marketing consulting', 'consultoria-marketing-digital-valencia'],
+    ['/en/services/online-advertising-valencia/', 'Online advertising', 'agencia-publicidad-valencia'],
+    ['/en/services/online-shop-valencia/', 'Online shop', 'tienda-online-valencia'],
+    ['/en/services/lead-generation-valencia/', 'Lead generation', 'generacion-leads-valencia'],
+    ['/en/services/branding-valencia/', 'Branding', 'branding-valencia'],
+    ['/en/services/content-marketing-valencia/', 'Content marketing', 'marketing-contenidos-valencia'],
+    ['/en/services/email-marketing-valencia/', 'Email marketing', 'email-marketing-valencia'],
     ['/en/services/digital-transformation-valencia/', 'Digital transformation', 'consultoria-transformacion-digital'],
   ],
 }

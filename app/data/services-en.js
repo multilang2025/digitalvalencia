@@ -700,6 +700,496 @@ export const SERVICES_EN = [
     "caseNames": [],
     "noPricing": true
   },
+  {
+    "slug": "digital-marketing-consulting-valencia",
+    "es": "consultoria-marketing-digital-valencia",
+    "short": "Marketing consulting",
+    "title": "Digital marketing consultant in Valencia: what to do first",
+    "description": "Digital marketing consulting in Valencia: channel diagnosis, priorities, budget and indicators, with a written plan.",
+    "h1": "Digital marketing consulting in Valencia",
+    "card": "Spending on marketing without knowing what brings customers? A diagnosis and a written plan.",
+    "answer": [
+      "Are you doing marketing without knowing which actions bring customers? You get a diagnosis of your channels, an order of priorities and a plan your team or your supplier can carry out.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Companies and freelancers in Valencia that already invest in marketing, or are about to, and need to decide what to do first.",
+    "includes": [
+      [
+        "Diagnosis",
+        "Which channels bring enquiries, which spend without giving back and where contacts get lost."
+      ],
+      [
+        "Priorities and budget",
+        "An order of work based on the effort and value of each action."
+      ],
+      [
+        "Indicators",
+        "A few figures, tied to enquiries and sales, to follow progress."
+      ],
+      [
+        "Follow-up",
+        "Regular reviews to adjust the plan with data."
+      ]
+    ],
+    "deliverables": [
+      "Diagnosis report",
+      "Written plan with priorities and budget",
+      "Indicator dashboard"
+    ],
+    "faq": [
+      [
+        "What does a digital marketing consultant do?",
+        "They review how you win customers, decide with you which channels deserve investment and leave a plan with priorities and indicators. Your team can carry it out or it can be included in the scope."
+      ],
+      [
+        "How much does marketing consulting cost?",
+        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+      ],
+      [
+        "Is it useful if I already have an agency?",
+        "Yes. The diagnosis gives a second reading of what is being done and how it is measured, with recommendations you can pass on to your supplier."
+      ],
+      [
+        "What do I need to prepare?",
+        "Read access to your analytics and advertising accounts, if you have them, and an idea of the customers you want to win."
+      ]
+    ],
+    "related": [
+      "seo-valencia",
+      "web-analytics-valencia",
+      "google-ads-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Book the free audit",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "online-advertising-valencia",
+    "es": "agencia-publicidad-valencia",
+    "short": "Online advertising",
+    "title": "Advertising agency in Valencia: measurable online campaigns",
+    "description": "Online advertising in Valencia: Google campaigns (search, display and YouTube), ads, landing pages and enquiry tracking.",
+    "h1": "Online advertising agency in Valencia",
+    "card": "Ads that spend money and bring no calls? Google campaigns with every enquiry measured.",
+    "answer": [
+      "Are you paying for ads without knowing how many calls or forms they bring? You get Google campaigns (search, display and YouTube) with clear messages, landing pages and every enquiry measured.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Businesses in Valencia that want to win customers through online advertising and see what each euro brings back.",
+    "includes": [
+      [
+        "Campaign plan",
+        "Goal, audience, area and budget before anything is switched on."
+      ],
+      [
+        "Ads",
+        "Copy and creative adapted to each Google format."
+      ],
+      [
+        "Landing pages",
+        "A clear page for each offer, with an easy way to get in touch."
+      ],
+      [
+        "Measurement",
+        "Forms, calls and sales recorded to decide where to invest."
+      ]
+    ],
+    "deliverables": [
+      "Written campaign plan",
+      "Campaigns set up in your account",
+      "Spend and enquiry report"
+    ],
+    "faq": [
+      [
+        "What does the advertising service include?",
+        "Google campaigns: search, display and YouTube, with their ads, landing pages and enquiry tracking."
+      ],
+      [
+        "How much should I invest in ads?",
+        "It depends on your sector, your area and your goal. The ad budget is paid to the platform, separately from the work, and is agreed before you start."
+      ],
+      [
+        "Is the account in my name?",
+        "Yes, so you keep the history and the control. Access rights are set at the start."
+      ],
+      [
+        "When do results show?",
+        "Ads can bring visits as soon as they are approved. Fine-tuning keywords, messages and budget takes some weeks of data."
+      ]
+    ],
+    "related": [
+      "google-ads-valencia",
+      "web-analytics-valencia",
+      "web-design-valencia"
+    ],
+    "ctaService": "ads",
+    "ctaLabel": "Ask for a campaign proposal",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "online-shop-valencia",
+    "es": "tienda-online-valencia",
+    "short": "Online shop",
+    "title": "Online shop in Valencia: design and launch",
+    "description": "Online shop development in Valencia: catalogue, payments, shipping, legal texts, basic SEO and sales tracking, with the price in writing.",
+    "h1": "Online shops and e-commerce in Valencia",
+    "card": "Selling in person or by message? An online shop with payments, shipping and measurement.",
+    "answer": [
+      "Do you sell in a shop or by message and want to take payments online too? You get an online shop that is easy to run, with payments, shipping and a clear page for every product.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Retailers, manufacturers and brands in Valencia that want to sell online or replace a shop that is hard to maintain.",
+    "includes": [
+      [
+        "Catalogue",
+        "Categories and product pages built for finding and comparing."
+      ],
+      [
+        "Payments and shipping",
+        "Payment methods, zones, rates and taxes set up."
+      ],
+      [
+        "Basic SEO",
+        "Titles, structured data and redirects from the old shop."
+      ],
+      [
+        "Measurement",
+        "Sales and abandoned carts recorded to know what to improve."
+      ]
+    ],
+    "deliverables": [
+      "Scope and price in writing",
+      "Shop published and tested with test orders",
+      "Guide to managing products and orders"
+    ],
+    "faq": [
+      [
+        "How much does an online shop cost?",
+        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+      ],
+      [
+        "Will I be able to manage the products myself?",
+        "Yes. You receive access and instructions to add products, change prices and check orders."
+      ],
+      [
+        "Can it connect to my management software?",
+        "It depends on the program you use. It is checked when the scope is defined, also if you work with Odoo."
+      ],
+      [
+        "Which legal texts does it need?",
+        "Legal notice, privacy, cookies and terms of sale. It is a good idea for your adviser to check the terms before publishing."
+      ]
+    ],
+    "related": [
+      "web-design-valencia",
+      "odoo-valencia",
+      "google-ads-valencia"
+    ],
+    "ctaService": "web",
+    "ctaLabel": "Ask for a quote for your shop",
+    "way": [
+      [
+        "search",
+        "First conversation",
+        "You explain what you sell, who buys and what fails today, with no commitment."
+      ],
+      [
+        "doc",
+        "Scope and price in writing",
+        "You get deliverables and a budget before work starts."
+      ],
+      [
+        "check",
+        "Build and review",
+        "You see the progress and approve it before it goes live."
+      ],
+      [
+        "send",
+        "Handover",
+        "You receive the access details and instructions for your team."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "lead-generation-valencia",
+    "es": "generacion-leads-valencia",
+    "short": "Lead generation",
+    "title": "Lead generation in Valencia for B2B companies",
+    "description": "Lead generation in Valencia: offer, landing pages, forms, contact follow-up and measurement through to the sale.",
+    "h1": "Lead generation for companies in Valencia",
+    "card": "Few enquiries, or poorly qualified ones? Capture, forms and follow-up in one plan.",
+    "answer": [
+      "Are few enquiries coming in, or many that never buy? You get a capture system with a clear offer, pages and forms that filter, and follow-up of every contact.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Service and B2B companies in Valencia that sell through a meeting, a visit or a quote.",
+    "includes": [
+      [
+        "Customer and offer",
+        "Who you want to attract and what you offer so they write to you."
+      ],
+      [
+        "Pages and forms",
+        "Each entry point with the questions that help to qualify."
+      ],
+      [
+        "Channels",
+        "Search, ads, content or email, depending on where your customer is."
+      ],
+      [
+        "Follow-up",
+        "A record of every contact to know which one ends in a sale."
+      ]
+    ],
+    "deliverables": [
+      "Written capture plan",
+      "Published pages and forms",
+      "Contact report by channel"
+    ],
+    "faq": [
+      [
+        "What is a qualified lead?",
+        "A contact that fits your ideal customer and has a need you can solve. The criteria are agreed with you before you start."
+      ],
+      [
+        "Do you guarantee a number of contacts?",
+        "No. It depends on the market, the offer and the investment. Contacts and their quality are measured to adjust the plan every month."
+      ],
+      [
+        "Does it work for selling to businesses?",
+        "Yes. In B2B, search, useful content and orderly follow-up matter, because decisions take longer."
+      ],
+      [
+        "How much does it cost?",
+        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+      ]
+    ],
+    "related": [
+      "google-ads-valencia",
+      "seo-valencia",
+      "web-analytics-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Ask for a lead generation plan",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "branding-valencia",
+    "es": "branding-valencia",
+    "short": "Branding",
+    "title": "Branding agency in Valencia: a brand people recognise",
+    "description": "Branding in Valencia: positioning, message, basic visual identity and usage guide so your brand looks and sounds the same everywhere.",
+    "h1": "Branding and brand identity in Valencia",
+    "card": "Does your brand look different everywhere? Message, identity and a usage guide.",
+    "answer": [
+      "Do your website, social profiles and quotes look like they come from different companies? You get a clear message, a consistent visual identity and a guide to apply it.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Businesses in Valencia launching a brand or wanting to put order into the one they already have.",
+    "includes": [
+      [
+        "Positioning",
+        "Who you are for, what you solve and why choose you."
+      ],
+      [
+        "Message",
+        "Tone, arguments and base sentences for your copy."
+      ],
+      [
+        "Visual identity",
+        "Colours, typefaces and logo use."
+      ],
+      [
+        "Brand guide",
+        "A short document anyone on your team can follow."
+      ]
+    ],
+    "deliverables": [
+      "Positioning and message document",
+      "Basic visual identity",
+      "Brand usage guide"
+    ],
+    "faq": [
+      [
+        "Is branding the same as a logo?",
+        "No. The logo is one piece. Branding defines what your brand says, how it looks and how it is applied to each medium."
+      ],
+      [
+        "Do I have to change my logo?",
+        "Not always. If the current one works, it is kept and the rest of the identity is ordered around it."
+      ],
+      [
+        "How much does a branding project cost?",
+        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+      ],
+      [
+        "What do I need to bring?",
+        "Examples of what you use today, your usual customers and what you want them to remember about you."
+      ]
+    ],
+    "related": [
+      "web-design-valencia",
+      "seo-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Ask for a brand quote",
+    "way": [
+      [
+        "search",
+        "First conversation",
+        "You explain what you sell, who buys and what fails today, with no commitment."
+      ],
+      [
+        "doc",
+        "Scope and price in writing",
+        "You get deliverables and a budget before work starts."
+      ],
+      [
+        "check",
+        "Build and review",
+        "You see the progress and approve it before it goes live."
+      ],
+      [
+        "send",
+        "Handover",
+        "You receive the access details and instructions for your team."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "content-marketing-valencia",
+    "es": "marketing-contenidos-valencia",
+    "short": "Content marketing",
+    "title": "Content marketing in Valencia: copy that brings enquiries",
+    "description": "Content creation in Valencia: search research, calendar, writing, publishing and a report on visits and enquiries.",
+    "h1": "Content marketing in Valencia",
+    "card": "A stalled blog, or one nobody reads? Topics chosen from what your customer searches for.",
+    "answer": [
+      "Is your blog stalled, or do your articles go unfound? You get content chosen from what your customer searches for, reviewed with you and linked to your services.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Companies in Valencia selling a service that customers research before hiring.",
+    "includes": [
+      [
+        "Research",
+        "Real questions and searches from your customers."
+      ],
+      [
+        "Calendar",
+        "What to publish, in what order and for which page."
+      ],
+      [
+        "Writing and review",
+        "Copy with checked facts and your knowledge of the trade."
+      ],
+      [
+        "Measurement",
+        "Visits and enquiries coming from each piece."
+      ]
+    ],
+    "deliverables": [
+      "Editorial calendar",
+      "Published and linked copy",
+      "Monthly report"
+    ],
+    "faq": [
+      [
+        "How often should I publish?",
+        "At a pace you can keep up. A few useful, well-linked pieces do more than many without a purpose."
+      ],
+      [
+        "Who provides the industry knowledge?",
+        "You explain your trade in short conversations and the copy is prepared from there, for your approval."
+      ],
+      [
+        "Is artificial intelligence used?",
+        "It can be used as support. Every fact is checked and every text is reviewed before publishing."
+      ],
+      [
+        "How much does it cost?",
+        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+      ]
+    ],
+    "related": [
+      "seo-valencia",
+      "ai-seo-geo",
+      "technical-seo"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Ask for a content plan",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "email-marketing-valencia",
+    "es": "email-marketing-valencia",
+    "short": "Email marketing",
+    "title": "Email marketing in Valencia: emails your customers open",
+    "description": "Email marketing in Valencia: consent-based list, segments, campaigns, automations and measurement.",
+    "h1": "Email marketing for companies in Valencia",
+    "card": "Contacts saved and never used? Consent-based campaigns and automations.",
+    "answer": [
+      "Do you have a customer list you never write to? You get campaigns and automated emails that arrive with consent, at the right moment and with a clear reason.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Shops and companies in Valencia that want customers to come back or contacts to move forward.",
+    "includes": [
+      [
+        "List and consent",
+        "A review of how data is collected and how to unsubscribe."
+      ],
+      [
+        "Segments",
+        "Groups by interest and relationship with your company."
+      ],
+      [
+        "Campaigns and automations",
+        "Welcome, follow-up and reminders."
+      ],
+      [
+        "Measurement",
+        "Deliveries, clicks and the sales or enquiries generated."
+      ]
+    ],
+    "deliverables": [
+      "Sending calendar",
+      "Templates and automations set up",
+      "Results report"
+    ],
+    "faq": [
+      [
+        "Can I email any contact?",
+        "No. Sending commercial email requires prior consent. The exception is your customers: you can write to them about your own products or services similar to those they already bought. In both cases, every email must offer a simple, free way to unsubscribe."
+      ],
+      [
+        "Which tool is used?",
+        "The one that best fits your volume and what you already have. The account is in your name."
+      ],
+      [
+        "Does it work with a small list?",
+        "Yes. A small list of real customers is a good starting point."
+      ],
+      [
+        "How much does it cost?",
+        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+      ]
+    ],
+    "related": [
+      "process-automation",
+      "web-analytics-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Ask for an email proposal",
+    "caseNames": [],
+    "noPricing": true
+  },
 ]
 
 export const bySlugEn = (slug) => SERVICES_EN.find((s) => s.slug === slug)
