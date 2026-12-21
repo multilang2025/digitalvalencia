@@ -465,7 +465,7 @@ export const PAIN_ES = {
       ],
       [
         'Dudas de si puedes usar esa lista',
-        'Tarjetas de una feria, direcciones de facturas antiguas, un archivo que alguien exportó hace años. Antes de enviar nada conviene saber de dónde salió cada contacto y qué aceptó, porque el correo comercial exige consentimiento o una relación previa que lo permita, y una baja sencilla en cada envío.',
+        'Tarjetas de una feria, direcciones de facturas antiguas, un archivo que alguien exportó hace años. Antes de enviar nada conviene saber de dónde salió cada contacto y qué aceptó, porque el correo comercial exige consentimiento previo, salvo para ofrecer a tus clientes productos o servicios similares a los que ya contrataron, y una baja sencilla y gratuita en cada envío.',
         'La revisión de la lista es el primer trabajo, y a veces la deja más corta y bastante más útil. Después se preparan los correos automáticos que hoy se te olvidan: la bienvenida, el seguimiento, el recordatorio. Cuenta qué contactos tienes y [pide una propuesta de email](/presupuesto/?servicio=otro).',
       ],
     ],

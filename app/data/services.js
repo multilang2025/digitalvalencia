@@ -1234,7 +1234,7 @@ export const SERVICES = [
     "faq": [
       [
         "¿Puedo escribir a cualquier contacto?",
-        "No. Para correo comercial necesitas consentimiento o una relación previa que lo permita, y ofrecer la baja en cada envío."
+        "No. Para enviar correo comercial necesitas consentimiento previo. La excepción son tus clientes: puedes escribirles sobre productos o servicios tuyos similares a los que ya contrataron. En ambos casos, cada envío debe ofrecer una forma sencilla y gratuita de darse de baja."
       ],
       [
         "¿Qué herramienta se usa?",
