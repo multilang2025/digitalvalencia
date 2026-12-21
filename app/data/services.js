@@ -733,7 +733,7 @@ export const SERVICES = [
       ],
       [
         "¿Hay ayudas para digitalizarse?",
-        "Cambian según la convocatoria. La guía de ayudas de esta web recoge las revisadas y su estado."
+        "Depende de las convocatorias abiertas en cada momento. La guía de ayudas de esta web recoge las revisadas y su estado."
       ]
     ],
     "related": [
