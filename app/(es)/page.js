@@ -59,7 +59,7 @@ export default function Home() {
               Haz visible tu negocio en Valencia
             </h1>
             <p className="lead">
-              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Empiezas con una auditoría
+              ¿Tu web no te trae los clientes que esperas desde Google y desde las respuestas de IA? Con una agencia SEO en Valencia empiezas con una auditoría
               gratuita de 20 minutos, trabajas con un plan por escrito y recibes un informe mensual, sin permanencia, desde
               300 € al mes (<Link href="/servicios/seo-valencia/">ver el servicio de SEO</Link>).
             </p>
@@ -88,7 +88,7 @@ export default function Home() {
       <section className="section home-grid-bg">
         <div className="container">
           <div className="pillars">
-            <h2 className="pillars-title">Impulsa tu <span className="accent-text">presencia digital</span></h2>
+            <h2 className="pillars-title">Servicios SEO y de <span className="accent-text">marketing digital en Valencia</span></h2>
             {PILLARS.map((p) => {
               const Icon = PILLAR_ICONS[p.key]
               return (

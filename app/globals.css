@@ -567,7 +567,7 @@ html, body { overflow-x: clip; }
   background-size: 44px 44px;
 }
 .pillars { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--g-lg); }
-.pillars-title { grid-row: span 2; align-self: center; font-size: 44px; line-height: 50px; }
+.pillars-title { grid-row: span 2; align-self: center; font-size: 36px; line-height: 42px; }
 .pillar { display: flex; flex-direction: column; }
 .pillar .more { margin-top: auto; }
 .pillar-transformacion { grid-column: 2 / -1; }
@@ -621,7 +621,8 @@ html, body { overflow-x: clip; }
   .home-hero h1 { font-size: 40px; line-height: 44px; }
   .home-hero .hero-art { display: none; }
   .pillars, .steps { grid-template-columns: 1fr; }
-  .pillars-title, .home-contact h2 { font-size: 34px; line-height: 40px; }
+  .pillars-title { font-size: 28px; line-height: 34px; }
+  .home-contact h2 { font-size: 34px; line-height: 40px; }
 }
 
 /* Phones: the whole hero text fits the first screen (checked at 390x700, above the bottom action bar) */
