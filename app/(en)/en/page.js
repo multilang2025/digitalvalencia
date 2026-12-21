@@ -8,7 +8,7 @@ import Cta from '../../components/Cta'
 import PainPoints from '../../components/PainPoints'
 import { PAIN_EN } from '../../data/pain-points-en'
 import { SEO_FROM, eurEn } from '../../data/pricing'
-import ServiceIcon from '../../components/ServiceIcon'
+import ServiceGroups from '../../components/ServiceGroups'
 import { Icon, Faq } from '../../components/ui'
 import { ClipboardCheck, Wallet, Store, Wrench, MousePointerClick } from 'lucide-react'
 import { HERO } from '../../data/images'
@@ -96,17 +96,7 @@ export default function HomeEn() {
             <h2 style={{ margin: 0 }}>SEO and digital marketing services in Valencia</h2>
             <Cta href="/en/services/" variant="ghost">All services</Cta>
           </div>
-          <div className="grid grid-3">
-            {SERVICES_EN.map((s) => (
-              <Link key={s.slug} href={`/en/services/${s.slug}/`} className="card card-link">
-                <div className="card-head">
-                  <ServiceIcon slug={s.es} />
-                  <h3>{s.short}</h3>
-                </div>
-                <p className="muted" style={{ margin: 0 }}>{s.card}</p>
-              </Link>
-            ))}
-          </div>
+          <ServiceGroups services={SERVICES_EN} lang="en" level={3} />
         </div>
       </section>
 

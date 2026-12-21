@@ -3,8 +3,8 @@ import { Breadcrumbs, AnswerBox, ItemListJsonLd } from '../../components/ui'
 import { SERVICES, CASES } from '../../data/services'
 import { hreflang } from '../../data/i18n'
 import Cta from '../../components/Cta'
-import ServiceIcon from '../../components/ServiceIcon'
-import { ClipboardCheck, ArrowRight } from 'lucide-react'
+import ServiceGroups from '../../components/ServiceGroups'
+import { ClipboardCheck } from 'lucide-react'
 import { pageMeta } from '../../data/seo'
 import PageJsonLd from '../../components/PageJsonLd'
 
@@ -36,18 +36,7 @@ export default function Servicios() {
 
       <section className="section section-alt">
         <div className="container">
-          <div className="grid grid-3">
-            {SERVICES.map((s) => (
-              <Link key={s.slug} href={`/servicios/${s.slug}/`} className="card card-link">
-                <div className="card-head">
-                  <ServiceIcon slug={s.slug} />
-                  <h3>{s.short}</h3>
-                </div>
-                <p className="muted">{s.card}</p>
-                <span className="more">Ver el servicio <ArrowRight size={16} aria-hidden="true" /></span>
-              </Link>
-            ))}
-          </div>
+          <ServiceGroups services={SERVICES} lang="es" />
         </div>
       </section>
 

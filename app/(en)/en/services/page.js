@@ -3,8 +3,8 @@ import { Breadcrumbs, AnswerBox, ItemListJsonLd } from '../../../components/ui'
 import { SERVICES_EN, CASES_EN } from '../../../data/services-en'
 import { hreflang } from '../../../data/i18n'
 import Cta from '../../../components/Cta'
-import ServiceIcon from '../../../components/ServiceIcon'
-import { ClipboardCheck, ArrowRight } from 'lucide-react'
+import ServiceGroups from '../../../components/ServiceGroups'
+import { ClipboardCheck } from 'lucide-react'
 import { pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
 
@@ -15,7 +15,6 @@ export const metadata = pageMeta({
     'Digital marketing agency in Valencia, Spain: SEO, SEO for AI, Google Ads and web analytics. Free 20-minute audit, written plan and no lock-in.',
 })
 
-// ServiceIcon is keyed by the Spanish slug.
 export default function Services() {
   return (
     <main>
@@ -37,18 +36,7 @@ export default function Services() {
 
       <section className="section section-alt">
         <div className="container">
-          <div className="grid grid-3">
-            {SERVICES_EN.map((s) => (
-              <Link key={s.slug} href={`/en/services/${s.slug}/`} className="card card-link">
-                <div className="card-head">
-                  <ServiceIcon slug={s.es} />
-                  <h3>{s.short}</h3>
-                </div>
-                <p className="muted">{s.card}</p>
-                <span className="more">See the service <ArrowRight size={16} aria-hidden="true" /></span>
-              </Link>
-            ))}
-          </div>
+          <ServiceGroups services={SERVICES_EN} lang="en" />
         </div>
       </section>
 

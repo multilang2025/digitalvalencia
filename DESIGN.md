@@ -295,6 +295,7 @@ Implemented as CSS classes in `app/globals.css` and React pieces in `app/compone
 - **Header**: logo left, nav (Precios, Agencias, Ayudas, Eventos), ES/EN switcher (`aria-label="Idioma / Language"`, `aria-current`), one Taronger Viu CTA.
 - **Button**: `.btn` + `.btn-accent` (one per viewport, Blau Marí text), `.btn-primary` (Blau Marí), `.btn-outline`, `.btn-ghost`. Min height 44px.
 - **Card**: `.card`, `.card-link` (interactive, 12px radius, soft shadow on hover), `.select-card`.
+- **Card rows (hard rule, owner, 2026-12-21):** split cards by type, and never leave a card alone on a row (no 3 + 1) on any screen of 768px or more. `.grid-2` and `.grid-3` fill every row by themselves (4 cards = 2 + 2, 5 = 3 + 2); do not set other column counts for cards. Services use `<ServiceGroups>` with the types in `app/data/service-groups.js`; a new service is added to a type there or the build stops.
 - **Answer box**: `<AnswerBox>` (`.answer`): white card, 4px Taronger Viu left border, 2–3 sentence answer in Lato 18px, source and "Actualizado".
 - **Price table / offer chart**: figures in tabular numerals, one row or dot per published offer, provider + source link per row.
 - **Directory card**: name, services, area, source link. A "Verificado <fecha>" badge (Horta Fresca check) only when the fact was checked on a primary source and logged in the dataset.

@@ -108,11 +108,26 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 .section { padding: var(--section) 0; }
 .section-alt { background: var(--surface-low); }
 .grid { display: grid; gap: var(--g-lg); }
-.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-@media (max-width: 1023px) { .grid-3, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 767px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+/* Card rows (owner's hard rule, DESIGN.md): every row is full, never one card left over (no 3 + 1).
+   Six tracks: 3 cards a row span 2 each, 2 cards span 3 each. The end of the list adapts to the number of cards. */
+.grid-2, .grid-3 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+/* 3 a row; two left over share the row; one left over makes the last four 2 + 2 */
+@media (min-width: 1024px) {
+  .grid-3 > * { grid-column: span 2; }
+  .grid-3 > :nth-child(3n + 1):nth-last-child(2), .grid-3 > :nth-child(3n + 1):nth-last-child(2) ~ *,
+  .grid-3 > :nth-child(3n + 1):nth-last-child(4), .grid-3 > :nth-child(3n + 1):nth-last-child(4) ~ * { grid-column: span 3; }
+  .grid-2 > * { grid-column: span 3; }
+  .grid-2 > :nth-child(odd):nth-last-child(3), .grid-2 > :nth-child(odd):nth-last-child(3) ~ * { grid-column: span 2; }
+}
+/* Tablets: 2 a row; with an odd number the last three share a row */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .grid-2 > *, .grid-3 > * { grid-column: span 3; }
+  :is(.grid-2, .grid-3) > :nth-child(odd):nth-last-child(3), :is(.grid-2, .grid-3) > :nth-child(odd):nth-last-child(3) ~ * { grid-column: span 2; }
+}
+.grid-2 > :only-child, .grid-3 > :only-child { grid-column: 1 / -1; }
+@media (max-width: 767px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+.service-group + .service-group { margin-top: var(--g-xl); }
+.service-group-title { font-size: 26px; line-height: 32px; margin: 0 0 var(--g-md); }
 .stack > * + * { margin-top: var(--g-md); }
 .row { display: flex; flex-wrap: wrap; gap: var(--g-sm); align-items: center; }
 .between { justify-content: space-between; }
@@ -191,7 +206,15 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 
 /* Icon tile on service cards: same line as the card title, glyph moves on hover */
 .card-head { display: flex; align-items: center; gap: var(--g-md); margin-bottom: var(--g-sm); }
-.card-head h3 { margin: 0; font-size: 22px; line-height: 28px; }
+.card-head :is(h3, h4) { margin: 0; font-size: 22px; line-height: 28px; }
+/* Tablets: three cards can share a row, so icon and title take less room */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .grid-3 > .card, .pillars > .card { padding: 16px; }
+  .card .card-head { gap: 8px; }
+  .card .card-head :is(h3, h4) { font-size: 18px; line-height: 23px; min-width: 0; }
+  .card .card-head .icon-tile { width: 32px; height: 32px; }
+  .card .card-head .icon-tile svg { width: 20px; height: 20px; }
+}
 .icon-tile {
   display: inline-grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: var(--r-md);
   background: color-mix(in srgb, var(--surface-lowest) 70%, transparent); color: var(--primary);
@@ -223,7 +246,7 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 }
 .card-link:hover { border-color: var(--primary); transform: translateY(-3px); box-shadow: var(--shadow-lg); }
 .card-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; box-shadow: 0 0 0 2px var(--primary); }
-.card h3 { font-size: 26px; line-height: 32px; }
+.card :is(h3, h4) { font-size: 26px; line-height: 32px; }
 
 /* Answer box */
 .answer {
@@ -569,11 +592,10 @@ html, body { overflow-x: clip; }
   background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 44px 44px;
 }
-.pillars { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--g-lg); }
-.pillars-title { grid-row: span 2; align-self: center; font-size: 36px; line-height: 42px; }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--g-lg); }
+.pillars-title { grid-column: 1 / -1; font-size: 36px; line-height: 42px; margin: 0; }
 .pillar { display: flex; flex-direction: column; }
 .pillar .more { margin-top: auto; }
-.pillar-transformacion { grid-column: 2 / -1; }
 .pillar-art { width: 100%; height: 140px; margin: 0 0 var(--g-md); fill: none; }
 .pa-road { stroke: var(--outline-variant); stroke-width: 2; }
 .pa-line { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -613,9 +635,6 @@ html, body { overflow-x: clip; }
   .home-hero-veil { background: linear-gradient(180deg, rgb(22 14 38 / 0.3) 0%, rgb(22 14 38 / 0.55) 45%, rgb(22 14 38 / 0.7) 75%, var(--background) 100%); }
   .home-hero-photo { object-position: 72% center; }
   .home-hero h1, .home-hero .lead { text-shadow: 0 1px 12px rgb(22 14 38 / 0.9); }
-  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pillars-title { grid-column: 1 / -1; grid-row: auto; }
-  .pillar-transformacion { grid-column: 1 / -1; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps .step { margin-top: 0; }
 }
