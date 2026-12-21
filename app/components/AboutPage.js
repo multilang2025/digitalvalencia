@@ -1,11 +1,13 @@
 import { Breadcrumbs, AnswerBox } from './ui'
 import { ClipboardCheck } from 'lucide-react'
 import Cta from './Cta'
+import PageJsonLd from './PageJsonLd'
+import { pageMeta } from '../data/seo'
 import { ABOUT } from '../data/about'
 import { OWNER } from '../data/legal'
 import { hreflang } from '../data/i18n'
 
-export const aboutMetadata = (lang) => ({
+export const aboutMetadata = (lang) => pageMeta({
   alternates: { canonical: ABOUT[lang].path, languages: hreflang(ABOUT.es.path) },
   title: { absolute: ABOUT[lang].title },
   description: ABOUT[lang].description,
@@ -16,8 +18,9 @@ export default function AboutPage({ lang = 'es' }) {
   const [home, homeLabel, label] = a.crumb
   return (
     <main>
+      <PageJsonLd meta={aboutMetadata(lang)} />
       <div className="container">
-        <Breadcrumbs label={lang === 'en' ? 'Breadcrumbs' : 'Migas de pan'} items={[[home, homeLabel], ['', label]]} />
+        <Breadcrumbs path={a.path} items={[[home, homeLabel], ['', label]]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>{a.h1}</h1>
           <AnswerBox><p>{a.answer}</p></AnswerBox>

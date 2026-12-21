@@ -2,12 +2,14 @@ import Link from 'next/link'
 import { hreflang } from '../../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import GuideImage from '../../../../components/GuideImage'
+import { pageMeta } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/guias/analitica-web/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
   title: { absolute: 'Google Tag Manager: qué es y cómo configurarlo' },
   description: 'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.',
-}
+})
 
 const PARTS = [
   ['Contenedor', 'El fragmento de código que instalas una sola vez en la web. Todo lo demás se gestiona desde el panel de GTM sin tocar el código.'],
@@ -35,9 +37,10 @@ const FAQ = [
 export default function GoogleTagManager() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Google Tag Manager: qué es, para qué sirve y cómo configurarlo'} description={'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.'} path={'/guias/analitica-web/google-tag-manager/'} lang={'es'} image="/images/guides/google-tag-manager.jpg" />
       <div className="container" style={{ maxWidth: 880 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Tag Manager']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Tag Manager: qué es, para qué sirve y cómo configurarlo</h1>
           <GuideImage guide="google-tag-manager" lang="es" />

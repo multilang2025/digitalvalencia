@@ -3,12 +3,14 @@ import { hreflang } from '../../../data/i18n'
 import Cta from '../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/aceleradoras/', languages: hreflang('/ecosistema/aceleradoras/') },
   title: { absolute: 'Aceleradoras de startups en Valencia: cómo elegir' },
   description: 'Lanzadera, Demium, València Innovation Capital y programas sectoriales: qué ofrece cada aceleradora de Valencia y cómo elegir la que encaja con tu fase.',
-}
+})
 
 // Checked 2026-12-20 against each organisation's own site and the VIC 2025 programming document. Programme dates and amounts change by call: every row points to the source.
 const ORGS = [
@@ -37,9 +39,10 @@ const FAQ = [
 export default function Aceleradoras() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Aceleradoras de startups en Valencia: cómo elegir la tuya'} description={'Qué ofrecen Lanzadera, Demium y València Innovation Capital, con los programas sectoriales de 2025, y cómo elegir según tu fase.'} path={'/ecosistema/aceleradoras/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Aceleradoras']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Aceleradoras']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Aceleradoras de startups en Valencia: cómo elegir la tuya</h1>
           <AnswerBox updated="diciembre 2026">

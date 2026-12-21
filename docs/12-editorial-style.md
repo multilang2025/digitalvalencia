@@ -75,6 +75,8 @@ Two pages must never target the same head term. Current map (change it here firs
 Check before every new page: grep the title, H1 and anchors for the head term of another row.
 
 ## Structured data and social cards
-- Site-wide graph (`OrganizationJsonLd`): Organization + ProfessionalService (Digital Valencia), Person (Mike Bastin, author of every Article), parent Organization (BeTranslated SL), WebSite. Service pages add Service (SEO adds the 300 EUR/month offer), hubs add ItemList, guides and informational pages add Article (`ArticleJsonLd`), VDS adds Event, every page BreadcrumbList.
-- Social cards: one per key page (`opengraph-image.js` next to the page, built by `og-card.js` with the page's own title, kicker and language). A page without its own card inherits the nearest parent's. New page = new card file.
+- Site-wide graph (`OrganizationJsonLd`, in the page's language): Organization + ProfessionalService (Digital Valencia), Person (Mike Bastin, author of every Article), parent Organization (BeTranslated SL), WebSite.
+- Every page: `export const metadata = pageMeta({...})` (`app/data/seo.js`: canonical, og:url, type, locale, card, X card) and `<PageJsonLd meta={metadata} />` (WebPage, or CollectionPage / AboutPage / ContactPage), plus `Breadcrumbs` with `path`. Services add Service (SEO adds the "desde" offer), hubs add ItemList, guides and informational pages add Article, VDS adds Event. All of them point back to the page node. No FAQPage.
+- Article dates: a new guide or informational page is added to `PUBLISHED` in `app/data/seo.js`.
+- Social cards: one per page, drawn at build time as `/og/<page path>.jpg` (JPEG under 150 KB so WhatsApp shows it). Title and kicker live in `app/data/og-cards.js`; a service or any page listed in `sitemap-pages.js` gets a card automatically. No `opengraph-image.js` / `twitter-image.js` files.
 - Internal links: every guide, price and grant page ends with `RelatedLinks` (services, guides, prices); each service page links to its guide, to the prices and back to the home.

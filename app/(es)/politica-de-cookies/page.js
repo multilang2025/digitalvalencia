@@ -3,12 +3,14 @@ import { Breadcrumbs } from '../../components/ui'
 import { hreflang } from '../../data/i18n'
 import { OWNER, LEGAL_UPDATED } from '../../data/legal'
 import CookieSettings from './CookieSettings'
+import { pageMeta } from '../../data/seo'
+import PageJsonLd from '../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/politica-de-cookies/', languages: hreflang('/politica-de-cookies/') },
   title: 'Política de cookies',
   description: 'Qué cookies y almacenamiento del navegador usa digitalvalencia.com, para qué y cómo cambiar tu elección.',
-}
+})
 
 // Must match what the site loads: app/ConsentBanner.js (cookie-consent) and app/GoogleAnalytics.js (GA4, Consent Mode v2).
 const ROWS = [
@@ -19,8 +21,9 @@ const ROWS = [
 export default function Cookies() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container" style={{ maxWidth: 820 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Política de cookies']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Política de cookies']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Política de cookies</h1>
           <p className="small muted">Última actualización: {LEGAL_UPDATED}</p>

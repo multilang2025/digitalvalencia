@@ -3,12 +3,14 @@ import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import { hreflang } from '../../../../data/i18n'
+import { pageMeta } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/grants/', languages: hreflang('/ecosistema/ayudas-subvenciones/') },
   title: { absolute: 'Digitalisation grants for Valencia SMEs: current status' },
   description: 'Kit Digital (closed October 2025) and IVACE Digitaliza-CV: who can apply, what they cover, last call deadlines and where to watch for the next one.',
-}
+})
 
 // Checked 2026-12-20 against the DOGV extract, the Cámara de Comercio de València summary and Valencia News. No open call is confirmed: read the next one on ivace.es.
 const STATUS = [
@@ -34,9 +36,10 @@ const FAQ = [
 export default function GrantsEn() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Digitalisation grants for Valencia SMEs: current status'} description={'Current status of Kit Digital and IVACE Digitaliza-CV: who can apply, what they cover and where to check the next call.'} path={'/en/ecosystem/grants/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Grants']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Grants']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digitalisation grants for Valencia SMEs: current status</h1>
           <AnswerBox updated="December 2026">

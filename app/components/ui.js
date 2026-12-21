@@ -2,23 +2,25 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { Check, FileText, UserRound, Euro, Search, CalendarDays, MapPin, Send } from 'lucide-react'
 
-const SITE = 'https://digitalvalencia.com'
+import { SITE, ORG_ID, PERSON_ID, articleDates, cardUrl } from '../data/seo'
 
 export function JsonLd({ data }) {
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />
 }
 
 // Crumbs with an empty href render as plain text (hub page not built yet) and are left out of the schema.
-export function Breadcrumbs({ items, label = 'Migas de pan' }) {
+// `path` is the page's own address: it closes the list and links it to the WebPage node (PageJsonLd).
+export function Breadcrumbs({ items, path, label = path?.startsWith('/en/') ? 'Breadcrumbs' : 'Migas de pan' }) {
   const listed = items.filter(([href], i) => href || i === items.length - 1)
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    ...(path && { '@id': `${SITE}${path}#breadcrumb` }),
     itemListElement: listed.map(([href, label], i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: label,
-      ...(href ? { item: SITE + href } : {}),
+      ...(href || path ? { item: SITE + (href || path) } : {}),
     })),
   }
   return (
@@ -87,33 +89,39 @@ export function Icon({ name, size = 22 }) {
   return Glyph ? <Glyph size={size} strokeWidth={1.75} aria-hidden="true" /> : null
 }
 
+// `image`: the page's own photo, if it has one; the social card is always listed.
 // Article markup for guides and informational pages. Author is the Person node defined in OrganizationJsonLd (Mike Bastin).
-export function ArticleJsonLd({ headline, description, path, lang = 'es', dateModified = '2026-12-20', image }) {
+export function ArticleJsonLd({ headline, description, path, lang = 'es', image }) {
+  const dates = articleDates(path)
   return (
     <JsonLd
       data={{
         '@context': 'https://schema.org',
         '@type': 'Article',
+        '@id': `${SITE}${path}#article`,
         headline,
         description,
         inLanguage: lang,
-        dateModified,
-        ...(image && { image: SITE + image }),
-        mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + path },
-        author: { '@id': SITE + '/#mike-bastin' },
-        publisher: { '@id': SITE + '/#organization' },
+        ...(dates && { datePublished: dates.published, dateModified: dates.modified }),
+        image: [...(image ? [SITE + image] : []), cardUrl(path)],
+        mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
+        author: { '@type': 'Person', '@id': PERSON_ID, name: 'Mike Bastin', url: 'https://mikebastin.com/' },
+        publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'Digital Valencia' },
       }}
     />
   )
 }
 
-// ItemList for hub pages (services, guides): one entry per child page.
-export function ItemListJsonLd({ items }) {
+// ItemList for hub pages (services, guides, events): one entry per child page. `path` is the hub's own address.
+export function ItemListJsonLd({ items, path }) {
   return (
     <JsonLd
       data={{
         '@context': 'https://schema.org',
         '@type': 'ItemList',
+        '@id': `${SITE}${path}#list`,
+        mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
+        numberOfItems: items.length,
         itemListElement: items.map(([path, name], i) => ({ '@type': 'ListItem', position: i + 1, name, url: SITE + path })),
       }}
     />

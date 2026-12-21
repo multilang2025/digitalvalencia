@@ -33,7 +33,7 @@ export default function RootShell({ lang, children }) {
     <html lang={lang} className={`${display.variable} ${body.variable} ${mono.variable}`}>
       <head>
         <GoogleAnalytics />
-        <OrganizationJsonLd />
+        <OrganizationJsonLd lang={lang} />
       </head>
       <body>
         <Header />

@@ -3,12 +3,14 @@ import { Breadcrumbs, AnswerBox, Faq, Icon, ArticleJsonLd, RelatedLinks } from '
 import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../data/i18n'
+import { pageMeta } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
   title: { absolute: 'Kit Digital: importes por segmento y estado actual' },
   description: 'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa, cómo funcionaba y qué hacer ahora.',
-}
+})
 
 // Figures and status checked 2026-12-20 against the official sources linked in each row (BOE, digital.gob.es, espanadigital.gob.es).
 const AMOUNTS = [
@@ -37,9 +39,10 @@ const FAQ = [
 export default function KitDigital() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Kit Digital: importes por segmento y estado actual'} description={'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa y qué hacer ahora.'} path={'/ecosistema/ayudas-subvenciones/kit-digital/'} lang={'es'} />
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Kit Digital: importes por segmento y estado actual</h1>
           <AnswerBox updated="diciembre 2026">

@@ -12,14 +12,15 @@ import ServiceIcon from '../../components/ServiceIcon'
 import { Icon, Faq } from '../../components/ui'
 import { ClipboardCheck, Wallet, Store, Wrench, MousePointerClick } from 'lucide-react'
 import hero from '../../../public/images/hero-ciutat-de-les-arts.jpg'
+import { pageMeta } from '../../data/seo'
+import PageJsonLd from '../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   title: { absolute: 'SEO agency in Valencia, Spain: free audit, SEO from €300' },
   description:
     'SEO agency in Valencia, Spain: free 20-minute audit, written plan, local, technical and AI SEO, monthly report and no lock-in. From €300 a month.',
   alternates: { canonical: '/en/', languages: hreflang('/') },
-  openGraph: { locale: 'en_GB' },
-}
+})
 
 const PROOF = [
   ['20 min', 'free audit'],
@@ -45,6 +46,7 @@ const FAQ = [
 export default function HomeEn() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <section className="section hero">
         <HeroBackdrop />
         <div className="container hero-grid">

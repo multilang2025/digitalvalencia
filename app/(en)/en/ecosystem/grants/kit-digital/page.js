@@ -3,12 +3,14 @@ import { Breadcrumbs, AnswerBox, Faq, Icon, ArticleJsonLd, RelatedLinks } from '
 import Cta from '../../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../../data/i18n'
+import { pageMeta } from '../../../../../data/seo'
+import PageJsonLd from '../../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/grants/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
   title: { absolute: 'Kit Digital: grant amounts by company size, now closed' },
   description: 'Kit Digital stopped taking applications in October 2025. Digital voucher amounts by company size, how it worked and what to do now.',
-}
+})
 
 // Figures and status checked 2026-12-20 against the official sources linked in each row (BOE, digital.gob.es, espanadigital.gob.es).
 const AMOUNTS = [
@@ -37,9 +39,10 @@ const FAQ = [
 export default function KitDigitalEn() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Kit Digital: grant amounts by company size and current status'} description={'Kit Digital stopped taking applications in October 2025. Voucher amounts by company size and what to do now.'} path={'/en/ecosystem/grants/kit-digital/'} lang={'en'} />
       <div className="container">
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Ecosystem'], ['/en/ecosystem/grants/', 'Grants'], ['', 'Kit Digital']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Ecosystem'], ['/en/ecosystem/grants/', 'Grants'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Kit Digital: grant amounts by company size and current status</h1>
           <AnswerBox updated="December 2026" label="Updated">

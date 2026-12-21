@@ -1,12 +1,14 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq } from '../../../../components/ui'
+import { Breadcrumbs, JsonLd, AnswerBox, Faq } from '../../../../components/ui'
 import { hreflang } from '../../../../data/i18n'
+import { SITE, cardUrl, pageMeta } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/events/valencia-digital-summit/', languages: hreflang('/eventos/valencia-digital-summit/') },
   title: { absolute: 'Valencia Digital Summit 2027: dates, venue and tickets' },
   description: 'VDS 2027 takes place on 20 and 21 October 2027 at the City of Arts and Sciences in Valencia. What it is, who it is for, themes and tickets.',
-}
+})
 
 // Facts checked 2026-12-18 on vds.tech (official site). Re-check dates and figures each quarter.
 const FACTS = [
@@ -42,6 +44,11 @@ const FAQ = [
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Event',
+  '@id': `${SITE}${metadata.alternates.canonical}#event`,
+  mainEntityOfPage: { '@id': `${SITE}${metadata.alternates.canonical}#webpage` },
+  description: metadata.description,
+  image: cardUrl(metadata.alternates.canonical),
+  inLanguage: 'en',
   name: 'Valencia Digital Summit (VDS) 2027',
   startDate: '2027-10-20',
   endDate: '2027-10-21',
@@ -59,9 +66,10 @@ const jsonLd = {
 export default function VDSEn() {
   return (
     <main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageJsonLd meta={metadata} />
+      <JsonLd data={jsonLd} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['/en/events/', 'Events'], ['', 'Valencia Digital Summit']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/events/', 'Events'], ['', 'Valencia Digital Summit']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Valencia Digital Summit (VDS) 2027: dates, venue and how to attend</h1>
           <AnswerBox updated="December 2026" label="Updated">

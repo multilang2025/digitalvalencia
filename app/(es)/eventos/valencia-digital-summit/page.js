@@ -1,12 +1,14 @@
 import Link from 'next/link'
 import { hreflang } from '../../../data/i18n'
-import { Breadcrumbs, AnswerBox, Faq } from '../../../components/ui'
+import { Breadcrumbs, JsonLd, AnswerBox, Faq } from '../../../components/ui'
+import { SITE, cardUrl, pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/eventos/valencia-digital-summit/', languages: hreflang('/eventos/valencia-digital-summit/') },
   title: { absolute: 'Valencia Digital Summit 2027: fechas, sede y entradas' },
   description: 'VDS 2027 se celebra el 20 y 21 de octubre de 2027 en la Ciudad de las Artes y las Ciencias de Valencia. Qué es, para quién es, temáticas y entradas.',
-}
+})
 
 // Facts checked 2026-12-18 on vds.tech (official site). Re-check dates and figures each quarter.
 const FACTS = [
@@ -42,6 +44,11 @@ const FAQ = [
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Event',
+  '@id': `${SITE}${metadata.alternates.canonical}#event`,
+  mainEntityOfPage: { '@id': `${SITE}${metadata.alternates.canonical}#webpage` },
+  description: metadata.description,
+  image: cardUrl(metadata.alternates.canonical),
+  inLanguage: 'en',
   name: 'Valencia Digital Summit (VDS) 2027',
   startDate: '2027-10-20',
   endDate: '2027-10-21',
@@ -59,9 +66,10 @@ const jsonLd = {
 export default function VDS() {
   return (
     <main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageJsonLd meta={metadata} />
+      <JsonLd data={jsonLd} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['/eventos/', 'Eventos'], ['', 'Valencia Digital Summit']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/eventos/', 'Eventos'], ['', 'Valencia Digital Summit']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Valencia Digital Summit (VDS) 2027: fechas, sede y cómo asistir</h1>
           <AnswerBox updated="diciembre 2026">

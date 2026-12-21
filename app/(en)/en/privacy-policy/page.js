@@ -2,19 +2,22 @@ import Link from 'next/link'
 import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
 import { OWNER, PRIVACY_UPDATED_EN } from '../../../data/legal'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/privacy-policy/', languages: hreflang('/politica-de-privacidad/') },
   title: 'Privacy policy',
   description: 'Who processes your data on digitalvalencia.com, why, for how long, and how to exercise your rights.',
-}
+})
 
 // English version of app/(es)/politica-de-privacidad/page.js. Keep both in step with what the site really collects.
 export default function PrivacyPolicy() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container" style={{ maxWidth: 820 }}>
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Privacy policy']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Privacy policy']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Privacy policy</h1>
           <p className="small muted">Last updated: {PRIVACY_UPDATED_EN}</p>

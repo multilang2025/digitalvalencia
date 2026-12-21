@@ -3,12 +3,14 @@ import { hreflang } from '../../../data/i18n'
 import Cta from '../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/', languages: hreflang('/ecosistema/ayudas-subvenciones/') },
   title: { absolute: 'Ayudas para digitalizar tu pyme en Valencia: estado actual' },
   description: 'Kit Digital (cerrado en octubre de 2025) e IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren, plazos de la última convocatoria y dónde mirar la siguiente.',
-}
+})
 
 // Checked 2026-12-20 against the DOGV extract, the Cámara de Comercio de València summary and Valencia News. No open call is confirmed: the next one must be read on ivace.es.
 const STATUS = [
@@ -34,9 +36,10 @@ const FAQ = [
 export default function Ayudas() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Ayudas para digitalizar tu pyme en Valencia: estado actual'} description={'Estado actual del Kit Digital y de IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren y dónde consultar la siguiente convocatoria.'} path={'/ecosistema/ayudas-subvenciones/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Ayudas']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Ayudas']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Ayudas para digitalizar tu pyme en Valencia: estado actual</h1>
           <AnswerBox updated="diciembre 2026">

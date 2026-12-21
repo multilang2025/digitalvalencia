@@ -1,9 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-// Shared 1200×630 social card (DESIGN.md → Social & Open Graph). Used by opengraph-image.js and twitter-image.js.
-export const ogAlt = 'Digital Valencia: agencia SEO en Valencia'
-export const ogSize = { width: 1200, height: 630 }
+// Shared 1200×630 social card (DESIGN.md → Social & Open Graph). Rendered by app/og/[...path]/route.js.
+export { ogSize } from './og-size'
 
 function Emblem({ size = 84 }) {
   return (
@@ -15,6 +14,15 @@ function Emblem({ size = 84 }) {
     </svg>
   )
 }
+
+// Site fonts as static TTF (the card renderer reads neither woff2 nor variable fonts). Latin subset, SIL Open Font License.
+const font = (name, file, weight) => ({ name, weight, style: 'normal', data: readFileSync(join(process.cwd(), 'app/og/fonts', file)) })
+export const ogFonts = () => [
+  font('Bricolage Grotesque', 'BricolageGrotesque-800.ttf', 800),
+  font('Onest', 'Onest-500.ttf', 500),
+  font('Onest', 'Onest-700.ttf', 700),
+]
+const DISPLAY = { fontFamily: 'Bricolage Grotesque', fontWeight: 800 }
 
 const FOOT = {
   es: 'Agencia SEO y marketing digital en Valencia · digitalvalencia.com',
@@ -30,22 +38,22 @@ const full = { position: 'absolute', top: 0, left: 0, width: 1200, height: 630, 
 // One card per page: the page's own title (font size follows its length), a short kicker and the site line in the page's language.
 // Dark aubergine like the site: photo on the right, fine grid, orange edge.
 export function OgCard({ title = 'Agencia SEO en Valencia', kicker = 'Auditoría gratuita · SEO desde 300 € al mes', lang = 'es' } = {}) {
-  const size = title.length <= 28 ? 84 : title.length <= 48 ? 68 : 56
+  const size = title.length <= 28 ? 92 : title.length <= 48 ? 76 : 64
   return (
-    <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', background: '#160E26' }}>
+    <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', background: '#160E26', fontFamily: 'Onest', fontWeight: 500 }}>
       <img src={photo()} width={760} height={630} style={{ position: 'absolute', top: 0, right: 0, objectFit: 'cover' }} />
       <div style={{ ...full, background: 'linear-gradient(90deg, #160E26 0%, #160E26 37%, rgba(22,14,38,0.82) 62%, rgba(22,14,38,0.3) 100%)' }} />
       <div style={{ ...full, backgroundImage: GRID, backgroundSize: '48px 48px' }} />
       <div style={{ ...full, flexDirection: 'column', justifyContent: 'space-between', padding: '56px 72px' }}>
         <div style={{ display: 'flex', alignItems: 'center' }}>
           <Emblem />
-          <div style={{ display: 'flex', fontSize: 44, fontWeight: 700, color: '#F4EEFF', marginLeft: 24, letterSpacing: -1 }}>
+          <div style={{ display: 'flex', ...DISPLAY, fontSize: 44, color: '#F4EEFF', marginLeft: 24, letterSpacing: -1 }}>
             Digital<span style={{ color: '#FF7A29', marginLeft: 12 }}>Valencia</span>
           </div>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ display: 'flex', fontSize: 28, fontWeight: 700, color: '#FF9E1B', letterSpacing: 2, textTransform: 'uppercase', marginBottom: 20 }}>{kicker}</div>
-          <div style={{ display: 'flex', fontSize: size, fontWeight: 700, color: '#FFFFFF', lineHeight: 1.08, letterSpacing: -1, maxWidth: 880, textShadow: '0 2px 18px rgba(22,14,38,0.9)' }}>{title}</div>
+          <div style={{ display: 'flex', fontSize: 28, fontWeight: 700, color: '#FF9E1B', letterSpacing: 1.5, textTransform: 'uppercase', marginBottom: 20 }}>{kicker}</div>
+          <div style={{ display: 'flex', ...DISPLAY, fontSize: size, color: '#FFFFFF', lineHeight: 1.05, letterSpacing: -1.5, maxWidth: 900, textWrap: 'balance', textShadow: '0 2px 18px rgba(22,14,38,0.9)' }}>{title}</div>
         </div>
         <div style={{ display: 'flex', fontSize: 26, color: '#D8CCF2', textShadow: '0 1px 10px #160E26' }}>{FOOT[lang]}</div>
       </div>

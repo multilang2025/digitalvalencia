@@ -2,19 +2,22 @@ import Link from 'next/link'
 import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
 import { OWNER, LEGAL_UPDATED_EN } from '../../../data/legal'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/legal-notice/', languages: hreflang('/aviso-legal/') },
   title: 'Legal notice',
   description: 'Who owns digitalvalencia.com: BeTranslated SL, trading as Digital Valencia, with its tax ID, address and contact details.',
-}
+})
 
 // English version of app/(es)/aviso-legal/page.js. The Spanish page is the reference text.
 export default function LegalNotice() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container" style={{ maxWidth: 820 }}>
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Legal notice']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Legal notice']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Legal notice</h1>
           <p className="small muted">Last updated: {LEGAL_UPDATED_EN}</p>

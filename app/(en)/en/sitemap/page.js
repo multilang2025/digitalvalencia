@@ -2,18 +2,21 @@ import Link from 'next/link'
 import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
 import { htmlSitemap } from '../../../data/sitemap-pages'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/sitemap/', languages: hreflang('/mapa-del-sitio/') },
   title: 'Sitemap',
   description: 'Every page of Digital Valencia: services, quote, legal information and more.',
-}
+})
 
 export default function Sitemap() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container">
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Sitemap']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Sitemap']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digital Valencia sitemap</h1>
           <p className="muted" style={{ maxWidth: 720 }}>Every page of the website, by topic.</p>

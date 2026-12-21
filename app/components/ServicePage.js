@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, Icon, RelatedLinks } from './ui'
+import { Breadcrumbs, AnswerBox, Faq, Icon, JsonLd, RelatedLinks } from './ui'
 import { SERVICES, CASES, WAY_OF_WORKING, bySlug } from '../data/services'
 import { SERVICES_EN, CASES_EN, WAY_OF_WORKING_EN, bySlugEn } from '../data/services-en'
 import { hreflang } from '../data/i18n'
@@ -7,9 +7,10 @@ import { PAIN_ES } from '../data/pain-points'
 import { PAIN_EN } from '../data/pain-points-en'
 import Cta from './Cta'
 import PainPoints from './PainPoints'
+import PageJsonLd from './PageJsonLd'
+import { SITE, ORG_ID, cardUrl, pageMeta, seoOffer } from '../data/seo'
+import { SEO_FROM } from '../data/pricing'
 import { ClipboardCheck } from 'lucide-react'
-
-const SITE = 'https://digitalvalencia.com'
 
 // Guide that supports each service: [es label, en label, es path, en path]
 const GUIDE_FOR = {
@@ -45,11 +46,11 @@ const UI = {
 export function serviceMetadata(slug, lang = 'es') {
   const s = lang === 'en' ? bySlugEn(slug) : bySlug(slug)
   const esSlug = lang === 'en' ? s.es : s.slug
-  return {
+  return pageMeta({
     alternates: { canonical: `${UI[lang].base}${s.slug}/`, languages: hreflang(`/servicios/${esSlug}/`) },
     title: { absolute: s.title },
     description: s.description,
-  }
+  })
 }
 
 export default function ServicePage({ slug, lang = 'es' }) {
@@ -61,28 +62,34 @@ export default function ServicePage({ slug, lang = 'es' }) {
   const cases = s.caseNames ? CASE_LIST.filter((x) => s.caseNames.includes(x.name)) : CASE_LIST
   const find = en ? bySlugEn : bySlug
   const esKey = en ? s.es : s.slug
+  const path = `${u.base}${s.slug}/`
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `${SITE}${path}#service`,
     name: s.h1,
     serviceType: s.short,
     description: s.description,
-    url: `${SITE}${u.base}${s.slug}/`,
-    inLanguage: lang,
-    areaServed: { '@type': 'City', name: 'Valencia' },
-    provider: { '@id': `${SITE}/#organization` },
-    mainEntityOfPage: `${SITE}${u.base}${s.slug}/`,
-    ...(s.slug === 'seo-valencia'
-      ? { offers: { '@type': 'Offer', priceCurrency: 'EUR', priceSpecification: { '@type': 'PriceSpecification', minPrice: 300, priceCurrency: 'EUR', unitText: 'MONTH' }, url: `${SITE}${u.pricing}` } }
-      : {}),
+    url: SITE + path,
+    image: cardUrl(path),
+    areaServed: { '@type': 'City', name: 'Valencia', sameAs: 'https://www.wikidata.org/wiki/Q8818' },
+    provider: { '@type': 'ProfessionalService', '@id': ORG_ID, name: 'Digital Valencia' },
+    mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: s.h1,
+      itemListElement: s.includes.map(([name, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description } })),
+    },
+    ...(s.slug === 'seo-valencia' && { offers: seoOffer(SEO_FROM[0], u.pricing) }),
   }
   const cta = `${u.quote}?${en ? 'service' : 'servicio'}=${s.ctaService}`
 
   return (
     <main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <PageJsonLd meta={serviceMetadata(slug, lang)} />
+      <JsonLd data={schema} />
       <div className="container">
-        <Breadcrumbs label={u.crumbs} items={[[en ? '/en/' : '/', u.home], [u.base, u.services], ['', s.short]]} />
+        <Breadcrumbs path={path} label={u.crumbs} items={[[en ? '/en/' : '/', u.home], [u.base, u.services], ['', s.short]]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>{s.h1}</h1>
           <AnswerBox>

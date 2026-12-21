@@ -2,18 +2,21 @@ import Link from 'next/link'
 import { Breadcrumbs } from '../../components/ui'
 import { hreflang } from '../../data/i18n'
 import { OWNER, LEGAL_UPDATED } from '../../data/legal'
+import { pageMeta } from '../../data/seo'
+import PageJsonLd from '../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/aviso-legal/', languages: hreflang('/aviso-legal/') },
   title: 'Aviso legal',
   description: 'Titular, condiciones de uso, propiedad intelectual y responsabilidad de digitalvalencia.com, proyecto del grupo BeTranslated.',
-}
+})
 
 export default function AvisoLegal() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container" style={{ maxWidth: 820 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Aviso legal']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Aviso legal']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Aviso legal</h1>
           <p className="small muted">Última actualización: {LEGAL_UPDATED}</p>

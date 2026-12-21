@@ -1,8 +1,10 @@
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from './ui'
+import PageJsonLd from './PageJsonLd'
 import Cta from './Cta'
 import GuideImage from './GuideImage'
 import { GUIDE_IMAGES } from '../data/guide-images'
 import { GUIDES } from '../data/guides'
+import { pageMeta } from '../data/seo'
 
 const T = {
   es: { home: ['/', 'Inicio'], hub: ['/guias/', 'Guías'], crumbs: 'Migas de pan', updated: 'diciembre 2026', label: 'Actualizado', mistakes: 'Errores habituales', faq: 'Preguntas frecuentes', more: 'Sigue leyendo', source: 'Fuente', lang: 'es' },
@@ -15,9 +17,10 @@ export default function GuidePage({ guide, lang = 'es' }) {
   const t = T[lang]
   return (
     <main>
+      <PageJsonLd meta={guideMetadata(guide, lang)} />
       <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} image={GUIDE_IMAGES[guide]?.src} />
       <div className="container" style={{ maxWidth: 880 }}>
-        <Breadcrumbs label={t.crumbs} items={[t.home, t.hub, ['', g.title.split(':')[0]]]} />
+        <Breadcrumbs path={g.path} label={t.crumbs} items={[t.home, t.hub, ['', g.title.split(':')[0]]]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>{g.h1}</h1>
           <GuideImage guide={guide} lang={lang} />
@@ -62,9 +65,9 @@ export default function GuidePage({ guide, lang = 'es' }) {
 
 export function guideMetadata(guide, lang, esPath) {
   const g = GUIDES[guide][lang]
-  return {
+  return pageMeta({
     alternates: { canonical: g.path, ...(esPath && { languages: { 'es-ES': esPath, en: GUIDES[guide].en.path, 'x-default': esPath } }) },
     title: { absolute: g.title },
     description: g.description,
-  }
+  })
 }

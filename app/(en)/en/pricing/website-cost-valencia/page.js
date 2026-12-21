@@ -1,15 +1,17 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
+import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { SEO_FROM, WEB_MARKET, SOURCES, eurEn } from '../../../../data/pricing'
 import { hreflang } from '../../../../data/i18n'
+import { SITE, ORG_ID, pageMeta, seoOffer } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/pricing/website-cost-valencia/', languages: hreflang('/precios/precio-pagina-web-valencia/') },
   title: { absolute: 'SEO and website prices in Valencia, Spain' },
   description: 'Monthly SEO from €300, €600 and €1,200 a month, and what a website costs in Spain by type: landing page, corporate site, online shop and bespoke.',
-}
+})
 
 const FACTORS = [
   ['Custom design or template', 'A custom design costs more than an adapted template.'],
@@ -28,12 +30,25 @@ const FAQ = [
 
 const range = (m) => (m.to ? `${eurEn(m.from)} - ${eurEn(m.to)}` : `from ${eurEn(m.from)}`)
 
+// The three monthly SEO levels shown on the page, attached to the SEO service node.
+const seoTariffs = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': `${SITE}/en/services/seo-valencia/#service`,
+  name: 'SEO service in Valencia',
+  url: `${SITE}/en/services/seo-valencia/`,
+  provider: { '@type': 'ProfessionalService', '@id': ORG_ID, name: 'Digital Valencia' },
+  offers: SEO_FROM.map((from) => seoOffer(from, metadata.alternates.canonical)),
+}
+
 export default function PricingEn() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
+      <JsonLd data={seoTariffs} />
       <ArticleJsonLd headline={'SEO and website prices in Valencia'} description={'Monthly SEO from €300, €600 and €1,200 a month, and market ranges for a website in Spain.'} path={'/en/pricing/website-cost-valencia/'} lang={'en'} />
       <div className="container">
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Pricing'], ['', 'Website cost']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Pricing'], ['', 'Website cost']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>SEO and website prices in Valencia</h1>
           <AnswerBox updated="December 2026" label="Updated">

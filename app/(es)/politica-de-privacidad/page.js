@@ -2,20 +2,23 @@ import Link from 'next/link'
 import { Breadcrumbs } from '../../components/ui'
 import { hreflang } from '../../data/i18n'
 import { OWNER, PRIVACY_UPDATED } from '../../data/legal'
+import { pageMeta } from '../../data/seo'
+import PageJsonLd from '../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/politica-de-privacidad/', languages: hreflang('/politica-de-privacidad/') },
   title: 'Política de privacidad',
   description: 'Quién trata tus datos en digitalvalencia.com, para qué, durante cuánto tiempo y cómo ejercer tus derechos.',
-}
+})
 
 // Keep in step with what the site really collects. Today: analytics (with consent), emails people send us
 // and the quote form (sent to the team by WhatsApp through Kapso). The newsletter is not live: update this page BEFORE it is.
 export default function Privacidad() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container" style={{ maxWidth: 820 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Política de privacidad']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Política de privacidad']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Política de privacidad</h1>
           <p className="small muted">Última actualización: {PRIVACY_UPDATED}</p>
