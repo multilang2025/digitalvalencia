@@ -132,10 +132,9 @@ export default function HomeEn() {
             <h2 style={{ margin: 0 }}>Guides to decide better</h2>
             <Cta href="/en/guides/" variant="ghost">See all guides</Cta>
           </div>
-          <div className="grid grid-3">
+          <div className="grid grid-2">
             <Link href="/en/guides/web-analytics/google-tag-manager/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Tag Manager</p><p className="small muted" style={{ margin: '4px 0 0' }}>What it is and how to set it up.</p></Link>
             <Link href="/en/guides/advertising/google-ads/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Google Ads for your business</p><p className="small muted" style={{ margin: '4px 0 0' }}>Campaign types and where to start.</p></Link>
-            <Link href="/en/ecosystem/grants/kit-digital/" className="card card-link"><p className="title-md" style={{ margin: 0 }}>Kit Digital</p><p className="small muted" style={{ margin: '4px 0 0' }}>Grant amounts and current status.</p></Link>
           </div>
         </div>
       </section>

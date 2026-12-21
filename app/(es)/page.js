@@ -11,7 +11,7 @@ import PainPoints from '../components/PainPoints'
 import { PAIN_ES } from '../data/pain-points'
 import { Faq } from '../components/ui'
 import PillarArt from '../components/PillarArt'
-import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick, MapPin, Megaphone, Workflow, FileSearch, Map, Settings, LineChart, Landmark, BookOpen, HandCoins, ArrowRight } from 'lucide-react'
+import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick, MapPin, Megaphone, Workflow, FileSearch, Map, Settings, LineChart, BookOpen, HandCoins, ArrowRight } from 'lucide-react'
 import { HERO } from '../data/images'
 import { pageMeta } from '../data/seo'
 import PageJsonLd from '../components/PageJsonLd'
@@ -25,7 +25,7 @@ export const metadata = pageMeta({
 
 const PILLAR_ICONS = { local: MapPin, marketing: Megaphone, transformacion: Workflow }
 const STEP_ICONS = { auditoria: FileSearch, plan: Map, ejecucion: Settings, seguimiento: LineChart }
-const RESOURCE_ICONS = { kit: Landmark, guias: BookOpen, ayudas: HandCoins }
+const RESOURCE_ICONS = { guias: BookOpen, ayudas: HandCoins }
 
 const PROOF = [
   ['20 min', 'auditoría gratuita'],

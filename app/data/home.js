@@ -32,12 +32,6 @@ export const STEPS = [
 
 export const RESOURCES = [
   {
-    key: 'kit',
-    title: 'Kit Digital',
-    text: 'Solicitudes cerradas desde octubre de 2025. Importes y qué hacer ahora.',
-    href: '/ecosistema/ayudas-subvenciones/kit-digital/',
-  },
-  {
     key: 'guias',
     title: 'Guías prácticas',
     text: 'SEO local, Google Ads, Tag Manager y más, explicados paso a paso.',
