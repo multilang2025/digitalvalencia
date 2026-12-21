@@ -30,9 +30,8 @@ const mono = Geist_Mono({
 // One root layout per language ((es) and (en) route groups) so the server HTML carries the right <html lang>.
 export default function RootShell({ lang, children }) {
   return (
-    <html lang={lang} suppressHydrationWarning className={`${display.variable} ${body.variable} ${mono.variable}`}>
+    <html lang={lang} className={`${display.variable} ${body.variable} ${mono.variable}`}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('dv-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}" }} />
         <GoogleAnalytics />
         <OrganizationJsonLd />
       </head>
