@@ -686,18 +686,18 @@ export const SERVICES = [
     "slug": "consultoria-transformacion-digital",
     "short": "Transformación digital",
     "mainKeyword": "asesoría en transformación digital valencia",
-    "title": "Transformación digital para pymes: asesoría en Valencia",
-    "description": "Asesoría en transformación digital en Valencia: revisión de procesos y herramientas, hoja de ruta por fases y acompañamiento del equipo.",
+    "title": "Digitalización de pymes y transformación digital en Valencia",
+    "description": "Digitalización de empresas en Valencia: revisión de procesos, plan de digitalización por fases y acompañamiento para tu equipo. Asesoría para pymes.",
     "h1": "Asesoría en transformación digital en Valencia",
-    "card": "¿Papel, hojas sueltas y tareas repetidas? Hoja de ruta por fases para digitalizar tu empresa.",
+    "card": "¿Papel, hojas sueltas y tareas repetidas? Plan por fases para la digitalización de tu empresa.",
     "answer": [
-      "¿Tu empresa funciona con hojas sueltas, correos reenviados y tareas repetidas a mano? Consigues una revisión de tus procesos y una hoja de ruta por fases, para digitalizar primero lo que más tiempo te ahorra.",
+      "¿Tu empresa funciona con hojas sueltas, correos reenviados y tareas repetidas a mano? Consigues una revisión de tus procesos y un plan de digitalización por fases, para empezar por lo que más tiempo te ahorra.",
       "El alcance y el precio se fijan por escrito antes de empezar."
     ],
-    "forWho": "Pymes de Valencia que quieren ordenar ventas, administración o atención al cliente antes de comprar más programas.",
+    "forWho": "Pymes y negocios locales de Valencia que quieren digitalizar ventas, administración o atención al cliente antes de comprar más programas. Por ejemplo, restaurantes, hoteles, comercios y asesorías.",
     "includes": [
       [
-        "Mapa de procesos",
+        "Mapa de procesos empresariales",
         "Cómo entra un cliente, cómo se atiende y cómo se factura, paso a paso."
       ],
       [
@@ -705,7 +705,7 @@ export const SERVICES = [
         "Qué conservar, qué conectar y qué sustituir, según tu forma de trabajar."
       ],
       [
-        "Hoja de ruta por fases",
+        "Plan de digitalización por fases",
         "Cada fase con su objetivo, su esfuerzo y su forma de comprobarlo."
       ],
       [
@@ -715,13 +715,25 @@ export const SERVICES = [
     ],
     "deliverables": [
       "Mapa de tus procesos actuales",
-      "Hoja de ruta por escrito",
+      "Plan de digitalización por escrito",
       "Criterios para comprobar cada fase"
     ],
     "faq": [
       [
+        "¿Qué diferencia hay entre digitalización y transformación digital?",
+        "La digitalización pasa a formato digital una tarea concreta, como presupuestos, pedidos o partes de trabajo. La transformación digital cambia además la forma de trabajar y de vender. En una pyme se suele empezar por digitalizar uno o dos procesos y ampliar a partir de ahí."
+      ],
+      [
         "¿Por dónde empieza una transformación digital?",
         "Por los procesos, antes que por los programas. Se anota qué tareas se repiten y dónde se pierde información, y se elige una primera mejora pequeña y comprobable."
+      ],
+      [
+        "¿Qué incluye un plan de digitalización para una pyme?",
+        "Incluye el mapa de los procesos actuales, las mejoras ordenadas por fases, las herramientas que se conservan o se cambian y la forma de comprobar cada fase. Recibes el plan por escrito y lo puedes ejecutar con tu equipo o con tu proveedor actual."
+      ],
+      [
+        "¿Qué procesos de una empresa conviene digitalizar primero?",
+        "Primero los que se repiten a diario y pierden información: presupuestos, pedidos, facturación, citas y seguimiento de clientes. Son buenos ejemplos de digitalización en empresas porque el ahorro se nota pronto y se comprueba fácilmente."
       ],
       [
         "¿Cuánto cuesta digitalizar una pyme?",
