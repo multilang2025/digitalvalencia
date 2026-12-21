@@ -57,7 +57,7 @@ export const GUIDES = {
         ['¿Qué diferencia hay entre SEO local y SEO general?', 'El SEO local trabaja la ficha de Google Business Profile, las reseñas y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti; el SEO general trabaja la visibilidad de tu web en todas las búsquedas.'],
         ['¿Por dónde empiezo?', 'Por verificar tu ficha y completarla. Es la base sobre la que se apoyan las reseñas y las páginas locales.'],
       ],
-      related: [['/guias/seo/google-business-profile/', 'Google Business Profile: optimiza tu ficha', 'Paso a paso, con las recomendaciones de Google.'], ['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'SEO local, técnico y de contenidos, con informe mensual.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.']],
+      related: [['/guias/seo/google-business-profile/', 'Google Business Profile: optimiza tu ficha', 'Paso a paso, con las recomendaciones de Google.'], ['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'SEO local, técnico y de contenidos, con informe mensual.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.'], ['/guias/marketing/marca-blanca/', 'Marca blanca o trato directo', 'Quién hace de verdad el trabajo que contratas.']],
       service: ['/servicios/seo-valencia/', 'Ver el servicio de SEO'],
     },
     en: {
@@ -297,3 +297,30 @@ export const GUIDES = {
 }
 
 export const GUIDE_KEYS = Object.keys(GUIDES)
+
+// ES only: white-label queries, answered from the end client's side (the offer is for direct clients).
+GUIDES['marca-blanca'] = {
+  es: {
+    path: '/guias/marketing/marca-blanca/',
+    title: 'Marketing digital marca blanca en Valencia: trata directo',
+    description: 'Qué es el marketing digital marca blanca en Valencia, qué cambia para tu empresa y cómo hablar directo con quien hace el trabajo.',
+    h1: 'Marketing digital marca blanca en Valencia: ¿o mejor tratar directo?',
+    answer: '¿Pides un cambio en tu web o en tus campañas y la respuesta tarda días en volver? Puede que haya un intermediario. La marca blanca es un trabajo que hace un proveedor y que otra agencia vende con su propio nombre. Para tu empresa, el trato directo significa hablar con quien ejecuta.',
+    sections: [
+      { h2: 'Qué significa marketing digital marca blanca para tu empresa', intro: 'Contratas a una agencia, y esa agencia subcontrata el SEO, la web o los anuncios a un tercero. Tú ves una sola marca, aunque el trabajo lo haga otra persona.', note: 'El modelo sirve a agencias que quieren ampliar su catálogo sin crecer en plantilla. Si eres el cliente final, conviene saber quién toca tu web, tus cuentas y tus datos.' },
+      { h2: 'Qué ganas al trabajar directo con quien hace el trabajo', items: [['Respuestas sin relevos', 'Explicas tu negocio una vez y la persona que te escucha es la que trabaja en él.'], ['Un presupuesto más claro', 'Cada intermediario añade su margen. En directo, pagas por el trabajo y lo ves descrito por escrito.'], ['Control de tus cuentas', 'Pide que Google Ads, Analytics y tu Perfil de Empresa estén a tu nombre, con quien sea que trabajes.']] },
+      { h2: 'Preguntas para saber quién hará tu trabajo', steps: ['¿Quién ejecuta el SEO, la web y los anuncios?', '¿Puedo hablar con esa persona?', '¿A nombre de quién quedan las cuentas, el dominio y los contenidos?', '¿Qué informe recibo y cada cuánto?', '¿Cómo y con qué preaviso puedo terminar?'] },
+      { h2: 'Cómo es el trato directo en Digital Valencia', intro: 'El servicio está pensado para empresas que contratan sin intermediarios. Empiezas con una auditoría gratuita de 20 minutos y recibes el alcance por escrito, ordenado por valor.', note: 'Cada mes te llega un informe con lo hecho, los resultados y lo siguiente. Vas mes a mes, sin permanencia, con 30 días de preaviso. ¿Eres una agencia y buscas un proveedor de marca blanca? Aquí la prioridad es el cliente directo, así que ese formato queda fuera de la oferta.' },
+    ],
+    mistakesTitle: 'Errores al contratar con intermediarios de por medio',
+    mistakes: ['Firmar sin saber quién ejecuta el trabajo.', 'Dejar el dominio o las cuentas a nombre del proveedor.', 'Aceptar un presupuesto sin el detalle de lo que incluye.', 'Quedarte sin informe que explique lo hecho cada mes.'],
+    faqTitle: 'Marca blanca y trato directo: tus preguntas, resueltas',
+    faq: [
+      ['¿Qué es el marketing digital de marca blanca?', 'Es un servicio que un proveedor realiza y otra empresa vende con su nombre. Lo usan agencias para ofrecer SEO, diseño web o publicidad sin tener ese equipo en plantilla. El cliente final suele tratar solo con la agencia que le factura.'],
+      ['¿Cómo sé si mi agencia subcontrata el trabajo?', 'Sí se puede saber, preguntándolo. Pide el nombre de quién ejecuta cada tarea y una reunión con esa persona. Subcontratar es legítimo, siempre que tengas claro quién accede a tus cuentas y a tus datos y quién responde de los resultados.'],
+      ['¿Se ofrece marca blanca a otras agencias?', 'No. La oferta se dirige a empresas que quieren contratar directamente. Si tu negocio está en Valencia y necesitas SEO, web o campañas, puedes pedir presupuesto y hablar de tu caso.'],
+    ],
+    related: [['/servicios/', 'Servicios para tu empresa', 'SEO, web, Google Ads, analítica e IA.'], ['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 €.'], ['/guias/seo/google-business-profile/', 'Google Business Profile: optimiza tu ficha', 'Para que la ficha quede a tu nombre y completa.']],
+    service: ['/presupuesto/', 'Pide tu auditoría gratuita'],
+  },
+}
