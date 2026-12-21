@@ -39,6 +39,6 @@ export function altPath(pathname) {
 
 // metadata.alternates for a page, given its Spanish path (always the first element of a pair).
 export function hreflang(esPath) {
-  const en = PAIRS.find((p) => p[0] === esPath)[1]
-  return { 'es-ES': esPath, en, 'x-default': esPath }
+  const en = PAIRS.find((p) => p[0] === esPath)?.[1]
+  return { 'es-ES': esPath, ...(en && { en }), 'x-default': esPath }
 }

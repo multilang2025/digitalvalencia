@@ -618,6 +618,220 @@ export const SERVICES = [
     "caseNames": [],
     "noPricing": true
   },
+  {
+    "slug": "consultoria-marketing-digital-valencia",
+    "short": "Consultoría de marketing",
+    "mainKeyword": "consultor marketing digital valencia",
+    "title": "Consultor de marketing digital en Valencia: qué hacer primero",
+    "description": "Consultoría de marketing digital en Valencia: diagnóstico de canales, prioridades, presupuesto e indicadores, con un plan por escrito.",
+    "h1": "Consultoría de marketing digital en Valencia",
+    "card": "¿Inviertes en marketing sin saber qué trae clientes? Diagnóstico y plan por escrito.",
+    "answer": [
+      "¿Haces acciones de marketing y no sabes cuál trae clientes? Consigues un diagnóstico de tus canales, un orden de prioridades y un plan que tu equipo o tu proveedor puede ejecutar.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Empresas y autónomos de Valencia que ya invierten en marketing, o van a empezar, y necesitan decidir qué hacer primero.",
+    "includes": [
+      [
+        "Diagnóstico",
+        "Qué canales traen consultas, cuáles gastan sin devolver y dónde se pierden los contactos."
+      ],
+      [
+        "Prioridades y presupuesto",
+        "Un orden de trabajo según el esfuerzo y el valor de cada acción."
+      ],
+      [
+        "Indicadores",
+        "Pocas cifras, ligadas a consultas y ventas, para seguir el avance."
+      ],
+      [
+        "Seguimiento",
+        "Revisiones periódicas para ajustar el plan con datos."
+      ]
+    ],
+    "deliverables": [
+      "Informe de diagnóstico",
+      "Plan por escrito con prioridades y presupuesto",
+      "Cuadro de indicadores"
+    ],
+    "faq": [
+      [
+        "¿Qué hace un consultor de marketing digital?",
+        "Revisa cómo consigues clientes, decide contigo qué canales merecen inversión y deja un plan con prioridades e indicadores. La ejecución puede hacerla tu equipo o quedar incluida en el alcance."
+      ],
+      [
+        "¿Cuánto cuesta una consultoría de marketing?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ],
+      [
+        "¿Sirve si ya tengo una agencia?",
+        "Sí. El diagnóstico da una segunda lectura de lo que se está haciendo y de cómo se mide, con recomendaciones que puedes trasladar a tu proveedor."
+      ],
+      [
+        "¿Qué tengo que preparar?",
+        "Acceso de lectura a tu analítica y a tus cuentas publicitarias, si las tienes, y una idea de qué clientes quieres conseguir."
+      ]
+    ],
+    "related": [
+      "seo-valencia",
+      "analitica-web-valencia",
+      "google-ads-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Pedir la auditoría gratuita",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "consultoria-transformacion-digital",
+    "short": "Transformación digital",
+    "mainKeyword": "asesoría en transformación digital valencia",
+    "title": "Transformación digital para pymes: asesoría en Valencia",
+    "description": "Asesoría en transformación digital en Valencia: revisión de procesos y herramientas, hoja de ruta por fases y acompañamiento del equipo.",
+    "h1": "Asesoría en transformación digital en Valencia",
+    "card": "¿Papel, hojas sueltas y tareas repetidas? Hoja de ruta por fases para digitalizar tu empresa.",
+    "answer": [
+      "¿Tu empresa funciona con hojas sueltas, correos reenviados y tareas repetidas a mano? Consigues una revisión de tus procesos y una hoja de ruta por fases, para digitalizar primero lo que más tiempo te ahorra.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Pymes de Valencia que quieren ordenar ventas, administración o atención al cliente antes de comprar más programas.",
+    "includes": [
+      [
+        "Mapa de procesos",
+        "Cómo entra un cliente, cómo se atiende y cómo se factura, paso a paso."
+      ],
+      [
+        "Elección de herramientas",
+        "Qué conservar, qué conectar y qué sustituir, según tu forma de trabajar."
+      ],
+      [
+        "Hoja de ruta por fases",
+        "Cada fase con su objetivo, su esfuerzo y su forma de comprobarlo."
+      ],
+      [
+        "Acompañamiento",
+        "Formación del equipo y revisión de cada fase."
+      ]
+    ],
+    "deliverables": [
+      "Mapa de tus procesos actuales",
+      "Hoja de ruta por escrito",
+      "Criterios para comprobar cada fase"
+    ],
+    "faq": [
+      [
+        "¿Por dónde empieza una transformación digital?",
+        "Por los procesos, antes que por los programas. Se anota qué tareas se repiten y dónde se pierde información, y se elige una primera mejora pequeña y comprobable."
+      ],
+      [
+        "¿Cuánto cuesta digitalizar una pyme?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ],
+      [
+        "¿Tengo que cambiar todos mis programas?",
+        "No necesariamente. Muchas veces basta con conectar lo que ya usas. La hoja de ruta indica qué conviene conservar y qué sustituir."
+      ],
+      [
+        "¿Hay ayudas para digitalizarse?",
+        "Cambian según la convocatoria. La guía de ayudas de esta web recoge las revisadas y su estado."
+      ]
+    ],
+    "related": [
+      "automatizacion-de-procesos",
+      "odoo-valencia",
+      "consultoria-ia-valencia"
+    ],
+    "ctaService": "ia",
+    "ctaLabel": "Pedir una primera revisión",
+    "way": [
+      [
+        "search",
+        "Primera conversación",
+        "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
+      ],
+      [
+        "doc",
+        "Alcance y precio por escrito",
+        "Recibes entregables, plazos y precio antes de empezar."
+      ],
+      [
+        "check",
+        "Ejecución y revisión",
+        "Ves el avance y apruebas antes de publicar."
+      ],
+      [
+        "send",
+        "Entrega y relevo",
+        "Recibes los accesos y las instrucciones para tu equipo."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "agencia-publicidad-valencia",
+    "short": "Publicidad online",
+    "mainKeyword": "agencia de publicidad en valencia",
+    "title": "Agencia de publicidad en Valencia: campañas online medibles",
+    "description": "Publicidad online en Valencia: campañas en Google (búsqueda, display y YouTube), anuncios, páginas de destino y medición de consultas.",
+    "h1": "Agencia de publicidad online en Valencia",
+    "card": "¿Anuncios que gastan y no traen llamadas? Campañas en Google con consultas medidas.",
+    "answer": [
+      "¿Pagas anuncios y no sabes cuántas llamadas o formularios traen? Consigues campañas en Google (búsqueda, display y YouTube) con mensajes claros, páginas de destino y cada consulta medida.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Negocios de Valencia que quieren captar clientes con publicidad online y ver qué devuelve cada euro.",
+    "includes": [
+      [
+        "Plan de campaña",
+        "Objetivo, público, zona y presupuesto antes de activar nada."
+      ],
+      [
+        "Anuncios",
+        "Textos y piezas adaptados a cada formato de Google."
+      ],
+      [
+        "Páginas de destino",
+        "Una página clara para cada oferta, con un contacto fácil."
+      ],
+      [
+        "Medición",
+        "Formularios, llamadas y ventas registrados para decidir dónde invertir."
+      ]
+    ],
+    "deliverables": [
+      "Plan de campaña por escrito",
+      "Campañas configuradas en tu cuenta",
+      "Informe de gasto y consultas"
+    ],
+    "faq": [
+      [
+        "¿Qué incluye el servicio de publicidad?",
+        "Campañas en Google: búsqueda, display y YouTube, con sus anuncios, páginas de destino y medición de consultas."
+      ],
+      [
+        "¿Cuánto hay que invertir en anuncios?",
+        "Depende de tu sector, tu zona y tu objetivo. El presupuesto de anuncios se paga a la plataforma, aparte del trabajo, y se acuerda antes de empezar."
+      ],
+      [
+        "¿La cuenta queda a mi nombre?",
+        "Sí, así conservas el historial y el control. Los accesos se definen al inicio."
+      ],
+      [
+        "¿Cuándo se ven resultados?",
+        "Los anuncios pueden traer visitas desde que se aprueban. Afinar palabras, mensajes y presupuesto lleva varias semanas de datos."
+      ]
+    ],
+    "related": [
+      "google-ads-valencia",
+      "analitica-web-valencia",
+      "diseno-web-valencia"
+    ],
+    "ctaService": "ads",
+    "ctaLabel": "Pedir una propuesta de campaña",
+    "caseNames": [],
+    "noPricing": true
+  },
 ]
 
 export const bySlug = (slug) => SERVICES.find((s) => s.slug === slug)

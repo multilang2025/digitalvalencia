@@ -62,6 +62,9 @@ Two pages must never target the same head term. Current map (change it here firs
 | `/servicios/desarrollo-software-a-medida-valencia/` | desarrollo de software a medida valencia | |
 | `/servicios/diseno-web-valencia/` | diseño web Valencia | The pricing page keeps "precio página web". |
 | `/servicios/odoo-valencia/` | Odoo Valencia | |
+| `/servicios/consultoria-marketing-digital-valencia/` | consultor marketing digital valencia | ES only |
+| `/servicios/consultoria-transformacion-digital/` | asesoría en transformación digital valencia | ES only |
+| `/servicios/agencia-publicidad-valencia/` | agencia de publicidad en valencia | ES only |
 | `/precios/...` | precio SEO / precio página web Valencia | |
 Check before every new page: grep the title, H1 and anchors for the head term of another row.
 
