@@ -647,3 +647,21 @@ html, body { overflow-x: clip; }
   .hero .lead { font-size: 16px; line-height: 24px; }
   main .crumbs + .section ~ .section .grid-3 > .card-link { padding: 16px; }
 }
+
+/* Footer: brand, action and contact on top, then four link columns */
+.footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--g-xl); padding-bottom: var(--g-xl); margin-bottom: var(--g-xl); border-bottom: 1px solid rgb(255 255 255 / 0.14); }
+.site-footer .logo { color: var(--footer-fg-strong); margin-bottom: var(--g-md); }
+.site-footer .logo:hover { text-decoration: none; }
+.footer-pitch { max-width: 42ch; margin: 0; }
+.site-footer .footer-pitch a { color: var(--footer-fg-strong); font-weight: 700; }
+.footer-actions { display: flex; flex-direction: column; align-items: flex-start; gap: var(--g-md); }
+.site-footer a.btn-accent { color: var(--cta-text); --cta-bg: #FFFFFF; --cta-text: #160E26; --cta-hover: #E9DEFF; }
+.site-footer a.btn-accent:hover { color: var(--cta-text); text-decoration: none; }
+.site-footer .footer-contact { display: flex; flex-wrap: wrap; gap: var(--g-sm) var(--g-lg); }
+.footer-contact a { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; }
+.footer-contact svg { color: var(--amber); }
+.footer-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--g-lg); }
+.footer-cols h4 { font-family: var(--font-mono), ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber); }
+.footer-legal { gap: var(--g-md); }
+@media (max-width: 1023px) { .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .footer-cols { gap: var(--g-lg) var(--g-md); } .footer-cols li { line-height: 18px; margin-bottom: 12px; } }
