@@ -23,8 +23,8 @@ You are collecting **source-of-truth data** for digitalvalencia.com. You do not 
 |---|---|---|---|
 | B1 | [B1-agencias-manus.md](B1-agencias-manus.md) | Manus (browsing, list building) | cancelled (2026-12-20: no directory; competitor data stays private, never in this repo) |
 | B2 | [B2-precios-chatgpt.md](B2-precios-chatgpt.md) | Deep research | done (2026-12-18, 18 rows) |
-| B3 | [B3-ayudas-chatgpt.md](B3-ayudas-chatgpt.md) | Deep research | needs fix (investigación parcial; ver B3_2026-12-18_method.md) |
-| B4 | [B4-ecosistema-startups-manus.md](B4-ecosistema-startups-manus.md) | Manus | needs fix (falta PDF oficial; ver B4_2026-12-18_method.md) |
+| B3 | [B3-ayudas-chatgpt.md](B3-ayudas-chatgpt.md) | Deep research | done (2026-12-18, 8 rows; todas cerradas, sin ayuda abierta confirmada) |
+| B4 | [B4-ecosistema-startups-manus.md](B4-ecosistema-startups-manus.md) | Manus | done (2026-12-18, 15 rows) |
 | B5 | [B5-legal-web-chatgpt.md](B5-legal-web-chatgpt.md) | Deep research | done (2026-12-18, 12 rows) |
 | B6 | [B6-ia-pymes-chatgpt.md](B6-ia-pymes-chatgpt.md) | Deep research | done (2026-12-18, 11 rows) |
 | B7 | [B7-formacion-manus.md](B7-formacion-manus.md) | Manus | done (2026-12-18, 13 rows) |

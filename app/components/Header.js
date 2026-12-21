@@ -2,14 +2,16 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import dynamic from 'next/dynamic'
 import { usePathname } from 'next/navigation'
 import { Menu, X, FileText, Globe, ChevronDown, Phone, MessageCircle } from 'lucide-react'
 import Logo from './Logo'
 import Cta from './Cta'
-import { SERVICE_ICONS } from './ServiceIcon'
-import { NAV_SERVICES } from '../data/nav-services'
 import { OWNER } from '../data/legal'
 import { langOf, altPath } from '../data/i18n'
+
+// Loaded when the submenu opens: its duotone icons are heavy and most visits never need them.
+const DrawerServices = dynamic(() => import('./DrawerServices'))
 
 export const NAV = {
   es: [
@@ -47,7 +49,6 @@ export default function Header() {
   const lang = langOf(pathname)
   const t = T[lang]
   const nav = NAV[lang]
-  const services = NAV_SERVICES[lang]
   const [open, setOpen] = useState(false)
   const [sub, setSub] = useState(false)
 
@@ -102,10 +103,7 @@ export default function Header() {
               </button>
               {sub && (
                 <div className="drawer-sub">
-                  {services.map(([href, label, slug]) => {
-                    const Glyph = SERVICE_ICONS[slug]
-                    return <Link key={href} href={href}>{Glyph && <Glyph size={22} weight="duotone" aria-hidden="true" />}<span>{label}</span></Link>
-                  })}
+                  <DrawerServices lang={lang} />
                   <Link href={n.href} className="drawer-all"><span>{t.all}</span></Link>
                 </div>
               )}

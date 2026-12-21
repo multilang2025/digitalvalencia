@@ -832,6 +832,432 @@ export const SERVICES = [
     "caseNames": [],
     "noPricing": true
   },
+  {
+    "slug": "tienda-online-valencia",
+    "short": "Tienda online",
+    "mainKeyword": "empresa ecommerce valencia",
+    "title": "Tienda online en Valencia: diseño y puesta en marcha",
+    "description": "Creación de tiendas online en Valencia: catálogo, pagos, envíos, textos legales, SEO de base y medición de ventas, con precio por escrito.",
+    "h1": "Tiendas online y ecommerce en Valencia",
+    "card": "¿Vendes en local o por mensajes? Tienda online con pagos, envíos y medición.",
+    "answer": [
+      "¿Vendes en tienda o por mensajes y quieres cobrar también por internet? Consigues una tienda online fácil de gestionar, con pagos, envíos y una ficha clara para cada producto.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Comercios, fabricantes y marcas de Valencia que quieren vender en internet o renovar una tienda que cuesta mantener.",
+    "includes": [
+      [
+        "Catálogo",
+        "Categorías y fichas pensadas para encontrar y comparar."
+      ],
+      [
+        "Pagos y envíos",
+        "Métodos de cobro, zonas, tarifas e impuestos configurados."
+      ],
+      [
+        "SEO de base",
+        "Títulos, datos estructurados y redirecciones desde la tienda anterior."
+      ],
+      [
+        "Medición",
+        "Ventas y abandonos registrados para saber qué mejorar."
+      ]
+    ],
+    "deliverables": [
+      "Alcance y precio por escrito",
+      "Tienda publicada y probada con pedidos de prueba",
+      "Guía para gestionar productos y pedidos"
+    ],
+    "faq": [
+      [
+        "¿Cuánto cuesta una tienda online?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ],
+      [
+        "¿Podré gestionar los productos yo?",
+        "Sí. Recibes accesos e instrucciones para añadir productos, cambiar precios y revisar pedidos."
+      ],
+      [
+        "¿Se puede conectar con mi gestión?",
+        "Depende del programa que uses. Se comprueba al definir el alcance, también si trabajas con Odoo."
+      ],
+      [
+        "¿Qué textos legales necesita?",
+        "Aviso legal, privacidad, cookies y condiciones de venta. Conviene que tu asesoría revise las condiciones antes de publicar."
+      ]
+    ],
+    "related": [
+      "diseno-web-valencia",
+      "odoo-valencia",
+      "google-ads-valencia"
+    ],
+    "ctaService": "web",
+    "ctaLabel": "Pedir presupuesto para tu tienda",
+    "way": [
+      [
+        "search",
+        "Primera conversación",
+        "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
+      ],
+      [
+        "doc",
+        "Alcance y precio por escrito",
+        "Recibes entregables, plazos y precio antes de empezar."
+      ],
+      [
+        "check",
+        "Ejecución y revisión",
+        "Ves el avance y apruebas antes de publicar."
+      ],
+      [
+        "send",
+        "Entrega y relevo",
+        "Recibes los accesos y las instrucciones para tu equipo."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "redes-sociales-valencia",
+    "short": "Redes sociales",
+    "mainKeyword": "agencia redes sociales valencia",
+    "title": "Agencia de redes sociales en Valencia: contenidos con criterio",
+    "description": "Gestión de redes sociales en Valencia: plan de contenidos, publicaciones, respuesta a mensajes e informe mensual.",
+    "h1": "Gestión de redes sociales en Valencia",
+    "card": "¿Perfiles parados? Plan de contenidos, publicaciones e informe mensual.",
+    "answer": [
+      "¿Tus perfiles llevan semanas parados o publicas sin saber para qué? Consigues un plan de contenidos con sentido comercial, publicaciones constantes e informe mensual.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Negocios de Valencia que quieren mantener sus redes activas sin dedicarles las tardes.",
+    "includes": [
+      [
+        "Plan de contenidos",
+        "Temas, formatos y calendario según lo que vendes."
+      ],
+      [
+        "Publicaciones",
+        "Textos y piezas preparados para tu aprobación."
+      ],
+      [
+        "Comunidad",
+        "Criterios de respuesta a comentarios y mensajes."
+      ],
+      [
+        "Informe",
+        "Qué se publicó, qué funcionó y qué cambia el mes siguiente."
+      ]
+    ],
+    "deliverables": [
+      "Calendario de contenidos",
+      "Publicaciones aprobadas y programadas",
+      "Informe mensual"
+    ],
+    "faq": [
+      [
+        "¿En qué redes conviene estar?",
+        "En las que usa tu cliente. Es preferible cuidar una o dos que abrir perfiles que quedan vacíos."
+      ],
+      [
+        "¿Cuánto cuesta un community manager?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ],
+      [
+        "¿Apruebo las publicaciones antes de salir?",
+        "Sí. Recibes el calendario y las piezas con antelación para revisarlas."
+      ],
+      [
+        "¿Incluye publicidad en redes?",
+        "No. Este servicio cubre contenidos y gestión de perfiles."
+      ]
+    ],
+    "related": [
+      "seo-local-valencia",
+      "diseno-web-valencia",
+      "analitica-web-valencia"
+    ],
+    "ctaService": "redes",
+    "ctaLabel": "Pedir una propuesta de redes",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "generacion-leads-valencia",
+    "short": "Generación de leads",
+    "mainKeyword": "captación de leads valencia",
+    "title": "Captación de leads en Valencia para empresas B2B",
+    "description": "Generación de leads en Valencia: oferta, páginas de captación, formularios, seguimiento de contactos y medición hasta la venta.",
+    "h1": "Generación de leads para empresas de Valencia",
+    "card": "¿Pocas consultas o poco cualificadas? Captación, formularios y seguimiento en un mismo plan.",
+    "answer": [
+      "¿Llegan pocas consultas, o muchas que no compran? Consigues un sistema de captación con una oferta clara, páginas y formularios que filtran, y seguimiento de cada contacto.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Empresas de servicios y B2B de Valencia que venden mediante reunión, visita o presupuesto.",
+    "includes": [
+      [
+        "Cliente y oferta",
+        "A quién quieres atraer y qué le propones para que escriba."
+      ],
+      [
+        "Páginas y formularios",
+        "Cada vía de entrada con las preguntas que ayudan a cualificar."
+      ],
+      [
+        "Canales",
+        "Búsqueda, anuncios, contenidos o correo, según dónde está tu cliente."
+      ],
+      [
+        "Seguimiento",
+        "Registro de cada contacto para saber cuál acaba en venta."
+      ]
+    ],
+    "deliverables": [
+      "Plan de captación por escrito",
+      "Páginas y formularios publicados",
+      "Informe de contactos por canal"
+    ],
+    "faq": [
+      [
+        "¿Qué es un lead cualificado?",
+        "Un contacto que encaja con tu cliente ideal y tiene una necesidad que puedes resolver. Los criterios se acuerdan contigo antes de empezar."
+      ],
+      [
+        "¿Garantizas un número de contactos?",
+        "No. Depende del mercado, la oferta y la inversión. Se miden los contactos y su calidad para ajustar el plan cada mes."
+      ],
+      [
+        "¿Sirve para vender a empresas?",
+        "Sí. En B2B pesan la búsqueda, los contenidos útiles y un seguimiento ordenado, porque la decisión tarda más."
+      ],
+      [
+        "¿Cuánto cuesta?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ]
+    ],
+    "related": [
+      "google-ads-valencia",
+      "seo-valencia",
+      "analitica-web-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Pedir un plan de captación",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "branding-valencia",
+    "short": "Branding",
+    "mainKeyword": "agencia branding valencia",
+    "title": "Agencia de branding en Valencia: una marca que se reconoce",
+    "description": "Branding en Valencia: posicionamiento, mensaje, identidad visual básica y guía de uso para que tu marca se vea y suene igual en todas partes.",
+    "h1": "Branding e identidad de marca en Valencia",
+    "card": "¿Tu marca se ve distinta en cada sitio? Mensaje, identidad y guía de uso.",
+    "answer": [
+      "¿Tu web, tus redes y tus presupuestos parecen de empresas distintas? Consigues un mensaje claro, una identidad visual coherente y una guía para aplicarla.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Negocios de Valencia que arrancan una marca o quieren ordenar la que ya tienen.",
+    "includes": [
+      [
+        "Posicionamiento",
+        "Para quién eres, qué resuelves y por qué elegirte."
+      ],
+      [
+        "Mensaje",
+        "Tono, argumentos y frases base para tus textos."
+      ],
+      [
+        "Identidad visual",
+        "Colores, tipografías y uso del logotipo."
+      ],
+      [
+        "Guía de marca",
+        "Un documento corto que cualquiera de tu equipo puede seguir."
+      ]
+    ],
+    "deliverables": [
+      "Documento de posicionamiento y mensaje",
+      "Identidad visual básica",
+      "Guía de uso de la marca"
+    ],
+    "faq": [
+      [
+        "¿Branding es lo mismo que un logotipo?",
+        "No. El logotipo es una pieza. El branding define qué dice tu marca, cómo se ve y cómo se aplica en cada soporte."
+      ],
+      [
+        "¿Tengo que cambiar de logotipo?",
+        "No siempre. Si el actual funciona, se conserva y se ordena el resto de la identidad a su alrededor."
+      ],
+      [
+        "¿Cuánto cuesta un proyecto de branding?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ],
+      [
+        "¿Qué necesito aportar?",
+        "Ejemplos de lo que usas hoy, tus clientes habituales y lo que quieres que recuerden de ti."
+      ]
+    ],
+    "related": [
+      "diseno-web-valencia",
+      "seo-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Pedir presupuesto de marca",
+    "way": [
+      [
+        "search",
+        "Primera conversación",
+        "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
+      ],
+      [
+        "doc",
+        "Alcance y precio por escrito",
+        "Recibes entregables, plazos y precio antes de empezar."
+      ],
+      [
+        "check",
+        "Ejecución y revisión",
+        "Ves el avance y apruebas antes de publicar."
+      ],
+      [
+        "send",
+        "Entrega y relevo",
+        "Recibes los accesos y las instrucciones para tu equipo."
+      ]
+    ],
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "marketing-contenidos-valencia",
+    "short": "Marketing de contenidos",
+    "mainKeyword": "marketing de contenidos valencia",
+    "title": "Marketing de contenidos en Valencia: textos que traen consultas",
+    "description": "Creación de contenidos en Valencia: investigación de búsquedas, calendario, redacción, publicación e informe de visitas y consultas.",
+    "h1": "Marketing de contenidos en Valencia",
+    "card": "¿Un blog parado o que nadie lee? Temas elegidos por lo que busca tu cliente.",
+    "answer": [
+      "¿Tienes un blog parado, o artículos que nadie encuentra? Consigues contenidos elegidos según lo que busca tu cliente, revisados contigo y enlazados con tus servicios.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Empresas de Valencia que venden un servicio que el cliente investiga antes de contratar.",
+    "includes": [
+      [
+        "Investigación",
+        "Preguntas y búsquedas reales de tu cliente."
+      ],
+      [
+        "Calendario",
+        "Qué publicar, en qué orden y para qué página."
+      ],
+      [
+        "Redacción y revisión",
+        "Textos con datos comprobados y tu conocimiento del oficio."
+      ],
+      [
+        "Medición",
+        "Visitas y consultas que llegan desde cada texto."
+      ]
+    ],
+    "deliverables": [
+      "Calendario editorial",
+      "Textos publicados y enlazados",
+      "Informe mensual"
+    ],
+    "faq": [
+      [
+        "¿Cada cuánto conviene publicar?",
+        "Con un ritmo que puedas sostener. Pocas piezas útiles y bien enlazadas sirven más que muchas sin propósito."
+      ],
+      [
+        "¿Quién aporta el conocimiento del sector?",
+        "Tú explicas tu oficio en conversaciones cortas y el texto se prepara a partir de ahí, para tu aprobación."
+      ],
+      [
+        "¿Se usa inteligencia artificial?",
+        "Puede usarse como apoyo. Cada dato se comprueba y cada texto se revisa antes de publicar."
+      ],
+      [
+        "¿Cuánto cuesta?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ]
+    ],
+    "related": [
+      "seo-valencia",
+      "seo-para-ia-geo",
+      "seo-tecnico"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Pedir un plan de contenidos",
+    "caseNames": [],
+    "noPricing": true
+  },
+  {
+    "slug": "email-marketing-valencia",
+    "short": "Email marketing",
+    "mainKeyword": "email marketing valencia",
+    "title": "Email marketing en Valencia: correos que tus clientes abren",
+    "description": "Email marketing en Valencia: lista con consentimiento, segmentos, campañas, automatizaciones y medición.",
+    "h1": "Email marketing para empresas de Valencia",
+    "card": "¿Contactos guardados y sin usar? Campañas y automatizaciones con consentimiento.",
+    "answer": [
+      "¿Tienes una lista de clientes a la que nunca escribes? Consigues campañas y correos automáticos que llegan con consentimiento, en el momento adecuado y con un motivo claro.",
+      "El alcance y el precio se fijan por escrito antes de empezar."
+    ],
+    "forWho": "Comercios y empresas de Valencia que quieren que un cliente vuelva o que un contacto avance.",
+    "includes": [
+      [
+        "Lista y consentimiento",
+        "Revisión de cómo se recogen los datos y cómo darse de baja."
+      ],
+      [
+        "Segmentos",
+        "Grupos según interés y relación con tu empresa."
+      ],
+      [
+        "Campañas y automatizaciones",
+        "Bienvenida, seguimiento y recordatorios."
+      ],
+      [
+        "Medición",
+        "Entregas, clics y ventas o consultas generadas."
+      ]
+    ],
+    "deliverables": [
+      "Calendario de envíos",
+      "Plantillas y automatizaciones configuradas",
+      "Informe de resultados"
+    ],
+    "faq": [
+      [
+        "¿Puedo escribir a cualquier contacto?",
+        "No. Para correo comercial necesitas consentimiento o una relación previa que lo permita, y ofrecer la baja en cada envío."
+      ],
+      [
+        "¿Qué herramienta se usa?",
+        "La que mejor encaje con tu volumen y con lo que ya tienes. La cuenta queda a tu nombre."
+      ],
+      [
+        "¿Sirve con una lista pequeña?",
+        "Sí. Una lista pequeña de clientes reales es un buen punto de partida."
+      ],
+      [
+        "¿Cuánto cuesta?",
+        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+      ]
+    ],
+    "related": [
+      "automatizacion-de-procesos",
+      "analitica-web-valencia"
+    ],
+    "ctaService": "otro",
+    "ctaLabel": "Pedir una propuesta de email",
+    "caseNames": [],
+    "noPricing": true
+  },
 ]
 
 export const bySlug = (slug) => SERVICES.find((s) => s.slug === slug)

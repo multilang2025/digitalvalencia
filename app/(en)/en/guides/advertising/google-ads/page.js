@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../../components/ui'
+import GuideImage from '../../../../../components/GuideImage'
 import Cta from '../../../../../components/Cta'
 import { hreflang } from '../../../../../data/i18n'
 
@@ -33,11 +34,12 @@ const FAQ = [
 export default function GoogleAdsEn() {
   return (
     <main>
-      <ArticleJsonLd headline={'Google Ads for businesses in Valencia: how it works and where to start'} description={'Practical Google Ads guide: campaign types, local targeting, bidding and measurement for businesses in Valencia.'} path={'/en/guides/advertising/google-ads/'} lang={'en'} />
+      <ArticleJsonLd headline={'Google Ads for businesses in Valencia: how it works and where to start'} description={'Practical Google Ads guide: campaign types, local targeting, bidding and measurement for businesses in Valencia.'} path={'/en/guides/advertising/google-ads/'} lang={'en'} image="/images/guides/google-ads.jpg" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Ads for businesses in Valencia: how it works and where to start</h1>
+          <GuideImage guide="google-ads" lang="en" />
           <AnswerBox updated="December 2026" label="Updated">
             <p>
               Google Ads (formerly Google AdWords) is Google's advertising platform: you show ads on the search engine, YouTube,

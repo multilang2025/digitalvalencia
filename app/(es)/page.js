@@ -51,7 +51,7 @@ export default function Home() {
     <main>
       {/* Hero */}
       <section className="home-hero">
-        <Image src={hero} alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" fill priority placeholder="blur" sizes="100vw" className="home-hero-photo" />
+        <Image src={hero} alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" fill preload fetchPriority="high" placeholder="blur" sizes="100vw" className="home-hero-photo" />
         <div className="home-hero-veil" aria-hidden="true" />
         <div className="container home-hero-grid">
           <div>
@@ -192,7 +192,7 @@ export default function Home() {
             ))}
           </div>
           <div className="resources-photo">
-            <Image src={hero} alt="" fill sizes="(max-width: 1023px) 100vw, 560px" />
+            <Image src={hero} alt="" fill loading="lazy" placeholder="blur" sizes="(max-width: 1023px) 100vw, 560px" />
           </div>
         </div>
       </section>
@@ -207,7 +207,7 @@ export default function Home() {
 
       {/* Contact */}
       <section className="home-contact">
-        <Image src={hero} alt="" fill sizes="100vw" className="home-hero-photo" />
+        <Image src={hero} alt="" fill loading="lazy" placeholder="blur" sizes="100vw" className="home-hero-photo" />
         <div className="home-hero-veil" aria-hidden="true" />
         <div className="container home-contact-grid">
           <h2>¿Hablamos de tu proyecto?</h2>

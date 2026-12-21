@@ -129,7 +129,7 @@ export default function Footer() {
         <nav className="footer-cols" aria-label={lang === 'en' ? 'Footer' : 'Pie de página'}>
           {cols.map((c) => (
             <div key={c.title}>
-              <h4>{c.title}</h4>
+              <p className="footer-title">{c.title}</p>
               <ul>
                 {c.links.map(([href, label]) => (
                   <li key={href}>

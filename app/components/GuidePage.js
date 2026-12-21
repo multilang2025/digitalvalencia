@@ -1,5 +1,7 @@
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from './ui'
 import Cta from './Cta'
+import GuideImage from './GuideImage'
+import { GUIDE_IMAGES } from '../data/guide-images'
 import { GUIDES } from '../data/guides'
 
 const T = {
@@ -13,11 +15,12 @@ export default function GuidePage({ guide, lang = 'es' }) {
   const t = T[lang]
   return (
     <main>
-      <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} />
+      <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} image={GUIDE_IMAGES[guide]?.src} />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs label={t.crumbs} items={[t.home, t.hub, ['', g.title.split(':')[0]]]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>{g.h1}</h1>
+          <GuideImage guide={guide} lang={lang} />
           <AnswerBox updated={t.updated} label={t.label}><p>{g.answer}</p></AnswerBox>
           {g.checked && <p className="source">{g.checked}</p>}
 

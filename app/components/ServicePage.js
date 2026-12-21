@@ -20,10 +20,11 @@ const GUIDE_FOR = {
   'analitica-web-valencia': ['Guía: Google Tag Manager, qué es y cómo configurarlo', 'Guide: Google Tag Manager, what it is and how to set it up', '/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
 }
 
+// includes / how / get / faq follow the service name ("SEO local: qué incluye"), so each H2 makes sense on its own to readers and AI assistants.
 const UI = {
   es: {
-    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'Qué incluye', how: 'Cómo es el proceso',
-    get: 'Qué recibes', cases: 'Casos reales', faq: 'Preguntas frecuentes', related: 'Servicios relacionados',
+    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'qué incluye', how: 'cómo es el proceso',
+    get: 'qué recibes', cases: 'Casos reales', faq: 'preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
     who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', homeHref: '/',
@@ -31,8 +32,8 @@ const UI = {
     more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y rangos de mercado para una web.', guidesLabel: 'Guías de marketing digital',
   },
   en: {
-    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'What is included', how: 'How the process works',
-    get: 'What you get', cases: 'Real cases', faq: 'Frequently asked questions', related: 'Related services',
+    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what is included', how: 'how the process works',
+    get: 'what you get', cases: 'Real cases', faq: 'frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
     who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', homeHref: '/en/',
@@ -101,7 +102,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>{u.includes}</h2>
+          <h2>{s.short}: {u.includes}</h2>
           <p className="muted" style={{ maxWidth: 720 }}>{s.forWho}</p>
           <div className="grid grid-3">
             {s.includes.map(([t, d]) => (
@@ -117,7 +118,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>{u.how}</h2>
+            <h2>{s.short}: {u.how}</h2>
             <ol className="timeline">
               {WAY.map(([icon, t, d]) => (
                 <li key={t}>
@@ -131,7 +132,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
             </ol>
           </div>
           <div>
-            <h2>{u.get}</h2>
+            <h2>{s.short}: {u.get}</h2>
             <ul className="check">{s.deliverables.map((d) => <li key={d}>{d}</li>)}</ul>
             <p className="small muted" style={{ marginTop: 16 }}>{u.who}</p>
           </div>
@@ -155,7 +156,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>{u.faq}</h2>
+            <h2>{s.short}: {u.faq}</h2>
             <Faq items={s.faq} />
           </div>
           <div className="stack">

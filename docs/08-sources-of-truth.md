@@ -53,6 +53,11 @@ Status legend: ✅ endpoint confirmed in official docs · 🔎 exists, exact end
 | **Meetup GraphQL API** (`api.meetup.com/gql-ext`, `keywordSearch` / `eventsSearch`) | OAuth2, 500 points/min | 🔑 needs an app + token → #paintpoint when we build the events feed |
 | **Eventbrite** | Public search API shut down (2019–20); only own-org events | ❌ for discovery; manual curation or organiser submissions |
 | **Luma**, community calendars (WordPress Valencia, Mautic Meetup València, AI Tinkerers Valencia, VDS) | Manual / organiser submission form | 🔎 |
+| **Club para la Innovación de la Comunitat Valenciana (CICV)** (clubinnovacioncv.com/eventos) | HTML, monthly check | ✅ own events only; skip Alicante/Castellón and members-only; dates sometimes conflict, confirm with the organiser |
+| **València Innovation Capital** (valenciainnovationcapital.com/program-category/evento/) | HTML, monthly check | ✅ city programme incl. La Harinera and Las Naves; skip family/culture items; the date is often only on the event page |
+| **Cámara Valencia** (camaravalencia.com/agenda-de-actividades) | HTML, monthly check; filters "IA & Digital Skills", "Marketing y Ventas" | ✅ best fit for SMEs (Tic Negocios sessions); many are online, mark the format |
+| **ITI – Instituto Tecnológico de Informática** (iti.es/eventos/) | RSS `iti.es/eventos/feed/`, or HTML | ✅ AI, data, cybersecurity; also lists events elsewhere in Spain, check the city |
+| **Feria Valencia** (feriavalencia.com/calendario-proximos-eventos/) | HTML, monthly check | ✅ trade-fair calendar; keep only digital, business and startup fairs |
 
 ## Scraping rules (cto + seo-content)
 1. Prefer API → open-data download → RSS → HTML scrape, in that order.

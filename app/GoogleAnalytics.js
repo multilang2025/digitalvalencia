@@ -6,6 +6,8 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
 // the env var never load any tag). Consent Mode v2 default (both denied) is set in
 // an inline script that runs before gtag.js itself, so no analytics_storage write
 // happens until ConsentBanner calls gtag('consent','update', ...).
+// gtag.js itself waits until the page has loaded (lazyOnload): it blocked the main thread for ~420 ms on phones.
+// Calls made before it arrives are kept in dataLayer and replayed.
 export default function GoogleAnalytics() {
   if (!GA_ID) return null
 
@@ -26,7 +28,7 @@ export default function GoogleAnalytics() {
       </Script>
       <Script
         src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-        strategy="afterInteractive"
+        strategy="lazyOnload"
       />
       <Script id="ga4-init" strategy="afterInteractive">
         {`

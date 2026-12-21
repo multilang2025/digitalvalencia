@@ -66,7 +66,8 @@ export default function HomeEn() {
             <Image
               src={hero}
               alt="City of Arts and Sciences in Valencia at sunset"
-              priority
+              preload
+              fetchPriority="high"
               placeholder="blur"
               sizes="(max-width: 1023px) 100vw, 600px"
             />

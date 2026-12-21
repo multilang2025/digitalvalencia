@@ -43,7 +43,7 @@ export default function StartupsValencia() {
           <div className="stack">
             {ORGS.map(([name, type, desc, url]) => (
               <div key={name} className="card">
-                <span className="chip" aria-pressed="false">{type}</span>
+                <span className="chip">{type}</span>
                 <p className="title-md" style={{ marginTop: 12 }}>{name}</p>
                 <p className="small muted">{desc}</p>
                 <a href={url} rel="noopener" target="_blank" className="small">Web oficial</a>

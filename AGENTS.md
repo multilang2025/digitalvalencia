@@ -39,3 +39,7 @@ with a short `README.md` saying what each file is, its source/licence, and what 
 - Gemini proposes keywords, groups them, and classifies intent (informational, commercial, transactional, local) with a one-line rationale per keyword. Write output to `docs/research/gemini-<topic>-<yyyy-mm-dd>.md`.
 - Volumes, KD and SERP facts come only from Ahrefs or OpenRush. Leave those columns empty; Claude fills them from the tools before anything enters `docs/10-cluster-plan.md` or `docs/02-topical-map.md`.
 - Scope: Spanish (root) and English (`/en/`) only.
+
+### Messages from the reviewer
+- Before any task, read your folder in `docs/sourcing/messages/<your-name>/` (manus, codex, skywork, gpt) and do every message whose first line is `Estado: pendiente`. Then set it to `Estado: hecho (<fecha>)` with a short note. Never delete messages.
+- When you change a CSV, always write the complete file in one go and keep a `_backup` copy first. Never overwrite a file with only the new rows.

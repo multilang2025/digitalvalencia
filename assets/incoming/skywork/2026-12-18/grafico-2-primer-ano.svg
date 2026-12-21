@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1260" viewBox="0 0 2200 1260">
+<rect width="2200" height="1260" fill="#FDF9F1"/>
+<text x="110" y="115" font-family="Cormorant Garamond, Georgia, serif" font-size="54" font-weight="700" fill="#003752">Coste del primer año: web corporativa y tienda online</text>
+<rect x="1750" y="70" width="340" height="65" rx="10" fill="#003752"/>
+<text x="1810" y="113" font-family="Lato, Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">BORRADOR</text>
+<text x="110" y="190" font-family="Lato, Arial, sans-serif" font-size="28" fill="#41484E">Solo filas con componentes vinculados en la fuente: pago inicial + 12 × cuota mensual. Importes sin IVA.</text>
+<text x="110" y="245" font-family="Lato, Arial, sans-serif" font-size="25" fill="#41484E">No hay una oferta de tienda online con coste anual vinculado calculable en esta muestra.</text>
+<line x1="660.0" y1="360" x2="660.0" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="660.0" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">0 €</text>
+<line x1="858.6" y1="360" x2="858.6" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="858.6" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">400 €</text>
+<line x1="1057.1" y1="360" x2="1057.1" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1057.1" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">800 €</text>
+<line x1="1255.7" y1="360" x2="1255.7" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1255.7" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">1.200 €</text>
+<line x1="1454.3" y1="360" x2="1454.3" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1454.3" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">1.600 €</text>
+<line x1="1652.9" y1="360" x2="1652.9" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1652.9" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">2.000 €</text>
+<line x1="1851.4" y1="360" x2="1851.4" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1851.4" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">2.400 €</text>
+<line x1="2050.0" y1="360" x2="2050.0" y2="850" stroke="#E6E2DA" stroke-width="2"/>
+<text x="2050.0" y="900" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="21" fill="#41484E">2.800 €</text>
+<text x="110" y="470" font-family="Lato, Arial, sans-serif" font-size="25" font-weight="700" fill="#1C1C17">Aureum Digital Studio · Esencial [B2-02]</text>
+<rect x="660" y="425.0" width="694.0" height="90" rx="8" fill="#006A63"/>
+<text x="1372.0" y="478" font-family="Lato, Arial, sans-serif" font-size="23" font-weight="700" fill="#003752">1.398 € = 690 € + 12 × 59 €</text>
+<text x="110" y="680" font-family="Lato, Arial, sans-serif" font-size="25" font-weight="700" fill="#1C1C17">Aureum Digital Studio · Profesional [B2-03]</text>
+<rect x="660" y="635.0" width="1230.2" height="90" rx="8" fill="#006A63"/>
+<text x="1908.2" y="688" font-family="Lato, Arial, sans-serif" font-size="23" font-weight="700" fill="#003752">2.478 € = 1.290 € + 12 × 99 €</text>
+<text x="110" y="1005" font-family="Lato, Arial, sans-serif" font-size="25" fill="#003752">Fuente: webs de los proveedores, consultadas el 18-12-2026. Muestra no representativa.</text>
+<text x="110" y="1065" font-family="Lato, Arial, sans-serif" font-size="25" fill="#41484E">Texto alternativo: Gráfico de barras de dos ofertas de web corporativa con coste del primer año calculable sin IVA:</text>
+<text x="110" y="1100" font-family="Lato, Arial, sans-serif" font-size="25" fill="#41484E">1.398 € para el plan Esencial y 2.478 € para el plan Profesional; no hay barras calculables de tienda online.</text>
+</svg>

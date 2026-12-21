@@ -42,7 +42,7 @@ export default function Guias() {
           <div className="grid grid-2">
             {GUIDES.map(([href, tag, title]) => (
               <Link key={href} href={href} className="card card-link">
-                <span className="chip" aria-pressed="false">{tag}</span>
+                <span className="chip">{tag}</span>
                 <p className="title-md" style={{ marginTop: 12 }}>{title}</p>
               </Link>
             ))}

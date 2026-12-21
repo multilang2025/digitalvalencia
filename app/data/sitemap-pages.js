@@ -5,8 +5,15 @@
 // Language pairs for hreflang come from app/data/i18n.js (PAIRS), not from here.
 import { SERVICES } from './services'
 import { SERVICES_EN } from './services-en'
+import { PAIRS } from './i18n'
 
 const serviceEn = (esSlug) => SERVICES_EN.find((s) => s.es === esSlug)
+
+// hreflang pairs come from nav-services.js: stop the build when an English service was not added there.
+for (const s of SERVICES_EN) {
+  const pair = PAIRS.find(([es]) => es === `/servicios/${s.es}/`)
+  if (pair?.[1] !== `/en/services/${s.slug}/`) throw new Error(`Add ${s.slug} to NAV_SERVICES.en in app/data/nav-services.js`)
+}
 
 export const SITEMAP_CATEGORIES = [
   {

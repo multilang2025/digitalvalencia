@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { hreflang } from '../../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
+import GuideImage from '../../../../components/GuideImage'
 
 export const metadata = {
   alternates: { canonical: '/guias/publicidad/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
@@ -32,11 +33,12 @@ const FAQ = [
 export default function GoogleAds() {
   return (
     <main>
-      <ArticleJsonLd headline={'Google Ads para negocios de Valencia: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} />
+      <ArticleJsonLd headline={'Google Ads para negocios de Valencia: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} image="/images/guides/google-ads.jpg" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Ads para negocios de Valencia: cómo funciona y por dónde empezar</h1>
+          <GuideImage guide="google-ads" lang="es" />
           <AnswerBox updated="diciembre 2026">
             <p>
               Google Ads (antes Google AdWords) es la plataforma de publicidad de Google: muestras anuncios en el buscador,

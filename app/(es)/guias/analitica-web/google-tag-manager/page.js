@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { hreflang } from '../../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
+import GuideImage from '../../../../components/GuideImage'
 
 export const metadata = {
   alternates: { canonical: '/guias/analitica-web/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
@@ -34,11 +35,12 @@ const FAQ = [
 export default function GoogleTagManager() {
   return (
     <main>
-      <ArticleJsonLd headline={'Google Tag Manager: qué es, para qué sirve y cómo configurarlo'} description={'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.'} path={'/guias/analitica-web/google-tag-manager/'} lang={'es'} />
+      <ArticleJsonLd headline={'Google Tag Manager: qué es, para qué sirve y cómo configurarlo'} description={'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.'} path={'/guias/analitica-web/google-tag-manager/'} lang={'es'} image="/images/guides/google-tag-manager.jpg" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Tag Manager: qué es, para qué sirve y cómo configurarlo</h1>
+          <GuideImage guide="google-tag-manager" lang="es" />
           <AnswerBox updated="diciembre 2026">
             <p>
               Google Tag Manager (GTM) es una herramienta gratuita de Google para instalar y gestionar las etiquetas de

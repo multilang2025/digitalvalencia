@@ -1,5 +1,7 @@
 // ES <-> EN page pairs (docs/03: translated slugs). Used for hreflang and the language switcher.
-import { SERVICES_EN } from './services-en'
+// Client components import this file, so it reads the small nav list, never services-en.js (that put every service text in the browser bundle).
+// sitemap-pages.js fails the build if an English service is missing from the nav list.
+import { NAV_SERVICES } from './nav-services'
 
 export const PAIRS = [
   ['/', '/en/'],
@@ -25,7 +27,7 @@ export const PAIRS = [
   ['/guias/web/core-web-vitals/', '/en/guides/web/core-web-vitals/'],
   ['/guias/analitica-web/ga4/', '/en/guides/web-analytics/ga4/'],
   ['/guias/tramites/certificado-digital-valencia/', '/en/guides/admin/digital-certificate-valencia/'],
-  ...SERVICES_EN.map((s) => [`/servicios/${s.es}/`, `/en/services/${s.slug}/`]),
+  ...NAV_SERVICES.en.map(([href, , esSlug]) => [`/servicios/${esSlug}/`, href]),
 ]
 
 export const langOf = (pathname = '/') => (pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'es')

@@ -1,4 +1,5 @@
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../../components/ui'
+import GuideImage from '../../../../../components/GuideImage'
 import { hreflang } from '../../../../../data/i18n'
 
 export const metadata = {
@@ -33,11 +34,12 @@ const FAQ = [
 export default function GoogleTagManagerEn() {
   return (
     <main>
-      <ArticleJsonLd headline={'Google Tag Manager: what it is, what it is for and how to set it up'} description={'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.'} path={'/en/guides/web-analytics/google-tag-manager/'} lang={'en'} />
+      <ArticleJsonLd headline={'Google Tag Manager: what it is, what it is for and how to set it up'} description={'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.'} path={'/en/guides/web-analytics/google-tag-manager/'} lang={'en'} image="/images/guides/google-tag-manager.jpg" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Tag Manager: what it is, what it is for and how to set it up</h1>
+          <GuideImage guide="google-tag-manager" lang="en" />
           <AnswerBox updated="December 2026" label="Updated">
             <p>
               Google Tag Manager (GTM) is a free Google tool to install and manage a website's measurement and advertising tags

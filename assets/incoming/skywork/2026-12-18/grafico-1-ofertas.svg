@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1880" viewBox="0 0 2400 1880">
+<rect width="2400" height="1880" fill="#FDF9F1"/>
+<text x="110" y="118" font-family="Cormorant Garamond, Georgia, serif" font-size="58" font-weight="700" fill="#003752">Ofertas publicadas por servicio (sin IVA)</text>
+<rect x="1955" y="70" width="335" height="65" rx="10" fill="#003752"/>
+<text x="2015" y="113" font-family="Lato, Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">BORRADOR</text>
+<text x="110" y="185" font-family="Lato, Arial, sans-serif" font-size="28" fill="#41484E">Un punto por oferta. Relleno: importe sin IVA. Hueco: importe publicado con IVA desconocido.</text>
+<text x="110" y="230" font-family="Lato, Arial, sans-serif" font-size="25" fill="#41484E">Etiquetas: proveedor, row_id e importe; “desde” conserva el máximo ausente.</text>
+<rect x="110" y="360" width="1000" height="1100" rx="12" fill="#FFFFFF" stroke="#C1C7CE" stroke-width="2"/>
+<text x="145" y="427" font-family="Lato, Arial, sans-serif" font-size="31" font-weight="700" fill="#003752">Pago único · proyecto</text>
+<line x1="420.0" y1="485" x2="420.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="420.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">0 €</text>
+<line x1="549.0" y1="485" x2="549.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="549.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">500 €</text>
+<line x1="678.0" y1="485" x2="678.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="678.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">1.000 €</text>
+<line x1="807.0" y1="485" x2="807.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="807.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">1.500 €</text>
+<line x1="936.0" y1="485" x2="936.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="936.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">2.000 €</text>
+<line x1="1065.0" y1="485" x2="1065.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1065.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">2.500 €</text>
+<text x="145" y="593.8" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Página web corporativa</text>
+<text x="145" y="811.2" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Tienda online WooCommerce</text>
+<text x="145" y="1028.8" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Tienda online Shopify</text>
+<text x="145" y="1246.2" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Desarrollo de app móvil</text>
+<circle cx="524.5" cy="545.8" r="10" fill="#006A63"/>
+<rect x="536.5" y="530.8" width="361.0" height="30" fill="#FFFFFF"/>
+<text x="540.5" y="553.8" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">OnadaStudio [B2-01] · 404,96 € sin IVA</text>
+<circle cx="598.0" cy="593.8" r="10" fill="#006A63"/>
+<rect x="610.0" y="578.8" width="409.0" height="30" fill="#FFFFFF"/>
+<text x="614.0" y="601.8" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Aureum Digital Studio [B2-02] · 690 € sin IVA</text>
+<circle cx="752.8" cy="641.8" r="10" fill="#006A63"/>
+<rect x="314.8" y="626.8" width="426.0" height="30" fill="#FFFFFF"/>
+<text x="318.8" y="649.8" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Aureum Digital Studio [B2-03] · 1.290 € sin IVA</text>
+<circle cx="572.2" cy="763.2" r="10" fill="#006A63"/>
+<rect x="584.2" y="748.2" width="282.0" height="30" fill="#FFFFFF"/>
+<text x="588.2" y="771.2" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Nerade [B2-04] · 590 € sin IVA</text>
+<circle cx="701.2" cy="811.2" r="10" fill="#006A63"/>
+<rect x="713.2" y="796.2" width="299.0" height="30" fill="#FFFFFF"/>
+<text x="717.2" y="819.2" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Nerade [B2-05] · 1.090 € sin IVA</text>
+<circle cx="881.8" cy="859.2" r="10" fill="#006A63"/>
+<rect x="570.8" y="844.2" width="299.0" height="30" fill="#FFFFFF"/>
+<text x="574.8" y="867.2" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Nerade [B2-06] · 1.790 € sin IVA</text>
+<circle cx="729.6" cy="1028.8" r="10" fill="#006A63"/>
+<rect x="741.6" y="1013.8" width="319.0" height="30" fill="#FFFFFF"/>
+<text x="745.6" y="1036.8" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Montedra [B2-08] · 1.200 € sin IVA</text>
+<circle cx="1065.0" cy="1246.2" r="10" fill="#FFFFFF" stroke="#003752" stroke-width="4"/>
+<rect x="591.0" y="1231.2" width="462.0" height="30" fill="#FFFFFF"/>
+<text x="595.0" y="1254.2" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">NuXXia [B2-16] · 2.500 € publicado · IVA ? · desde</text>
+<rect x="1240" y="360" width="1000" height="1100" rx="12" fill="#FFFFFF" stroke="#C1C7CE" stroke-width="2"/>
+<text x="1275" y="427" font-family="Lato, Arial, sans-serif" font-size="31" font-weight="700" fill="#003752">Cuota mensual · mes</text>
+<line x1="1550.0" y1="485" x2="1550.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1550.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">0 €</text>
+<line x1="1679.0" y1="485" x2="1679.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1679.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">120 €</text>
+<line x1="1808.0" y1="485" x2="1808.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1808.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">240 €</text>
+<line x1="1937.0" y1="485" x2="1937.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="1937.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">360 €</text>
+<line x1="2066.0" y1="485" x2="2066.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="2066.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">480 €</text>
+<line x1="2195.0" y1="485" x2="2195.0" y2="1355" stroke="#E6E2DA" stroke-width="2"/>
+<text x="2195.0" y="1403" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" fill="#41484E">600 €</text>
+<text x="1275" y="572.0" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Tienda online WooCommerce</text>
+<text x="1275" y="746.0" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">SEO mensual</text>
+<text x="1275" y="920.0" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Gestión Google Ads</text>
+<text x="1275" y="1094.0" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Community manager</text>
+<text x="1275" y="1268.0" font-family="Lato, Arial, sans-serif" font-size="22" fill="#1C1C17">Mantenimiento web</text>
+<circle cx="1765.0" cy="572.0" r="10" fill="#006A63"/>
+<rect x="1777.0" y="557.0" width="434.0" height="30" fill="#FFFFFF"/>
+<text x="1781.0" y="580.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Página Web en Valencia [B2-07] · 200 € sin IVA</text>
+<circle cx="1926.2" cy="746.0" r="10" fill="#FFFFFF" stroke="#003752" stroke-width="4"/>
+<rect x="1542.3" y="731.0" width="372.0" height="30" fill="#FFFFFF"/>
+<text x="1546.3" y="754.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">NuXXia [B2-09] · 350 € publicado · IVA ?</text>
+<circle cx="1711.2" cy="872.0" r="10" fill="#006A63"/>
+<rect x="1723.2" y="857.0" width="399.0" height="30" fill="#FFFFFF"/>
+<text x="1727.2" y="880.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Soluciones Web 365 [B2-10] · 150 € sin IVA</text>
+<circle cx="1872.5" cy="920.0" r="10" fill="#006A63"/>
+<rect x="1461.5" y="905.0" width="399.0" height="30" fill="#FFFFFF"/>
+<text x="1465.5" y="928.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Soluciones Web 365 [B2-11] · 300 € sin IVA</text>
+<circle cx="2195.0" cy="968.0" r="10" fill="#006A63"/>
+<rect x="1784.0" y="953.0" width="399.0" height="30" fill="#FFFFFF"/>
+<text x="1788.0" y="976.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Soluciones Web 365 [B2-12] · 600 € sin IVA</text>
+<circle cx="1636.0" cy="1046.0" r="10" fill="#006A63"/>
+<rect x="1648.0" y="1031.0" width="446.0" height="30" fill="#FFFFFF"/>
+<text x="1652.0" y="1054.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Gestión Redes Sociales [B2-13] · 79,98 € sin IVA</text>
+<circle cx="1765.0" cy="1094.0" r="10" fill="#006A63"/>
+<rect x="1777.0" y="1079.0" width="429.0" height="30" fill="#FFFFFF"/>
+<text x="1781.0" y="1102.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Gestión Redes Sociales [B2-14] · 200 € sin IVA</text>
+<circle cx="1818.8" cy="1142.0" r="10" fill="#006A63"/>
+<rect x="1377.8" y="1127.0" width="429.0" height="30" fill="#FFFFFF"/>
+<text x="1381.8" y="1150.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">Gestión Redes Sociales [B2-15] · 250 € sin IVA</text>
+<circle cx="1584.6" cy="1244.0" r="10" fill="#006A63"/>
+<rect x="1596.6" y="1229.0" width="350.0" height="30" fill="#FFFFFF"/>
+<text x="1600.6" y="1252.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">OnadaStudio [B2-17] · 32,23 € sin IVA</text>
+<circle cx="1603.8" cy="1292.0" r="10" fill="#FFFFFF" stroke="#003752" stroke-width="4"/>
+<rect x="1615.8" y="1277.0" width="434.0" height="30" fill="#FFFFFF"/>
+<text x="1619.8" y="1300.0" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="20" fill="#1C1C17">NuXXia [B2-18] · 50 € publicado · IVA ? · desde</text>
+<circle cx="126" cy="1526" r="11" fill="#006A63"/>
+<text x="155" y="1535" font-family="Lato, Arial, sans-serif" font-size="25" fill="#1C1C17">Importe calculado sin IVA</text>
+<circle cx="611" cy="1526" r="11" fill="#FFFFFF" stroke="#003752" stroke-width="4"/>
+<text x="640" y="1535" font-family="Lato, Arial, sans-serif" font-size="25" fill="#1C1C17">Importe publicado; IVA desconocido (no convertido)</text>
+<text x="110" y="1640" font-family="Lato, Arial, sans-serif" font-size="25" fill="#003752">Fuente: webs de los proveedores, consultadas el 18-12-2026. Muestra no representativa.</text>
+<text x="110" y="1700" font-family="Lato, Arial, sans-serif" font-size="25" fill="#41484E">Texto alternativo: diagrama de puntos de 18 ofertas, separado entre pagos únicos y cuotas mensuales;</text>
+<text x="110" y="1735" font-family="Lato, Arial, sans-serif" font-size="25" fill="#41484E">los importes observados van de 32,23 € sin IVA al mes a 2.500 € publicados desde, con IVA desconocido.</text>
+</svg>

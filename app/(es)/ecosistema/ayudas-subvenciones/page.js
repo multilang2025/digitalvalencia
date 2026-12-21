@@ -51,7 +51,7 @@ export default function Ayudas() {
           <div className="stack">
             {STATUS.map(([n, state, desc, href]) => (
               <div key={n} className="card">
-                <span className="chip" aria-pressed="false">{state}</span>
+                <span className="chip">{state}</span>
                 <p className="title-md" style={{ marginTop: 12 }}>{n}</p>
                 <p className="small muted">{desc}</p>
                 {href ? <Link href={href} className="small">Ver importes y proceso</Link> : null}

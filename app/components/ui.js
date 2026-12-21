@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { Check, FileText, UserRound, Euro, Search, CalendarDays, MapPin, Send } from 'lucide-react'
 
 const SITE = 'https://digitalvalencia.com'
@@ -66,7 +67,7 @@ export function AuthorBox({ lang = 'es' }) {
   const en = lang === 'en'
   return (
     <aside className="card author" aria-label={en ? 'Author' : 'Autor'}>
-      <div className="avatar" aria-hidden="true">MB</div>
+      <Image src="/images/mike-bastin.jpg" alt="Mike Bastin" width={96} height={96} className="avatar avatar-photo" />
       <div>
         <p className="title-md">Mike Bastin</p>
         <p className="small muted" style={{ margin: 0 }}>
@@ -87,7 +88,7 @@ export function Icon({ name, size = 22 }) {
 }
 
 // Article markup for guides and informational pages. Author is the Person node defined in OrganizationJsonLd (Mike Bastin).
-export function ArticleJsonLd({ headline, description, path, lang = 'es', dateModified = '2026-12-20' }) {
+export function ArticleJsonLd({ headline, description, path, lang = 'es', dateModified = '2026-12-20', image }) {
   return (
     <JsonLd
       data={{
@@ -97,6 +98,7 @@ export function ArticleJsonLd({ headline, description, path, lang = 'es', dateMo
         description,
         inLanguage: lang,
         dateModified,
+        ...(image && { image: SITE + image }),
         mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + path },
         author: { '@id': SITE + '/#mike-bastin' },
         publisher: { '@id': SITE + '/#organization' },

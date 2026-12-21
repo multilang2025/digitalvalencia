@@ -1,7 +1,7 @@
 export const metadataEs = {
   metadataBase: new URL('https://digitalvalencia.com'),
   title: {
-    default: 'Digital Valencia: todo lo digital en Valencia, explicado y comparado',
+    default: 'Digital Valencia: agencia de marketing digital en Valencia',
     template: '%s | Digital Valencia',
   },
   description:

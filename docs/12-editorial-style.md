@@ -65,6 +65,12 @@ Two pages must never target the same head term. Current map (change it here firs
 | `/servicios/consultoria-marketing-digital-valencia/` | consultor marketing digital valencia | ES only |
 | `/servicios/consultoria-transformacion-digital/` | asesoría en transformación digital valencia | ES only |
 | `/servicios/agencia-publicidad-valencia/` | agencia de publicidad en valencia | ES only |
+| `/servicios/tienda-online-valencia/` | empresa ecommerce valencia | ES only |
+| `/servicios/redes-sociales-valencia/` | agencia redes sociales valencia | ES only |
+| `/servicios/generacion-leads-valencia/` | captación de leads valencia | ES only |
+| `/servicios/branding-valencia/` | agencia branding valencia | ES only |
+| `/servicios/marketing-contenidos-valencia/` | marketing de contenidos valencia | ES only |
+| `/servicios/email-marketing-valencia/` | email marketing valencia | ES only |
 | `/precios/...` | precio SEO / precio página web Valencia | |
 Check before every new page: grep the title, H1 and anchors for the head term of another row.
 
