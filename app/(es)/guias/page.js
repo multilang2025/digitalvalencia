@@ -1,13 +1,15 @@
 import Link from 'next/link'
 import HeroBackdrop from '../../components/HeroBackdrop'
 import { hreflang } from '../../data/i18n'
-import { Breadcrumbs } from '../../components/ui'
+import { Breadcrumbs, ItemListJsonLd } from '../../components/ui'
+import { pageMeta } from '../../data/seo'
+import PageJsonLd from '../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/guias/', languages: hreflang('/guias/') },
   title: 'Guías de marketing digital',
   description: 'Guías prácticas de analítica web, publicidad online y SEO para empresas de Valencia.',
-}
+})
 
 const GUIDES = [
   ['/guias/seo/seo-local/', 'SEO', 'SEO local: cómo aparecer cuando te buscan cerca'],
@@ -25,10 +27,12 @@ const GUIDES = [
 export default function Guias() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
+      <ItemListJsonLd path={metadata.alternates.canonical} items={GUIDES.map(([href, , title]) => [href, title])} />
       <section className="hero">
         <HeroBackdrop />
         <div className="container">
-          <Breadcrumbs items={[['/', 'Inicio'], ['', 'Guías']]} />
+          <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Guías']]} />
           <div className="section" style={{ paddingTop: 24 }}>
             <h1>Guías de marketing digital</h1>
             <p className="muted" style={{ maxWidth: 720 }}>

@@ -13,13 +13,15 @@ import { Faq } from '../components/ui'
 import PillarArt from '../components/PillarArt'
 import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick, MapPin, Megaphone, Workflow, FileSearch, Map, Settings, LineChart, Landmark, BookOpen, HandCoins, ArrowRight } from 'lucide-react'
 import hero from '../../public/images/hero-ciutat-de-les-arts.jpg'
+import { pageMeta } from '../data/seo'
+import PageJsonLd from '../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   title: { absolute: 'Agencia SEO en Valencia: auditoría gratis y SEO desde 300 €' },
   description:
     'Agencia SEO en Valencia: auditoría gratuita de 20 minutos, plan por escrito, SEO local, técnico y para IA, informe mensual y sin permanencia. Desde 300 €/mes.',
   alternates: { canonical: '/', languages: hreflang('/') },
-}
+})
 
 const PILLAR_ICONS = { local: MapPin, marketing: Megaphone, transformacion: Workflow }
 const STEP_ICONS = { auditoria: FileSearch, plan: Map, ejecucion: Settings, seguimiento: LineChart }
@@ -49,6 +51,7 @@ const FAQ = [
 export default function Home() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       {/* Hero */}
       <section className="home-hero">
         <Image src={hero} alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" fill preload fetchPriority="high" placeholder="blur" sizes="100vw" className="home-hero-photo" />

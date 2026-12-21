@@ -1,12 +1,14 @@
 import Link from 'next/link'
 import { hreflang } from '../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/startups-valencia/', languages: hreflang('/ecosistema/startups-valencia/') },
   title: { absolute: 'Startups en Valencia: aceleradoras, espacios y eventos' },
   description: 'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves, Marina de Empresas y los principales eventos.',
-}
+})
 
 // One-line descriptions, checked 2026-12-20 against El Referente, Valencia Plaza, Emprendedores and the Ayuntamiento de València / Las Naves pages.
 const ORGS = [
@@ -26,9 +28,10 @@ const FAQ = [
 export default function StartupsValencia() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Ecosistema de startups en Valencia: aceleradoras, espacios y eventos'} description={'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves y Marina de Empresas.'} path={'/ecosistema/startups-valencia/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Startups en Valencia']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Startups en Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Ecosistema de startups en Valencia: aceleradoras, espacios y eventos</h1>
           <AnswerBox updated="diciembre 2026">

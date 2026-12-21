@@ -5,21 +5,24 @@ import { hreflang } from '../../../data/i18n'
 import Cta from '../../../components/Cta'
 import ServiceIcon from '../../../components/ServiceIcon'
 import { ClipboardCheck, ArrowRight } from 'lucide-react'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/services/', languages: hreflang('/servicios/') },
   title: { absolute: 'Digital marketing in Valencia: SEO, Google Ads and analytics' },
   description:
     'Digital marketing agency in Valencia, Spain: SEO, SEO for AI, Google Ads and web analytics. Free 20-minute audit, written plan and no lock-in.',
-}
+})
 
 // ServiceIcon is keyed by the Spanish slug.
 export default function Services() {
   return (
     <main>
-      <ItemListJsonLd items={SERVICES_EN.map((x) => [`/en/services/${x.slug}/`, x.h1])} />
+      <PageJsonLd meta={metadata} />
+      <ItemListJsonLd path={metadata.alternates.canonical} items={SERVICES_EN.map((x) => [`/en/services/${x.slug}/`, x.h1])} />
       <div className="container">
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Services']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Services']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digital marketing services in Valencia</h1>
           <AnswerBox>

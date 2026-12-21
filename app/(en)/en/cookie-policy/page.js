@@ -3,12 +3,14 @@ import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
 import { OWNER, LEGAL_UPDATED_EN } from '../../../data/legal'
 import CookieSettings from '../../../(es)/politica-de-cookies/CookieSettings'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/cookie-policy/', languages: hreflang('/politica-de-cookies/') },
   title: 'Cookie policy',
   description: 'Which cookies and browser storage digitalvalencia.com uses, what for, and how to change your choice.',
-}
+})
 
 // Must match what the site loads: app/ConsentBanner.js (cookie-consent) and app/GoogleAnalytics.js (GA4, Consent Mode v2).
 const ROWS = [
@@ -19,8 +21,9 @@ const ROWS = [
 export default function CookiePolicy() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <div className="container" style={{ maxWidth: 820 }}>
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Cookie policy']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Cookie policy']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Cookie policy</h1>
           <p className="small muted">Last updated: {LEGAL_UPDATED_EN}</p>

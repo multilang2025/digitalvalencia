@@ -5,20 +5,23 @@ import { hreflang } from '../../data/i18n'
 import Cta from '../../components/Cta'
 import ServiceIcon from '../../components/ServiceIcon'
 import { ClipboardCheck, ArrowRight } from 'lucide-react'
+import { pageMeta } from '../../data/seo'
+import PageJsonLd from '../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/servicios/', languages: hreflang('/servicios/') },
   title: { absolute: 'Marketing digital en Valencia: SEO, Google Ads y analítica' },
   description:
     'Servicios de marketing digital en Valencia: SEO, SEO para IA, Google Ads y analítica web. Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.',
-}
+})
 
 export default function Servicios() {
   return (
     <main>
-      <ItemListJsonLd items={SERVICES.map((x) => [`/servicios/${x.slug}/`, x.h1])} />
+      <PageJsonLd meta={metadata} />
+      <ItemListJsonLd path={metadata.alternates.canonical} items={SERVICES.map((x) => [`/servicios/${x.slug}/`, x.h1])} />
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Servicios']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Servicios']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Servicios de marketing digital en Valencia</h1>
           <AnswerBox>

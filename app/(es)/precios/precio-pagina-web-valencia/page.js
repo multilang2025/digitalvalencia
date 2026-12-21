@@ -1,15 +1,17 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
+import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
 import Cta from '../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { SEO_FROM, WEB_MARKET, SOURCES, eur } from '../../../data/pricing'
 import { hreflang } from '../../../data/i18n'
+import { SITE, ORG_ID, pageMeta, seoOffer } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/precios/precio-pagina-web-valencia/', languages: hreflang('/precios/precio-pagina-web-valencia/') },
   title: { absolute: 'Precios de SEO y de páginas web en Valencia' },
   description: 'SEO mensual desde 300, 600 y 1.200 € al mes, y cuánto cuesta una página web en España según el tipo: landing, corporativa, tienda online y a medida.',
-}
+})
 
 const FACTORS = [
   ['Diseño a medida o plantilla', 'Un diseño propio cuesta más que una plantilla adaptada.'],
@@ -28,12 +30,25 @@ const FAQ = [
 
 const range = (m) => (m.to ? `${eur(m.from)} - ${eur(m.to)}` : `desde ${eur(m.from)}`)
 
+// The three monthly SEO levels shown on the page, attached to the SEO service node.
+const seoTariffs = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': `${SITE}/servicios/seo-valencia/#service`,
+  name: 'Servicio de SEO en Valencia',
+  url: `${SITE}/servicios/seo-valencia/`,
+  provider: { '@type': 'ProfessionalService', '@id': ORG_ID, name: 'Digital Valencia' },
+  offers: SEO_FROM.map((from) => seoOffer(from, metadata.alternates.canonical)),
+}
+
 export default function PrecioWeb() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
+      <JsonLd data={seoTariffs} />
       <ArticleJsonLd headline={'Precios de SEO y de páginas web en Valencia'} description={'SEO mensual desde 300, 600 y 1.200 € al mes, y rangos de mercado de una página web en España.'} path={'/precios/precio-pagina-web-valencia/'} lang={'es'} />
       <div className="container">
-        <Breadcrumbs items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Precios de SEO y de páginas web en Valencia</h1>
           <AnswerBox updated="diciembre 2026">

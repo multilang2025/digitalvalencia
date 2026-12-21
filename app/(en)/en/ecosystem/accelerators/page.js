@@ -3,12 +3,14 @@ import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import { hreflang } from '../../../../data/i18n'
+import { pageMeta } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/accelerators/', languages: hreflang('/ecosistema/aceleradoras/') },
   title: { absolute: 'Startup accelerators in Valencia: how to choose one' },
   description: 'Lanzadera, Demium, València Innovation Capital and sector programmes: what each Valencia accelerator offers and how to pick the one that fits your stage.',
-}
+})
 
 // Checked 2026-12-20 against each organisation's own site and the VIC 2025 programming document. Dates and amounts change by call: every row points to the source.
 const ORGS = [
@@ -37,9 +39,10 @@ const FAQ = [
 export default function AcceleratorsEn() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Startup accelerators in Valencia: how to choose yours'} description={'What Lanzadera, Demium and València Innovation Capital offer, with the 2025 sector programmes, and how to choose by stage.'} path={'/en/ecosystem/accelerators/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
-        <Breadcrumbs items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Accelerators']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Accelerators']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Startup accelerators in Valencia: how to choose yours</h1>
           <AnswerBox updated="December 2026">

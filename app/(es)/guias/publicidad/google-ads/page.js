@@ -2,12 +2,14 @@ import Link from 'next/link'
 import { hreflang } from '../../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import GuideImage from '../../../../components/GuideImage'
+import { pageMeta } from '../../../../data/seo'
+import PageJsonLd from '../../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/guias/publicidad/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
   title: { absolute: 'Google Ads en Valencia: cómo funciona y cómo empezar' },
   description: 'Guía práctica de Google Ads (antes Google AdWords): tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.',
-}
+})
 
 const TYPES = [
   ['Búsqueda', 'Anuncios de texto cuando alguien busca lo que ofreces. Es la campaña más directa para captar clientes con intención.'],
@@ -33,9 +35,10 @@ const FAQ = [
 export default function GoogleAds() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Google Ads para negocios de Valencia: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} image="/images/guides/google-ads.jpg" />
       <div className="container" style={{ maxWidth: 880 }}>
-        <Breadcrumbs items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Ads']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Ads para negocios de Valencia: cómo funciona y por dónde empezar</h1>
           <GuideImage guide="google-ads" lang="es" />

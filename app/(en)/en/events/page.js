@@ -1,20 +1,24 @@
 import Link from 'next/link'
-import { Breadcrumbs, AnswerBox, Icon } from '../../../components/ui'
+import { Breadcrumbs, ItemListJsonLd, AnswerBox, Icon } from '../../../components/ui'
 import { EVENTS } from '../../../data/events'
 import { OWNER } from '../../../data/legal'
 import { hreflang } from '../../../data/i18n'
+import { pageMeta } from '../../../data/seo'
+import PageJsonLd from '../../../components/PageJsonLd'
 
-export const metadata = {
+export const metadata = pageMeta({
   alternates: { canonical: '/en/events/', languages: hreflang('/eventos/') },
   title: { absolute: 'Digital events in Valencia: upcoming dates' },
   description: 'Technology, startup and digital marketing events in Valencia with dates confirmed by the organiser.',
-}
+})
 
 export default function EventsEn() {
   return (
     <main>
+      <PageJsonLd meta={metadata} />
+      <ItemListJsonLd path={metadata.alternates.canonical} items={EVENTS.map((e) => [e.slugEn, e.titleEn])} />
       <div className="container" style={{ maxWidth: 1040 }}>
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Events']]} />
+        <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Events']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digital events in Valencia</h1>
           <AnswerBox updated="December 2026" label="Updated">
