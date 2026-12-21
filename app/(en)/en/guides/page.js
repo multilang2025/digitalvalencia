@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import HeroBackdrop from '../../../components/HeroBackdrop'
 import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
 
@@ -24,14 +25,21 @@ const GUIDES = [
 export default function GuidesEn() {
   return (
     <main>
+      <section className="hero">
+        <HeroBackdrop />
+        <div className="container">
+          <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Guides']]} />
+          <div className="section" style={{ paddingTop: 24 }}>
+            <h1>Digital marketing guides</h1>
+            <p className="muted" style={{ maxWidth: 720 }}>
+              Practical guides to decide and execute better: analytics, advertising and grants, written for companies in Valencia.
+            </p>
+          </div>
+        </div>
+      </section>
       <div className="container">
-        <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Guides']]} />
-        <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Digital marketing guides</h1>
-          <p className="muted" style={{ maxWidth: 720 }}>
-            Practical guides to decide and execute better: analytics, advertising and grants, written for companies in Valencia.
-          </p>
-          <div className="grid grid-2" style={{ marginTop: 32 }}>
+        <div className="section" style={{ paddingTop: 32 }}>
+          <div className="grid grid-2">
             {GUIDES.map(([href, tag, title]) => (
               <Link key={href} href={href} className="card card-link">
                 <span className="chip" aria-pressed="false">{tag}</span>
