@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { HERO_VIDEO_URL } from '../data/hero-video'
 
 // Hero background: fine grid + orange glow (CSS, always) and the Higgsfield clip.
-// The clip is 1.1 MB of decoration, so it loads only on wide screens, after the page itself has loaded,
+// The clip is 0.4 MB of decoration, so it loads only on wide screens, after the page itself has loaded,
 // and without reduced motion or data saver; otherwise the grid stays. It fades in once it plays.
 export default function HeroBackdrop() {
   const [video, setVideo] = useState(false)

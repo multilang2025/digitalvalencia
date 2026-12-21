@@ -1,3 +1,4 @@
+import { imageUrl } from '../data/images'
 import { OWNER } from '../data/legal'
 import { SEO_FROM, eur, eurEn } from '../data/pricing'
 import { JsonLd } from './ui'
@@ -73,7 +74,7 @@ const graph = (t) => ({
       '@id': `${SITE}#mike-bastin`,
       name: 'Mike Bastin',
       url: 'https://mikebastin.com/',
-      image: `${SITE}images/mike-bastin.jpg`,
+      image: imageUrl('mike-bastin', 389),
       jobTitle: t.jobTitle,
       mainEntityOfPage: `${SITE}${t.about}`,
       knowsAbout: t.knowsAbout.slice(0, 5),

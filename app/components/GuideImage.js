@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import { GUIDE_IMAGES } from '../data/guide-images'
 
-// Featured image under the H1 of a guide (1600x900, public/images/guides/).
+// Featured image under the H1 of a guide (1600x900, stored in Supabase: app/data/images.js).
 export default function GuideImage({ guide, lang = 'es' }) {
   const img = GUIDE_IMAGES[guide]
   if (!img) return null

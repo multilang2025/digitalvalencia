@@ -37,7 +37,7 @@ export default function GoogleAdsEn() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Google Ads for businesses in Valencia: how it works and where to start'} description={'Practical Google Ads guide: campaign types, local targeting, bidding and measurement for businesses in Valencia.'} path={'/en/guides/advertising/google-ads/'} lang={'en'} image="/images/guides/google-ads.jpg" />
+      <ArticleJsonLd headline={'Google Ads for businesses in Valencia: how it works and where to start'} description={'Practical Google Ads guide: campaign types, local targeting, bidding and measurement for businesses in Valencia.'} path={'/en/guides/advertising/google-ads/'} lang={'en'} image="guides/google-ads" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>

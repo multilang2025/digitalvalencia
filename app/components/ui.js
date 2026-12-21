@@ -1,3 +1,4 @@
+import { imageUrl } from '../data/images'
 import Link from 'next/link'
 import Image from 'next/image'
 import { Check, FileText, UserRound, Euro, Search, CalendarDays, MapPin, Send } from 'lucide-react'
@@ -69,7 +70,7 @@ export function AuthorBox({ lang = 'es' }) {
   const en = lang === 'en'
   return (
     <aside className="card author" aria-label={en ? 'Author' : 'Autor'}>
-      <Image src="/images/mike-bastin.jpg" alt="Mike Bastin" width={96} height={96} className="avatar avatar-photo" />
+      <Image src="mike-bastin" alt="Mike Bastin" width={96} height={96} className="avatar avatar-photo" />
       <div>
         <p className="title-md">Mike Bastin</p>
         <p className="small muted" style={{ margin: 0 }}>
@@ -103,7 +104,7 @@ export function ArticleJsonLd({ headline, description, path, lang = 'es', image 
         description,
         inLanguage: lang,
         ...(dates && { datePublished: dates.published, dateModified: dates.modified }),
-        image: [...(image ? [SITE + image] : []), cardUrl(path)],
+        image: [...(image ? [imageUrl(image, 1600)] : []), cardUrl(path)],
         mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
         author: { '@type': 'Person', '@id': PERSON_ID, name: 'Mike Bastin', url: 'https://mikebastin.com/' },
         publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'Digital Valencia' },

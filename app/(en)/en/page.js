@@ -11,7 +11,7 @@ import { SEO_FROM, eurEn } from '../../data/pricing'
 import ServiceIcon from '../../components/ServiceIcon'
 import { Icon, Faq } from '../../components/ui'
 import { ClipboardCheck, Wallet, Store, Wrench, MousePointerClick } from 'lucide-react'
-import hero from '../../../public/images/hero-ciutat-de-les-arts.jpg'
+import { HERO } from '../../data/images'
 import { pageMeta } from '../../data/seo'
 import PageJsonLd from '../../components/PageJsonLd'
 
@@ -66,7 +66,7 @@ export default function HomeEn() {
           </div>
           <div className="hero-img">
             <Image
-              src={hero}
+              {...HERO}
               alt="City of Arts and Sciences in Valencia at sunset"
               preload
               fetchPriority="high"

@@ -12,7 +12,7 @@ import { PAIN_ES } from '../data/pain-points'
 import { Faq } from '../components/ui'
 import PillarArt from '../components/PillarArt'
 import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick, MapPin, Megaphone, Workflow, FileSearch, Map, Settings, LineChart, Landmark, BookOpen, HandCoins, ArrowRight } from 'lucide-react'
-import hero from '../../public/images/hero-ciutat-de-les-arts.jpg'
+import { HERO } from '../data/images'
 import { pageMeta } from '../data/seo'
 import PageJsonLd from '../components/PageJsonLd'
 
@@ -54,7 +54,7 @@ export default function Home() {
       <PageJsonLd meta={metadata} />
       {/* Hero */}
       <section className="home-hero">
-        <Image src={hero} alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" fill preload fetchPriority="high" placeholder="blur" sizes="100vw" className="home-hero-photo" />
+        <Image src={HERO.src} blurDataURL={HERO.blurDataURL} alt="Ciutat de les Arts i les Ciències de Valencia al atardecer" fill preload fetchPriority="high" placeholder="blur" sizes="100vw" className="home-hero-photo" />
         <div className="home-hero-veil" aria-hidden="true" />
         <div className="container home-hero-grid">
           <div>
@@ -195,7 +195,7 @@ export default function Home() {
             ))}
           </div>
           <div className="resources-photo">
-            <Image src={hero} alt="" fill loading="lazy" placeholder="blur" sizes="(max-width: 1023px) 100vw, 560px" />
+            <Image src={HERO.src} blurDataURL={HERO.blurDataURL} alt="" fill loading="lazy" placeholder="blur" sizes="(max-width: 1023px) 100vw, 560px" />
           </div>
         </div>
       </section>
@@ -210,7 +210,7 @@ export default function Home() {
 
       {/* Contact */}
       <section className="home-contact">
-        <Image src={hero} alt="" fill loading="lazy" placeholder="blur" sizes="100vw" className="home-hero-photo" />
+        <Image src={HERO.src} blurDataURL={HERO.blurDataURL} alt="" fill loading="lazy" placeholder="blur" sizes="100vw" className="home-hero-photo" />
         <div className="home-hero-veil" aria-hidden="true" />
         <div className="container home-contact-grid">
           <h2>¿Hablamos de tu proyecto?</h2>

@@ -1,5 +1,5 @@
 // Featured images of the guides, made with Higgsfield (2026-12-21): objects only, no people, no text. Alt text per language.
-const img = (file, es, en) => ({ src: `/images/guides/${file}.jpg`, es, en })
+const img = (file, es, en) => ({ src: `guides/${file}`, es, en })
 
 export const GUIDE_IMAGES = {
   'seo-local': img('seo-local', 'Maqueta de un barrio con un comercio iluminado en naranja y un marcador de mapa encima', 'Model of a neighbourhood with one shop lit in orange and a map pin above it'),

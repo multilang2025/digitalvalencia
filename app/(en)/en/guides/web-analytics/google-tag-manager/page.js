@@ -37,7 +37,7 @@ export default function GoogleTagManagerEn() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Google Tag Manager: what it is, what it is for and how to set it up'} description={'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.'} path={'/en/guides/web-analytics/google-tag-manager/'} lang={'en'} image="/images/guides/google-tag-manager.jpg" />
+      <ArticleJsonLd headline={'Google Tag Manager: what it is, what it is for and how to set it up'} description={'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.'} path={'/en/guides/web-analytics/google-tag-manager/'} lang={'en'} image="guides/google-tag-manager" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>

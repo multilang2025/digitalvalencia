@@ -1,8 +1,12 @@
+// Same address as in app/data/images.js.
+const ASSETS = 'https://nlrpizplminaccqlaved.supabase.co/storage/v1/object/public/digitalvalencia-assets'
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone', // required by the Dockerfile — do not remove
   trailingSlash: true, // URL plan in docs/02 uses /section/page/
   skipTrailingSlashRedirect: true, // Next's built-in slash redirect is a 308; proxy.js adds the slash with a 301
+  images: { loader: 'custom', loaderFile: './app/image-loader.js', deviceSizes: [480, 640, 828, 1080, 1376, 1600], imageSizes: [96, 192] },
   // Legacy URLs that still have backlinks (Ahrefs, docs/01 + seo/legacy-redirects.csv).
   async redirects() {
     const r = (source, destination) => ({ source, destination, statusCode: 301 }) // HARD RULE: always 301 (never permanent:true = 308)
@@ -23,6 +27,9 @@ const nextConfig = {
       r('/noticias/:path*', '/'),
       // Old event pages that were never recreated: anything under /eventos/ except the pages that exist today.
       r('/eventos/:slug((?!valencia-digital-summit)[^/]+)/', '/eventos/'),
+      // Images moved to Supabase (2026-12-21).
+      r('/images/guides/:name.jpg', `${ASSETS}/img/guides/:name-1600.webp`),
+      r('/images/mike-bastin.jpg', `${ASSETS}/img/mike-bastin-389.webp`),
       // Old HTML sitemap addresses.
       r('/sitemap/', '/mapa-del-sitio/'),
       r('/mapa-del-sitio.html', '/mapa-del-sitio/'),
