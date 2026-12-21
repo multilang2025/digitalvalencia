@@ -28,6 +28,7 @@ export const NAV_SERVICES = {
     ['/en/services/custom-software-valencia/', 'Custom software', 'desarrollo-software-a-medida-valencia'],
     ['/en/services/web-design-valencia/', 'Web design', 'diseno-web-valencia'],
     ['/en/services/odoo-valencia/', 'Odoo', 'odoo-valencia'],
+    ['/en/services/social-media-valencia/', 'Social media', 'redes-sociales-valencia'],
     ['/en/services/digital-transformation-valencia/', 'Digital transformation', 'consultoria-transformacion-digital'],
   ],
 }

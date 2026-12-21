@@ -517,7 +517,7 @@ export const SERVICES_EN = [
       ]
     ],
     "caseNames": [
-      "Century 21 Perdomo",
+      "Real estate agency in the Dominican Republic",
       "ValenciaMove"
     ]
   },
@@ -659,6 +659,46 @@ export const SERVICES_EN = [
     ],
     caseNames: [],
     noPricing: true,
+  },
+  {
+    "slug": "social-media-valencia",
+    "es": "redes-sociales-valencia",
+    "short": "Social media",
+    "title": "Social media agency in Valencia: content with purpose",
+    "description": "Social media management in Valencia: content plan, posts, replies to messages and a monthly report.",
+    "h1": "Social media management in Valencia",
+    "card": "Profiles gone quiet? A content plan, posts and a monthly report.",
+    "answer": [
+      "Have your profiles been quiet for weeks, or do you post without knowing why? You get a content plan with a commercial purpose, steady posting and a monthly report.",
+      "Scope and price are set in writing before you start."
+    ],
+    "forWho": "Businesses in Valencia that want to keep their social media active without giving up their afternoons.",
+    "includes": [
+      ["Content plan", "Topics, formats and a calendar based on what you sell."],
+      ["Posts", "Copy and pieces prepared for your approval."],
+      ["Community", "Rules for replying to comments and messages."],
+      ["Report", "What was published, what worked and what changes next month."]
+    ],
+    "deliverables": [
+      "Content calendar",
+      "Approved and scheduled posts",
+      "Monthly report"
+    ],
+    "faq": [
+      ["Which social networks should I be on?", "The ones your customer uses. It is better to look after one or two than to open profiles that stay empty."],
+      ["How much does a community manager cost?", "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."],
+      ["Do I approve the posts before they go out?", "Yes. You receive the calendar and the pieces in advance so you can review them."],
+      ["Does it include social media advertising?", "No. This service covers content and profile management."]
+    ],
+    "related": [
+      "local-seo-valencia",
+      "web-design-valencia",
+      "web-analytics-valencia"
+    ],
+    "ctaService": "redes",
+    "ctaLabel": "Ask for a social media proposal",
+    "caseNames": [],
+    "noPricing": true
   },
 ]
 

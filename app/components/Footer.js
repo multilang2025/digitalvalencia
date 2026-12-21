@@ -23,6 +23,7 @@ const COLS_EN = [
       ['/en/services/google-ads-valencia/', 'Google Ads'],
       ['/en/services/web-analytics-valencia/', 'Web analytics'],
       ['/en/services/web-design-valencia/', 'Web design'],
+      ['/en/services/social-media-valencia/', 'Social media'],
     ],
   },
   {
@@ -66,6 +67,7 @@ const COLS = [
       ['/servicios/google-ads-valencia/', 'Google Ads'],
       ['/servicios/analitica-web-valencia/', 'Analítica web'],
       ['/servicios/diseno-web-valencia/', 'Diseño web'],
+      ['/servicios/redes-sociales-valencia/', 'Redes sociales'],
     ],
   },
   {

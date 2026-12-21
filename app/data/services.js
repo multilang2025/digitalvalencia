@@ -520,7 +520,7 @@ export const SERVICES = [
       ]
     ],
     "caseNames": [
-      "Century 21 Perdomo",
+      "Inmobiliaria en República Dominicana",
       "ValenciaMove"
     ]
   },
