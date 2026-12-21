@@ -26,6 +26,7 @@ Digital Valencia is a sales site first: every page has a reader who might hire u
 10. **Copy lives in data files** (`app/data/*.js`), never inside component JSX. ES is the reference text; EN keeps the same claims.
 11. **Real material only**: real clients (anonymised as in `CASES`), real tools, real results from mikebastin.com. Nothing invented.
 12. **Every page has inbound links** (ValenciaMove rule 8): a new page is linked from its hub, from a related page and from the
+13. **Soft on time and price (owner, 2026-12-21).** The audience is mostly Spanish-speaking and time is relaxed: no fixed delivery dates, no "X semanas" promises, no response-time promises ("24 horas"), no "precio cerrado / fixed price", no notice periods in days. Say "alcance y presupuesto por escrito", "sin permanencia", "avisando con tiempo", "el ritmo se acuerda contigo". Only the existing "desde" tariffs stay as figures. Never hold a deploy or a push to confirm this kind of wording; soften it instead.
     sitemap before it ships. A page that only links out is an orphan.
 
 ## FAQ house style (ValenciaMove `docs/FAQ_STYLE.md`, short form)

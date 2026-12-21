@@ -25,7 +25,7 @@ export const WAY_OF_WORKING_EN = [
   ['doc', 'Written scope', 'You get a document with pages, deliverables and who does what, ordered by value.'],
   ['check', 'Delivery', 'The work starts with what adds the most value and every change is checked once it is live.'],
   ['cal', 'Monthly report', 'Every month you get a report on what was done, the results and what comes next.'],
-  ['send', 'Month to month', 'No lock-in: either side can end it with 30 days’ notice.'],
+  ['send', 'Month to month', 'No lock-in: either side can end it with fair notice.'],
 ]
 
 export const SERVICES_EN = [
@@ -39,7 +39,7 @@ export const SERVICES_EN = [
     h1: 'SEO service in Valencia',
     card: 'Is your website not bringing enquiries from Google? A written plan, a monthly report and no lock-in.',
     answer: [
-      'Is your website not bringing the enquiries you expect from Google? A free 20-minute audit shows you where the biggest gains are, you get in writing what will be done and you work month to month with no lock-in: you can end it with 30 days’ notice.',
+      'Is your website not bringing the enquiries you expect from Google? A free 20-minute audit shows you where the biggest gains are, you get in writing what will be done and you work month to month with no lock-in: you can end it with fair notice.',
       'Every month you get a report with rankings, the AI answers that cite you and the enquiries you received.',
     ],
     forWho:
@@ -59,9 +59,9 @@ export const SERVICES_EN = [
       'Monthly report on rankings, AI answers and enquiries',
     ],
     faq: [
-      ['How long does SEO take to work?', 'Usually 3 to 6 months to see a trend, depending on competition and the state of the site. The first things you will see are the order of fixes and the monthly report.'],
-      ['How much does SEO cost?', 'It depends on the scope: pages, markets and technical work. We set it in writing after the free audit, and we work month to month with 30 days’ notice.'],
-      ['Is there a lock-in contract?', 'No. The work is month to month and either side can end it with 30 days’ notice.'],
+      ['How long does SEO take to work?', 'A trend usually shows after a few months, depending on competition and the state of the site. The first things you will see are the order of fixes and the monthly report.'],
+      ['How much does SEO cost?', 'It depends on the scope: pages, markets and technical work. We set it in writing after the free audit, and we work month to month, with no lock-in.'],
+      ['Is there a lock-in contract?', 'No. The work is month to month and either side can end it with fair notice.'],
       ['How is local SEO different from general SEO?', 'Local SEO works on your Google Business Profile, reviews, local citations and pages by service and area, so you appear when your customer searches near you.'],
       ['Do you also work on visibility in ChatGPT and Google AI?', 'Yes. It is part of the monthly tracking and has its own service: SEO for AI (GEO).'],
     ],
@@ -216,7 +216,7 @@ export const SERVICES_EN = [
       ['What minimum budget do I need?', 'We recommend a budget per market in the written scope, after reviewing your case and your competition.'],
       ['Do you only work on Google Ads?', 'We also work on Microsoft Advertising, Meta and LinkedIn.'],
       ['How do I know the campaigns work?', 'We set up tracking through to the qualified enquiry and report the cost per enquiry every month.'],
-      ['Is there a lock-in contract?', 'No. The work is month to month, with 30 days’ notice.'],
+      ['Is there a lock-in contract?', 'No. The work is month to month, with no lock-in.'],
     ],
     related: ['web-analytics-valencia', 'seo-valencia', 'international-seo'],
     ctaService: 'ads',
@@ -272,7 +272,7 @@ export const SERVICES_EN = [
     card: 'Not sure where to start with AI in your company? A written plan with the first task worth automating.',
     answer: [
       'You know AI can give you hours back, but not where to start? A free 20-minute audit shows you the first task in your company worth automating, with which tools, and where a person is still needed.',
-      'You get a written plan with timelines and measurement, and a human review in every language where AI publishes something under your name.',
+      'You get a written plan with priorities and measurement, and a human review in every language where AI publishes something under your name.',
     ],
     forWho:
       'Companies in and around Valencia that serve customers in Spanish, English or other languages and want to use AI with judgement, without losing the trust of each market.',
@@ -287,14 +287,14 @@ export const SERVICES_EN = [
     deliverables: [
       'The first task in your company worth automating',
       'The specific tools to do it',
-      'A written plan with timelines and measurement',
+      'A written plan with priorities and measurement',
       'Human review in every language where AI publishes something under your name',
     ],
     faq: [
       ['How does AI consulting start?', 'With a free 20-minute audit, in person in Valencia or by video call. Your tools and workflow are reviewed and you get the scope of the first quarter in writing.'],
       ['Does AI replace the person who translates or writes?', 'You do not have to choose. The machine can prepare the first draft and a person who reads the language checks it is accurate before it is published.'],
       ['Is it only for companies in Valencia?', 'No. It serves companies in Valencia, the rest of Spain and other European countries, in every language they sell in.'],
-      ['How much does AI consulting cost?', 'Each fee is set in writing after the free audit. The work is month to month and either side can end it with 30 days’ notice.'],
+      ['How much does AI consulting cost?', 'Each fee is set in writing after the free audit. The work is month to month and either side can end it with fair notice.'],
       ['Do you also work on getting ChatGPT to cite me?', 'Yes, and it has its own service: SEO for AI (GEO), which you can hire separately or together with the consulting.'],
     ],
     related: ['ai-seo-geo', 'process-automation', 'custom-software-valencia'],
@@ -312,7 +312,7 @@ export const SERVICES_EN = [
     card: 'Copying data by hand from one tool to another? Automations with scope and price in writing.',
     answer: [
       'Do you lose hours copying data from one tool to another, assembling documents by hand or chasing approvals? An automation turns that process into a flow that runs on its own and tells you when something fails.',
-      'You describe the process, get the scope, the price and the delivery date in writing, and the automation is usually running in 2-3 weeks.',
+      'You describe the process, get the scope and the budget in writing, and the automation is rolled out in stages, starting with the simplest part.',
     ],
     forWho:
       'Small businesses and operations teams in Valencia with repetitive tasks in spreadsheets, email or several tools that do not talk to each other.',
@@ -325,15 +325,15 @@ export const SERVICES_EN = [
       ['Error handling', 'Every automation ships with error handling, retries, logging and monitoring: a failure is detected instead of buried.'],
     ],
     deliverables: [
-      'Scope, fixed price and delivery date in writing before you start',
+      'Scope and budget in writing before you start',
       'The automation in production, with error handling and logging',
       'Documentation for whoever maintains it',
       'A handover session with your team',
     ],
     faq: [
       ['Which process should I automate first?', 'The one that repeats every week, moves data between tools and has clear rules: documents, reports, customer onboarding or approvals. The free audit points to the first one.'],
-      ['How long does an automation take?', 'Usually 2 to 3 weeks from the moment you approve the scope. If the process needs several integrations, the timeline is given in writing before you start.'],
-      ['Is it a fixed price or by the hour?', 'Fixed price. Scope, price and date are agreed in writing and, if the scope changes mid-project, the change is quoted before it is invoiced.'],
+      ['How long does an automation take?', 'It depends on the process and the integrations. The pace is agreed with you without rush, starting with the simplest part, together with the scope.'],
+      ['How is the price set?', 'Scope and budget are agreed in writing before you start and, if the scope changes mid-project, the change is quoted before it is invoiced.'],
       ['Does it work with the tools I already use?', 'Yes, through their APIs: ERP, CRM, online shops, accounting and messaging. If a system has no API, import and export bridges are built.'],
       ['What happens if the automation fails?', 'Every automation includes error handling, retries, logging and monitoring, so a failure is detected and fixed instead of going unnoticed.'],
     ],
@@ -347,12 +347,12 @@ export const SERVICES_EN = [
     short: 'Custom software',
     title: 'Custom software in Valencia: apps and tools built with AI',
     description:
-      'Custom software development in Valencia, Spain: web apps, internal tools and integrations built with AI. Scope and price fixed in writing, and the code is yours.',
+      'Custom software development in Valencia, Spain: web apps, internal tools and integrations built with AI. Scope and budget in writing, and the code is yours.',
     h1: 'Custom software development in Valencia',
-    card: 'Is a spreadsheet or a vendor holding your business back? Custom apps and tools at a fixed price.',
+    card: 'Is a spreadsheet or a vendor holding your business back? Custom apps and tools with a clear quote.',
     answer: [
-      'Is a spreadsheet, a missing integration or a slow vendor holding your business back? A custom web app or internal tool solves that bottleneck, with scope and price fixed in writing before you start.',
-      'AI-assisted development cuts the build to weeks, a person reviews every line before it is delivered and the code is yours.',
+      'Is a spreadsheet, a missing integration or a slow vendor holding your business back? A custom web app or internal tool solves that bottleneck, with the scope and the budget in writing before you start.',
+      'AI-assisted development speeds up the build, a person reviews every line before it is delivered and the code is yours.',
     ],
     forWho:
       'Small businesses and operations teams in Valencia (logistics and the port, food and export, industry, e-commerce and services) that need a tool standard software does not cover.',
@@ -362,26 +362,26 @@ export const SERVICES_EN = [
       ['Integrations and APIs', 'Connection to your ERP, CRM, online shop, accounting or carriers, with error handling and monitoring.'],
       ['Legacy system modernisation', 'The most problematic module is rebuilt first as a modern web app and connected to the old system, without rewriting everything at once.'],
       ['Multilingual software', 'Interfaces and documents in Spanish, Valencian and your customers’ languages from day one.'],
-      ['Meetings in Valencia', 'The scoping meeting can be in person, in the same time zone, with a reply in under 24 hours.'],
+      ['Meetings in Valencia', 'The scoping meeting can be in person, in the same time zone, with a close, responsive reply.'],
     ],
     deliverables: [
-      'Scope, fixed price and delivery date in writing before any code is written',
+      'Scope and budget in writing before any code is written',
       'Working software during the project, not only at the end',
       'Full source code in your own repository, with no licences or per-user fees',
       'Deployment configuration and documentation',
       'A handover session with your team',
     ],
     faq: [
-      ['What is AI-assisted software development?', 'Engineers direct AI tools that generate the code, then review, test and harden it. It cuts the build from months to weeks and keeps a person accountable for architecture, security and quality.'],
-      ['How long does a custom software project take?', 'Usually 2 to 6 weeks from the moment you approve the scope, depending on the tool. The date is fixed in writing before you start.'],
-      ['Is it charged by the hour or at a fixed price?', 'At a fixed price. Scope, price and date are agreed before you start and, if the scope changes, the change is quoted in writing before any extra cost is generated.'],
+      ['What is AI-assisted software development?', 'Engineers direct AI tools that generate the code, then review, test and harden it. It speeds up the build and keeps a person accountable for architecture, security and quality.'],
+      ['How long does a custom software project take?', 'It depends on the tool. The pace is agreed with you without rush, together with the scope, and you can start with a small first version.'],
+      ['Is it charged by the hour?', 'No. Scope and budget are agreed before you start and, if the scope changes, the change is quoted in writing before any extra cost is generated.'],
       ['Who owns the code?', 'You do, fully: you receive the complete source code, the repository, the deployment configuration and the documentation, with no licences or per-user fees.'],
       ['Can it integrate with the systems I already use?', 'Yes. It connects to ERP, CRM, online shops, accounting and messaging through their APIs, and import and export bridges are built when there is no API.'],
       ['Can I meet in person in Valencia?', 'Yes. If your company is in or around Valencia, the scoping meeting can be in person; the rest of the project can be in person or by video call.'],
     ],
     related: ['process-automation', 'ai-consulting-valencia', 'web-analytics-valencia'],
     ctaService: 'software',
-    ctaLabel: 'Ask for a fixed-price quote',
+    ctaLabel: 'Ask for a quote',
   },
   {
     slug: 'local-seo-valencia',
@@ -415,7 +415,7 @@ export const SERVICES_EN = [
     ],
     faq: [
       ['What is local SEO?', 'It is the work that makes your company appear when a customer searches for your service near them: your Google Business Profile, your reviews, your neighbourhood pages and your data in directories.'],
-      ['How much does local SEO cost?', 'It depends on the number of addresses, languages and pages to write. It is set in writing after the free audit, month to month with 30 days’ notice.'],
+      ['How much does local SEO cost?', 'It depends on the number of addresses, languages and pages to write. It is set in writing after the free audit, month to month, with no lock-in.'],
       ['How long does local SEO take to show?', 'Results build up gradually: a complete listing, with the same data in every directory and a few months of steady posts, photos and reviews, is the one that moves towards the top of the map. The monthly report shows the progress.'],
       ['Does it work if I serve customers at home?', 'Yes. Your service area is declared on the listing and a page is published for each city or neighbourhood you serve.'],
       ['Can I pay to appear first on the map?', 'No. Google states there is no way to request or pay for better local ranking; relevance, distance and prominence are what get worked on.'],
@@ -581,7 +581,7 @@ export const SERVICES_EN = [
       ],
       [
         "How long does an Odoo setup take?",
-        "It depends on modules, data and integrations. The timing is set in writing with the scope, and you can start with a single process."
+        "It depends on modules, data and integrations. The pace is agreed with you together with the scope, and you can start with a single process."
       ]
     ],
     "related": [
@@ -653,7 +653,7 @@ export const SERVICES_EN = [
     ctaLabel: 'Ask for a first review',
     way: [
       ['search', 'First conversation', 'You explain what you sell, who buys and what fails today, with no commitment.'],
-      ['doc', 'Scope and price in writing', 'You get deliverables, timing and price before work starts.'],
+      ['doc', 'Scope and price in writing', 'You get deliverables and a budget before work starts.'],
       ['check', 'Work and review', 'You see progress and approve it before it goes live.'],
       ['send', 'Handover', 'You receive the access details and the instructions for your team.'],
     ],

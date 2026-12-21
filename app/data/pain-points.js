@@ -213,7 +213,7 @@ export const PAIN_ES = {
       [
         'Has oído demasiadas historias de proyectos que no acaban',
         'Presupuestos que se duplican, entregas que se retrasan y un proveedor que guarda el código. Si dudas antes de encargar un desarrollo, tienes motivos.',
-        'Cada una de esas dudas tiene una respuesta por escrito en el alcance: precio cerrado, fecha de entrega, versiones que funcionan durante el proyecto y el código en tu propio repositorio. Si más adelante quieres seguir con otro equipo, puedes hacerlo. Explica qué cuello de botella quieres quitar y [pide un presupuesto cerrado](/presupuesto/?servicio=software).',
+        'Cada una de esas dudas tiene una respuesta por escrito en el alcance: presupuesto claro, un ritmo acordado, versiones que funcionan durante el proyecto y el código en tu propio repositorio. Si más adelante quieres seguir con otro equipo, puedes hacerlo. Explica qué cuello de botella quieres quitar y [pide un presupuesto](/presupuesto/?servicio=software).',
       ],
     ],
   },

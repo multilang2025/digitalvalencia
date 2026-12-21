@@ -30,7 +30,7 @@ const RESOURCE_ICONS = { guias: BookOpen, ayudas: HandCoins }
 const PROOF = [
   ['20 min', 'auditoría gratuita'],
   ['300 €', 'SEO desde, al mes'],
-  ['30 días', 'de preaviso, sin permanencia'],
+  ['Sin', 'permanencia, mes a mes'],
   ['1 informe', 'mensual por escrito'],
 ]
 
@@ -44,7 +44,7 @@ const LENSES = [
 const FAQ = [
   ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Se empieza con una auditoría gratuita de 20 minutos.'],
   ['¿Qué incluye el servicio de SEO?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
-  ['¿Hay permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio con 30 días de preaviso.'],
+  ['¿Hay permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio avisando con tiempo.'],
   ['¿Trabajáis también el SEO para IA?', 'Sí. Tus páginas se preparan para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
 ]
 
@@ -58,7 +58,7 @@ export default function Home() {
         <div className="home-hero-veil" aria-hidden="true" />
         <div className="container home-hero-grid">
           <div>
-            <p className="status-line"><span className="status-dot" aria-hidden="true" />Abiertos · auditoría gratuita esta semana</p>
+            <p className="status-line"><span className="status-dot" aria-hidden="true" />Auditoría gratuita, sin compromiso</p>
             <h1>
               <span className="h1-kicker">Agencia SEO en Valencia</span>{' '}
               Haz visible tu negocio en Valencia

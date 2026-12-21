@@ -1,6 +1,6 @@
 // Real service content for digitalvalencia.com.
 // Source of truth for what we offer: mikebastin.com/services/* (checked 2026-12-20). Do not add claims, figures or
-// results that are not on those pages or confirmed by Mike. Prices are NOT published yet: Mike must supply "desde" tariffs.
+// results that are not on those pages or confirmed by Mike. Time and price wording stays soft (no fixed dates, no fixed prices); never hold a deploy for it.
 // Keyword data: Ahrefs, Spain, 2026-12-20 (see docs/10-cluster-plan.md).
 
 export const CASES = [
@@ -28,7 +28,7 @@ export const WAY_OF_WORKING = [
   ['doc', 'Alcance por escrito', 'Recibes un documento con páginas, entregables y quién hace cada cosa, ordenado por valor.'],
   ['check', 'Ejecución', 'Se empieza por lo que más valor aporta y cada cambio se comprueba una vez publicado.'],
   ['cal', 'Informe mensual', 'Cada mes recibes un informe con lo hecho, los resultados y lo siguiente.'],
-  ['send', 'Mes a mes', 'Sin permanencia: cualquiera de las dos partes puede terminar con 30 días de preaviso.'],
+  ['send', 'Mes a mes', 'Sin permanencia: cualquiera de las dos partes puede terminar avisando con tiempo.'],
 ]
 
 export const SERVICES = [
@@ -42,7 +42,7 @@ export const SERVICES = [
     h1: 'Servicio de SEO en Valencia',
     card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
-      '¿Tu web no te trae las consultas que esperas desde Google? Con una auditoría gratuita de 20 minutos ves dónde están las mayores ganancias, recibes por escrito qué se va a hacer y trabajas mes a mes, sin permanencia: puedes terminar con 30 días de preaviso.',
+      '¿Tu web no te trae las consultas que esperas desde Google? Con una auditoría gratuita de 20 minutos ves dónde están las mayores ganancias, recibes por escrito qué se va a hacer y trabajas mes a mes, sin permanencia: puedes terminar avisando con tiempo.',
       'Cada mes recibes un informe con posiciones, respuestas de IA que te citan y consultas recibidas.',
     ],
     forWho:
@@ -62,9 +62,9 @@ export const SERVICES = [
       'Informe mensual de posiciones, respuestas de IA y consultas',
     ],
     faq: [
-      ['¿Cuánto tarda el SEO en dar resultados?', 'Habitualmente entre 3 y 6 meses para ver tendencia, según la competencia y el estado de la web. Lo primero que verás es el orden de las correcciones y el informe mensual.'],
-      ['¿Cuánto cuesta el SEO?', 'Depende del alcance: páginas, mercados y trabajo técnico. Lo fijamos por escrito después de la auditoría gratuita, y trabajamos mes a mes con 30 días de preaviso.'],
-      ['¿Hay permanencia?', 'No. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo con 30 días de preaviso.'],
+      ['¿Cuánto tarda el SEO en dar resultados?', 'Suele verse una tendencia al cabo de unos meses, según la competencia y el estado de la web. Lo primero que verás es el orden de las correcciones y el informe mensual.'],
+      ['¿Cuánto cuesta el SEO?', 'Depende del alcance: páginas, mercados y trabajo técnico. Lo fijamos por escrito después de la auditoría gratuita, y trabajamos mes a mes, sin permanencia.'],
+      ['¿Hay permanencia?', 'No. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
       ['¿En qué se diferencia el SEO local del SEO general?', 'El SEO local trabaja la ficha de Google Business Profile, las reseñas, las citaciones locales y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti.'],
       ['¿Trabajáis también la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: SEO para IA (GEO).'],
     ],
@@ -219,7 +219,7 @@ export const SERVICES = [
       ['¿Qué presupuesto mínimo necesito?', 'Te recomendamos un presupuesto por mercado en el alcance por escrito, después de revisar tu caso y tu competencia.'],
       ['¿Trabajáis solo Google Ads?', 'También Microsoft Advertising, Meta y LinkedIn.'],
       ['¿Cómo sé si las campañas funcionan?', 'Conectamos el seguimiento hasta la consulta cualificada y te informamos cada mes del coste por consulta.'],
-      ['¿Hay permanencia?', 'No. El trabajo es mes a mes, con 30 días de preaviso.'],
+      ['¿Hay permanencia?', 'No. El trabajo es mes a mes, sin permanencia.'],
     ],
     related: ['analitica-web-valencia', 'seo-valencia', 'seo-internacional'],
     ctaService: 'ads',
@@ -275,7 +275,7 @@ export const SERVICES = [
     card: '¿No sabes por dónde empezar con la IA en tu empresa? Un plan por escrito con la primera tarea que merece automatizarse.',
     answer: [
       '¿Sabes que la IA puede devolverte horas, pero no por dónde empezar? Con una auditoría gratuita de 20 minutos ves cuál es la primera tarea de tu empresa que conviene automatizar, con qué herramientas y dónde sigue haciendo falta una persona.',
-      'Recibes un plan por escrito con plazos y medición, y una revisión humana en cada idioma donde la IA publique algo con tu nombre.',
+      'Recibes un plan por escrito con prioridades y medición, y una revisión humana en cada idioma donde la IA publique algo con tu nombre.',
     ],
     forWho:
       'Empresas de Valencia y alrededores que atienden a clientes en castellano, en inglés o en otros idiomas y quieren usar la IA con criterio, sin perder la confianza de cada mercado.',
@@ -290,14 +290,14 @@ export const SERVICES = [
     deliverables: [
       'La primera tarea de tu empresa que conviene automatizar',
       'Las herramientas concretas para hacerlo',
-      'Un plan por escrito con plazos y medición',
+      'Un plan por escrito con prioridades y medición',
       'Revisión humana en cada idioma donde la IA publique algo con tu nombre',
     ],
     faq: [
       ['¿Cómo empieza la consultoría de IA?', 'Con una auditoría gratuita de 20 minutos, en persona en Valencia o por videollamada. Se repasan tus herramientas y tu flujo de trabajo y recibes por escrito el alcance del primer trimestre.'],
       ['¿La IA sustituye a quien traduce o redacta?', 'No hace falta elegir. La máquina puede preparar el primer borrador y una persona que lee el idioma comprueba que sea exacto antes de publicarlo.'],
       ['¿Es solo para empresas de Valencia?', 'No. Sirve a empresas de Valencia, del resto de España y de otros países de Europa, en cada idioma en que vendan.'],
-      ['¿Cuánto cuesta la consultoría de IA?', 'Cada tarifa se fija por escrito después de la auditoría gratuita. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo con 30 días de preaviso.'],
+      ['¿Cuánto cuesta la consultoría de IA?', 'Cada tarifa se fija por escrito después de la auditoría gratuita. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
       ['¿También trabajáis para que ChatGPT me cite?', 'Sí, y tiene su propio servicio: SEO para IA (GEO), que se contrata aparte o junto a la consultoría.'],
     ],
     related: ['seo-para-ia-geo', 'automatizacion-de-procesos', 'desarrollo-software-a-medida-valencia'],
@@ -315,7 +315,7 @@ export const SERVICES = [
     card: '¿Copias datos a mano de una herramienta a otra? Automatizaciones con alcance y precio por escrito.',
     answer: [
       '¿Pierdes horas copiando datos de una herramienta a otra, montando documentos a mano o persiguiendo aprobaciones? Una automatización convierte ese proceso en un flujo que se ejecuta solo y avisa cuando algo falla.',
-      'Describes el proceso, recibes por escrito el alcance, el precio y la fecha de entrega, y la automatización suele estar en marcha en 2-3 semanas.',
+      'Describes el proceso, recibes por escrito el alcance y el presupuesto, y la automatización se pone en marcha por fases, empezando por lo más sencillo.',
     ],
     forWho:
       'Pymes y equipos de operaciones de Valencia con tareas repetitivas en hojas de cálculo, correo o varias herramientas que no se hablan entre sí.',
@@ -328,15 +328,15 @@ export const SERVICES = [
       ['Control de errores', 'Cada automatización sale con gestión de errores, reintentos, registro y supervisión: un fallo se detecta en lugar de quedar enterrado.'],
     ],
     deliverables: [
-      'Alcance, precio cerrado y fecha de entrega por escrito antes de empezar',
+      'Alcance y presupuesto por escrito antes de empezar',
       'La automatización en producción, con gestión de errores y registro',
       'Documentación para quien la mantenga',
       'Una sesión de traspaso con tu equipo',
     ],
     faq: [
       ['¿Qué proceso conviene automatizar primero?', 'El que se repite cada semana, mueve datos entre herramientas y tiene reglas claras: documentos, informes, altas de clientes o aprobaciones. En la auditoría gratuita se señala el primero.'],
-      ['¿Cuánto tarda una automatización?', 'Habitualmente entre 2 y 3 semanas desde que apruebas el alcance. Si el proceso necesita varias integraciones, el plazo se indica por escrito antes de empezar.'],
-      ['¿Se cobra a precio cerrado o por horas?', 'A precio cerrado. Alcance, precio y fecha se acuerdan por escrito y, si el alcance cambia a mitad de proyecto, el cambio se presupuesta antes de facturarlo.'],
+      ['¿Cuánto tarda una automatización?', 'Depende del proceso y de las integraciones. El ritmo se acuerda contigo sin prisas, empezando por lo más sencillo, junto con el alcance.'],
+      ['¿Cómo se plantea el precio?', 'Alcance y presupuesto se acuerdan por escrito antes de empezar y, si el alcance cambia a mitad de proyecto, el cambio se presupuesta antes de facturarlo.'],
       ['¿Funciona con las herramientas que ya uso?', 'Sí, a través de sus API: ERP, CRM, tiendas online, contabilidad y mensajería. Si un sistema no tiene API, se construyen puentes de importación y exportación.'],
       ['¿Qué pasa si la automatización falla?', 'Cada automatización incluye gestión de errores, reintentos, registro y supervisión, de modo que el fallo se detecta y se corrige en lugar de pasar desapercibido.'],
     ],
@@ -350,12 +350,12 @@ export const SERVICES = [
     mainKeyword: 'desarrollo de software a medida valencia',
     title: 'Software a medida en Valencia: apps y herramientas con IA',
     description:
-      'Desarrollo de software a medida en Valencia: aplicaciones web, herramientas internas e integraciones con IA. Alcance y precio cerrados por escrito, y el código es tuyo.',
+      'Desarrollo de software a medida en Valencia: aplicaciones web, herramientas internas e integraciones con IA. Alcance y presupuesto por escrito, y el código es tuyo.',
     h1: 'Desarrollo de software a medida en Valencia',
-    card: '¿Una hoja de cálculo o un proveedor frenan tu negocio? Aplicaciones y herramientas a medida, con precio cerrado.',
+    card: '¿Una hoja de cálculo o un proveedor frenan tu negocio? Aplicaciones y herramientas a medida, con un presupuesto claro.',
     answer: [
-      '¿Una hoja de cálculo, una integración que no existe o un proveedor lento frenan tu negocio? Con una aplicación web o una herramienta interna a medida resuelves ese cuello de botella, con alcance y precio cerrados por escrito antes de empezar.',
-      'El desarrollo asistido por IA acorta la construcción a semanas, una persona revisa cada línea antes de entregarla y el código es tuyo.',
+      '¿Una hoja de cálculo, una integración que no existe o un proveedor lento frenan tu negocio? Con una aplicación web o una herramienta interna a medida resuelves ese cuello de botella, con el alcance y el presupuesto por escrito antes de empezar.',
+      'El desarrollo asistido por IA acelera la construcción, una persona revisa cada línea antes de entregarla y el código es tuyo.',
     ],
     forWho:
       'Pymes y equipos de operaciones de Valencia (logística y puerto, agroalimentario y exportación, industria, comercio electrónico y servicios) que necesitan una herramienta que el software estándar no cubre.',
@@ -365,26 +365,26 @@ export const SERVICES = [
       ['Integraciones y API', 'Conexión con tu ERP, CRM, tienda online, contabilidad o transportistas, con gestión de errores y supervisión.'],
       ['Modernización de sistemas heredados', 'Se reconstruye primero el módulo más problemático como aplicación web moderna y se conecta al sistema antiguo, sin reescribirlo todo de golpe.'],
       ['Software multilingüe', 'Interfaces y documentos en castellano, valenciano y los idiomas de tus clientes desde el primer día.'],
-      ['Reuniones en Valencia', 'La reunión de definición puede ser en persona, con el mismo huso horario y respuesta en menos de 24 horas.'],
+      ['Reuniones en Valencia', 'La reunión de definición puede ser en persona, con el mismo huso horario y una respuesta cercana.'],
     ],
     deliverables: [
-      'Alcance, precio cerrado y fecha de entrega por escrito antes de escribir código',
+      'Alcance y presupuesto por escrito antes de escribir código',
       'Software funcionando durante el proyecto, no solo al final',
       'Código fuente completo en tu propio repositorio, sin licencias ni cuotas por usuario',
       'Configuración de despliegue y documentación',
       'Una sesión de traspaso con tu equipo',
     ],
     faq: [
-      ['¿Qué es el desarrollo de software asistido por IA?', 'Los ingenieros dirigen herramientas de IA que generan el código y después lo revisan, prueban y refuerzan. Acorta la construcción de meses a semanas y mantiene a una persona responsable de la arquitectura, la seguridad y la calidad.'],
-      ['¿Cuánto tarda un proyecto de software a medida?', 'Habitualmente entre 2 y 6 semanas desde que apruebas el alcance, según la herramienta. La fecha se fija por escrito antes de empezar.'],
-      ['¿Se cobra por horas o a precio cerrado?', 'A precio cerrado. Alcance, precio y fecha se acuerdan antes de empezar y, si el alcance cambia, el cambio se presupuesta por escrito antes de generar ningún coste extra.'],
+      ['¿Qué es el desarrollo de software asistido por IA?', 'Los ingenieros dirigen herramientas de IA que generan el código y después lo revisan, prueban y refuerzan. Acelera la construcción y mantiene a una persona responsable de la arquitectura, la seguridad y la calidad.'],
+      ['¿Cuánto tarda un proyecto de software a medida?', 'Depende de la herramienta. El ritmo se acuerda contigo sin prisas, junto con el alcance, y puedes empezar por una versión pequeña.'],
+      ['¿Se cobra por horas?', 'No. Alcance y presupuesto se acuerdan antes de empezar y, si el alcance cambia, el cambio se presupuesta por escrito antes de generar ningún coste extra.'],
       ['¿De quién es el código?', 'Tuyo, del todo: recibes el código fuente completo, el repositorio, la configuración de despliegue y la documentación, sin licencias ni cuotas por usuario.'],
       ['¿Se puede integrar con los sistemas que ya uso?', 'Sí. Se conecta con ERP, CRM, tiendas online, contabilidad y mensajería a través de sus API, y se construyen puentes de importación y exportación cuando no hay API.'],
       ['¿Puedo reunirme en persona en Valencia?', 'Sí. Si tu empresa está en Valencia o alrededores, la reunión de definición puede ser en persona; el resto del proyecto, en persona o por videollamada.'],
     ],
     related: ['automatizacion-de-procesos', 'consultoria-ia-valencia', 'analitica-web-valencia'],
     ctaService: 'software',
-    ctaLabel: 'Pedir un presupuesto cerrado',
+    ctaLabel: 'Pedir un presupuesto',
   },
   {
     slug: 'seo-local-valencia',
@@ -418,7 +418,7 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Qué es el SEO local?', 'Es el trabajo que hace que tu empresa aparezca cuando un cliente busca tu servicio cerca de él: tu ficha de Google Business Profile, tus reseñas, tus páginas por barrio y tus datos en los directorios.'],
-      ['¿Cuánto cuesta el SEO local?', 'Depende del número de direcciones, de idiomas y de páginas por redactar. Se fija por escrito después de la auditoría gratuita, mes a mes y con 30 días de preaviso.'],
+      ['¿Cuánto cuesta el SEO local?', 'Depende del número de direcciones, de idiomas y de páginas por redactar. Se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.'],
       ['¿Cuánto tarda en notarse el SEO local?', 'El resultado llega poco a poco: una ficha completa, con los mismos datos en cada directorio y unos meses de publicaciones, fotos y reseñas constantes, es la que se acerca a los primeros puestos del mapa. El informe mensual muestra el avance.'],
       ['¿Sirve si atiendo a domicilio?', 'Sí. Se declara tu zona de servicio en la ficha y se publica una página por cada ciudad o barrio que atiendes.'],
       ['¿Puedo pagar para salir primero en el mapa?', 'No. Google indica que no existe forma de pedir ni de pagar un mejor posicionamiento local; se trabajan la relevancia, la distancia y la prominencia.'],
@@ -475,7 +475,7 @@ export const SERVICES = [
     "faq": [
       [
         "¿Cuánto cuesta una página web en Valencia?",
-        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Puedes orientarte con los rangos de mercado de la página de precios y recibes una cifra cerrada por escrito antes de empezar."
+        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Puedes orientarte con los rangos de mercado de la página de precios y recibes un presupuesto por escrito antes de empezar."
       ],
       [
         "¿Puedo conservar mi posicionamiento al cambiar de web?",
@@ -506,7 +506,7 @@ export const SERVICES = [
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes páginas o módulos, entregables, plazos y precio antes de empezar."
+        "Recibes páginas o módulos, entregables y presupuesto antes de empezar."
       ],
       [
         "check",
@@ -584,7 +584,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto tarda una implantación de Odoo?",
-        "Depende de los módulos, los datos y las integraciones. El plazo se fija por escrito junto con el alcance, y se puede empezar por un solo proceso."
+        "Depende de los módulos, los datos y las integraciones. El ritmo se acuerda contigo junto con el alcance, y se puede empezar por un solo proceso."
       ]
     ],
     "related": [
@@ -602,7 +602,7 @@ export const SERVICES = [
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes páginas o módulos, entregables, plazos y precio antes de empezar."
+        "Recibes páginas o módulos, entregables y presupuesto antes de empezar."
       ],
       [
         "check",
@@ -764,7 +764,7 @@ export const SERVICES = [
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes entregables, plazos y precio antes de empezar."
+        "Recibes entregables y presupuesto antes de empezar."
       ],
       [
         "check",
@@ -914,7 +914,7 @@ export const SERVICES = [
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes entregables, plazos y precio antes de empezar."
+        "Recibes entregables y presupuesto antes de empezar."
       ],
       [
         "check",
@@ -1127,7 +1127,7 @@ export const SERVICES = [
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes entregables, plazos y precio antes de empezar."
+        "Recibes entregables y presupuesto antes de empezar."
       ],
       [
         "check",

@@ -211,7 +211,7 @@ export const PAIN_EN = {
       [
         'You have heard too many stories of projects that never end',
         'Quotes that double, deliveries that slip and a vendor who keeps the code. If you hesitate before commissioning software, you have good reasons.',
-        'Each of those doubts has a written answer in the scope: fixed price, delivery date, working versions during the project and the code in your own repository. If you later want to carry on with another team, you can. Explain which bottleneck you want to remove and [ask for a fixed quote](/en/quote/?service=software).',
+        'Each of those doubts has a written answer in the scope: a clear quote, an agreed pace, working versions during the project and the code in your own repository. If you later want to carry on with another team, you can. Explain which bottleneck you want to remove and [ask for a quote](/en/quote/?service=software).',
       ],
     ],
   },

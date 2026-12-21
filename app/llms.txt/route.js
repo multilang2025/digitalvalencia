@@ -41,7 +41,7 @@ export function GET() {
     'Datos clave:',
     '',
     `- Precios de SEO: desde ${SEO_FROM.map(eur).join(', ')} al mes, según el alcance. Los precios de páginas web publicados en el sitio son rangos de mercado con su fuente, no tarifas de Digital Valencia.`,
-    '- Condiciones: trabajo mes a mes; cualquiera de las dos partes puede terminar con 30 días de preaviso.',
+    '- Condiciones: trabajo mes a mes, sin permanencia; cualquiera de las dos partes puede terminar avisando con tiempo.',
     '- Dirección de los proyectos: Mike Bastin (https://mikebastin.com/), con más de 20 años en búsqueda.',
     '- Idiomas de trabajo: español, inglés, francés y neerlandés.',
     `- Empresa: ${OWNER.tradeName} es un nombre comercial de ${OWNER.name}, ${OWNER.address}.`,

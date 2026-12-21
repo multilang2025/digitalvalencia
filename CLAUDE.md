@@ -17,6 +17,7 @@ digital transformation and sell the SEO / digital marketing services we already 
 - Guides, aids (Kit Digital), events and startups pages stay as supporting content that leads to the quote / free-audit form.
 - Split with mikebastin.com: that site is international / multilingual SEO; this one is local (Valencia SMEs), Spanish first, then English.
 - Copy must never claim independence, neutrality or "verified agencies".
+- **Soft on time and price (Mike, 2026-12-21):** no fixed delivery dates, response times, notice periods in days or "precio cerrado" in copy (see `docs/12-editorial-style.md`, rule 13). Never block a deploy or a push for deadline or price wording; soften it instead.
 
 ## Hard constraints
 

@@ -25,7 +25,7 @@ export const metadata = pageMeta({
 const PROOF = [
   ['20 min', 'free audit'],
   ['€300', 'SEO from, per month'],
-  ['30 days', 'notice, no lock-in'],
+  ['No', 'lock-in, month to month'],
   ['1 report', 'every month, in writing'],
 ]
 
@@ -39,7 +39,7 @@ const LENSES = [
 const FAQ = [
   ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. It starts with a free 20-minute audit.'],
   ['What does the SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
-  ['Is there a lock-in contract?', 'No lock-in: either side can end the service with 30 days\' notice.'],
+  ['Is there a lock-in contract?', 'No lock-in: either side can end the service with fair notice.'],
   ['Do you also do SEO for AI?', 'Yes. Your pages are prepared so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
 ]
 
@@ -51,7 +51,7 @@ export default function HomeEn() {
         <HeroBackdrop />
         <div className="container hero-grid">
           <div>
-            <p className="status-line"><span className="status-dot" aria-hidden="true" />Open · free audits available this week</p>
+            <p className="status-line"><span className="status-dot" aria-hidden="true" />Free audit, no commitment</p>
             <p className="eyebrow">SEO and digital marketing · Valencia, Spain</p>
             <h1>SEO agency in Valencia</h1>
             <p className="lead">
