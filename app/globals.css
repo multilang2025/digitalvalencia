@@ -179,7 +179,6 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 .btn svg { flex: none; transition: transform var(--t-normal); }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: translateY(0) scale(0.97); transition-duration: 80ms; }
-.btn:hover .btn-arrow { transform: translateX(4px); }
 .btn:hover .btn-ico { transform: rotate(-8deg) scale(1.08); }
 /* Primary CTA (owner, 2026-12-20: neutral, black or white): black on light surfaces, white on dark ones; glow and sliding arrow on hover */
 .btn-accent {
@@ -292,7 +291,7 @@ td.r, th.r { text-align: right; white-space: nowrap; }
 .faq summary { cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 17px; min-height: 44px; list-style: none; display: flex; justify-content: space-between; gap: var(--g-md); }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; color: var(--primary); font-size: 22px; line-height: 1; }
-.faq details[open] summary::after { content: "–"; }
+.faq details[open] summary::after { transform: rotate(45deg); }
 .faq details > div { padding-bottom: 18px; color: var(--on-surface-variant); }
 
 /* Checklist */
@@ -703,3 +702,49 @@ html, body { overflow-x: clip; }
   main > section:nth-of-type(n+3), .site-footer { content-visibility: auto; contain-intrinsic-block-size: auto 420px; }
 }
 @media screen and (max-width: 767px) { main > section:nth-of-type(n+3), .site-footer { contain-intrinsic-block-size: auto 800px; } }
+
+/* Micro-interactions (DESIGN.md > Motion). CSS only; hover effects only on devices that hover; keyboard focus gets the same state. */
+
+/* 9. Plus to cross */
+.faq summary::after { flex: none; align-self: center; width: 22px; text-align: center; transition: transform var(--t-normal); }
+
+/* 1. Arrow relay: one arrow leaves to the right while the next one arrives from the left */
+.btn-arrow { display: inline-grid; flex: none; width: 18px; height: 18px; overflow: hidden; }
+.btn-arrow svg { grid-area: 1 / 1; }
+.btn-arrow svg + svg { transform: translateX(-130%); }
+.btn:focus-visible .btn-arrow svg:first-child { transform: translateX(130%); }
+.btn:focus-visible .btn-arrow svg + svg { transform: none; }
+
+/* 3. Square fill: a small square grows until it covers the outline button */
+.btn-outline::before {
+  content: ""; position: absolute; z-index: -1; left: 14px; top: 50%; width: 12px; height: 12px; margin-top: -6px;
+  border-radius: 2px; background: currentColor; opacity: 0.12; transform: scale(0); transition: transform 450ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-outline:focus-visible::before { transform: scale(60); }
+
+/* 6. Brackets: two corners close in on the tile */
+.proof-item, .lens { position: relative; }
+.proof-item::before, .proof-item::after, .lens::before, .lens::after {
+  content: ""; position: absolute; width: 16px; height: 16px; border: 0 solid var(--accent); opacity: 0;
+  transition: opacity var(--t-normal), transform var(--t-normal); pointer-events: none;
+}
+.proof-item::before, .lens::before { top: -1px; left: -1px; border-top-width: 2px; border-left-width: 2px; border-top-left-radius: var(--r-xl); transform: translate(8px, 8px); }
+.proof-item::after, .lens::after { right: -1px; bottom: -1px; border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: var(--r-xl); transform: translate(-8px, -8px); }
+
+/* 10. Pen underline: a hand-drawn stroke is written under footer links */
+.site-footer li a {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M1 4C20 1 40 5 60 3S88 2 99 3' fill='none' stroke='%23FF7A29' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") left bottom / 0% 6px no-repeat;
+  padding-bottom: 4px; transition: background-size 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.site-footer li a:focus-visible { background-size: 100% 6px; }
+
+@media (hover: hover) {
+  .btn:hover .btn-arrow svg:first-child { transform: translateX(130%); }
+  .btn:hover .btn-arrow svg + svg { transform: none; }
+  .btn-outline:hover::before { transform: scale(60); }
+  .proof-item:hover::before, .proof-item:hover::after, .lens:hover::before, .lens:hover::after { opacity: 1; transform: none; }
+  .site-footer li a:hover { background-size: 100% 6px; text-decoration: none; }
+  /* 5. Lift and tilt */
+  .card-link:hover { transform: translateY(-4px) rotate(-0.6deg); }
+}
+@media (prefers-reduced-motion: reduce) { .card-link:hover { transform: none; } }

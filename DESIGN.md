@@ -270,6 +270,40 @@ motion:
     timingFunction: cubic-bezier(0.4, 0, 0.2, 1)
 ```
 
+### Micro-interactions (owner, 2026-12-22)
+
+Eleven named effects. Rules for all of them: CSS first, 150 to 450ms, easing `cubic-bezier(0.4, 0, 0.2, 1)`; hover effects sit inside `@media (hover: hover)` and have a `:focus-visible` equivalent where the element takes focus; `prefers-reduced-motion` removes the movement; one effect per element, and never one that hides text or delays an action.
+
+| # | Name | What happens | Where to use it | Status |
+|---|---|---|---|---|
+| 1 | Arrow relay | The arrow leaves to the right, a second one arrives from the left | Buttons with an arrow (`<Cta>`, `.btn-arrow`) | Applied |
+| 2 | Letter roll | Letters roll up one after another to show a copy | Short desktop nav labels only; keep one accessible name | Not applied |
+| 3 | Square fill | A small square grows until it fills the button | `.btn-outline` | Applied |
+| 4 | Tracing line | A line draws around the border | One highlighted card or offer per page | Not applied |
+| 5 | Lift and tilt | The card rises 4px and tilts 0.6 degrees | `.card-link` | Applied |
+| 6 | Brackets | Two corner brackets close in | Figure tiles and short text tiles (`.proof-item`, `.lens`) | Applied |
+| 7 | To Sent | The send button turns into a sent state with a check | Quote form, only after the server confirms | Not applied |
+| 8 | Selection hop | The selected marker jumps to the new option | ES/EN switch, form steps, filters | Not applied |
+| 9 | Plus to cross | The plus rotates into a cross | FAQ accordion (`.faq summary`) | Applied |
+| 10 | Pen underline | A hand-drawn stroke is written under the link | Footer and list links without an underline | Applied |
+| 11 | Cursor ring | A ring opens around the pointer over an action | Desktop only, primary action; needs JavaScript | Not applied |
+
+#### Which effect for which page and intent
+
+Standing rule (owner, 2026-12-22): whenever a page is built or changed, propose the effects that fit its type and the visitor's intent, say why in one line, and name what to leave out. Start from this table. Never more than one "attention" effect (4, 7, 11) per screen.
+
+| Page | Visitor intent | Suggest | Leave out |
+|---|---|---|---|
+| Home `/`, `/en/` | Understand the offer, take the first step | 1 Arrow relay on CTAs, 6 Brackets on figures and "miradas", 11 Cursor ring on the main CTA (desktop) | 4 Tracing line next to the hero |
+| Service page | Decide whether to ask for a quote | 1, 9 Plus to cross on the FAQ, 4 Tracing line on the closing band | 2 Letter roll in body copy |
+| Services hub | Compare and pick a service | 5 Lift and tilt on cards, 8 Selection hop if filters appear | 6 on the same cards |
+| Pricing | Compare amounts | 4 Tracing line on one tier only, 6 on figures | 5 tilt on price tables: figures must stay still |
+| Quote form | Finish and send | 8 Selection hop on steps and choices, 7 To Sent after the server confirms | 4, 5, 11: nothing that distracts |
+| Guides, legal | Read | 10 Pen underline on lists of links, 9 on FAQ | everything that moves cards or text |
+| Events, ecosystem | Browse and leave with a date or link | 5 on event cards, 10 on source links | 3 on every button of a long list |
+
+On phones there is no hover: suggest effects that answer a tap (7, 8, 9) and keep the others as desktop polish.
+
 ## Data visualisation
 
 - **Categorical order:** Blau Marí `#0E1E38`, Taronger Viu `#FF6B1A`, Aigua de Mar `#00A499`, Horta Fresca `#107C41`, Albufera Sunset `#FF9E1B`.

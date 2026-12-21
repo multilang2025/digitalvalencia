@@ -8,7 +8,12 @@ export default function Cta({ href, variant = 'accent', icon: Lead, arrow = true
     <Link href={href} className={`btn btn-${variant} ${className}`.trim()} {...rest}>
       {Lead && <Lead size={18} strokeWidth={2} aria-hidden="true" className="btn-ico" />}
       <span>{children}</span>
-      {arrow && <ArrowRight size={18} strokeWidth={2} aria-hidden="true" className="btn-arrow" />}
+      {arrow && (
+        <span className="btn-arrow" aria-hidden="true">
+          <ArrowRight size={18} strokeWidth={2} />
+          <ArrowRight size={18} strokeWidth={2} />
+        </span>
+      )}
     </Link>
   )
 }
