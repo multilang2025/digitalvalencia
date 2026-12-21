@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs } from '../../components/ui'
 import { hreflang } from '../../data/i18n'
-import { OWNER, LEGAL_UPDATED } from '../../data/legal'
+import { OWNER, PRIVACY_UPDATED } from '../../data/legal'
 
 export const metadata = {
   alternates: { canonical: '/politica-de-privacidad/', languages: hreflang('/politica-de-privacidad/') },
@@ -9,8 +9,8 @@ export const metadata = {
   description: 'Quién trata tus datos en digitalvalencia.com, para qué, durante cuánto tiempo y cómo ejercer tus derechos.',
 }
 
-// Keep in step with what the site really collects. Today: analytics (with consent) and emails people send us.
-// The quote form and newsletter are not live: update this page BEFORE they start sending data.
+// Keep in step with what the site really collects. Today: analytics (with consent), emails people send us
+// and the quote form (sent to the team by WhatsApp through Kapso). The newsletter is not live: update this page BEFORE it is.
 export default function Privacidad() {
   return (
     <main>
@@ -18,7 +18,7 @@ export default function Privacidad() {
         <Breadcrumbs items={[['/', 'Inicio'], ['', 'Política de privacidad']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Política de privacidad</h1>
-          <p className="small muted">Última actualización: {LEGAL_UPDATED}</p>
+          <p className="small muted">Última actualización: {PRIVACY_UPDATED}</p>
 
           <h2>Responsable del tratamiento</h2>
           <p>
@@ -45,7 +45,13 @@ export default function Privacidad() {
                   <td>Consentimiento</td>
                 </tr>
                 <tr>
-                  <td>Nos escribes por correo o teléfono</td>
+                  <td>Pides presupuesto con el formulario</td>
+                  <td>Nombre, correo electrónico, empresa (opcional), servicio, presupuesto, plazo e idioma</td>
+                  <td>Responder a tu solicitud y enviarte un presupuesto</td>
+                  <td>Consentimiento</td>
+                </tr>
+                <tr>
+                  <td>Nos escribes por correo, WhatsApp o teléfono</td>
                   <td>Nombre, datos de contacto y lo que nos cuentes</td>
                   <td>Responderte y atender tu petición</td>
                   <td>Tu solicitud y nuestro interés legítimo en responderla</td>
@@ -54,14 +60,15 @@ export default function Privacidad() {
             </table>
           </div>
           <p>
-            No vendemos tus datos ni los usamos para tomar decisiones automatizadas que te afecten. El formulario de presupuesto
-            y el boletín aún no están activos: antes de que lo estén, actualizaremos esta política.
+            No vendemos tus datos ni los usamos para tomar decisiones automatizadas que te afecten. El boletín
+            aún no está activo: antes de que lo esté, actualizaremos esta política.
           </p>
 
           <h2>Con quién compartimos los datos</h2>
           <ul>
             <li><strong>Proveedor de alojamiento web</strong>, que guarda los registros técnicos del servidor como encargado del tratamiento.</li>
             <li><strong>Google</strong> (Google Analytics), solo si aceptas las cookies de análisis. Google puede tratar datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo.</li>
+            <li><strong>Kapso y Meta</strong> (WhatsApp), que transmiten al equipo las solicitudes del formulario de presupuesto por WhatsApp. Pueden tratar datos fuera del Espacio Económico Europeo.</li>
             <li>Administraciones y autoridades, cuando una ley nos obligue.</li>
           </ul>
 

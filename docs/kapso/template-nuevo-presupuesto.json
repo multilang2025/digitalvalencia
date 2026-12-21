@@ -1,0 +1,23 @@
+{
+  "name": "nuevo_presupuesto_web",
+  "language": "es",
+  "category": "UTILITY",
+  "parameter_format": "NAMED",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "Nueva solicitud de presupuesto en digitalvalencia.com\n\nNombre: {{nombre}}\nCorreo: {{email}}\nEmpresa: {{empresa}}\nServicio: {{servicio}}\nPresupuesto: {{presupuesto}}\nPlazo: {{plazo}}\nIdioma: {{idioma}}\n\nResponde al cliente por correo.",
+      "example": {
+        "body_text_named_params": [
+          { "param_name": "nombre", "example": "Ana Ejemplo" },
+          { "param_name": "email", "example": "ana@example.com" },
+          { "param_name": "empresa", "example": "Empresa Ejemplo" },
+          { "param_name": "servicio", "example": "SEO" },
+          { "param_name": "presupuesto", "example": "1500 €" },
+          { "param_name": "plazo", "example": "En 1-3 meses" },
+          { "param_name": "idioma", "example": "español" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
-import { OWNER, LEGAL_UPDATED_EN } from '../../../data/legal'
+import { OWNER, PRIVACY_UPDATED_EN } from '../../../data/legal'
 
 export const metadata = {
   alternates: { canonical: '/en/privacy-policy/', languages: hreflang('/politica-de-privacidad/') },
@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
         <Breadcrumbs label="Breadcrumbs" items={[['/en/', 'Home'], ['', 'Privacy policy']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Privacy policy</h1>
-          <p className="small muted">Last updated: {LEGAL_UPDATED_EN}</p>
+          <p className="small muted">Last updated: {PRIVACY_UPDATED_EN}</p>
 
           <h2>Data controller</h2>
           <p>
@@ -44,7 +44,13 @@ export default function PrivacyPolicy() {
                   <td>Consent</td>
                 </tr>
                 <tr>
-                  <td>You write or call us</td>
+                  <td>You request a quote with the form</td>
+                  <td>Name, email, company (optional), service, budget, timing and language</td>
+                  <td>Answer your request and send you a quote</td>
+                  <td>Consent</td>
+                </tr>
+                <tr>
+                  <td>You write to us by email or WhatsApp, or call us</td>
                   <td>Name, contact details and whatever you tell us</td>
                   <td>Reply to you and handle your request</td>
                   <td>Your request and our legitimate interest in answering it</td>
@@ -53,14 +59,15 @@ export default function PrivacyPolicy() {
             </table>
           </div>
           <p>
-            We do not sell your data or use it for automated decisions that affect you. The quote form and the newsletter are not
-            active yet: we will update this policy before they are.
+            We do not sell your data or use it for automated decisions that affect you. The newsletter is not
+            active yet: we will update this policy before it is.
           </p>
 
           <h2>Who we share data with</h2>
           <ul>
             <li><strong>Web hosting provider</strong>, which keeps the server's technical logs as a data processor.</li>
             <li><strong>Google</strong> (Google Analytics), only if you accept analytics cookies. Google may process data outside the European Economic Area under the EU-US Data Privacy Framework and standard contractual clauses.</li>
+            <li><strong>Kapso and Meta</strong> (WhatsApp), which pass quote form requests on to the team by WhatsApp. They may process data outside the European Economic Area.</li>
             <li>Public authorities, where the law requires it.</li>
           </ul>
 

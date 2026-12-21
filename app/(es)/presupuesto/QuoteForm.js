@@ -3,6 +3,8 @@
 import { useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
+import { MessageCircle, Mail } from 'lucide-react'
+import { OWNER } from '../../data/legal'
 
 const ES_SERVICES = [
   ['seo', 'SEO', 'Aparecer en Google y en las respuestas de IA'],
@@ -36,8 +38,10 @@ const EN = {
   t: {
     errService: 'Choose a service to continue.', errTiming: 'Tell us when you want to start.', errName: 'Enter your name.',
     errEmail: 'Enter a valid email.', errConsent: 'We need your consent to send you quotes.',
-    thanks: 'Thank you', done: (e) => `In a live deployment we would write to ${e} within 48 hours.`,
-    proto: 'Prototype: this form does not send or store any data yet.', home: 'Back to home', homeHref: '/en/',
+    thanks: 'Thank you', done: (e) => `Your request has arrived. You will get the reply at ${e}.`,
+    sending: 'Sending…', failTitle: 'One last step to send your request',
+    fail: 'Your request is written and ready. Choose how to send it:', viaWa: 'Send by WhatsApp', viaMail: 'Send by email',
+    subject: 'Quote request', intro: 'Hello, I would like a quote.', labels: ['Service', 'Budget', 'Start', 'Name', 'Email', 'Company'], home: 'Back to home', homeHref: '/en/',
     step: 'Step', of: 'of', need: 'What do you need?', budget: 'Approximate budget', over: 'over €20,000', min: '€300', max: '€20,000 or more',
     when: 'When do you want to start?', name: 'Name', email: 'Email', company: 'Company (optional)',
     consent: 'I agree that Digital Valencia (BeTranslated SL) may use my data to answer my request and send me a quote, according to the privacy policy.',
@@ -47,8 +51,10 @@ const EN = {
 const ES_T = {
   errService: 'Elige un servicio para continuar.', errTiming: 'Indica cuándo quieres empezar.', errName: 'Escribe tu nombre.',
   errEmail: 'Escribe un correo válido.', errConsent: 'Necesitamos tu consentimiento para enviarte presupuestos.',
-  thanks: '¡Gracias', done: (e) => `En un despliegue real te escribiríamos a ${e} en 48 horas con hasta 3 presupuestos.`,
-  proto: 'Prototipo: este formulario todavía no envía ni guarda ningún dato.', home: 'Volver al inicio', homeHref: '/',
+  thanks: '¡Gracias', done: (e) => `Tu solicitud ha llegado. Recibirás la respuesta en ${e}.`,
+  sending: 'Enviando…', failTitle: 'Un último paso para enviar tu solicitud',
+  fail: 'Tu solicitud está escrita y lista. Elige cómo enviarla:', viaWa: 'Enviar por WhatsApp', viaMail: 'Enviar por correo',
+  subject: 'Solicitud de presupuesto', intro: 'Hola, quiero pedir un presupuesto.', labels: ['Servicio', 'Presupuesto', 'Inicio', 'Nombre', 'Correo', 'Empresa'], home: 'Volver al inicio', homeHref: '/',
   step: 'Paso', of: 'de', need: '¿Qué necesitas?', budget: 'Presupuesto aproximado', over: 'más de 20.000 €', min: '300 €', max: '20.000 € o más',
   when: '¿Cuándo quieres empezar?', name: 'Nombre', email: 'Correo electrónico', company: 'Empresa (opcional)',
   consent: 'Acepto que Digital Valencia (BeTranslated SL) use mis datos para responder a mi solicitud y enviarme un presupuesto, según la política de privacidad.',
@@ -63,7 +69,7 @@ export default function QuoteForm({ lang = 'es' }) {
   const STEPS = en ? EN.steps : ES_STEPS
   const params = useSearchParams()
   const [step, setStep] = useState(0)
-  const [done, setDone] = useState(false)
+  const [status, setStatus] = useState('idle') // idle | sending | sent | failed
   const [data, setData] = useState({
     service: params.get('servicio') || params.get('service') || '',
     budget: 1500,
@@ -72,6 +78,7 @@ export default function QuoteForm({ lang = 'es' }) {
     email: '',
     company: '',
     consent: false,
+    website: '', // honeypot, hidden from people
   })
   const [errors, setErrors] = useState({})
   const set = (k, v) => setData((d) => ({ ...d, [k]: v }))
@@ -89,22 +96,46 @@ export default function QuoteForm({ lang = 'es' }) {
     return !Object.keys(e).length
   }
 
-  function next(ev) {
+  async function next(ev) {
     ev.preventDefault()
-    if (!validate()) return
-    if (step < 2) setStep(step + 1)
-    else setDone(true) // Prototype: nothing is sent or stored yet.
+    if (status === 'sending' || !validate()) return
+    if (step < 2) return setStep(step + 1)
+    setStatus('sending')
+    try {
+      const res = await fetch('/api/quote/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...data, lang }),
+      })
+      setStatus(res.ok ? 'sent' : 'failed')
+    } catch {
+      setStatus('failed')
+    }
   }
 
-  if (done) {
+  if (status === 'failed') {
+    // Not delivered: hand the visitor the same request, ready to send by WhatsApp or email.
+    const service = SERVICES.find(([v]) => v === data.service)?.[1] || data.service
+    const values = [service, data.budget >= 20000 ? T.over : T.fmt(data.budget), data.timing, data.name, data.email, data.company]
+    const text = encodeURIComponent([T.intro, ...values.map((v, i) => v && `${T.labels[i]}: ${v}`).filter(Boolean)].join('\n'))
+    return (
+      <div className="card stack" style={{ padding: 32, textAlign: 'center' }} role="status">
+        <h2>{T.failTitle}</h2>
+        <p className="lead" style={{ margin: '0 auto' }}>{T.fail}</p>
+        <div className="row" style={{ justifyContent: 'center' }}>
+          <a href={`${OWNER.whatsappHref}?text=${text}`} target="_blank" rel="noopener noreferrer" className="btn btn-accent"><MessageCircle size={18} aria-hidden="true" /><span>{T.viaWa}</span></a>
+          <a href={`mailto:${OWNER.email}?subject=${encodeURIComponent(T.subject)}&body=${text}`} className="btn btn-outline"><Mail size={18} aria-hidden="true" /><span>{T.viaMail}</span></a>
+        </div>
+      </div>
+    )
+  }
+
+  if (status === 'sent') {
     return (
       <div className="card stack" style={{ padding: 32, textAlign: 'center' }} role="status">
         <h2>{T.thanks}, {data.name.split(' ')[0]}!</h2>
         <p className="lead" style={{ margin: '0 auto' }}>
           {T.done(data.email)}
-        </p>
-        <p className="small muted" style={{ margin: '0 auto' }}>
-          {T.proto}
         </p>
         <div><Link href={T.homeHref} className="btn btn-primary">{T.home}</Link></div>
       </div>
@@ -173,6 +204,7 @@ export default function QuoteForm({ lang = 'es' }) {
             <label htmlFor="company">{T.company}</label>
             <input id="company" className="input" autoComplete="organization" value={data.company} onChange={(e) => set('company', e.target.value)} />
           </div>
+          <input type="text" name="website" value={data.website} onChange={(e) => set('website', e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: -9999, width: 1, height: 1 }} />
           <label className="row small" style={{ alignItems: 'flex-start', flexWrap: 'nowrap', minHeight: 44 }}>
             <input type="checkbox" checked={data.consent} onChange={(e) => set('consent', e.target.checked)} style={{ width: 20, height: 20, marginTop: 2 }} />
             <span>{T.consent}</span>
@@ -185,7 +217,7 @@ export default function QuoteForm({ lang = 'es' }) {
         {step > 0 ? (
           <button type="button" className="btn btn-outline" onClick={() => { setErrors({}); setStep(step - 1) }}>{T.back}</button>
         ) : <span />}
-        <button type="submit" className="btn btn-primary">{step < 2 ? T.next : T.send}</button>
+        <button type="submit" className="btn btn-primary" disabled={status === 'sending'}>{step < 2 ? T.next : status === 'sending' ? T.sending : T.send}</button>
       </div>
     </form>
   )
