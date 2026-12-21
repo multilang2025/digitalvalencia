@@ -13,6 +13,7 @@ export const SITEMAP_CATEGORIES = [
     title: { es: 'Digital Valencia', en: 'Digital Valencia' },
     pages: [
       { es: ['/', 'Inicio'], en: ['/en/', 'Home'], priority: 1.0, freq: 'weekly' },
+      { es: ['/sobre-nosotros/', 'Sobre nosotros'], en: ['/en/about/', 'About'], priority: 0.6, freq: 'yearly' },
       { es: ['/presupuesto/', 'Pide presupuesto o auditoría gratuita'], en: ['/en/quote/', 'Get a quote or a free audit'], priority: 0.5, freq: 'yearly' },
     ],
   },

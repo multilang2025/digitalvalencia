@@ -5,6 +5,7 @@ export const PAIRS = [
   ['/', '/en/'],
   ['/servicios/', '/en/services/'],
   ['/presupuesto/', '/en/quote/'],
+  ['/sobre-nosotros/', '/en/about/'],
   ['/aviso-legal/', '/en/legal-notice/'],
   ['/politica-de-privacidad/', '/en/privacy-policy/'],
   ['/politica-de-cookies/', '/en/cookie-policy/'],
