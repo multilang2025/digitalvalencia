@@ -3,7 +3,10 @@ import { Breadcrumbs, AnswerBox, Faq, Icon, RelatedLinks } from './ui'
 import { SERVICES, CASES, WAY_OF_WORKING, bySlug } from '../data/services'
 import { SERVICES_EN, CASES_EN, WAY_OF_WORKING_EN, bySlugEn } from '../data/services-en'
 import { hreflang } from '../data/i18n'
+import { PAIN_ES } from '../data/pain-points'
+import { PAIN_EN } from '../data/pain-points-en'
 import Cta from './Cta'
+import PainPoints from './PainPoints'
 import { ClipboardCheck } from 'lucide-react'
 
 const SITE = 'https://digitalvalencia.com'
@@ -93,6 +96,8 @@ export default function ServicePage({ slug, lang = 'es' }) {
           </p>
         </div>
       </div>
+
+      <PainPoints data={(en ? PAIN_EN : PAIN_ES)[esKey]} />
 
       <section className="section section-alt">
         <div className="container">

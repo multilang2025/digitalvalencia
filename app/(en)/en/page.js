@@ -5,6 +5,8 @@ import { hreflang } from '../../data/i18n'
 import HeroBackdrop from '../../components/HeroBackdrop'
 import HeroArt from '../../components/HeroArt'
 import Cta from '../../components/Cta'
+import PainPoints from '../../components/PainPoints'
+import { PAIN_EN } from '../../data/pain-points-en'
 import { SEO_FROM, eurEn } from '../../data/pricing'
 import ServiceIcon from '../../components/ServiceIcon'
 import { Icon, Faq } from '../../components/ui'
@@ -83,6 +85,8 @@ export default function HomeEn() {
           <p className="geo mono" aria-hidden="true">39.47°N 0.38°W · VALÈNCIA</p>
         </div>
       </section>
+
+      <PainPoints data={PAIN_EN.home} />
 
       <section className="section section-alt">
         <div className="container">

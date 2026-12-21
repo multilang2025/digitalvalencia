@@ -7,6 +7,8 @@ import { SERVICES } from '../data/services'
 import { hreflang } from '../data/i18n'
 import HeroArt from '../components/HeroArt'
 import Cta from '../components/Cta'
+import PainPoints from '../components/PainPoints'
+import { PAIN_ES } from '../data/pain-points'
 import { Faq } from '../components/ui'
 import PillarArt from '../components/PillarArt'
 import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick, MapPin, Megaphone, Workflow, FileSearch, Map, Settings, LineChart, Landmark, BookOpen, HandCoins, ArrowRight } from 'lucide-react'
@@ -83,6 +85,9 @@ export default function Home() {
           <p className="geo mono" aria-hidden="true">39.47°N 0.38°W · VALÈNCIA</p>
         </div>
       </section>
+
+      {/* Customer pain points */}
+      <PainPoints data={PAIN_ES.home} alt />
 
       {/* Services */}
       <section className="section home-grid-bg">
