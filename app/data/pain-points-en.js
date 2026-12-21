@@ -279,4 +279,25 @@ export const PAIN_EN = {
       ],
     ],
   },
+
+  'consultoria-transformacion-digital': {
+    h2: 'Your company works, but every year it takes more effort',
+    blocks: [
+      [
+        'The information lives in paper, emails and memories',
+        'The delivery note is in a folder, the agreement with the customer is in a WhatsApp chat and the special price is in the head of whoever negotiated it. While there are only a few of you, a question across the desk solves it. When the team grows or somebody retires, the gaps begin.',
+        'The cost rarely shows up in the accounts. It is calls to confirm what was already confirmed, jobs done twice and customers who have to explain their case all over again.',
+      ],
+      [
+        'You bought a program and now there are two ways of working',
+        'The new one, used by half the staff, and the old one, which nobody has quite given up. It tends to happen when the tool arrives before anyone has talked about how the work is done, or when the people who will use it find out on training day.',
+        'Mapping a customer’s journey first, from first enquiry to payment, shows where things get stuck. Often the fix is to connect what you already have, and the program you were about to buy can wait.',
+      ],
+      [
+        'The idea of stopping the business to change it is daunting',
+        'Nobody can close for a month to go digital. That is why the roadmap goes in phases: each one has a goal, an estimated effort and a way to check whether it worked before moving on to the next.',
+        'The work starts with the improvement that saves the most time with the least disruption, and the team takes part from day one. If you are thinking about funding the change, check the status of the [digitalisation grants](/en/ecosystem/grants/). To put your own case in order, [ask for a first review](/en/quote/?service=ia).',
+      ],
+    ],
+  },
 }

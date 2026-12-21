@@ -33,6 +33,7 @@ const CARDS = {
   '/en/services/ai-consulting-valencia/': ['AI consulting in Valencia', 'AI consulting · Service'],
   '/en/services/ai-seo-geo/': ['SEO for AI: get named by ChatGPT', 'SEO for AI (GEO) · Service'],
   '/en/services/custom-software-valencia/': ['Custom software in Valencia', 'Custom software · Service'],
+  '/en/services/digital-transformation-valencia/': ['Digital transformation consulting in Valencia', 'Digital transformation · Service'],
   '/en/services/google-ads-valencia/': ['Google Ads in Valencia', 'Advertising · Service'],
   '/en/services/international-seo/': ['International and multilingual SEO', 'International SEO · Service'],
   '/en/services/local-seo-valencia/': ['Local SEO in Valencia', 'Local SEO · Service'],

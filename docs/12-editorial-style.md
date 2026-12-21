@@ -63,7 +63,7 @@ Two pages must never target the same head term. Current map (change it here firs
 | `/servicios/diseno-web-valencia/` | diseño web Valencia | The pricing page keeps "precio página web". |
 | `/servicios/odoo-valencia/` | Odoo Valencia | |
 | `/servicios/consultoria-marketing-digital-valencia/` | consultor marketing digital valencia | ES only |
-| `/servicios/consultoria-transformacion-digital/` | asesoría en transformación digital valencia | ES only |
+| `/servicios/consultoria-transformacion-digital/` | asesoría en transformación digital valencia | EN: `/en/services/digital-transformation-valencia/`, "digital transformation consulting Valencia" |
 | `/servicios/agencia-publicidad-valencia/` | agencia de publicidad en valencia | ES only |
 | `/servicios/tienda-online-valencia/` | empresa ecommerce valencia | ES only |
 | `/servicios/redes-sociales-valencia/` | agencia redes sociales valencia | ES only |

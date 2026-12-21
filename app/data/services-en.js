@@ -337,7 +337,7 @@ export const SERVICES_EN = [
       ['Does it work with the tools I already use?', 'Yes, through their APIs: ERP, CRM, online shops, accounting and messaging. If a system has no API, import and export bridges are built.'],
       ['What happens if the automation fails?', 'Every automation includes error handling, retries, logging and monitoring, so a failure is detected and fixed instead of going unnoticed.'],
     ],
-    related: ['ai-consulting-valencia', 'custom-software-valencia', 'web-analytics-valencia'],
+    related: ['digital-transformation-valencia', 'ai-consulting-valencia', 'custom-software-valencia'],
     ctaService: 'ia',
     ctaLabel: 'Ask for an automation proposal',
   },
@@ -585,6 +585,7 @@ export const SERVICES_EN = [
       ]
     ],
     "related": [
+      "digital-transformation-valencia",
       "web-design-valencia",
       "web-analytics-valencia"
     ],
@@ -614,6 +615,50 @@ export const SERVICES_EN = [
     ],
     "caseNames": [],
     "noPricing": true
+  },
+  {
+    slug: 'digital-transformation-valencia',
+    es: 'consultoria-transformacion-digital',
+    short: 'Digital transformation',
+    title: 'Digital transformation consulting in Valencia for SMEs',
+    description:
+      'Digital transformation consulting in Valencia: a review of your processes and tools, a roadmap in phases and support for your team. Price in writing.',
+    h1: 'Digital transformation consulting in Valencia',
+    card: 'Paper, loose spreadsheets and repeated tasks? A roadmap in phases to digitalise your company.',
+    answer: [
+      'Does your company run on loose spreadsheets, forwarded emails and tasks repeated by hand? You get a review of your processes and a roadmap in phases, so you digitalise first whatever saves you the most time.',
+      'Scope and price are set in writing before work starts.',
+    ],
+    forWho:
+      'Small and medium-sized businesses in Valencia that want to put sales, admin or customer service in order before buying more software.',
+    includes: [
+      ['Process map', 'How a customer reaches you, is served and is invoiced, step by step.'],
+      ['Choice of tools', 'What to keep, what to connect and what to replace, based on the way you work.'],
+      ['Roadmap in phases', 'Each phase with its goal, its effort and a way to check it worked.'],
+      ['Support for your team', 'Training for your team and a review of each phase.'],
+    ],
+    deliverables: [
+      'A map of your current processes',
+      'A written roadmap',
+      'Criteria to check each phase',
+    ],
+    faq: [
+      ['Where does a digital transformation start?', 'With your processes, before any software. You note which tasks are repeated and where information gets lost, and choose a first improvement that is small and easy to check.'],
+      ['How much does it cost to digitalise a small business?', 'It depends on the scope. You get a figure in writing before work starts, with what it includes and what is left out.'],
+      ['Do I have to replace all the software I use?', 'Not necessarily. Often it is enough to connect what you already use. The roadmap shows what is worth keeping and what to replace.'],
+      ['Are there grants to digitalise a company in Valencia?', 'It depends on the calls open at the time, as grants change with each one. The grants guide on this website lists the ones that have been reviewed and their current status.'],
+    ],
+    related: ['process-automation', 'odoo-valencia', 'ai-consulting-valencia'],
+    ctaService: 'ia',
+    ctaLabel: 'Ask for a first review',
+    way: [
+      ['search', 'First conversation', 'You explain what you sell, who buys and what fails today, with no commitment.'],
+      ['doc', 'Scope and price in writing', 'You get deliverables, timing and price before work starts.'],
+      ['check', 'Work and review', 'You see progress and approve it before it goes live.'],
+      ['send', 'Handover', 'You receive the access details and the instructions for your team.'],
+    ],
+    caseNames: [],
+    noPricing: true,
   },
 ]
 

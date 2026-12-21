@@ -24,7 +24,7 @@ export const NAV = {
   en: [
     { href: '/en/services/', label: 'Services', sub: true },
     { href: '/en/pricing/website-cost-valencia/', label: 'Pricing' },
-    { href: '/en/services/process-automation/', label: 'Digitalisation' },
+    { href: '/en/services/digital-transformation-valencia/', label: 'Digitalisation' },
     { href: '/en/guides/', label: 'Guides' },
     { href: '/en/events/', label: 'Events' },
   ],

@@ -28,6 +28,7 @@ const COLS_EN = [
   {
     title: 'Digital transformation',
     links: [
+      ['/en/services/digital-transformation-valencia/', 'Transformation consulting'],
       ['/en/services/ai-consulting-valencia/', 'AI consulting'],
       ['/en/services/process-automation/', 'Process automation'],
       ['/en/services/custom-software-valencia/', 'Custom software'],
