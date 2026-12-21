@@ -17,14 +17,14 @@ export const NAV = {
   es: [
     { href: '/servicios/', label: 'Servicios', sub: true },
     { href: '/precios/precio-pagina-web-valencia/', label: 'Precios' },
-    { href: '/ecosistema/ayudas-subvenciones/kit-digital/', label: 'Kit Digital' },
+    { href: '/servicios/consultoria-transformacion-digital/', label: 'Digitalización' },
     { href: '/guias/', label: 'Guías' },
     { href: '/eventos/', label: 'Eventos' },
   ],
   en: [
     { href: '/en/services/', label: 'Services', sub: true },
     { href: '/en/pricing/website-cost-valencia/', label: 'Pricing' },
-    { href: '/en/ecosystem/grants/kit-digital/', label: 'Kit Digital' },
+    { href: '/en/services/process-automation/', label: 'Digitalisation' },
     { href: '/en/guides/', label: 'Guides' },
     { href: '/en/events/', label: 'Events' },
   ],
