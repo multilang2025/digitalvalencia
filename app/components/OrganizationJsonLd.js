@@ -74,7 +74,7 @@ const graph = (t) => ({
       '@id': `${SITE}#mike-bastin`,
       name: 'Mike Bastin',
       url: 'https://mikebastin.com/',
-      image: imageUrl('mike-bastin', 389),
+      image: SITE.replace(/\/$/, '') + imageUrl('mike-bastin', 389),
       jobTitle: t.jobTitle,
       mainEntityOfPage: `${SITE}${t.about}`,
       knowsAbout: t.knowsAbout.slice(0, 5),

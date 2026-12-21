@@ -5,10 +5,10 @@ export const ASSETS = 'https://nlrpizplminaccqlaved.supabase.co/storage/v1/objec
 export const GUIDE_WIDTHS = [480, 640, 828, 1080, 1280, 1600]
 const WIDTHS = { 'hero-ciutat': [480, 640, 828, 1080, 1376], 'mike-bastin': [96, 192, 389] }
 
-// Smallest stored size that covers the requested width.
+// Address on our own domain (served by app/img/). Smallest stored size that covers the requested width.
 export function imageUrl(name, width) {
   const widths = WIDTHS[name] || GUIDE_WIDTHS
-  return `${ASSETS}/img/${name}-${widths.find((w) => w >= width) || widths.at(-1)}.webp`
+  return `/img/${name}-${widths.find((w) => w >= width) || widths.at(-1)}.webp`
 }
 
 export const HERO = {

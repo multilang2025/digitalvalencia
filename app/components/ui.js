@@ -104,7 +104,7 @@ export function ArticleJsonLd({ headline, description, path, lang = 'es', image 
         description,
         inLanguage: lang,
         ...(dates && { datePublished: dates.published, dateModified: dates.modified }),
-        image: [...(image ? [imageUrl(image, 1600)] : []), cardUrl(path)],
+        image: [...(image ? [SITE + imageUrl(image, 1600)] : []), cardUrl(path)],
         mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
         author: { '@type': 'Person', '@id': PERSON_ID, name: 'Mike Bastin', url: 'https://mikebastin.com/' },
         publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'Digital Valencia' },

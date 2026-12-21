@@ -5,5 +5,5 @@ import { GUIDE_IMAGES } from '../data/guide-images'
 export default function GuideImage({ guide, lang = 'es' }) {
   const img = GUIDE_IMAGES[guide]
   if (!img) return null
-  return <Image src={img.src} alt={img[lang]} width={1600} height={900} priority sizes="(max-width: 880px) 100vw, 880px" className="guide-image" />
+  return <Image src={img.src} alt={img[lang]} width={1600} height={900} preload fetchPriority="high" sizes="(max-width: 880px) 100vw, 880px" className="guide-image" />
 }

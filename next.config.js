@@ -1,6 +1,3 @@
-// Same address as in app/data/images.js.
-const ASSETS = 'https://nlrpizplminaccqlaved.supabase.co/storage/v1/object/public/digitalvalencia-assets'
-
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone', // required by the Dockerfile — do not remove
@@ -28,8 +25,8 @@ const nextConfig = {
       // Old event pages that were never recreated: anything under /eventos/ except the pages that exist today.
       r('/eventos/:slug((?!valencia-digital-summit)[^/]+)/', '/eventos/'),
       // Images moved to Supabase (2026-12-21).
-      r('/images/guides/:name.jpg', `${ASSETS}/img/guides/:name-1600.webp`),
-      r('/images/mike-bastin.jpg', `${ASSETS}/img/mike-bastin-389.webp`),
+      r('/images/guides/:name.jpg', '/img/guides/:name-1600.webp'),
+      r('/images/mike-bastin.jpg', '/img/mike-bastin-389.webp'),
       // Old HTML sitemap addresses.
       r('/sitemap/', '/mapa-del-sitio/'),
       r('/mapa-del-sitio.html', '/mapa-del-sitio/'),
