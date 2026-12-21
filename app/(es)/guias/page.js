@@ -15,6 +15,7 @@ const GUIDES = [
   ['/guias/analitica-web/ga4/', 'Analítica web', 'Configurar Google Analytics 4: pasos para tu web'],
   ['/guias/analitica-web/google-tag-manager/', 'Analítica web', 'Google Tag Manager: qué es y cómo configurarlo'],
   ['/guias/publicidad/google-ads/', 'Publicidad', 'Google Ads para negocios de Valencia'],
+  ['/guias/tramites/certificado-digital-valencia/', 'Trámites', 'Certificado digital en Valencia: cómo sacarlo paso a paso'],
   ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Ayudas', 'Kit Digital: importes y estado actual'],
   ['/ecosistema/startups-valencia/', 'Ecosistema', 'El ecosistema de startups de Valencia'],
 ]

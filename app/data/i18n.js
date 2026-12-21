@@ -23,6 +23,7 @@ export const PAIRS = [
   ['/guias/seo/google-business-profile/', '/en/guides/seo/google-business-profile/'],
   ['/guias/web/core-web-vitals/', '/en/guides/web/core-web-vitals/'],
   ['/guias/analitica-web/ga4/', '/en/guides/web-analytics/ga4/'],
+  ['/guias/tramites/certificado-digital-valencia/', '/en/guides/admin/digital-certificate-valencia/'],
   ...SERVICES_EN.map((s) => [`/servicios/${s.es}/`, `/en/services/${s.slug}/`]),
 ]
 
