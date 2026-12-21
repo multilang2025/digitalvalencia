@@ -36,6 +36,7 @@ function updateConsent(granted) {
   window.gtag('consent', 'update', {
     analytics_storage: granted ? 'granted' : 'denied',
   })
+  if (granted) window.loadAnalytics?.() // Google Analytics is downloaded only now (app/GoogleAnalytics.js)
   try {
     localStorage.setItem('cookie-consent', granted ? 'granted' : 'denied')
   } catch (e) {

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs } from '../../components/ui'
 import { hreflang } from '../../data/i18n'
-import { OWNER, LEGAL_UPDATED } from '../../data/legal'
+import { OWNER } from '../../data/legal'
 import CookieSettings from './CookieSettings'
 import { pageMeta } from '../../data/seo'
 import PageJsonLd from '../../components/PageJsonLd'
@@ -26,7 +26,7 @@ export default function Cookies() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Política de cookies']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Política de cookies</h1>
-          <p className="small muted">Última actualización: {LEGAL_UPDATED}</p>
+          <p className="small muted">Última actualización: 21 de diciembre de 2026</p>
 
           <h2>Qué son las cookies</h2>
           <p>
@@ -46,8 +46,8 @@ export default function Cookies() {
 
           <h2>Análisis, solo si aceptas</h2>
           <p>
-            Google Analytics se carga con el modo de consentimiento de Google en «denegado». Mientras no aceptes en el aviso de
-            cookies, no se instalan cookies de análisis. Las fuentes tipográficas se sirven desde nuestro propio servidor, sin
+            Google Analytics solo se carga si aceptas en el aviso de cookies. Mientras no aceptes, no se descarga, no recibe datos
+            de tu visita y no se instalan cookies de análisis. Las fuentes tipográficas se sirven desde nuestro propio servidor, sin
             conexiones a terceros.
           </p>
 

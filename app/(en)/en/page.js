@@ -70,7 +70,6 @@ export default function HomeEn() {
               alt="City of Arts and Sciences in Valencia at sunset"
               preload
               fetchPriority="high"
-              placeholder="blur"
               sizes="(max-width: 1023px) 100vw, 600px"
             />
             <HeroArt label="Animated chart of rankings and visits growing" />

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs } from '../../../components/ui'
 import { hreflang } from '../../../data/i18n'
-import { OWNER, LEGAL_UPDATED_EN } from '../../../data/legal'
+import { OWNER } from '../../../data/legal'
 import CookieSettings from '../../../(es)/politica-de-cookies/CookieSettings'
 import { pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
@@ -26,7 +26,7 @@ export default function CookiePolicy() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Cookie policy']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Cookie policy</h1>
-          <p className="small muted">Last updated: {LEGAL_UPDATED_EN}</p>
+          <p className="small muted">Last updated: 21 December 2026</p>
 
           <h2>What cookies are</h2>
           <p>
@@ -45,8 +45,8 @@ export default function CookiePolicy() {
 
           <h2>Analytics, only if you accept</h2>
           <p>
-            Google Analytics loads with Google's consent mode set to "denied". Until you accept in the cookie notice, no analytics
-            cookies are installed. Fonts are served from our own server, with no connections to third parties.
+            Google Analytics loads only if you accept in the cookie notice. Until you accept, it is not downloaded, it receives no
+            data about your visit and no analytics cookies are installed. Fonts are served from our own server, with no connections to third parties.
           </p>
 
           <h2>How to change your choice</h2>
