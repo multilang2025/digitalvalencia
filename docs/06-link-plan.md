@@ -49,7 +49,7 @@ See §4 for the inventory. Rules (seo-outreach + seo-technical enforce):
 1. **Only where the topic genuinely fits** (localisation, Valencia relocation, digital business). Never sitewide footers/blogrolls.
 2. **One contextual link per relevant article**, editorial anchor, pointing to the most relevant deep page (not the home).
 3. **Pace**: max 2–3 new own-network links per month, after the target page is live and indexed.
-4. **No reciprocal swaps** in bulk, no identical anchors across sites, no links from client sites (C21 Perdomo etc.) without the client's consent and a real reason.
+4. **No reciprocal swaps** in bulk, no identical anchors across sites, no links from client sites (the Dominican real estate client etc.) without the client's consent and a real reason.
 5. Log every link in `seo/outreach/link-log.csv` (date, source URL, target URL, anchor, type: own/earned/reclaimed).
 
 ## 3. Rollout (progressive)

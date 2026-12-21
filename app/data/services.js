@@ -9,8 +9,8 @@ export const CASES = [
     text: 'Web en cuatro idiomas con campañas de búsqueda separadas por idioma y SEO por mercado. Recibe consultas regulares desde búsquedas comerciales y aparece citado en AI Overviews, AI Mode y Perplexity.',
   },
   {
-    name: 'Century 21 Perdomo',
-    text: 'Inmobiliaria dominicana con web en cuatro idiomas, construida con WordPress headless, WPML y WooCommerce.',
+    name: 'Inmobiliaria en República Dominicana',
+    text: 'Web en cuatro idiomas, construida con WordPress headless, WPML y WooCommerce.',
   },
   {
     name: 'BeTranslated',
