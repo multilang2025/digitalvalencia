@@ -12,6 +12,8 @@ export const NAV_SERVICES = {
     ['/servicios/consultoria-ia-valencia/', 'Consultoría de IA', 'consultoria-ia-valencia'],
     ['/servicios/automatizacion-de-procesos/', 'Automatización de procesos', 'automatizacion-de-procesos'],
     ['/servicios/desarrollo-software-a-medida-valencia/', 'Software a medida', 'desarrollo-software-a-medida-valencia'],
+    ['/servicios/diseno-web-valencia/', 'Diseño web', 'diseno-web-valencia'],
+    ['/servicios/odoo-valencia/', 'Odoo', 'odoo-valencia'],
   ],
   en: [
     ['/en/services/seo-valencia/', 'SEO service', 'seo-valencia'],
@@ -24,5 +26,7 @@ export const NAV_SERVICES = {
     ['/en/services/ai-consulting-valencia/', 'AI consulting', 'consultoria-ia-valencia'],
     ['/en/services/process-automation/', 'Process automation', 'automatizacion-de-procesos'],
     ['/en/services/custom-software-valencia/', 'Custom software', 'desarrollo-software-a-medida-valencia'],
+    ['/en/services/web-design-valencia/', 'Web design', 'diseno-web-valencia'],
+    ['/en/services/odoo-valencia/', 'Odoo', 'odoo-valencia'],
   ],
 }

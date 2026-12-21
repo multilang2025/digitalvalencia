@@ -18,6 +18,8 @@ const COLS_EN = [
       ['/en/services/ai-consulting-valencia/', 'AI consulting'],
       ['/en/services/process-automation/', 'Process automation'],
       ['/en/services/custom-software-valencia/', 'Custom software'],
+      ['/en/services/web-design-valencia/', 'Web design'],
+      ['/en/services/odoo-valencia/', 'Odoo'],
     ],
   },
   {
@@ -56,6 +58,8 @@ const COLS = [
       ['/servicios/consultoria-ia-valencia/', 'Consultoría de IA'],
       ['/servicios/automatizacion-de-procesos/', 'Automatización de procesos'],
       ['/servicios/desarrollo-software-a-medida-valencia/', 'Software a medida'],
+      ['/servicios/diseno-web-valencia/', 'Diseño web'],
+      ['/servicios/odoo-valencia/', 'Odoo'],
     ],
   },
   {

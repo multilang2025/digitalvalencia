@@ -45,6 +45,14 @@ const CARDS = {
   "local-seo-valencia": {
     "title": "Local SEO in Valencia",
     "kicker": "Local SEO · Service"
+  },
+  "web-design-valencia": {
+    "title": "Web design in Valencia",
+    "kicker": "Web design · Service"
+  },
+  "odoo-valencia": {
+    "title": "Odoo setup and maintenance in Valencia",
+    "kicker": "Odoo · Service"
   }
 }
 

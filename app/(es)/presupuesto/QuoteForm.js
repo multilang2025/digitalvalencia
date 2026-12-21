@@ -12,6 +12,7 @@ const ES_SERVICES = [
   ['analitica', 'Analítica', 'GA4, Tag Manager, cuadros de mando'],
   ['ia', 'IA y automatización', 'Consultoría de IA, automatización de procesos'],
   ['software', 'Software a medida', 'Aplicaciones web, herramientas internas, integraciones'],
+  ['odoo', 'Odoo', 'Implantación o mantenimiento de Odoo'],
   ['otro', 'Otro', 'Branding, formación, otra consulta…'],
 ]
 const ES_TIMING = ['Lo antes posible', 'En 1-3 meses', 'En 3-6 meses', 'Solo estoy mirando']
@@ -27,6 +28,7 @@ const EN = {
     ['analitica', 'Analytics', 'GA4, Tag Manager, dashboards'],
     ['ia', 'AI and automation', 'AI consulting, process automation'],
     ['software', 'Custom software', 'Web apps, internal tools, integrations'],
+    ['odoo', 'Odoo', 'Odoo setup or maintenance'],
     ['otro', 'Other', 'Branding, training, any other enquiry…'],
   ],
   timing: ['As soon as possible', 'In 1-3 months', 'In 3-6 months', 'Just looking'],

@@ -23,7 +23,7 @@ const UI = {
     get: 'Qué recibes', cases: 'Casos reales', faq: 'Preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
     who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
-    quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', home: '/',
+    quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', homeHref: '/',
     partOf: 'Este servicio forma parte de Digital Valencia, la agencia SEO en Valencia.',
     more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y rangos de mercado para una web.', guidesLabel: 'Guías de marketing digital',
   },
@@ -32,7 +32,7 @@ const UI = {
     get: 'What you get', cases: 'Real cases', faq: 'Frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
     who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
-    quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', home: '/en/',
+    quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', homeHref: '/en/',
     partOf: 'This service is part of Digital Valencia, the SEO agency in Valencia.',
     more: 'Learn more', pricingLabel: 'SEO and website prices', pricingDesc: 'Monthly SEO from €300 and market ranges for a website.', guidesLabel: 'Digital marketing guides',
   },
@@ -53,7 +53,8 @@ export default function ServicePage({ slug, lang = 'es' }) {
   const u = UI[lang]
   const s = en ? bySlugEn(slug) : bySlug(slug)
   const CASE_LIST = en ? CASES_EN : CASES
-  const WAY = en ? WAY_OF_WORKING_EN : WAY_OF_WORKING
+  const WAY = s.way || (en ? WAY_OF_WORKING_EN : WAY_OF_WORKING)
+  const cases = s.caseNames ? CASE_LIST.filter((x) => s.caseNames.includes(x.name)) : CASE_LIST
   const find = en ? bySlugEn : bySlug
   const esKey = en ? s.es : s.slug
   const schema = {
@@ -88,7 +89,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
           </div>
           <p className="small muted" style={{ marginTop: 16 }}>
             {u.partOf.split(/(agencia SEO en Valencia|SEO agency in Valencia)/).map((t, i) =>
-              /agencia SEO en Valencia|SEO agency in Valencia/.test(t) ? <Link key={i} href={u.home}>{t}</Link> : t)}
+              /agencia SEO en Valencia|SEO agency in Valencia/.test(t) ? <Link key={i} href={u.homeHref}>{t}</Link> : t)}
           </p>
         </div>
       </div>
@@ -132,11 +133,11 @@ export default function ServicePage({ slug, lang = 'es' }) {
         </div>
       </section>
 
-      <section className="section section-alt">
+      {cases.length > 0 && <section className="section section-alt">
         <div className="container">
           <h2>{u.cases}</h2>
           <div className="grid grid-2">
-            {CASE_LIST.map((c) => (
+            {cases.map((c) => (
               <div key={c.name} className="card">
                 <h3>{c.name}</h3>
                 <p className="muted" style={{ margin: 0 }}>{c.text}</p>
@@ -144,7 +145,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
             ))}
           </div>
         </div>
-      </section>
+      </section>}
 
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
@@ -172,7 +173,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
           <RelatedLinks
             title={u.more}
             items={[
-              [u.pricing, u.pricingLabel, u.pricingDesc],
+              ...(s.noPricing ? [] : [[u.pricing, u.pricingLabel, u.pricingDesc]]),
               ...(GUIDE_FOR[esKey] ? [[GUIDE_FOR[esKey][en ? 3 : 2], GUIDE_FOR[esKey][en ? 1 : 0]]] : [[en ? '/en/guides/' : '/guias/', u.guidesLabel]]),
             ]}
           />
