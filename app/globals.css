@@ -607,7 +607,9 @@ html, body { overflow-x: clip; }
 @media (max-width: 1023px) {
   .home-hero-grid, .resources, .home-contact-grid { grid-template-columns: 1fr; }
   .home-hero .hero-art { justify-self: start; max-width: 320px; }
-  .home-hero-veil { background: linear-gradient(0deg, var(--background) 0%, rgb(22 14 38 / 0.82) 100%); }
+  .home-hero-veil { background: linear-gradient(180deg, rgb(22 14 38 / 0.3) 0%, rgb(22 14 38 / 0.55) 45%, rgb(22 14 38 / 0.7) 75%, var(--background) 100%); }
+  .home-hero-photo { object-position: 72% center; }
+  .home-hero h1, .home-hero .lead { text-shadow: 0 1px 12px rgb(22 14 38 / 0.9); }
   .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pillars-title { grid-column: 1 / -1; grid-row: auto; }
   .pillar-transformacion { grid-column: 1 / -1; }
@@ -620,4 +622,27 @@ html, body { overflow-x: clip; }
   .home-hero .hero-art { display: none; }
   .pillars, .steps { grid-template-columns: 1fr; }
   .pillars-title, .home-contact h2 { font-size: 34px; line-height: 40px; }
+}
+
+/* Phones: the whole hero text fits the first screen (checked at 390x700, above the bottom action bar) */
+@media (max-width: 767px) {
+  .crumbs { padding-top: 8px; font-size: 12px; line-height: 18px; }
+  .crumbs ol { flex-wrap: nowrap; white-space: nowrap; overflow: hidden; }
+  .crumbs li:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .crumbs + .section { padding-top: 10px !important; }
+  main .crumbs + .section h1, .home-hero h1 { font-size: 28px; line-height: 32px; margin-bottom: 10px; }
+  main .crumbs + .section > .answer { font-size: 15px; line-height: 22px; padding: 12px 14px; margin: 10px 0; }
+  main .crumbs + .section > .answer p { margin-bottom: 8px; }
+  main .crumbs + .section > .answer p:last-child { margin-bottom: 0; }
+  main .crumbs + .section > .answer + .row { margin-top: 0 !important; }
+  .home-hero { padding: 12px 0 var(--section); }
+  .home-hero .status-line { font-size: 11px; margin-bottom: 10px; padding: 2px 10px; }
+  .h1-kicker { margin-bottom: 6px; }
+  .home-hero .lead { font-size: 15px; line-height: 22px; margin-bottom: 12px; }
+}
+@media (max-width: 767px) {
+  .section.hero { padding-top: 16px; }
+  .hero .status-line { margin-bottom: 10px; }
+  .hero .lead { font-size: 16px; line-height: 24px; }
+  main .crumbs + .section ~ .section .grid-3 > .card-link { padding: 16px; }
 }
