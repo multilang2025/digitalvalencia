@@ -18,3 +18,12 @@ One line per action, newest last. Times CET. Never log passwords, API secrets or
 - [ ] Mike: accept Google Analytics terms for the new "Digital Valencia" account; Claude then moves the property.
 - [x] itsdeco: GA4 tag + consent banner (issue #2, closed).
 - [ ] Later (seo-technical): submit sitemap to GSC and Bing at launch; IndexNow key (recipe in docs/07).
+
+## Cloudflare redirects (2026-12-21)
+
+Two Single Redirect rules on the zone (dashboard: Rules > Redirect Rules), both 301 and keeping the query string:
+
+1. `www` or plain http, path without trailing slash or file extension: straight to `https://digitalvalencia.com<path>/`.
+2. Any other `www` or plain http request: `https://digitalvalencia.com<path>`.
+
+`/.well-known/` is excluded so server certificate renewal is untouched. They fix the `www` 302 (issue #3) and the two-hop http URL (issue #10). Rollback: disable the two rules.
