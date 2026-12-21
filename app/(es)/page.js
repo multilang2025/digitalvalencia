@@ -9,7 +9,7 @@ import HeroArt from '../components/HeroArt'
 import Cta from '../components/Cta'
 import { Faq } from '../components/ui'
 import ServiceIcon from '../components/ServiceIcon'
-import { ClipboardCheck, CalendarDays } from 'lucide-react'
+import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick } from 'lucide-react'
 import hero from '../../public/images/hero-ciutat-de-les-arts.jpg'
 
 export const metadata = {
@@ -18,6 +18,20 @@ export const metadata = {
     'Agencia SEO en Valencia: auditoría gratuita de 20 minutos, plan por escrito, SEO local, técnico y para IA, informe mensual y sin permanencia. Desde 300 €/mes.',
   alternates: { canonical: '/', languages: hreflang('/') },
 }
+
+const PROOF = [
+  ['20 min', 'auditoría gratuita'],
+  ['300 €', 'SEO desde, al mes'],
+  ['30 días', 'de preaviso, sin permanencia'],
+  ['1 informe', 'mensual por escrito'],
+]
+
+const LENSES = [
+  [Wallet, 'El balance', 'Qué cuesta, qué devuelve y cómo se mide en consultas y ventas.'],
+  [Store, 'El negocio local', 'Cómo te buscan tus clientes en tu barrio y en Google Maps.'],
+  [Wrench, 'La web por dentro', 'Velocidad, indexación y datos estructurados que aguantan.'],
+  [MousePointerClick, 'La pantalla del cliente', 'Si la gente entiende la página y da el paso de contactarte.'],
+]
 
 const FAQ = [
   ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Se empieza con una auditoría gratuita de 20 minutos.'],
@@ -34,6 +48,7 @@ export default function Home() {
         <HeroBackdrop />
         <div className="container hero-grid">
           <div>
+            <p className="status-line"><span className="status-dot" aria-hidden="true" />Abiertos · auditoría gratuita esta semana</p>
             <p className="eyebrow">SEO y marketing digital · Valencia</p>
             <h1>Agencia SEO en Valencia</h1>
             <p className="lead">
@@ -59,6 +74,18 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Proof strip */}
+      <section className="section proof-section" aria-label="Cómo trabajamos, en cifras">
+        <div className="container">
+          <dl className="proof">
+            {PROOF.map(([n, l]) => (
+              <div key={l} className="proof-item"><dt className="num">{n}</dt><dd>{l}</dd></div>
+            ))}
+          </dl>
+          <p className="geo mono" aria-hidden="true">39.47°N 0.38°W · VALÈNCIA</p>
+        </div>
+      </section>
+
       {/* Services */}
       <section className="section section-alt">
         <div className="container">
@@ -75,6 +102,22 @@ export default function Home() {
                 </div>
                 <p className="muted" style={{ margin: 0 }}>{s.card}</p>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Four lenses */}
+      <section className="section">
+        <div className="container">
+          <p className="eyebrow">Cómo pensamos</p>
+          <h2>Cuatro miradas a tu web, <em className="accent-em">un solo plan</em></h2>
+          <div className="grid lenses">
+            {LENSES.map(([Icon, t, d]) => (
+              <div key={t} className="card lens">
+                <div className="card-head"><Icon size={22} strokeWidth={1.75} aria-hidden="true" /><h3>{t}</h3></div>
+                <p className="muted" style={{ margin: 0 }}>{d}</p>
+              </div>
             ))}
           </div>
         </div>

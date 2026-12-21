@@ -645,3 +645,21 @@ html, body { overflow-x: clip; }
 .card-link:hover .icon-tile svg { transform: scale(1.18) rotate(-8deg); }
 .drawer-sub svg { color: var(--amber); }
 @media (prefers-reduced-motion: reduce) { .icon-tile svg, .card-link:hover .icon-tile svg { transform: none; transition: none; } }
+
+/* Inspiration pass (2026-12-21): status line, proof strip, lenses */
+.status-line { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 var(--g-md); padding: 4px 12px; border: 1px solid var(--outline-variant); border-radius: var(--r-full); font-family: var(--font-mono), ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em; color: var(--on-surface); background: var(--surface-lowest); }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #1FB36B; box-shadow: 0 0 0 4px rgba(31,179,107,.18); animation: status-pulse 2.4s ease-in-out infinite; }
+@keyframes status-pulse { 50% { box-shadow: 0 0 0 7px rgba(31,179,107,0); } }
+@media (prefers-reduced-motion: reduce) { .status-dot { animation: none; } }
+.proof-section { padding-block: var(--g-xl); }
+.proof { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--g-md); margin: 0; }
+.proof-item { padding: var(--g-md); border: 1px solid var(--outline-variant); border-radius: var(--r-xl); background: var(--surface-lowest); }
+.proof dt { font-size: 32px; line-height: 38px; font-weight: 700; }
+.proof dd { margin: 4px 0 0; font-size: 14px; color: var(--on-surface-variant, var(--on-surface)); opacity: .8; }
+.geo { margin: var(--g-md) 0 0; opacity: .6; letter-spacing: .08em; }
+.lenses { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--g-md); }
+.lens .card-head svg { color: var(--accent-text); flex: none; }
+.lens .card-head h3 { font-size: 18px; line-height: 24px; }
+.accent-em { font-style: italic; color: var(--accent-text); }
+@media (max-width: 1023px) { .proof, .lenses { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .proof, .lenses { grid-template-columns: 1fr; } }
