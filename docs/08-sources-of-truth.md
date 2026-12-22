@@ -56,7 +56,12 @@ Status legend: ✅ endpoint confirmed in official docs · 🔎 exists, exact end
 | **Club para la Innovación de la Comunitat Valenciana (CICV)** (clubinnovacioncv.com/eventos) | HTML, monthly check | ✅ own events only; skip Alicante/Castellón and members-only; dates sometimes conflict, confirm with the organiser |
 | **València Innovation Capital** (valenciainnovationcapital.com/program-category/evento/) | HTML, monthly check | ✅ city programme incl. La Harinera and Las Naves; skip family/culture items; the date is often only on the event page |
 | **Cámara Valencia** (camaravalencia.com/agenda-de-actividades) | HTML, monthly check; filters "IA & Digital Skills", "Marketing y Ventas" | ✅ best fit for SMEs (Tic Negocios sessions); many are online, mark the format |
-| **ITI – Instituto Tecnológico de Informática** (iti.es/eventos/) | RSS `iti.es/eventos/feed/`, or HTML | ✅ AI, data, cybersecurity; also lists events elsewhere in Spain, check the city |
+| **Meetup groups** `ai-tinkerers-valencia`, `wordpress-valencia-meetup`, `producttank-valencia`, `valencia-digitalnomads-club` | `meetup.com/<group>/events/ical/` | ✅ every two weeks |
+| **AI Tinkerers Valencia** (valencia.aitinkerers.org) | HTML event pages | ✅ about two events a month |
+| **Eventbrite** organiser pages (València Innovation Capital and others), city search | HTML with JSON-LD dates | ✅ for discovery; filter other provinces |
+| **CEEI Valencia** (ceeivalencia.emprenemjunts.es) | HTML; blocks some automated requests | 🔎 |
+| **Lanzadera / Marina de Empresas** | No dated events page found (checked 2026-12-22) | ❌ check by hand |
+| **ITI – Instituto Tecnológico de Informática** (iti.es/eventos/) | RSS `www.iti.es/eventos/feed/`, or HTML | ✅ AI, data, cybersecurity; also lists events elsewhere in Spain, check the city |
 | **Feria Valencia** (feriavalencia.com/calendario-proximos-eventos/) | HTML, monthly check | ✅ trade-fair calendar; keep only digital, business and startup fairs |
 
 ## Scraping rules (cto + seo-content)
