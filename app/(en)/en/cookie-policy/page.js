@@ -14,7 +14,7 @@ export const metadata = pageMeta({
 
 // Must match what the site loads: app/ConsentBanner.js (cookie-consent) and app/GoogleAnalytics.js (GA4, Consent Mode v2).
 const ROWS = [
-  ['cookie-consent', 'Digital Valencia', 'Stores your choice in the cookie notice (local storage, not a cookie).', 'Until you clear site data', 'Necessary'],
+  ['cookie-consent, cookie-consent-at', 'Digital Valencia', 'Stores your choice in the cookie notice (local storage, not a cookie).', 'Up to 24 months', 'Necessary'],
   ['_ga, _ga_*', 'Google Analytics 4', 'Tells visitors apart to produce usage statistics.', 'Up to 2 years', 'Analytics, only with consent'],
 ]
 
@@ -26,7 +26,7 @@ export default function CookiePolicy() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Cookie policy']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Cookie policy</h1>
-          <p className="small muted">Last updated: 21 December 2026</p>
+          <p className="small muted">Last updated: 22 December 2026</p>
 
           <h2>What cookies are</h2>
           <p>
@@ -50,7 +50,7 @@ export default function CookiePolicy() {
           </p>
 
           <h2>How to change your choice</h2>
-          <p>You can change it whenever you like: the cookie notice will appear again.</p>
+          <p>You can change it whenever you like with this button or with "Cookie settings" at the foot of any page. If you refuse, the analytics cookies are deleted. You are asked again after 24 months at most.</p>
           <CookieSettings lang="en" />
           <p style={{ marginTop: 16 }}>
             You can also delete or block cookies in your browser settings.

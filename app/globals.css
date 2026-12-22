@@ -777,3 +777,6 @@ html, body { overflow-x: clip; }
 /* Tap targets: the header icon buttons look 38px on small phones but answer to 44px */
 .icon-btn { position: relative; }
 @media (max-width: 400px) { .icon-btn::after { content: ""; position: absolute; inset: -4px -3px; } }
+
+.footer-cookie-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; }
+.footer-cookie-btn:hover { text-decoration: underline; }

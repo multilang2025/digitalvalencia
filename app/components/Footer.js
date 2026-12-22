@@ -5,6 +5,7 @@ import useLang from './useLang'
 import Logo from './Logo'
 import { Phone, MessageCircle, Mail, ArrowRight } from 'lucide-react'
 import { OWNER } from '../data/legal'
+import { openCookieSettings } from '../lib-consent'
 
 const COLS_EN = [
   {
@@ -102,11 +103,11 @@ const COLS = [
 const T = {
   es: {
     home: '/', pitch: 'Agencia SEO en Valencia', text: 'Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.', quote: '/presupuesto/', cta: 'Pide una auditoría gratuita',
-    trade: 'Nombre comercial de', legal: ['/aviso-legal/', 'Aviso legal'], privacy: ['/politica-de-privacidad/', 'Privacidad'], cookies: '/politica-de-cookies/', other: ['/en/', 'English', 'en'],
+    trade: 'Nombre comercial de', settings: 'Configurar cookies', legal: ['/aviso-legal/', 'Aviso legal'], privacy: ['/politica-de-privacidad/', 'Privacidad'], cookies: '/politica-de-cookies/', other: ['/en/', 'English', 'en'],
   },
   en: {
     home: '/en/', pitch: 'SEO agency in Valencia', text: 'Free 20-minute audit, written plan and no lock-in.', quote: '/en/quote/', cta: 'Book a free audit',
-    trade: 'Trade name of', legal: ['/en/legal-notice/', 'Legal notice'], privacy: ['/en/privacy-policy/', 'Privacy'], cookies: '/en/cookie-policy/', other: ['/', 'Español', 'es'],
+    trade: 'Trade name of', settings: 'Cookie settings', legal: ['/en/legal-notice/', 'Legal notice'], privacy: ['/en/privacy-policy/', 'Privacy'], cookies: '/en/cookie-policy/', other: ['/', 'Español', 'es'],
   },
 }
 
@@ -158,6 +159,7 @@ export default function Footer() {
             <Link href={t.legal[0]}>{t.legal[1]}</Link>
             <Link href={t.privacy[0]}>{t.privacy[1]}</Link>
             <Link href={t.cookies}>Cookies</Link>
+            <button type="button" className="footer-cookie-btn" onClick={openCookieSettings}>{t.settings}</button>
             <Link href={t.other[0]} hrefLang={t.other[2]}>{t.other[1]}</Link>
           </span>
         </div>

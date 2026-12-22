@@ -1,17 +1,18 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { OPEN_EVENT, readChoice, saveChoice, dropAnalyticsCookies } from './lib-consent'
 
 const COPY = {
   es: {
-    text: 'Usamos cookies de análisis para entender cómo se usa el sitio. Puedes aceptarlas o rechazarlas.',
+    text: 'Digital Valencia (BeTranslated SL) usa cookies de análisis de Google Analytics para saber cómo se usa el sitio. Solo se activan si las aceptas.',
     accept: 'Aceptar',
     reject: 'Rechazar',
     more: 'Política de cookies',
     href: '/politica-de-cookies/',
   },
   en: {
-    text: 'We use analytics cookies to understand how the site is used. You can accept or reject them.',
+    text: 'Digital Valencia (BeTranslated SL) uses Google Analytics cookies to see how the site is used. They are only switched on if you accept.',
     accept: 'Accept',
     reject: 'Reject',
     more: 'Cookie policy',
@@ -37,11 +38,7 @@ function updateConsent(granted) {
     analytics_storage: granted ? 'granted' : 'denied',
   })
   if (granted) window.loadAnalytics?.() // Google Analytics is downloaded only now (app/GoogleAnalytics.js)
-  try {
-    localStorage.setItem('cookie-consent', granted ? 'granted' : 'denied')
-  } catch (e) {
-    // localStorage unavailable (private mode, etc.) — consent still applies for this page load
-  }
+  else dropAnalyticsCookies()
 }
 
 // lang: 'es' | 'en' | 'va', defaults to 'es' until real i18n routing exists (RFC 0001 #7)
@@ -49,18 +46,19 @@ export default function ConsentBanner({ lang = 'es' }) {
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
-    let existing = null
-    try {
-      existing = localStorage.getItem('cookie-consent')
-    } catch (e) {
-      // treat as undecided
-    }
-    if (existing === 'granted' || existing === 'denied') {
-      updateConsent(existing === 'granted')
-    } else {
-      setVisible(true)
-    }
+    const existing = readChoice()
+    if (existing) updateConsent(existing === 'granted')
+    else setVisible(true)
+    const reopen = () => setVisible(true)
+    window.addEventListener(OPEN_EVENT, reopen)
+    return () => window.removeEventListener(OPEN_EVENT, reopen)
   }, [])
+
+  const choose = (granted) => {
+    saveChoice(granted ? 'granted' : 'denied')
+    updateConsent(granted)
+    setVisible(false)
+  }
 
   if (!visible) return null
 
@@ -91,41 +89,18 @@ export default function ConsentBanner({ lang = 'es' }) {
         {t.text}{' '}
         <a href={t.href} style={{ color: 'var(--on-primary)', textDecoration: 'underline' }}>{t.more}</a>
       </p>
+      {/* Same size and style for both: refusing must be as easy as accepting */}
       <div style={{ display: 'flex', gap: '0.5rem' }}>
-        <button
-          onClick={() => {
-            updateConsent(false)
-            setVisible(false)
-          }}
-          style={{
-            padding: '0.5rem 1rem',
-            minHeight: 44,
-            background: 'transparent',
-            color: 'var(--on-primary)',
-            border: '1px solid var(--on-primary-container)',
-            borderRadius: 6,
-            cursor: 'pointer',
-          }}
-        >
-          {t.reject}
-        </button>
-        <button
-          onClick={() => {
-            updateConsent(true)
-            setVisible(false)
-          }}
-          style={{
-            padding: '0.5rem 1rem',
-            minHeight: 44,
-            background: 'var(--cta-bg)',
-            color: 'var(--cta-text)',
-            border: 'none',
-            borderRadius: 6,
-            cursor: 'pointer',
-          }}
-        >
-          {t.accept}
-        </button>
+        {[[false, t.reject], [true, t.accept]].map(([granted, label]) => (
+          <button
+            key={label}
+            type="button"
+            onClick={() => choose(granted)}
+            style={{ minWidth: 120, minHeight: 44, padding: '0.5rem 1rem', background: 'var(--cta-bg)', color: 'var(--cta-text)', border: 'none', borderRadius: 6, fontWeight: 700, cursor: 'pointer' }}
+          >
+            {label}
+          </button>
+        ))}
       </div>
     </div>
   )

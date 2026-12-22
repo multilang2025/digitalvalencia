@@ -14,7 +14,7 @@ export const metadata = pageMeta({
 
 // Must match what the site loads: app/ConsentBanner.js (cookie-consent) and app/GoogleAnalytics.js (GA4, Consent Mode v2).
 const ROWS = [
-  ['cookie-consent', 'Digital Valencia', 'Guarda tu elección en el aviso de cookies (almacenamiento local, no es una cookie).', 'Hasta que borres los datos del sitio', 'Necesaria'],
+  ['cookie-consent, cookie-consent-at', 'Digital Valencia', 'Guarda tu elección en el aviso de cookies (almacenamiento local, no es una cookie).', 'Hasta 24 meses', 'Necesaria'],
   ['_ga, _ga_*', 'Google Analytics 4', 'Distingue visitantes para generar estadísticas de uso.', 'Hasta 2 años', 'Análisis, solo con consentimiento'],
 ]
 
@@ -26,7 +26,7 @@ export default function Cookies() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Política de cookies']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Política de cookies</h1>
-          <p className="small muted">Última actualización: 21 de diciembre de 2026</p>
+          <p className="small muted">Última actualización: 22 de diciembre de 2026</p>
 
           <h2>Qué son las cookies</h2>
           <p>
@@ -52,7 +52,7 @@ export default function Cookies() {
           </p>
 
           <h2>Cómo cambiar tu elección</h2>
-          <p>Puedes cambiarla cuando quieras: el aviso de cookies volverá a aparecer.</p>
+          <p>Puedes cambiarla cuando quieras con este botón o con « Configurar cookies » al pie de cualquier página. Si rechazas, se borran las cookies de análisis. Volvemos a preguntarte como máximo a los 24 meses.</p>
           <CookieSettings />
           <p style={{ marginTop: 16 }}>
             También puedes borrar o bloquear las cookies desde la configuración de tu navegador.
