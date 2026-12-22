@@ -99,6 +99,7 @@ export default function ConsentBanner({ lang = 'es' }) {
           }}
           style={{
             padding: '0.5rem 1rem',
+            minHeight: 44,
             background: 'transparent',
             color: 'var(--on-primary)',
             border: '1px solid var(--on-primary-container)',
@@ -115,6 +116,7 @@ export default function ConsentBanner({ lang = 'es' }) {
           }}
           style={{
             padding: '0.5rem 1rem',
+            minHeight: 44,
             background: 'var(--cta-bg)',
             color: 'var(--cta-text)',
             border: 'none',

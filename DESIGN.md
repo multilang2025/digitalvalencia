@@ -79,6 +79,7 @@ Two layers. **Brand palette** (logo, illustration, charts) from the 2027 boards,
 
 ```yaml
 colors:
+  primary: "#160E26"
   brand:
     taronger-viu: "#FF6B1A"
     blau-mari: "#0E1E38"
@@ -283,9 +284,9 @@ Eleven named effects. Rules for all of them: CSS first, 150 to 450ms, easing `cu
 | 1 | Arrow relay | The arrow leaves to the right, a second one arrives from the left | Buttons with an arrow (`<Cta>`, `.btn-arrow`) | Applied |
 | 2 | Letter roll | Letters roll up one after another to show a copy | Short desktop nav labels only; keep one accessible name | Not applied |
 | 3 | Square fill | A small square grows until it fills the button | `.btn-outline` | Applied |
-| 4 | Tracing line | A line draws around the border | One highlighted card or offer per page | Not applied |
+| 4 | Tracing line | A line draws around the border as it scrolls into view (hover as fallback) | One highlighted block per page: `.trace` | Applied (service closing band) |
 | 5 | Lift and tilt | The card rises 4px and tilts 0.6 degrees | `.card-link` | Applied |
-| 6 | Brackets | Two corner brackets close in | Figure tiles and short text tiles (`.proof-item`, `.lens`) | Applied |
+| 6 | Brackets | Two corner brackets close in | Figure tiles and short text tiles (`.proof-item`, `.lens`, `.brackets`) | Applied |
 | 7 | To Sent | The send button turns into a sent state with a check | Quote form, only after the server confirms | Not applied |
 | 8 | Selection hop | The selected marker jumps to the new option | ES/EN switch, form steps, filters | Not applied |
 | 9 | Plus to cross | The plus rotates into a cross | FAQ accordion (`.faq summary`) | Applied |

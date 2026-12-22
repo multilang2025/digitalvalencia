@@ -119,7 +119,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
           <p className="muted" style={{ maxWidth: 720 }}>{s.forWho}</p>
           <div className="grid grid-3">
             {s.includes.map(([t, d]) => (
-              <div key={t} className="card">
+              <div key={t} className="card brackets">
                 <h3>{t}</h3>
                 <p className="muted" style={{ margin: 0 }}>{d}</p>
               </div>
@@ -201,7 +201,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
 
       <section className="section">
         <div className="container">
-          <div className="band row between" style={{ gap: 24 }}>
+          <div className="band trace row between" style={{ gap: 24 }}>
             <div style={{ maxWidth: 640 }}>
               <h2>{u.band}</h2>
               <p style={{ margin: 0 }}>{u.bandText}</p>

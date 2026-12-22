@@ -723,13 +723,15 @@ html, body { overflow-x: clip; }
 .btn-outline:focus-visible::before { transform: scale(60); }
 
 /* 6. Brackets: two corners close in on the tile */
-.proof-item, .lens { position: relative; }
-.proof-item::before, .proof-item::after, .lens::before, .lens::after {
+.proof-item, .lens, .brackets { position: relative; }
+.proof-item::before, .proof-item::after, .lens::before, .lens::after, .brackets::before, .brackets::after {
   content: ""; position: absolute; width: 16px; height: 16px; border: 0 solid var(--accent); opacity: 0;
   transition: opacity var(--t-normal), transform var(--t-normal); pointer-events: none;
 }
-.proof-item::before, .lens::before { top: -1px; left: -1px; border-top-width: 2px; border-left-width: 2px; border-top-left-radius: var(--r-xl); transform: translate(8px, 8px); }
-.proof-item::after, .lens::after { right: -1px; bottom: -1px; border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: var(--r-xl); transform: translate(-8px, -8px); }
+.proof-item::before, .lens::before, .brackets::before { top: -1px; left: -1px; border-top-width: 2px; border-left-width: 2px; border-top-left-radius: var(--r-xl); transform: translate(8px, 8px); }
+.brackets::before { border-top-left-radius: inherit; }
+.proof-item::after, .lens::after, .brackets::after { right: -1px; bottom: -1px; border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: var(--r-xl); transform: translate(-8px, -8px); }
+.brackets::after { border-bottom-right-radius: inherit; }
 
 /* 10. Pen underline: a hand-drawn stroke is written under footer links */
 .site-footer li a {
@@ -742,7 +744,7 @@ html, body { overflow-x: clip; }
   .btn:hover .btn-arrow svg:first-child { transform: translateX(130%); }
   .btn:hover .btn-arrow svg + svg { transform: none; }
   .btn-outline:hover::before { transform: scale(60); }
-  .proof-item:hover::before, .proof-item:hover::after, .lens:hover::before, .lens:hover::after { opacity: 1; transform: none; }
+  .proof-item:hover::before, .proof-item:hover::after, .lens:hover::before, .lens:hover::after, .brackets:hover::before, .brackets:hover::after { opacity: 1; transform: none; }
   .site-footer li a:hover { background-size: 100% 6px; text-decoration: none; }
   /* 5. Lift and tilt */
   .card-link:hover { transform: translateY(-4px) rotate(-0.6deg); }
@@ -753,3 +755,25 @@ html, body { overflow-x: clip; }
 .service-hero { display: grid; gap: var(--g-xl); }
 .service-image { display: block; width: 100%; height: auto; border: 1px solid var(--outline-variant); border-radius: var(--r-lg, 16px); }
 @media (min-width: 1024px) { .service-hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } }
+
+/* 4. Tracing line: an accent line draws round the closing band as it scrolls into view (hover where scroll timelines are missing) */
+@property --trace { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.trace { position: relative; }
+.trace::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2px; pointer-events: none;
+  background: conic-gradient(from -90deg, var(--accent) var(--trace), transparent 0);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  transition: --trace 450ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.trace:focus-within::after { --trace: 360deg; }
+@media (hover: hover) { .trace:hover::after { --trace: 360deg; } }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .trace::after { animation: trace-line linear both; animation-timeline: view(); animation-range: entry 40% cover 45%; }
+  }
+}
+@keyframes trace-line { to { --trace: 360deg; } }
+
+/* Tap targets: the header icon buttons look 38px on small phones but answer to 44px */
+.icon-btn { position: relative; }
+@media (max-width: 400px) { .icon-btn::after { content: ""; position: absolute; inset: -4px -3px; } }
