@@ -22,10 +22,10 @@ export const CASES_EN = [
 
 export const WAY_OF_WORKING_EN = [
   ['search', 'Free 20-minute audit', 'You see where the biggest gains are in your situation, with no commitment.'],
-  ['doc', 'Written scope', 'You get a document with pages, deliverables and who does what, ordered by value.'],
+  ['doc', 'Written scope and price', 'You get the scope and the price in writing before the work starts.'],
   ['check', 'Delivery', 'The work starts with what adds the most value and every change is checked once it is live.'],
   ['cal', 'Monthly report', 'Every month you get a report on what was done, the results and what comes next.'],
-  ['send', 'Month to month', 'No lock-in: either side can end it with fair notice.'],
+  ['send', 'Month to month', 'No lock-in: either side can end it with 30 days of notice.'],
 ]
 
 export const SERVICES_EN = [
@@ -39,7 +39,7 @@ export const SERVICES_EN = [
     h1: 'SEO service in Valencia',
     card: 'Is your website not bringing enquiries from Google? A written plan, a monthly report and no lock-in.',
     answer: [
-      'Is your website not bringing the enquiries you expect from Google? A free 20-minute audit shows you where the biggest gains are, you get in writing what will be done and you work month to month with no lock-in: you can end it with fair notice.',
+      'Is your website not bringing the enquiries you expect from Google? A free 20-minute audit shows you where the biggest gains are, you get in writing what will be done and you work month to month with no lock-in: you can end it with 30 days of notice.',
       'Every month you get a report with rankings, the AI answers that cite you and the enquiries you received.',
     ],
     forWho:
@@ -61,7 +61,7 @@ export const SERVICES_EN = [
     faq: [
       ['How long does SEO take to work?', 'A trend usually shows after a few months, depending on competition and the state of the site. The first things you will see are the order of fixes and the monthly report.'],
       ['How much does SEO cost?', 'It depends on the scope: pages, markets and technical work. We set it in writing after the free audit, and we work month to month, with no lock-in.'],
-      ['Is there a lock-in contract?', 'No. The work is month to month and either side can end it with fair notice.'],
+      ['Is there a lock-in contract?', 'No. The work is month to month and either side can end it with 30 days of notice.'],
       ['How is local SEO different from general SEO?', 'Local SEO works on your Google Business Profile, reviews, local citations and pages by service and area, so you appear when your customer searches near you.'],
       ['Do you also work on visibility in ChatGPT and Google AI?', 'Yes. It is part of the monthly tracking and has its own service: SEO for AI (GEO).'],
     ],
@@ -294,7 +294,7 @@ export const SERVICES_EN = [
       ['How does AI consulting start?', 'With a free 20-minute audit, in person in Valencia or by video call. Your tools and workflow are reviewed and you get the scope of the first quarter in writing.'],
       ['Does AI replace the person who translates or writes?', 'You do not have to choose. The machine can prepare the first draft and a person who reads the language checks it is accurate before it is published.'],
       ['Is it only for companies in Valencia?', 'No. It serves companies in Valencia, the rest of Spain and other European countries, in every language they sell in.'],
-      ['How much does AI consulting cost?', 'Each fee is set in writing after the free audit. The work is month to month and either side can end it with fair notice.'],
+      ['How much does AI consulting cost?', 'Each fee is set in writing after the free audit. The work is month to month and either side can end it with 30 days of notice.'],
       ['Do you also work on getting ChatGPT to cite me?', 'Yes, and it has its own service: SEO for AI (GEO), which you can hire separately or together with the consulting.'],
     ],
     related: ['ai-seo-geo', 'process-automation', 'custom-software-valencia'],
@@ -465,7 +465,7 @@ export const SERVICES_EN = [
     ],
     "deliverables": [
       "Scope and price in writing",
-      "Website live and checked on phone and desktop",
+      "You get the scope and the price in writing before the work starts.",
       "301 redirects from old addresses",
       "Access details and instructions to manage the site"
     ],
@@ -497,13 +497,13 @@ export const SERVICES_EN = [
     "way": [
       [
         "search",
-        "First conversation",
+        "Free 20-minute audit",
         "You explain what you sell, who buys and what fails today, with no commitment."
       ],
       [
         "doc",
         "Scope and price in writing",
-        "You get pages or modules, deliverables, timing and price before work starts."
+        "You get the scope and the price in writing before the work starts."
       ],
       [
         "check",
@@ -514,6 +514,11 @@ export const SERVICES_EN = [
         "send",
         "Launch and handover",
         "It goes live, gets checked and you receive the access details and instructions."
+      ],
+      [
+        "send",
+        "No lock-in",
+        "Either side can end it with 30 days of notice."
       ]
     ],
     "caseNames": [
@@ -562,7 +567,7 @@ export const SERVICES_EN = [
     ],
     "deliverables": [
       "Scope and price in writing",
-      "Odoo set up with your data",
+      "You get the scope and the price in writing before the work starts.",
       "User guide for your team",
       "Maintenance plan stating what it covers"
     ],
@@ -594,13 +599,13 @@ export const SERVICES_EN = [
     "way": [
       [
         "search",
-        "First conversation",
+        "Free 20-minute audit",
         "You explain what you sell, who buys and what fails today, with no commitment."
       ],
       [
         "doc",
         "Scope and price in writing",
-        "You get pages or modules, deliverables, timing and price before work starts."
+        "You get the scope and the price in writing before the work starts."
       ],
       [
         "check",
@@ -611,6 +616,11 @@ export const SERVICES_EN = [
         "send",
         "Launch and handover",
         "It goes live, gets checked and you receive the access details and instructions."
+      ],
+      [
+        "send",
+        "No lock-in",
+        "Either side can end it with 30 days of notice."
       ]
     ],
     "caseNames": [],
@@ -652,10 +662,11 @@ export const SERVICES_EN = [
     ctaService: 'ia',
     ctaLabel: 'Ask for a first review',
     way: [
-      ['search', 'First conversation', 'You explain what you sell, who buys and what fails today, with no commitment.'],
-      ['doc', 'Scope and price in writing', 'You get deliverables and a budget before work starts.'],
+      ['search', 'Free 20-minute audit', 'You explain what you sell, who buys and what fails today, with no commitment.'],
+      ['doc', 'Scope and price in writing', 'You get the scope and the price in writing before the work starts.'],
       ['check', 'Work and review', 'You see progress and approve it before it goes live.'],
       ['send', 'Handover', 'You receive the access details and the instructions for your team.'],
+      ['send', 'No lock-in', 'Either side can end it with 30 days of notice.'],
     ],
     caseNames: [],
     noPricing: true,
@@ -861,7 +872,7 @@ export const SERVICES_EN = [
     ],
     "deliverables": [
       "Scope and price in writing",
-      "Shop published and tested with test orders",
+      "You get the scope and the price in writing before the work starts.",
       "Guide to managing products and orders"
     ],
     "faq": [
@@ -892,13 +903,13 @@ export const SERVICES_EN = [
     "way": [
       [
         "search",
-        "First conversation",
+        "Free 20-minute audit",
         "You explain what you sell, who buys and what fails today, with no commitment."
       ],
       [
         "doc",
         "Scope and price in writing",
-        "You get deliverables and a budget before work starts."
+        "You get the scope and the price in writing before the work starts."
       ],
       [
         "check",
@@ -909,6 +920,11 @@ export const SERVICES_EN = [
         "send",
         "Handover",
         "You receive the access details and instructions for your team."
+      ],
+      [
+        "send",
+        "No lock-in",
+        "Either side can end it with 30 days of notice."
       ]
     ],
     "caseNames": [],
@@ -1041,13 +1057,13 @@ export const SERVICES_EN = [
     "way": [
       [
         "search",
-        "First conversation",
+        "Free 20-minute audit",
         "You explain what you sell, who buys and what fails today, with no commitment."
       ],
       [
         "doc",
         "Scope and price in writing",
-        "You get deliverables and a budget before work starts."
+        "You get the scope and the price in writing before the work starts."
       ],
       [
         "check",
@@ -1058,6 +1074,11 @@ export const SERVICES_EN = [
         "send",
         "Handover",
         "You receive the access details and instructions for your team."
+      ],
+      [
+        "send",
+        "No lock-in",
+        "Either side can end it with 30 days of notice."
       ]
     ],
     "caseNames": [],
@@ -1170,7 +1191,7 @@ export const SERVICES_EN = [
       ],
       [
         "Which tool is used?",
-        "The one that best fits your volume and what you already have. The account is in your name."
+        "The one that best fits your volume and what you already have. We recommend keeping the account in your name; this is agreed at the start."
       ],
       [
         "Does it work with a small list?",

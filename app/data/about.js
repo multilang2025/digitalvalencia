@@ -10,7 +10,7 @@ export const ABOUT = {
     blocks: [
       ['Trato directo con Mike Bastin', 'Mike Bastin dirige cada encargo, desde la primera conversación hasta el informe mensual. Es el fundador de BeTranslated, agencia de traducción con diez webs, una por país.'],
       ['Cuatro idiomas de trabajo', 'Los textos en español, inglés, francés y neerlandés se escriben en casa. Para alemán, italiano, portugués y otros idiomas entran redactores nativos de la red de BeTranslated.'],
-      ['Lo que recibes por escrito', 'Antes de empezar tienes el alcance, las prioridades, los entregables y quién hace cada cosa. Después, un informe mensual con resultados y siguientes pasos.'],
+      ['Lo que recibes por escrito', 'Antes de empezar tienes por escrito el alcance y el precio. Después, un informe mensual con resultados y siguientes pasos.'],
     ],
     companyTitle: 'La empresa que te factura',
     company: (o) => `${o.tradeName} es un nombre comercial de ${o.name}, CIF ${o.nif}, con domicilio en ${o.address}.`,
@@ -28,7 +28,7 @@ export const ABOUT = {
     blocks: [
       ['You deal with Mike Bastin', 'Mike Bastin leads each engagement, from the first conversation to the monthly report. He founded BeTranslated, a translation agency with ten websites, one per country.'],
       ['Four working languages', 'Spanish, English, French and Dutch copy is written in house. For German, Italian, Portuguese and other languages, native copywriters from the BeTranslated network step in.'],
-      ['What you get in writing', 'Before work starts you have the scope, priorities, deliverables and who does what. After that, a monthly report with results and next steps.'],
+      ['What you get in writing', 'Before work starts you have the scope and the price in writing. After that, a monthly report with results and next steps.'],
     ],
     companyTitle: 'The company that invoices you',
     company: (o) => `${o.tradeName} is a trade name of ${o.name}, tax ID ${o.nif}, registered at ${o.address}.`,

@@ -25,7 +25,7 @@ export const CASES = [
 // Shared way of working (same on every service page).
 export const WAY_OF_WORKING = [
   ['search', 'Auditoría gratuita de 20 minutos', 'Ves dónde están las mayores ganancias en tu situación, sin compromiso.'],
-  ['doc', 'Alcance por escrito', 'Recibes un documento con páginas, entregables y quién hace cada cosa, ordenado por valor.'],
+  ['doc', 'Alcance por escrito', 'Recibes por escrito el alcance y el precio antes de empezar.'],
   ['check', 'Ejecución', 'Se empieza por lo que más valor aporta y cada cambio se comprueba una vez publicado.'],
   ['cal', 'Informe mensual', 'Cada mes recibes un informe con lo hecho, los resultados y lo siguiente.'],
   ['send', 'Mes a mes', 'Sin permanencia: cualquiera de las dos partes puede terminar avisando con tiempo.'],
@@ -500,13 +500,13 @@ export const SERVICES = [
     "way": [
       [
         "search",
-        "Primera conversación",
+        "Auditoría gratuita de 20 minutos",
         "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
       ],
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes páginas o módulos, entregables y presupuesto antes de empezar."
+        "Recibes por escrito el alcance y el precio antes de empezar."
       ],
       [
         "check",
@@ -517,6 +517,11 @@ export const SERVICES = [
         "send",
         "Publicación y relevo",
         "Se publica, se comprueba y recibes los accesos y las instrucciones."
+      ],
+      [
+        "send",
+        "Sin permanencia",
+        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
       ]
     ],
     "caseNames": [
@@ -596,13 +601,13 @@ export const SERVICES = [
     "way": [
       [
         "search",
-        "Primera conversación",
+        "Auditoría gratuita de 20 minutos",
         "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
       ],
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes páginas o módulos, entregables y presupuesto antes de empezar."
+        "Recibes por escrito el alcance y el precio antes de empezar."
       ],
       [
         "check",
@@ -613,6 +618,11 @@ export const SERVICES = [
         "send",
         "Publicación y relevo",
         "Se publica, se comprueba y recibes los accesos y las instrucciones."
+      ],
+      [
+        "send",
+        "Sin permanencia",
+        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
       ]
     ],
     "caseNames": [],
@@ -710,7 +720,7 @@ export const SERVICES = [
       ],
       [
         "Acompañamiento",
-        "Formación del equipo y revisión de cada fase."
+        "Formación del equipo y revisión de cada fase, según lo acordado."
       ]
     ],
     "deliverables": [
@@ -758,13 +768,13 @@ export const SERVICES = [
     "way": [
       [
         "search",
-        "Primera conversación",
+        "Auditoría gratuita de 20 minutos",
         "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
       ],
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes entregables y presupuesto antes de empezar."
+        "Recibes por escrito el alcance y el precio antes de empezar."
       ],
       [
         "check",
@@ -775,6 +785,11 @@ export const SERVICES = [
         "send",
         "Entrega y relevo",
         "Recibes los accesos y las instrucciones para tu equipo."
+      ],
+      [
+        "send",
+        "Sin permanencia",
+        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
       ]
     ],
     "caseNames": [],
@@ -827,7 +842,7 @@ export const SERVICES = [
       ],
       [
         "¿La cuenta queda a mi nombre?",
-        "Sí, así conservas el historial y el control. Los accesos se definen al inicio."
+        "Es lo recomendable, porque así conservas el historial y el control. La titularidad y los accesos se fijan al inicio."
       ],
       [
         "¿Cuándo se ven resultados?",
@@ -908,13 +923,13 @@ export const SERVICES = [
     "way": [
       [
         "search",
-        "Primera conversación",
+        "Auditoría gratuita de 20 minutos",
         "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
       ],
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes entregables y presupuesto antes de empezar."
+        "Recibes por escrito el alcance y el precio antes de empezar."
       ],
       [
         "check",
@@ -925,6 +940,11 @@ export const SERVICES = [
         "send",
         "Entrega y relevo",
         "Recibes los accesos y las instrucciones para tu equipo."
+      ],
+      [
+        "send",
+        "Sin permanencia",
+        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
       ]
     ],
     "caseNames": [],
@@ -1121,13 +1141,13 @@ export const SERVICES = [
     "way": [
       [
         "search",
-        "Primera conversación",
+        "Auditoría gratuita de 20 minutos",
         "Cuentas qué vendes, quién te compra y qué falla hoy, sin compromiso."
       ],
       [
         "doc",
         "Alcance y precio por escrito",
-        "Recibes entregables y presupuesto antes de empezar."
+        "Recibes por escrito el alcance y el precio antes de empezar."
       ],
       [
         "check",
@@ -1138,6 +1158,11 @@ export const SERVICES = [
         "send",
         "Entrega y relevo",
         "Recibes los accesos y las instrucciones para tu equipo."
+      ],
+      [
+        "send",
+        "Sin permanencia",
+        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
       ]
     ],
     "caseNames": [],
@@ -1250,7 +1275,7 @@ export const SERVICES = [
       ],
       [
         "¿Qué herramienta se usa?",
-        "La que mejor encaje con tu volumen y con lo que ya tienes. La cuenta queda a tu nombre."
+        "La que mejor encaje con tu volumen y con lo que ya tienes. Lo recomendable es que la cuenta quede a tu nombre; se acuerda al inicio."
       ],
       [
         "¿Sirve con una lista pequeña?",
