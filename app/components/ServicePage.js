@@ -6,6 +6,7 @@ import { hreflang } from '../data/i18n'
 import { PAIN_ES } from '../data/pain-points'
 import { PAIN_EN } from '../data/pain-points-en'
 import Cta from './Cta'
+import ServiceImage from './ServiceImage'
 import PainPoints from './PainPoints'
 import PageJsonLd from './PageJsonLd'
 import { SITE, ORG_ID, cardUrl, pageMeta, seoOffer } from '../data/seo'
@@ -92,16 +93,21 @@ export default function ServicePage({ slug, lang = 'es' }) {
         <Breadcrumbs path={path} label={u.crumbs} items={[[en ? '/en/' : '/', u.home], [u.base, u.services], ['', s.short]]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>{s.h1}</h1>
-          <AnswerBox>
-            {s.answer.map((p) => <p key={p}>{p}</p>)}
-          </AnswerBox>
-          <div className="row" style={{ marginTop: 24 }}>
-            <Cta href={cta} icon={ClipboardCheck}>{s.ctaLabel}</Cta>
+          <div className="service-hero">
+            <div>
+            <AnswerBox>
+              {s.answer.map((p) => <p key={p}>{p}</p>)}
+            </AnswerBox>
+            <div className="row" style={{ marginTop: 24 }}>
+              <Cta href={cta} icon={ClipboardCheck}>{s.ctaLabel}</Cta>
+            </div>
+            <p className="small muted" style={{ marginTop: 16 }}>
+              {u.partOf.split(/(agencia SEO en Valencia|SEO agency in Valencia)/).map((t, i) =>
+                /agencia SEO en Valencia|SEO agency in Valencia/.test(t) ? <Link key={i} href={u.homeHref}>{t}</Link> : t)}
+            </p>
+            </div>
+            <ServiceImage service={esKey} lang={lang} />
           </div>
-          <p className="small muted" style={{ marginTop: 16 }}>
-            {u.partOf.split(/(agencia SEO en Valencia|SEO agency in Valencia)/).map((t, i) =>
-              /agencia SEO en Valencia|SEO agency in Valencia/.test(t) ? <Link key={i} href={u.homeHref}>{t}</Link> : t)}
-          </p>
         </div>
       </div>
 

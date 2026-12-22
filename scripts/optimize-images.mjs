@@ -11,6 +11,7 @@ const IN = 'assets/images'
 const jobs = [
   ['hero-ciutat-de-les-arts.jpg', 'hero-ciutat', [480, 640, 828, 1080, 1376], 74],
   ['mike-bastin.jpg', 'mike-bastin', [96, 192, 389], 82],
+  ...fs.readdirSync(path.join(IN, 'services')).map((f) => [`services/${f}`, `services/${path.parse(f).name}`, [480, 640, 828, 1080, 1344], 78]),
   ...fs.readdirSync(path.join(IN, 'guides')).map((f) => [`guides/${f}`, `guides/${path.parse(f).name}`, [480, 640, 828, 1080, 1280, 1600], 78]),
 ]
 for (const [src, name, widths, quality] of jobs) {

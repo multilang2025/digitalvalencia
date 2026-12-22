@@ -41,6 +41,10 @@ Concept: a geometric "D" + "V" emblem read as an open sail / Mediterranean sunri
 
 Real Valencia places in natural Mediterranean light (barrios, coworkings, local shops, real events). No generic stock offices or posed models; no AI-generated people. Illustrations: clean vector lines, limited palette (Taronger Viu, Blau Marí, Aigua de Mar), used to explain processes (Kit Digital steps, how a shop is built). Icons: line icons, 2px stroke on a 24px grid (lucide, `strokeWidth` 1.75–2).
 
+### Featured images (guides and services)
+
+Higgsfield renders (`nano_banana_3`, 16:9): one object per page, matte black and brushed metal with warm orange accents, dark aubergine-black background, faint grid floor. No people, hands, text, numbers or logos. Masters in `assets/images/{guides,services}/`, resized with `scripts/optimize-images.mjs`, stored in Supabase under a new name each time, alt text per language in `app/data/{guide,service}-images.js`. Service pages show it beside the answer on desktop and under the first CTA on phones.
+
 ### Social & Open Graph
 
 OG 1200×630: Crema Sol background, Taronger Viu stripe on the left, logo top-left, headline in Cormorant Garamond bold (~52px), category + "Actualizado: <mes año>" badge, footer "Lo digital en Valencia, explicado y comparado · digitalvalencia.com". LinkedIn/Instagram: data infographics ("¿Cuánto cuesta…?") built only from approved datasets.

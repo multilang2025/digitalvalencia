@@ -748,3 +748,8 @@ html, body { overflow-x: clip; }
   .card-link:hover { transform: translateY(-4px) rotate(-0.6deg); }
 }
 @media (prefers-reduced-motion: reduce) { .card-link:hover { transform: none; } }
+
+/* Service hero: answer and CTA beside the featured image on desktop, image under them on smaller screens */
+.service-hero { display: grid; gap: var(--g-xl); }
+.service-image { display: block; width: 100%; height: auto; border: 1px solid var(--outline-variant); border-radius: var(--r-lg, 16px); }
+@media (min-width: 1024px) { .service-hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } }
