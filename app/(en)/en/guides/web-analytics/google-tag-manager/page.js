@@ -74,7 +74,7 @@ export default function GoogleTagManagerEn() {
             <li>Measuring clicks instead of real form submissions.</li>
           </ul>
 
-          <h2>Frequently asked questions</h2>
+          <h2>Google Tag Manager: frequently asked questions</h2>
           <Faq items={FAQ} />
 
           <div style={{ marginTop: 32 }}><AuthorBox lang="en" /></div>

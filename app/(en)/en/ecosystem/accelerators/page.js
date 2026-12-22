@@ -100,7 +100,7 @@ export default function AcceleratorsEn() {
             <Cta href="/en/quote/" icon={ClipboardCheck}>Request a free audit</Cta>
           </div>
 
-          <h2>Frequently asked questions</h2>
+          <h2>Accelerators in Valencia: frequently asked questions</h2>
           <Faq items={FAQ} />
         </div>
       </div>

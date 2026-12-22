@@ -139,7 +139,7 @@ export default function PricingEn() {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>Frequently asked questions</h2>
+            <h2>SEO and website prices: frequently asked questions</h2>
             <Faq items={FAQ} />
           </div>
           <AuthorBox lang="en" />

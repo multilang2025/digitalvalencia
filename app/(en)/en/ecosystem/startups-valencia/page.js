@@ -54,7 +54,7 @@ export default function StartupsValenciaEn() {
           </div>
           <p className="source">Descriptions checked against business press and public sources; each organisation publishes the details of its programmes on its own website.</p>
 
-          <h2>Frequently asked questions</h2>
+          <h2>Startups in Valencia: frequently asked questions</h2>
           <Faq items={FAQ} />
         </div>
       </div>

@@ -117,7 +117,7 @@ export default function VDSEn() {
             <li>Have your website and LinkedIn profile ready in English: the audience is international.</li>
           </ul>
 
-          <h2>Frequently asked questions</h2>
+          <h2>Valencia Digital Summit: frequently asked questions</h2>
           <Faq items={FAQ} />
 
           <h2>More from the ecosystem</h2>

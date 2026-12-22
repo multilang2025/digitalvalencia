@@ -69,7 +69,7 @@ export default function GoogleAdsEn() {
             To measure conversions properly, start with <Link href="/en/guides/web-analytics/google-tag-manager/">Google Tag Manager</Link>.
           </p>
 
-          <h2>Frequently asked questions</h2>
+          <h2>Google Ads for your business: frequently asked questions</h2>
           <Faq items={FAQ} />
 
           <div className="band" style={{ marginTop: 32 }}>

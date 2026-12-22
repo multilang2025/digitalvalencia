@@ -7,7 +7,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/guides/', languages: hreflang('/guias/') },
-  title: 'Digital marketing guides for Valencia businesses',
+  title: 'Digital marketing guides in Valencia',
   description: 'Practical guides to web analytics, online advertising and public grants for companies in Valencia, Spain.',
 })
 

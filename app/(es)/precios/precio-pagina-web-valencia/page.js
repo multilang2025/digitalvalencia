@@ -139,7 +139,7 @@ export default function PrecioWeb() {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>Preguntas frecuentes</h2>
+            <h2>Precios de SEO y páginas web: preguntas frecuentes</h2>
             <Faq items={FAQ} />
           </div>
           <AuthorBox />

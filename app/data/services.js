@@ -38,7 +38,7 @@ export const SERVICES = [
     mainKeyword: 'servicio seo valencia',  // the head term 'agencia seo valencia' belongs to the home page
     title: 'Servicio de SEO en Valencia: local, técnico y contenidos',
     description:
-      'Servicio mensual de SEO en Valencia: SEO local, técnico y de contenidos, con plan por escrito, informe mensual y sin permanencia. Empiezas con una auditoría gratuita.',
+      'Servicio mensual de SEO en Valencia: SEO local, técnico y de contenidos, con plan por escrito, informe mensual y sin permanencia. Auditoría gratuita.',
     h1: 'Servicio de SEO en Valencia',
     card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
@@ -521,7 +521,7 @@ export const SERVICES = [
       [
         "send",
         "Sin permanencia",
-        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
+        "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
     "caseNames": [
@@ -622,7 +622,7 @@ export const SERVICES = [
       [
         "send",
         "Sin permanencia",
-        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
+        "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
     "caseNames": [],
@@ -789,7 +789,7 @@ export const SERVICES = [
       [
         "send",
         "Sin permanencia",
-        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
+        "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
     "caseNames": [],
@@ -944,7 +944,7 @@ export const SERVICES = [
       [
         "send",
         "Sin permanencia",
-        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
+        "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
     "caseNames": [],
@@ -1162,7 +1162,7 @@ export const SERVICES = [
       [
         "send",
         "Sin permanencia",
-        "Cualquiera de las dos partes puede terminar con 30 días de preaviso."
+        "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
     "caseNames": [],

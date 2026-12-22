@@ -55,7 +55,7 @@ export default function StartupsValencia() {
           </div>
           <p className="source">Descripciones contrastadas con prensa económica y fuentes públicas; los datos de cada programa los publica cada organización en su web.</p>
 
-          <h2>Preguntas frecuentes</h2>
+          <h2>Startups en Valencia: preguntas frecuentes</h2>
           <Faq items={FAQ} />
 
           <div className="card" style={{ marginTop: 32 }}>

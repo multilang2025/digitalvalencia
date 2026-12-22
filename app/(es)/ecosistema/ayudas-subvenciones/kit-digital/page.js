@@ -108,7 +108,7 @@ export default function KitDigital() {
 
       <section className="section section-alt">
         <div className="container" style={{ maxWidth: 880 }}>
-          <h2>Preguntas frecuentes</h2>
+          <h2>Kit Digital: preguntas frecuentes</h2>
           <Faq items={FAQ} />
         </div>
       </section>

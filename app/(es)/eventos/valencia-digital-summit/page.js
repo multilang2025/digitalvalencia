@@ -117,7 +117,7 @@ export default function VDS() {
             <li>Prepara tu web y tu perfil de LinkedIn en inglés: el público es internacional.</li>
           </ul>
 
-          <h2>Preguntas frecuentes</h2>
+          <h2>Valencia Digital Summit: preguntas frecuentes</h2>
           <Faq items={FAQ} />
 
           <h2>Más del ecosistema</h2>

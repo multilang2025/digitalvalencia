@@ -75,7 +75,7 @@ export default function GoogleTagManager() {
             <li>Medir clics en lugar de envíos reales de formulario.</li>
           </ul>
 
-          <h2>Preguntas frecuentes</h2>
+          <h2>Google Tag Manager: preguntas frecuentes</h2>
           <Faq items={FAQ} />
 
           <div className="card" style={{ marginTop: 32 }}>

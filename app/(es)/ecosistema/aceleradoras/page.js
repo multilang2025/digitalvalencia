@@ -100,7 +100,7 @@ export default function Aceleradoras() {
             <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>
 
-          <h2>Preguntas frecuentes</h2>
+          <h2>Aceleradoras en Valencia: preguntas frecuentes</h2>
           <Faq items={FAQ} />
         </div>
       </div>

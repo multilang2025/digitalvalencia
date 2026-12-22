@@ -84,7 +84,7 @@ export default function Ayudas() {
             <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>
 
-          <h2>Preguntas frecuentes</h2>
+          <h2>Ayudas para digitalizar tu pyme: preguntas frecuentes</h2>
           <Faq items={FAQ} />
         </div>
       </div>

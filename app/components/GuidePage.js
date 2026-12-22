@@ -51,7 +51,7 @@ export default function GuidePage({ guide, lang = 'es' }) {
           <h2>{g.mistakesTitle || t.mistakes}</h2>
           <ul>{g.mistakes.map((m) => <li key={m}>{m}</li>)}</ul>
 
-          <h2>{g.faqTitle || t.faq}</h2>
+          <h2>{g.faqTitle || `${g.title.split(':')[0]}: ${t.faq.toLowerCase()}`}</h2>
           <Faq items={g.faq} />
 
           <div style={{ marginTop: 32 }}><Cta href={g.service[0]} variant="outline">{g.service[1]}</Cta></div>

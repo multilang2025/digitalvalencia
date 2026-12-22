@@ -68,7 +68,7 @@ export default function GoogleAds() {
             Para medir bien las conversiones, empieza por <Link href="/guias/analitica-web/google-tag-manager/">Google Tag Manager</Link>.
           </p>
 
-          <h2>Preguntas frecuentes</h2>
+          <h2>Google Ads para tu negocio: preguntas frecuentes</h2>
           <Faq items={FAQ} />
 
           <div className="band" style={{ marginTop: 32 }}>
