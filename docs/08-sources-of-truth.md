@@ -61,6 +61,14 @@ Status legend: ✅ endpoint confirmed in official docs · 🔎 exists, exact end
 | **Eventbrite** organiser pages (València Innovation Capital and others), city search | HTML with JSON-LD dates | ✅ for discovery; filter other provinces |
 | **CEEI Valencia** (ceeivalencia.emprenemjunts.es) | HTML; blocks some automated requests | 🔎 |
 | **Lanzadera / Marina de Empresas** | No dated events page found (checked 2026-12-22) | ❌ check by hand |
+| **Meetup city search** | `meetup.com/find/?location=es--Valencia&source=EVENTS&keywords=…` | ✅ discovery; some noise, many results are online |
+| **Eventbrite city search** | `eventbrite.es/d/spain--valencia/<topic>/?start_date=…&end_date=…` | ✅ discovery; filter Alicante |
+| **Cámara Valencia** sub-agendas | `ticnegocios.camaravalencia.com/agenda/`, `negociosostenible.camaravalencia.com/agenda/` | 🔎 mostly courses |
+| **Palacio de Congresos** | `palcongres-vlc.com/es/agenda/` | 🔎 few relevant events |
+| **CEV** (employers' confederation) | `cev.es/agenda/` | 🔎 few relevant events |
+| **EDEM** (Marina de Empresas) | `edem.eu/eventos/` | 🔎 pages often omit the year: confirm before listing |
+| **Club de Marketing del Mediterráneo**, **GDG Valencia**, **INCIBE**, **WordCamp**, **RootedCON** | Organiser sites | 🔎 no 2027 Valencia date found yet (2026-12-22) |
+| **Luma** calendars | Organiser calendar pages | 🔎 |
 | **ITI – Instituto Tecnológico de Informática** (iti.es/eventos/) | RSS `www.iti.es/eventos/feed/`, or HTML | ✅ AI, data, cybersecurity; also lists events elsewhere in Spain, check the city |
 | **Feria Valencia** (feriavalencia.com/calendario-proximos-eventos/) | HTML, monthly check | ✅ trade-fair calendar; keep only digital, business and startup fairs |
 
