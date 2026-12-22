@@ -40,7 +40,7 @@ export function GET() {
     '',
     'Datos clave:',
     '',
-    `- Precios de SEO: desde ${SEO_FROM.map(eur).join(', ')} al mes, según el alcance. Los precios de páginas web publicados en el sitio son rangos de mercado con su fuente, no tarifas de Digital Valencia.`,
+    `- Precios de SEO: desde ${SEO_FROM.map(eur).join(', ')} al mes, según el alcance. Desarrollo a medida: automatización desde 1.500 €, aplicación web desde 4.000 € y plataforma multilingüe desde 9.000 € (sin IVA). Las páginas web y tiendas online se presupuestan por escrito.`,
     '- Condiciones: trabajo mes a mes, sin permanencia; cualquiera de las dos partes puede terminar avisando con tiempo.',
     '- Dirección de los proyectos: Mike Bastin (https://mikebastin.com/), con más de 20 años en búsqueda.',
     '- Idiomas de trabajo: español, inglés, francés y neerlandés.',

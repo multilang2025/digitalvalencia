@@ -1,28 +1,14 @@
 // Real pricing data for digitalvalencia.com.
 // SEO monthly "desde" tariffs: given by Mike Bastin on 2026-12-20 (300, 600 and 1,200 EUR per month). Change them here only.
-// Website ranges are MARKET ranges published by third parties in Spain, not a Digital Valencia tariffs. Each row names its source; re-check every quarter.
 export const SEO_FROM = [300, 600, 1200]
 
-export const WEB_MARKET = [
-  { es: 'Landing page', en: 'Landing page', from: 300, to: 800, src: 'appypie' },
-  { es: 'Web corporativa', en: 'Corporate website', from: 800, to: 1500, src: 'appypie' },
-  { es: 'Web corporativa personalizada', en: 'Custom corporate website', from: 1500, to: 4000, src: 'consumoteca' },
-  { es: 'Tienda online sencilla', en: 'Simple online shop', from: 1200, to: 2000, src: 'appypie' },
-  { es: 'Proyecto a medida', en: 'Bespoke project', from: 3000, to: null, src: 'appypie' },
+// Development "desde" tariffs, the ones published on globaprom.com (Mike's own site), VAT not included. Checked 2026-12-22.
+// No in-house website or online shop tariff exists yet: those are quoted in writing. Never publish third-party market prices (CLAUDE.md).
+export const DEV_FROM = [
+  { from: 1500, es: ['Automatización de procesos', 'Un proceso manual automatizado de principio a fin, con gestión de errores.', '/servicios/automatizacion-de-procesos/'], en: ['Process automation', 'One manual process automated end to end, with error handling.', '/en/services/process-automation/'] },
+  { from: 4000, es: ['Aplicación web a medida', 'Portal de cliente o herramienta interna, con usuarios, permisos y área de administración.', '/servicios/desarrollo-software-a-medida-valencia/'], en: ['Custom web app', 'Customer portal or internal tool, with users, permissions and an admin area.', '/en/services/custom-software-valencia/'] },
+  { from: 9000, es: ['Plataforma multilingüe', 'Una aplicación web pensada desde el origen para varios idiomas y divisas.', '/servicios/desarrollo-software-a-medida-valencia/'], en: ['Multilingual platform', 'A web app designed from the start for several languages and currencies.', '/en/services/custom-software-valencia/'] },
 ]
-
-export const SOURCES = {
-  appypie: {
-    url: 'https://www.appypie.com/es/?p=2729867',
-    es: 'Appy Pie, precios de España leídos el 29/10/2026',
-    en: 'Appy Pie, Spanish prices read on 29 Oct 2026',
-  },
-  consumoteca: {
-    url: 'https://www.consumoteca.com/software/cuanto-cuesta-una-pagina-web-para-un-negocio-en-2027-precios-orientativos/',
-    es: 'Consumoteca, 17/12/2026',
-    en: 'Consumoteca, 17 Dec 2026',
-  },
-}
 
 // es-ES style: 1.200 €
 export const eur = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' €'

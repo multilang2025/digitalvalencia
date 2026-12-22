@@ -472,7 +472,7 @@ export const SERVICES_EN = [
     "faq": [
       [
         "How much does a website cost in Valencia?",
-        "It depends on the number of pages, languages and features such as bookings or a shop. The pricing page shows market ranges, and you get a fixed figure in writing before work starts."
+        "It depends on the number of pages, languages and features such as bookings or a shop. You get the price in writing before work starts."
       ],
       [
         "Can I keep my rankings when I change website?",

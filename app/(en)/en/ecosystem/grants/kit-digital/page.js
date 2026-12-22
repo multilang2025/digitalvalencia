@@ -115,7 +115,7 @@ export default function KitDigitalEn() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Keep reading' items={[['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and market ranges.'], ['/en/services/', 'Digital marketing services', 'SEO, SEO for AI, Google Ads and analytics.'], ['/en/guides/', 'Digital marketing guides', 'Analytics, advertising and SEO step by step.'], ['/en/ecosystem/grants/', 'Grants to digitalise your SME', 'Current status of Kit Digital and IVACE Digitaliza.']]} />
+          <RelatedLinks title='Keep reading' items={[['/en/pricing/website-cost-valencia/', 'SEO and website prices', 'Monthly SEO from €300 and development from €1,500.'], ['/en/services/', 'Digital marketing services', 'SEO, SEO for AI, Google Ads and analytics.'], ['/en/guides/', 'Digital marketing guides', 'Analytics, advertising and SEO step by step.'], ['/en/ecosystem/grants/', 'Grants to digitalise your SME', 'Current status of Kit Digital and IVACE Digitaliza.']]} />
         </div>
       </section>
     </main>

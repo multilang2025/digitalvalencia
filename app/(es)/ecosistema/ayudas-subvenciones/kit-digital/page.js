@@ -115,7 +115,7 @@ export default function KitDigital() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Sigue leyendo' items={[['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y rangos de mercado.'], ['/servicios/', 'Servicios de marketing digital', 'SEO, SEO para IA, Google Ads y analítica.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Estado actual de Kit Digital e IVACE Digitaliza.']]} />
+          <RelatedLinks title='Sigue leyendo' items={[['/precios/precio-pagina-web-valencia/', 'Precios de SEO y de páginas web', 'SEO mensual desde 300 € y desarrollo desde 1.500 €.'], ['/servicios/', 'Servicios de marketing digital', 'SEO, SEO para IA, Google Ads y analítica.'], ['/guias/', 'Guías de marketing digital', 'Analítica, publicidad y SEO paso a paso.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Estado actual de Kit Digital e IVACE Digitaliza.']]} />
         </div>
       </section>
     </main>

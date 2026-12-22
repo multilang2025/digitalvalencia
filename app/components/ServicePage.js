@@ -31,7 +31,7 @@ const UI = {
     who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', homeHref: '/',
     partOf: 'Este servicio forma parte de Digital Valencia, la agencia SEO en Valencia.',
-    more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y rangos de mercado para una web.', guidesLabel: 'Guías de marketing digital',
+    more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y desarrollo a medida desde 1.500 €.', guidesLabel: 'Guías de marketing digital',
   },
   en: {
     home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what is included', how: 'how the process works',
@@ -40,7 +40,7 @@ const UI = {
     who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', homeHref: '/en/',
     partOf: 'This service is part of Digital Valencia, the SEO agency in Valencia.',
-    more: 'Learn more', pricingLabel: 'SEO and website prices', pricingDesc: 'Monthly SEO from €300 and market ranges for a website.', guidesLabel: 'Digital marketing guides',
+    more: 'Learn more', pricingLabel: 'SEO and website prices', pricingDesc: 'Monthly SEO from €300 and custom development from €1,500.', guidesLabel: 'Digital marketing guides',
   },
 }
 

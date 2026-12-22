@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import Cta from '../../../../components/Cta'
 import { ClipboardCheck } from 'lucide-react'
-import { SEO_FROM, WEB_MARKET, SOURCES, eurEn } from '../../../../data/pricing'
+import { SEO_FROM, DEV_FROM, eurEn } from '../../../../data/pricing'
 import { hreflang } from '../../../../data/i18n'
 import { SITE, ORG_ID, pageMeta, seoOffer } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
@@ -10,7 +10,7 @@ import PageJsonLd from '../../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/en/pricing/website-cost-valencia/', languages: hreflang('/precios/precio-pagina-web-valencia/') },
   title: { absolute: 'SEO and website prices in Valencia, Spain' },
-  description: 'Monthly SEO from €300, €600 and €1,200 a month, and what a website costs in Spain by type: landing page, corporate site, online shop and bespoke.',
+  description: 'Digital Valencia tariffs: monthly SEO from €300, €600 and €1,200, automation from €1,500 and custom web apps from €4,000. Websites quoted in writing.',
 })
 
 const FACTORS = [
@@ -23,12 +23,11 @@ const FACTORS = [
 ]
 
 const FAQ = [
+  ['How much does a website cost?', 'It depends on the number of pages, languages and features such as bookings or a shop. You get the scope and the price in writing after the free audit.'],
   ['Why do quotes differ so much?', 'Because they do not quote the same thing: compare pages, features, included content and after-sales support.'],
   ['Can I pay for a website with Kit Digital?', 'No longer: the Kit Digital application period ended in late October 2025. Details are in the Kit Digital guide.'],
   ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. We start with a free 20-minute audit.'],
 ]
-
-const range = (m) => (m.to ? `${eurEn(m.from)} - ${eurEn(m.to)}` : `from ${eurEn(m.from)}`)
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.
 const seoTariffs = {
@@ -46,7 +45,7 @@ export default function PricingEn() {
     <main>
       <PageJsonLd meta={metadata} />
       <JsonLd data={seoTariffs} />
-      <ArticleJsonLd headline={'SEO and website prices in Valencia'} description={'Monthly SEO from €300, €600 and €1,200 a month, and market ranges for a website in Spain.'} path={'/en/pricing/website-cost-valencia/'} lang={'en'} />
+      <ArticleJsonLd headline={'SEO and website prices in Valencia'} description={'Digital Valencia tariffs: monthly SEO from €300, €600 and €1,200, automation from €1,500 and custom web apps from €4,000. Websites quoted in writing.'} path={'/en/pricing/website-cost-valencia/'} lang={'en'} />
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Pricing'], ['', 'Website cost']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -55,7 +54,8 @@ export default function PricingEn() {
             <p>
               Monthly SEO starts <strong className="num">from {eurEn(SEO_FROM[0])} a month</strong>, with levels at
               {' '}<strong className="num">{eurEn(SEO_FROM[1])}</strong> and <strong className="num">{eurEn(SEO_FROM[2])}</strong> a month
-              depending on scope. A website in Spain costs, by type, from about {eurEn(300)} (landing page) to more than {eurEn(3000)} (bespoke project).
+              depending on scope. Custom development starts <strong className="num">from {eurEn(DEV_FROM[0].from)}</strong>.
+              A website or online shop is quoted in writing after the free audit.
             </p>
           </AnswerBox>
 
@@ -75,24 +75,40 @@ export default function PricingEn() {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>What a website costs in Spain: market ranges</h2>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr><th>Type of website</th><th className="r">Market range</th><th>Source</th></tr>
-              </thead>
-              <tbody>
-                {WEB_MARKET.map((m) => (
-                  <tr key={m.en}>
-                    <td><strong>{m.en}</strong></td>
-                    <td className="r num">{range(m)}</td>
-                    <td className="small"><a href={SOURCES[m.src].url} rel="noopener" target="_blank">{SOURCES[m.src].en}</a></td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <h2>Custom development: starting prices</h2>
+          <div className="grid grid-3">
+            {DEV_FROM.map((d) => {
+              const [title, text, href] = d.en
+              return (
+                <Link key={title} href={href} className="card card-link">
+                  <p className="title-md">From</p>
+                  <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eurEn(d.from)}</p>
+                  <p className="small" style={{ margin: '0 0 4px', fontWeight: 700 }}>{title}</p>
+                  <p className="small muted" style={{ margin: 0 }}>{text}</p>
+                </Link>
+              )
+            })}
           </div>
-          <p className="source">Ranges published by third parties for the Spanish market. They are a reference, not a Digital Valencia tariff. For a price for your project, ask for a quote.</p>
+          <p className="source">VAT not included. Scope and budget are given in writing before work starts.</p>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <h2>Websites and online shops: quoted in writing</h2>
+          <div className="grid grid-2">
+            <Link href="/en/services/web-design-valencia/" className="card card-link">
+              <p className="title-md">Website</p>
+              <p className="small muted">A new site or redesign, fast, clear on phones and ready for Google.</p>
+              <p className="small" style={{ margin: 0, fontWeight: 700 }}>Quoted in writing</p>
+            </Link>
+            <Link href="/en/services/online-shop-valencia/" className="card card-link">
+              <p className="title-md">Online shop</p>
+              <p className="small muted">Catalogue, payments, shipping, legal texts and sales tracking.</p>
+              <p className="small" style={{ margin: 0, fontWeight: 700 }}>Quoted in writing</p>
+            </Link>
+          </div>
+          <p className="source">For Google Ads you pay the ad budget straight to the platform; management is quoted separately.</p>
         </div>
       </section>
 

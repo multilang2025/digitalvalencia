@@ -475,7 +475,7 @@ export const SERVICES = [
     "faq": [
       [
         "¿Cuánto cuesta una página web en Valencia?",
-        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Puedes orientarte con los rangos de mercado de la página de precios y recibes un presupuesto por escrito antes de empezar."
+        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes un presupuesto por escrito antes de empezar."
       ],
       [
         "¿Puedo conservar mi posicionamiento al cambiar de web?",
