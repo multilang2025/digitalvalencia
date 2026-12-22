@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { SEO_FROM, eur } from '../data/pricing'
-import { EVENTS } from '../data/events'
+import { upcomingEvents } from '../data/events'
 import { PILLARS, STEPS, RESOURCES } from '../data/home'
 import { SERVICES } from '../data/services'
 import { hreflang } from '../data/i18n'
@@ -15,6 +15,8 @@ import { ClipboardCheck, CalendarDays, Wallet, Store, Wrench, MousePointerClick,
 import { HERO } from '../data/images'
 import { pageMeta } from '../data/seo'
 import PageJsonLd from '../components/PageJsonLd'
+
+export const revalidate = 86400
 
 export const metadata = pageMeta({
   title: { absolute: 'Agencia SEO en Valencia: auditoría gratis y SEO desde 300 €' },
@@ -188,9 +190,9 @@ export default function Home() {
                 )
               })}
             </div>
-            {EVENTS.slice(0, 1).map((e) => (
+            {upcomingEvents().slice(0, 1).map((e) => (
               <p key={e.title} className="small muted resource-event">
-                <CalendarDays size={16} aria-hidden="true" /> Próximo evento: <Link href={e.slug}>{e.title}</Link> (hasta el {e.until})
+                <CalendarDays size={16} aria-hidden="true" /> Próximo evento: <Link href={e.slug || '/eventos/'}>{e.title}</Link> ({e.when})
               </p>
             ))}
           </div>

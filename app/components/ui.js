@@ -123,7 +123,7 @@ export function ItemListJsonLd({ items, path }) {
         '@id': `${SITE}${path}#list`,
         mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
         numberOfItems: items.length,
-        itemListElement: items.map(([path, name], i) => ({ '@type': 'ListItem', position: i + 1, name, url: SITE + path })),
+        itemListElement: items.map(([path, name], i) => ({ '@type': 'ListItem', position: i + 1, name, url: path.startsWith('http') ? path : SITE + path })),
       }}
     />
   )
