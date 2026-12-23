@@ -28,6 +28,6 @@ Two Single Redirect rules on the zone (dashboard: Rules > Redirect Rules), both 
 
 `/.well-known/` is excluded so server certificate renewal is untouched. They fix the `www` 302 (issue #3) and the two-hop http URL (issue #10). Rollback: disable the two rules.
 
-## Quote form rewired to the ValenciaMove lead pipeline (2026-12-23)
+## Quote form lead pipeline (2026-12-23)
 
-The quote form now writes to `public.consultations` (same table and Slack trigger as ValenciaMove) instead of `ops.leads` plus its own Slack card. Own table, Turnstile, honeypot, rate limit, Resend and optional Kapso are unchanged. No shared function or schema changed. Business-domain senders classify as `service` (no Slack ping), exactly as on ValenciaMove. Slack variables are no longer read.
+Leads stay in `digitalvalencia_quote_submissions` (extended: `reference` DV-, `type`, `reply_status`, `admin_assignee`, Slack channel/ts). An AFTER INSERT trigger calls the new Edge Function `dv-lead-notifier`, which posts one card tagged `[Digital Valencia]` to the same Slack channel and bot as ValenciaMove (existing secrets). ValenciaMove's tables, dashboard, counters and Edge Functions are untouched. Spam-email check, Turnstile, honeypot, rate limit, Resend and optional Kapso are kept. Not built: Slack assign/reply/spam buttons (the interactivity handler belongs to ValenciaMove's `slack-lead-assign`; extending it needs a careful redeploy of that function).

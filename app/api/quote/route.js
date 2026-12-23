@@ -1,4 +1,4 @@
-// Quote form -> own table, public.consultations (same pipeline as ValenciaMove: dashboard + Slack card), Resend emails and, when set, a Kapso WhatsApp message.
+// Quote form -> own table (DV- reference, Slack card via trigger on the same channel as ValenciaMove), Resend emails and, when set, a Kapso WhatsApp message.
 // Same pattern as btvibe-nl app/api/contact, over plain fetch. Env-gated: setup in docs/13-quote-form.md and docs/13-kapso-whatsapp.md.
 // Never log the body: it is personal data.
 import { CONFIRMATION } from '../../data/quote-email'
@@ -89,32 +89,8 @@ async function sendEmails(ref, lead) {
   })
 }
 
-// Same pipeline as ValenciaMove: one row in public.consultations. Its AFTER INSERT trigger posts the single
-// Slack card (slack-lead-notifier) and the dashboard reads it; nothing here posts to Slack itself.
-// Returns false when skipped (email already marked spam) or the insert failed.
-async function mirrorToConsultations(lead) {
-  if (process.env.LEADS_DASHBOARD === 'off') return false
-  try { // an email already marked spam is dropped silently; the visitor still sees success
-    if (await count(`consultations?select=id&email=eq.${encodeURIComponent(lead.email)}&type=eq.spam&limit=1`)) return false
-  } catch (e) {
-    console.error('spam-email lookup failed (failing open)', e.message)
-  }
-  let ref
-  try {
-    const res = await sb('consultations', { method: 'POST', prefer: 'return=representation', body: {
-      name: lead.name, email: lead.email, whatsapp: '', topic: 'digital-quote', locale: lead.lang,
-      submitted_at: new Date().toISOString(), status: 'Open', reply_status: 'Not Replied', source: 'form',
-      public_comment: `[Digital Valencia quote] Servicio: ${lead.service} | Presupuesto: ${lead.budget} | Inicio: ${lead.timing} | Empresa: ${lead.company}`.slice(0, 1000),
-    } })
-    ref = (await res.json())?.[0]?.referral_code
-  } catch (e) {
-    console.error('consultations insert failed', e.message)
-    return false
-  }
-  await sendEmails(ref || 'RFI pending', lead)
-  return true
-}
-
+// Own table in the shared project; its insert trigger runs the dv-lead-notifier Edge Function (one Slack card, same channel
+// as ValenciaMove, tagged [Digital Valencia]). Nothing here touches ValenciaMove's tables.
 async function sendKapso(lead) {
   const { KAPSO_API_KEY, KAPSO_PHONE_NUMBER_ID, KAPSO_LEADS_TO } = process.env
   if (!KAPSO_API_KEY || !KAPSO_PHONE_NUMBER_ID || !KAPSO_LEADS_TO) return false
@@ -180,17 +156,23 @@ export async function POST(request) {
     } catch (e) {
       console.error('rate limit check failed', e.message)
     }
+    try { // an email already marked spam is dropped silently; the visitor still sees success
+      if (await count(`${TABLE}?select=id&email=eq.${encodeURIComponent(lead.email)}&type=eq.spam&limit=1`)) return reply(200, { ok: true })
+    } catch (e) {
+      console.error('spam-email lookup failed (failing open)', e.message)
+    }
     try {
-      await sb(TABLE, { method: 'POST', prefer: 'return=minimal', body: {
+      const res = await sb(TABLE, { method: 'POST', prefer: 'return=representation', body: {
         locale: lang, name: lead.name, email: lead.email, company: lead.company === 'Sin indicar' ? null : lead.company,
         service: body.service, budget, timing: lead.timing, consent: true, ip,
         details: { service_label: lead.service },
       } })
       saved = true
+      mirrored = true
+      await sendEmails((await res.json())?.[0]?.reference || 'DV-pending', lead)
     } catch (e) {
       console.error('quote insert failed', e.message)
     }
-    mirrored = await mirrorToConsultations(lead)
   }
   const whatsapp = await sendKapso(lead)
 
