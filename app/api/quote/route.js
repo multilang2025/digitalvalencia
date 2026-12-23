@@ -1,7 +1,6 @@
-// Quote form -> own table, shared ops.leads (BT-Digital dashboard + Slack card), Resend emails and, when set, a Kapso WhatsApp message.
+// Quote form -> own table, public.consultations (same pipeline as ValenciaMove: dashboard + Slack card), Resend emails and, when set, a Kapso WhatsApp message.
 // Same pattern as btvibe-nl app/api/contact, over plain fetch. Env-gated: setup in docs/13-quote-form.md and docs/13-kapso-whatsapp.md.
 // Never log the body: it is personal data.
-import { randomUUID } from 'node:crypto'
 import { CONFIRMATION } from '../../data/quote-email'
 
 const TEMPLATE = 'nuevo_presupuesto_web' // docs/kapso/template-nuevo-presupuesto.json
@@ -12,8 +11,6 @@ const SERVICES = {
 const TABLE = 'digitalvalencia_quote_submissions'
 const RATE_WINDOW_MIN = 10
 const RATE_MAX_PER_IP = 5
-const DASHBOARD_ORIGIN = 'https://betranslated.com'
-const ASSIGNEES = ['Mike', 'Caridad', 'Elena', 'Anna', 'Maral', 'Suzy', 'Thijs', 'Other'] // ops.leads leads_admin_assignee_check
 
 // Each Kapso template message costs money: cap them. Over the cap the lead is still stored and emailed.
 const KAPSO_MAX_PER_HOUR = 20
@@ -58,62 +55,6 @@ async function verifyTurnstile(token, ip) {
   }
 }
 
-// Mirrors BT-Digital lib/leads/quote-reference.ts: BT + MMDDYYYY + today's ops.leads count + type letter + site code.
-async function quoteReference() {
-  const d = new Date()
-  d.setUTCHours(0, 0, 0, 0)
-  const stamp = `${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}${d.getUTCFullYear()}`
-  let n
-  try {
-    n = String((await count(`leads?select=id&created_at=gte.${encodeURIComponent(d.toISOString())}`, 'ops')) + 1).padStart(3, '0')
-  } catch {
-    const now = new Date()
-    n = `X${String(now.getUTCHours()).padStart(2, '0')}${String(now.getUTCMinutes()).padStart(2, '0')}`
-  }
-  return `BT${stamp}-${n}-D-DV`
-}
-
-function slackBlocks(leadId, ref, lead) {
-  const field = (k, v) => ({ type: 'mrkdwn', text: `*${k}:*\n${esc(v)}` })
-  return [
-    { type: 'header', text: { type: 'plain_text', text: `${ref} · Digital quote: ${lead.name}` } },
-    { type: 'section', fields: [
-      field('Name', lead.name), field('Email', lead.email), field('Service', lead.service), field('Budget', lead.budget),
-      field('Start', lead.timing), field('Company', lead.company), field('Locale', lead.lang.toUpperCase()), field('Site', 'digitalvalencia'),
-    ] },
-    { type: 'section', text: { type: 'mrkdwn', text: '*Account Manager:* -' } },
-    // Same block and action ids as btvibe-nl: BT-Digital's Slack interactions handler owns them.
-    { type: 'actions', block_id: `lead_assignment_picker:${leadId}`, elements: [
-      { type: 'static_select', action_id: 'lead_assignment_pick', placeholder: { type: 'plain_text', text: '-' },
-        options: ASSIGNEES.map((n) => ({ text: { type: 'plain_text', text: n }, value: n })) },
-      { type: 'button', text: { type: 'plain_text', text: 'Not replied' }, action_id: 'lead_toggle_reply_status', value: leadId },
-      { type: 'button', text: { type: 'plain_text', text: 'Send to Services Providers' }, action_id: 'lead_send_to_services', value: leadId },
-      { type: 'button', text: { type: 'plain_text', text: 'Send to Spam' }, style: 'danger', action_id: 'lead_mark_spam', value: leadId,
-        confirm: { title: { type: 'plain_text', text: 'Send to Spam?' }, text: { type: 'plain_text', text: 'This marks the lead as spam. It can be reverted from the dashboard or Slack.' },
-          confirm: { type: 'plain_text', text: 'Send to Spam' }, deny: { type: 'plain_text', text: 'Cancel' } } },
-    ] },
-    { type: 'context', elements: [{ type: 'mrkdwn', text: `Source: digitalvalencia.com quote form · <${DASHBOARD_ORIGIN}/digital/admin/leads/${leadId}|Open lead profile>` }] },
-  ]
-}
-
-async function postToSlack(leadId, ref, lead) {
-  const { SLACK_BOT_TOKEN: token, SLACK_LEADS_CHANNEL_ID: channel } = process.env
-  if (!token || !channel) return
-  try {
-    const res = await fetch('https://slack.com/api/chat.postMessage', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json; charset=utf-8' },
-      body: JSON.stringify({ channel, text: `${ref} · New digital quote from ${lead.name} [${lead.lang.toUpperCase()}]`, blocks: slackBlocks(leadId, ref, lead) }),
-      signal: AbortSignal.timeout(8000),
-    })
-    const json = await res.json()
-    if (!json.ok) return console.error('slack post failed', json.error)
-    // Lets BT-Digital's message-sync job find and update this card later.
-    await sb(`leads?id=eq.${leadId}`, { method: 'PATCH', schema: 'ops', body: { slack_lead_channel_id: channel, slack_lead_message_ts: json.ts } })
-  } catch (e) {
-    console.error('slack post threw', e.name)
-  }
-}
 
 async function sendEmail(payload) {
   const key = process.env.RESEND_API_KEY
@@ -148,29 +89,29 @@ async function sendEmails(ref, lead) {
   })
 }
 
-// Mirrors the lead into ops.leads (dashboard + Slack + emails). False when skipped (spam email) or the insert failed.
-async function mirrorToOpsLeads(lead) {
+// Same pipeline as ValenciaMove: one row in public.consultations. Its AFTER INSERT trigger posts the single
+// Slack card (slack-lead-notifier) and the dashboard reads it; nothing here posts to Slack itself.
+// Returns false when skipped (email already marked spam) or the insert failed.
+async function mirrorToConsultations(lead) {
   if (process.env.LEADS_DASHBOARD === 'off') return false
-  try {
-    // bt-shared#11: an email already marked spam on ops.leads is dropped silently; the visitor still sees success.
-    if (await count(`leads?select=id&email=eq.${encodeURIComponent(lead.email)}&status=eq.spam&limit=1`, 'ops')) return false
+  try { // an email already marked spam is dropped silently; the visitor still sees success
+    if (await count(`consultations?select=id&email=eq.${encodeURIComponent(lead.email)}&type=eq.spam&limit=1`)) return false
   } catch (e) {
     console.error('spam-email lookup failed (failing open)', e.message)
   }
-  const leadId = randomUUID()
-  const ref = await quoteReference()
+  let ref
   try {
-    await sb('leads', { method: 'POST', schema: 'ops', prefer: 'return=minimal', body: {
-      id: leadId, name: lead.name, email: lead.email, source: 'quote', quote_type: 'digital', locale: lead.lang,
-      message: `Servicio: ${lead.service} | Presupuesto: ${lead.budget} | Inicio: ${lead.timing} | Empresa: ${lead.company}`,
-      utm_source: 'digitalvalencia', utm_medium: 'digitalvalencia-site', quote_reference: ref,
+    const res = await sb('consultations', { method: 'POST', prefer: 'return=representation', body: {
+      name: lead.name, email: lead.email, whatsapp: '', topic: 'digital-quote', locale: lead.lang,
+      submitted_at: new Date().toISOString(), status: 'Open', reply_status: 'Not Replied', source: 'form',
+      public_comment: `[Digital Valencia quote] Servicio: ${lead.service} | Presupuesto: ${lead.budget} | Inicio: ${lead.timing} | Empresa: ${lead.company}`.slice(0, 1000),
     } })
+    ref = (await res.json())?.[0]?.referral_code
   } catch (e) {
-    console.error('ops.leads insert failed', e.message)
+    console.error('consultations insert failed', e.message)
     return false
   }
-  await postToSlack(leadId, ref, lead)
-  await sendEmails(ref, lead)
+  await sendEmails(ref || 'RFI pending', lead)
   return true
 }
 
@@ -249,7 +190,7 @@ export async function POST(request) {
     } catch (e) {
       console.error('quote insert failed', e.message)
     }
-    mirrored = await mirrorToOpsLeads(lead)
+    mirrored = await mirrorToConsultations(lead)
   }
   const whatsapp = await sendKapso(lead)
 

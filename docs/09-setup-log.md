@@ -27,3 +27,7 @@ Two Single Redirect rules on the zone (dashboard: Rules > Redirect Rules), both 
 2. Any other `www` or plain http request: `https://digitalvalencia.com<path>`.
 
 `/.well-known/` is excluded so server certificate renewal is untouched. They fix the `www` 302 (issue #3) and the two-hop http URL (issue #10). Rollback: disable the two rules.
+
+## Quote form rewired to the ValenciaMove lead pipeline (2026-12-23)
+
+The quote form now writes to `public.consultations` (same table and Slack trigger as ValenciaMove) instead of `ops.leads` plus its own Slack card. Own table, Turnstile, honeypot, rate limit, Resend and optional Kapso are unchanged. No shared function or schema changed. Business-domain senders classify as `service` (no Slack ping), exactly as on ValenciaMove. Slack variables are no longer read.
