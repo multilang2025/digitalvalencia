@@ -18,5 +18,5 @@ export const OWNER = {
 export const LEGAL_UPDATED = '20 de diciembre de 2026'
 export const LEGAL_UPDATED_EN = '20 December 2026'
 // The privacy policy changes on its own dates.
-export const PRIVACY_UPDATED = '21 de diciembre de 2026'
-export const PRIVACY_UPDATED_EN = '21 December 2026'
+export const PRIVACY_UPDATED = '23 de diciembre de 2026'
+export const PRIVACY_UPDATED_EN = '23 December 2026'

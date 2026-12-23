@@ -70,13 +70,17 @@ export default function PrivacyPolicy() {
           <ul>
             <li><strong>Web hosting provider</strong>, which keeps the server's technical logs as a data processor.</li>
             <li><strong>Google</strong> (Google Analytics), only if you accept analytics cookies. Google may process data outside the European Economic Area under the EU-US Data Privacy Framework and standard contractual clauses.</li>
-            <li><strong>Kapso and Meta</strong> (WhatsApp), which pass quote form requests on to the team by WhatsApp. They may process data outside the European Economic Area.</li>
+            <li><strong>Supabase</strong>, where we store quote form requests, as a data processor. It may process data outside the European Economic Area.</li>
+            <li><strong>Resend</strong>, which emails the team and sends you the confirmation of your request, as a data processor. It may process data outside the European Economic Area.</li>
+            <li><strong>Slack</strong>, where the team is notified of each quote form request.</li>
+            <li><strong>Cloudflare</strong> (Turnstile), which checks that the form is sent by a person and not an automated program. It may process data outside the European Economic Area.</li>
+            <li><strong>Kapso and Meta</strong> (WhatsApp), which may pass quote form requests on to the team by WhatsApp. They may process data outside the European Economic Area.</li>
             <li>Public authorities, where the law requires it.</li>
           </ul>
 
           <h2>How long we keep it</h2>
           <ul>
-            <li>Emails and requests: for as long as needed to handle them and, afterwards, during the legal limitation periods for claims.</li>
+            <li>Emails, requests and quote requests: for as long as needed to handle them and, afterwards, during the legal limitation periods for claims.</li>
             <li>Google Analytics data: 2 months (retention set in the Google Analytics property).</li>
             <li>Server technical logs: the hosting provider's retention period, for security only.</li>
           </ul>

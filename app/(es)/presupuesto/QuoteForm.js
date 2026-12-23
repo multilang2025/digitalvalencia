@@ -1,10 +1,13 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
 import { MessageCircle, Mail } from 'lucide-react'
 import { OWNER } from '../../data/legal'
+
+// Baked in at build time (Docker build arg). Without it the widget is skipped and the server does not require a token.
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 
 const ES_SERVICES = [
   ['seo', 'SEO', 'Aparecer en Google y en las respuestas de IA'],
@@ -37,7 +40,7 @@ const EN = {
   steps: ['Service', 'Budget', 'Contact'],
   t: {
     errService: 'Choose a service to continue.', errTiming: 'Tell us when you want to start.', errName: 'Enter your name.',
-    errEmail: 'Enter a valid email.', errConsent: 'We need your consent to send you quotes.',
+    errEmail: 'Enter a valid email.', errConsent: 'We need your consent to send you quotes.', errCheck: 'Wait a moment for the security check to finish.',
     thanks: 'Thank you', done: (e) => `Your request has arrived. You will get the reply at ${e}.`,
     sending: 'Sending…', failTitle: 'One last step to send your request',
     fail: 'Your request is written and ready. Choose how to send it:', viaWa: 'Send by WhatsApp', viaMail: 'Send by email',
@@ -50,7 +53,7 @@ const EN = {
 }
 const ES_T = {
   errService: 'Elige un servicio para continuar.', errTiming: 'Indica cuándo quieres empezar.', errName: 'Escribe tu nombre.',
-  errEmail: 'Escribe un correo válido.', errConsent: 'Necesitamos tu consentimiento para enviarte presupuestos.',
+  errEmail: 'Escribe un correo válido.', errConsent: 'Necesitamos tu consentimiento para enviarte presupuestos.', errCheck: 'Espera un momento a que termine la comprobación de seguridad.',
   thanks: '¡Gracias', done: (e) => `Tu solicitud ha llegado. Recibirás la respuesta en ${e}.`,
   sending: 'Enviando…', failTitle: 'Un último paso para enviar tu solicitud',
   fail: 'Tu solicitud está escrita y lista. Elige cómo enviarla:', viaWa: 'Enviar por WhatsApp', viaMail: 'Enviar por correo',
@@ -79,9 +82,28 @@ export default function QuoteForm({ lang = 'es' }) {
     company: '',
     consent: false,
     website: '', // honeypot, hidden from people
+    turnstileToken: '',
   })
   const [errors, setErrors] = useState({})
   const set = (k, v) => setData((d) => ({ ...d, [k]: v }))
+  const widget = useRef(null)
+
+  // The Cloudflare script (about 1.9 MB) loads only when the visitor reaches the contact step.
+  useEffect(() => {
+    const el = widget.current
+    if (!TURNSTILE_SITE_KEY || step !== 2 || !el) return
+    const render = () => window.turnstile.render(el, {
+      sitekey: TURNSTILE_SITE_KEY,
+      callback: (t) => set('turnstileToken', t),
+      'expired-callback': () => set('turnstileToken', ''),
+    })
+    if (window.turnstile) return render()
+    const s = document.createElement('script')
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'
+    s.async = true
+    s.onload = render
+    document.head.appendChild(s)
+  }, [step])
 
   function validate() {
     const e = {}
@@ -91,6 +113,7 @@ export default function QuoteForm({ lang = 'es' }) {
       if (!data.name.trim()) e.name = T.errName
       if (!/^\S+@\S+\.\S+$/.test(data.email)) e.email = T.errEmail
       if (!data.consent) e.consent = T.errConsent
+      if (TURNSTILE_SITE_KEY && !data.turnstileToken) e.check = T.errCheck
     }
     setErrors(e)
     return !Object.keys(e).length
@@ -210,6 +233,8 @@ export default function QuoteForm({ lang = 'es' }) {
             <span>{T.consent}</span>
           </label>
           {errors.consent && <p className="error-text" role="alert">{errors.consent}</p>}
+          <div ref={widget} />
+          {errors.check && <p className="error-text" role="alert">{errors.check}</p>}
         </div>
       )}
 

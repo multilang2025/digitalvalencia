@@ -12,7 +12,8 @@ export const metadata = pageMeta({
 })
 
 // Keep in step with what the site really collects. Today: analytics (with consent), emails people send us
-// and the quote form (sent to the team by WhatsApp through Kapso). The newsletter is not live: update this page BEFORE it is.
+// and the quote form (stored in Supabase, emailed with Resend, announced in Slack, spam-checked by Cloudflare Turnstile and,
+// when configured, sent to the team by WhatsApp through Kapso). The newsletter is not live: update this page BEFORE it is.
 export default function Privacidad() {
   return (
     <main>
@@ -71,13 +72,17 @@ export default function Privacidad() {
           <ul>
             <li><strong>Proveedor de alojamiento web</strong>, que guarda los registros técnicos del servidor como encargado del tratamiento.</li>
             <li><strong>Google</strong> (Google Analytics), solo si aceptas las cookies de análisis. Google puede tratar datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo.</li>
-            <li><strong>Kapso y Meta</strong> (WhatsApp), que transmiten al equipo las solicitudes del formulario de presupuesto por WhatsApp. Pueden tratar datos fuera del Espacio Económico Europeo.</li>
+            <li><strong>Supabase</strong>, donde guardamos las solicitudes del formulario de presupuesto, como encargado del tratamiento. Puede tratar datos fuera del Espacio Económico Europeo.</li>
+            <li><strong>Resend</strong>, que envía por correo el aviso al equipo y la confirmación de tu solicitud, como encargado del tratamiento. Puede tratar datos fuera del Espacio Económico Europeo.</li>
+            <li><strong>Slack</strong>, donde el equipo recibe el aviso de cada solicitud del formulario de presupuesto.</li>
+            <li><strong>Cloudflare</strong> (Turnstile), que comprueba que el formulario lo envía una persona y no un programa automático. Puede tratar datos fuera del Espacio Económico Europeo.</li>
+            <li><strong>Kapso y Meta</strong> (WhatsApp), que pueden transmitir al equipo las solicitudes del formulario de presupuesto por WhatsApp. Pueden tratar datos fuera del Espacio Económico Europeo.</li>
             <li>Administraciones y autoridades, cuando una ley nos obligue.</li>
           </ul>
 
           <h2>Cuánto tiempo los conservamos</h2>
           <ul>
-            <li>Correos y peticiones: el tiempo necesario para atenderlas y, después, durante los plazos legales de reclamación.</li>
+            <li>Correos, peticiones y solicitudes de presupuesto: el tiempo necesario para atenderlas y, después, durante los plazos legales de reclamación.</li>
             <li>Datos de Google Analytics: 2 meses (conservación configurada en la propiedad de Google Analytics).</li>
             <li>Registros técnicos del servidor: el plazo de conservación del proveedor de alojamiento, solo para seguridad.</li>
           </ul>
