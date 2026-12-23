@@ -15,3 +15,6 @@ Every step after the first insert is best-effort. If nothing stored or delivered
 - Copy of the emails: `app/data/quote-email.js` (no dates or response times, rule 13).
 - Privacy policy names Supabase, Resend, Slack, Cloudflare Turnstile and Kapso/Meta (updated 2026-12-23).
 - Test environment: set `LEADS_DASHBOARD=off` to keep a test out of the table and Slack.
+
+## Slack buttons
+Cards carry an assign picker, a Replied toggle and Send to spam (handled by the `dv-lead-assign` Edge Function, buttons prefixed `dv_`). Spam keeps the card and flags the row `type = 'spam'`; the quote route then drops new submissions from that (lowercased) email with a normal-looking success, without storing, notifying or emailing. Checked 2026-12-23 with SQL: a spam-marked email matches the route's `email=eq.<lowercase>&type=eq.spam` lookup.
