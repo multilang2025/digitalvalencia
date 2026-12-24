@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { hreflang } from '../../data/i18n'
-import { Breadcrumbs, ItemListJsonLd, AnswerBox, Icon } from '../../components/ui'
+import { Breadcrumbs, ItemListJsonLd, AnswerBox, Icon, RelatedLinks } from '../../components/ui'
 import { upcomingEvents } from '../../data/events'
 import { OWNER } from '../../data/legal'
 import { pageMeta } from '../../data/seo'
@@ -11,7 +11,7 @@ export const revalidate = 86400
 export const metadata = pageMeta({
   alternates: { canonical: '/eventos/', languages: hreflang('/eventos/') },
   title: { absolute: 'Eventos digitales en Valencia: próximas citas' },
-  description: 'Eventos de tecnología, startups y marketing digital en Valencia con fecha confirmada por la organización.',
+  description: 'Eventos de tecnología, startups y marketing digital en Valencia, con fecha y sede confirmadas por la organización.',
 })
 
 export default function Eventos() {
@@ -24,9 +24,9 @@ export default function Eventos() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Eventos']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Eventos digitales en Valencia</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
-              Aquí publicamos eventos digitales y de empresa en Valencia con la fecha comprobada en la web de la organización:
+              Esta agenda reúne eventos digitales y de empresa en Valencia con la fecha comprobada en la web de la organización:
               inteligencia artificial, startups, privacidad y negocio. Confirma la hora y las plazas con la organización antes de ir.
             </p>
           </AnswerBox>
@@ -53,6 +53,7 @@ export default function Eventos() {
           <p className="muted">
             ¿Organizas un evento digital en Valencia? Escríbenos a <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a> con la fecha y la web oficial.
           </p>
+          <RelatedLinks title='Más sobre el ecosistema digital de Valencia' items={[['/ecosistema/startups-valencia/', 'Ecosistema de startups de Valencia', 'Actores, espacios y eventos.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Kit Digital e IVACE Digitaliza.'], ['/guias/', 'Guías de marketing digital', 'SEO local, analítica, publicidad y trámites.']]} />
         </div>
       </div>
     </main>

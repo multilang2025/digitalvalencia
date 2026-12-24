@@ -189,8 +189,8 @@ export const PAIN_EN = {
       ],
       [
         'Growing means hiring people to type more',
-        'When volume goes up, manual work goes up with it. The advantage of automating a process with clear rules is that twice the orders stop meaning twice the copying, and people only review the unusual cases.',
-        'The sensible way is to start with a single process, with scope, price and date in writing, and check the result before moving to the next. Describe the one that frustrates you most and [ask for an automation proposal](/en/quote/?service=ia).',
+        'When volume goes up, manual work goes up with it. The advantage of automating a process with clear rules is that twice the orders no longer means twice the copying, and people only review the unusual cases.',
+        'The sensible way is to start with a single process, with scope and price in writing, and check the result before moving to the next. Describe the one that frustrates you most and [ask for an automation proposal](/en/quote/?service=ia).',
       ],
     ],
   },
@@ -305,7 +305,7 @@ export const PAIN_EN = {
     "blocks": [
       [
         "Every supplier recommends exactly what they sell",
-        "Whoever makes ads suggests more ads. Whoever runs social media, more posts. Whoever sells websites, a new website. They may all be partly right, but nobody looks at the whole picture and the decision falls on you, who already have a company to run.",
+        "Whoever makes ads suggests more ads. Whoever runs social media, more posts. Whoever sells websites, a new website. They may all be partly right, but nobody looks at the whole picture and the decision falls on you, and you already have a company to run.",
         "A diagnosis starts somewhere else: how your customers buy from you today, what each one is worth and where those who never arrive drop off. With that on the table, choosing a channel is much simpler."
       ],
       [

@@ -6,13 +6,13 @@ import { ClipboardCheck } from 'lucide-react'
 import { PaintBrush, Translate, SlidersHorizontal, Camera, TreeStructure, UsersThree } from '@phosphor-icons/react/dist/ssr'
 import { SEO_FROM, DEV_FROM, eurEn } from '../../../../data/pricing'
 import { hreflang } from '../../../../data/i18n'
-import { SITE, ORG_ID, pageMeta, seoOffer } from '../../../../data/seo'
+import { SITE, ORG_ID, pageMeta, fromOffer } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/pricing/website-cost-valencia/', languages: hreflang('/precios/precio-pagina-web-valencia/') },
   title: { absolute: 'SEO and website prices in Valencia, Spain' },
-  description: 'Digital Valencia tariffs: monthly SEO from €300, €600 and €1,200, automation from €1,500 and custom web apps from €4,000. Websites quoted in writing.',
+  description: 'Digital Valencia prices: monthly SEO from €300, €600 and €1,200, automation from €1,500 and custom web apps from €4,000. Websites quoted in writing.',
 })
 
 const FACTORS = [
@@ -31,7 +31,7 @@ const FAQ = [
   ['How much does a website cost?', 'It depends on the number of pages, languages and features such as bookings or a shop. You get the scope and the price in writing after the free audit.'],
   ['Why do quotes differ so much?', 'Because they do not quote the same thing: compare pages, features, included content and after-sales support.'],
   ['Can I pay for a website with Kit Digital?', 'No longer: the Kit Digital application period ended in late October 2025. Details are in the Kit Digital guide.'],
-  ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. We start with a free 20-minute audit.'],
+  ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. It starts with a free 20-minute audit.'],
 ]
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.
@@ -42,7 +42,7 @@ const seoTariffs = {
   name: 'SEO service in Valencia',
   url: `${SITE}/en/services/seo-valencia/`,
   provider: { '@type': 'ProfessionalService', '@id': ORG_ID, name: 'Digital Valencia' },
-  offers: SEO_FROM.map((from) => seoOffer(from, metadata.alternates.canonical)),
+  offers: SEO_FROM.map((from) => fromOffer(from, metadata.alternates.canonical, 'month')),
 }
 
 export default function PricingEn() {
@@ -50,7 +50,7 @@ export default function PricingEn() {
     <main>
       <PageJsonLd meta={metadata} />
       <JsonLd data={seoTariffs} />
-      <ArticleJsonLd headline={'SEO and website prices in Valencia'} description={'Digital Valencia tariffs: monthly SEO from €300, €600 and €1,200, automation from €1,500 and custom web apps from €4,000. Websites quoted in writing.'} path={'/en/pricing/website-cost-valencia/'} lang={'en'} />
+      <ArticleJsonLd headline={'SEO and website prices in Valencia'} description={'Digital Valencia prices: monthly SEO from €300, €600 and €1,200, automation from €1,500 and custom web apps from €4,000. Websites quoted in writing.'} path={'/en/pricing/website-cost-valencia/'} lang={'en'} />
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Pricing'], ['', 'Website cost']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -81,7 +81,7 @@ export default function PricingEn() {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Custom development: starting prices</h2>
+          <h2>Custom development: from €1,500, €4,000 and €9,000</h2>
           <div className="grid grid-3">
             {DEV_FROM.map((d, i) => {
               const [title, text, href] = d.en
@@ -123,7 +123,7 @@ export default function PricingEn() {
 
       <section className="section">
         <div className="container">
-          <h2>What raises or lowers the price</h2>
+          <h2>What raises or lowers the price of a website</h2>
           <div className="grid grid-3">
             {FACTORS.map(([Glyph, t, d]) => (
               <div key={t} className="card">

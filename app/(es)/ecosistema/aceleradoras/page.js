@@ -45,16 +45,16 @@ export default function Aceleradoras() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Aceleradoras']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Aceleradoras de startups en Valencia: cómo elegir la tuya</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               Si tu startup está en Valencia, tienes tres puertas de entrada: <a href="https://lanzadera.es/" rel="noopener" target="_blank">Lanzadera</a> si ya tienes producto,
               {' '}<a href="https://valenciainnovationcapital.com/" rel="noopener" target="_blank">València Innovation Capital</a> si buscas programas públicos por fase o por sector, y
               {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Demium</a> si te interesa un inversor en fases tempranas. Elige según tu fase y
-              tu sector, y lee la convocatoria vigente antes de aplicar: fechas e importes cambian cada año.
+              tu sector, y lee la convocatoria vigente antes de presentar tu candidatura: fechas e importes cambian cada año.
             </p>
           </AnswerBox>
 
-          <h2>Las tres organizaciones que conviene conocer</h2>
+          <h2>Aceleradoras y apoyo a startups en Valencia: tres organizaciones clave</h2>
           <div className="stack">
             {ORGS.map(([name, type, desc, url]) => (
               <div key={name} className="card">
@@ -84,7 +84,7 @@ export default function Aceleradoras() {
           </div>
           <p className="source">Fuente: programación de València Innovation Capital 2025. Importes y plazos son los de esa edición.</p>
 
-          <h2>Cómo elegir según tu fase</h2>
+          <h2>Cómo elegir aceleradora según la fase de tu startup</h2>
           <div className="stack">
             <div className="card"><p className="title-md">Solo tienes la idea</p><p className="small muted">Prioriza los programas públicos de València Innovation Capital: ofrecen mentoring, coworking y contacto con el ecosistema para validar antes de invertir.</p></div>
             <div className="card"><p className="title-md">Ya tienes producto y primeros clientes</p><p className="small muted">Compara el programa de aceleración de Lanzadera con los programas sectoriales si tu negocio es de turismo, agroalimentación, videojuegos, IA o ciberseguridad.</p></div>

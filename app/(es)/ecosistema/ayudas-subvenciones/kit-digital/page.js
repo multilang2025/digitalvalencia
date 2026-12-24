@@ -45,7 +45,7 @@ export default function KitDigital() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Kit Digital: importes por segmento y estado actual</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               El Kit Digital cerró su periodo de solicitudes: a finales de octubre de 2025 terminó el plazo de las dos últimas
               convocatorias (<a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital" rel="noopener" target="_blank">España Digital</a>). Fue una ayuda pública de Red.es que daba a
@@ -58,7 +58,7 @@ export default function KitDigital() {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Importes del bono digital por tamaño de empresa</h2>
+          <h2>Importes del Kit Digital por tamaño de empresa</h2>
           <div className="table-wrap">
             <table>
               <thead><tr><th>Segmento</th><th>Tamaño</th><th className="r">Bono digital</th><th>Fuente</th></tr></thead>
@@ -81,7 +81,7 @@ export default function KitDigital() {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>Cómo funcionaba el proceso</h2>
+            <h2>Cómo se pedía el Kit Digital, paso a paso</h2>
             <ol className="timeline">
               {STEPS.map(([icon, t, d]) => (
                 <li key={t}>

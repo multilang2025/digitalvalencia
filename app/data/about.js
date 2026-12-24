@@ -27,7 +27,7 @@ export const ABOUT = {
     answer: 'Want to know who will work on your website before you hire anyone? Every project is led from Valencia by Mike Bastin, with more than 20 years in search, and you talk directly to the person who decides what gets done.',
     blocks: [
       ['You deal with Mike Bastin', 'Mike Bastin leads each engagement, from the first conversation to the monthly report. He founded BeTranslated, a translation agency with ten websites, one per country.'],
-      ['Four working languages', 'Spanish, English, French and Dutch copy is written in house. For German, Italian, Portuguese and other languages, native copywriters from the BeTranslated network step in.'],
+      ['Four working languages', 'Spanish, English, French and Dutch copy is written in-house. For German, Italian, Portuguese and other languages, native copywriters from the BeTranslated network step in.'],
       ['What you get in writing', 'Before work starts you have the scope and the price in writing. After that, a monthly report with results and next steps.'],
     ],
     companyTitle: 'The company that invoices you',

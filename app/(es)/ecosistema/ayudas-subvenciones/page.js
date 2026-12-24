@@ -9,7 +9,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/', languages: hreflang('/ecosistema/ayudas-subvenciones/') },
   title: { absolute: 'Ayudas para digitalizar tu pyme en Valencia: estado actual' },
-  description: 'Kit Digital (cerrado en octubre de 2025) e IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren, plazos de la última convocatoria y dónde mirar la siguiente.',
+  description: 'Kit Digital (cerrado en octubre de 2025) e IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren, plazos de la última convocatoria y la siguiente.',
 })
 
 // Checked 2026-12-20 against the DOGV extract, the Cámara de Comercio de València summary and Valencia News. No open call is confirmed: the next one must be read on ivace.es.
@@ -42,7 +42,7 @@ export default function Ayudas() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Ayudas']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Ayudas para digitalizar tu pyme en Valencia: estado actual</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               Ahora mismo no hay una ayuda abierta confirmada: el <Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital</Link> cerró en octubre de 2025 y
               la última convocatoria de <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> estuvo abierta del 15 de enero al 3 de marzo de 2026.
@@ -50,7 +50,7 @@ export default function Ayudas() {
             </p>
           </AnswerBox>
 
-          <h2>Estado de cada ayuda</h2>
+          <h2>Estado de cada ayuda para digitalizar una pyme</h2>
           <div className="stack">
             {STATUS.map(([n, state, desc, href]) => (
               <div key={n} className="card">

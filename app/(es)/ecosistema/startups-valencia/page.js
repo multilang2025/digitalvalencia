@@ -12,7 +12,7 @@ export const metadata = pageMeta({
 
 // One-line descriptions, checked 2026-12-20 against El Referente, Valencia Plaza, Emprendedores and the Ayuntamiento de València / Las Naves pages.
 const ORGS = [
-  ['Startup Valencia', 'Asociación', 'Asociación que impulsa el ecosistema emprendedor tecnológico de la Comunidad Valenciana y organiza Valencia Digital Summit.', 'https://startupvalencia.org/'],
+  ['Startup Valencia', 'Asociación', 'Asociación que impulsa el ecosistema emprendedor tecnológico de la Comunitat Valenciana y organiza Valencia Digital Summit.', 'https://startupvalencia.org/'],
   ['Lanzadera', 'Aceleradora', 'Aceleradora de empresas impulsada por Juan Roig, enmarcada en Marina de Empresas.', 'https://lanzadera.es/'],
   ['Demium', 'Incubadora', 'Incubadora de startups valenciana, creada en 2013.', 'https://www.demium.com/'],
   ['Las Naves', 'Centro de innovación', 'Entidad pública dependiente del Ayuntamiento de València que promueve la innovación urbana.', 'https://www.lasnaves.com/'],
@@ -34,7 +34,7 @@ export default function StartupsValencia() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Startups en Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Ecosistema de startups en Valencia: aceleradoras, espacios y eventos</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               Valencia tiene uno de los ecosistemas de startups más activos de España, con aceleradoras privadas, centros
               públicos de innovación y grandes eventos anuales. Aquí tienes un mapa de los actores principales y cómo
@@ -42,7 +42,7 @@ export default function StartupsValencia() {
             </p>
           </AnswerBox>
 
-          <h2>Actores principales</h2>
+          <h2>Actores principales del ecosistema de startups de Valencia</h2>
           <div className="stack">
             {ORGS.map(([name, type, desc, url]) => (
               <div key={name} className="card">
@@ -69,7 +69,7 @@ export default function StartupsValencia() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Sigue leyendo' items={[['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'Visibilidad online para tu empresa.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Kit Digital e IVACE Digitaliza.'], ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 y 21 de octubre de 2027.']]} />
+          <RelatedLinks title='Sigue leyendo' items={[['/servicios/seo-valencia/', 'Servicio de SEO en Valencia', 'Visibilidad online para tu empresa.'], ['/ecosistema/aceleradoras/', 'Aceleradoras de startups en Valencia', 'Cómo elegir según tu fase.'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme', 'Kit Digital e IVACE Digitaliza.'], ['/eventos/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 y 21 de octubre de 2027.'], ['/eventos/', 'Eventos digitales en Valencia', 'Fechas confirmadas por la organización.'], ['/servicios/branding-valencia/', 'Branding para tu startup', 'Posicionamiento, mensaje e identidad visual.']]} />
         </div>
       </section>
     </main>

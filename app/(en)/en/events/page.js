@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Breadcrumbs, ItemListJsonLd, AnswerBox, Icon } from '../../../components/ui'
+import { Breadcrumbs, ItemListJsonLd, AnswerBox, Icon, RelatedLinks } from '../../../components/ui'
 import { upcomingEvents } from '../../../data/events'
 import { OWNER } from '../../../data/legal'
 import { hreflang } from '../../../data/i18n'
@@ -11,7 +11,7 @@ export const revalidate = 86400
 export const metadata = pageMeta({
   alternates: { canonical: '/en/events/', languages: hreflang('/eventos/') },
   title: { absolute: 'Digital events in Valencia: upcoming dates' },
-  description: 'Technology, startup and digital marketing events in Valencia with dates confirmed by the organiser.',
+  description: 'Technology, startup and digital marketing events in Valencia, Spain, with dates and venues confirmed by the organiser.',
 })
 
 export default function EventsEn() {
@@ -26,8 +26,8 @@ export default function EventsEn() {
           <h1>Digital events in Valencia</h1>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
-              Here we list digital and business events in Valencia with the date checked on the organiser's website: artificial
-              intelligence, startups, privacy and business. Confirm the time and places with the organiser before you go.
+              This page lists digital and business events in Valencia with the date checked on the organiser's website: artificial
+              intelligence, startups, privacy and business. Confirm the time and availability with the organiser before you go.
             </p>
           </AnswerBox>
           <div className="stack" style={{ margin: '24px 0' }}>
@@ -53,6 +53,7 @@ export default function EventsEn() {
           <p className="muted">
             Do you run a digital event in Valencia? Write to <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a> with the date and the official website.
           </p>
+          <RelatedLinks title='More on the digital ecosystem in Valencia' items={[['/en/ecosystem/startups-valencia/', 'Startup ecosystem in Valencia', 'Players, spaces and events.'], ['/en/ecosystem/accelerators/', 'Startup accelerators in Valencia', 'How to choose by stage.'], ['/en/guides/remote-work/digital-nomad-valencia/', 'Digital nomad in Valencia', 'Time zones, holidays, internet and paperwork.'], ['/en/ecosystem/grants/', 'Grants to digitalise your SME', 'Kit Digital and IVACE Digitaliza.']]} />
         </div>
       </div>
     </main>

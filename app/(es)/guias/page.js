@@ -8,7 +8,7 @@ import PageJsonLd from '../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/guias/', languages: hreflang('/guias/') },
   title: 'Guías de marketing digital',
-  description: 'Guías prácticas de analítica web, publicidad online y SEO para empresas de Valencia.',
+  description: 'Guías prácticas de SEO local, Google Business Profile, Google Analytics 4, Google Ads y ayudas públicas para empresas de Valencia.',
 })
 
 const GUIDES = [
@@ -21,6 +21,8 @@ const GUIDES = [
   ['/guias/marketing/marca-blanca/', 'Marketing', 'Marca blanca o trato directo: quién hace tu marketing'],
   ['/guias/tramites/certificado-digital-valencia/', 'Trámites', 'Certificado digital en Valencia: cómo sacarlo paso a paso'],
   ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Ayudas', 'Kit Digital: importes y estado actual'],
+  ['/ecosistema/ayudas-subvenciones/', 'Ayudas', 'Ayudas para digitalizar tu pyme: estado actual'],
+  ['/ecosistema/aceleradoras/', 'Ecosistema', 'Aceleradoras de startups en Valencia: cómo elegir'],
   ['/ecosistema/startups-valencia/', 'Ecosistema', 'El ecosistema de startups de Valencia'],
 ]
 

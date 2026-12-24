@@ -15,7 +15,7 @@ const ORGS = [
   ['Startup Valencia', 'Association', 'Association that drives the tech entrepreneurial ecosystem of the Valencian Community and organises Valencia Digital Summit.', 'https://startupvalencia.org/'],
   ['Lanzadera', 'Accelerator', 'Business accelerator backed by Juan Roig, part of Marina de Empresas.', 'https://lanzadera.es/'],
   ['Demium', 'Incubator', 'Valencian startup incubator, created in 2013.', 'https://www.demium.com/'],
-  ['Las Naves', 'Innovation centre', 'Public body that depends on Valencia City Council and promotes urban innovation.', 'https://www.lasnaves.com/'],
+  ['Las Naves', 'Innovation centre', 'Public body under Valencia City Council that promotes urban innovation.', 'https://www.lasnaves.com/'],
   ['Marina de Empresas', 'Entrepreneurship hub', "Entrepreneurship hub in Valencia's port that brings together Lanzadera, the EDEM business school and the Angels investment company.", 'https://marinadeempresas.es/'],
 ]
 
@@ -41,7 +41,7 @@ export default function StartupsValenciaEn() {
             </p>
           </AnswerBox>
 
-          <h2>Main players</h2>
+          <h2>Main players in the Valencia startup ecosystem</h2>
           <div className="stack">
             {ORGS.map(([name, type, desc, url]) => (
               <div key={name} className="card">
@@ -61,7 +61,7 @@ export default function StartupsValenciaEn() {
 
       <section className="section section-alt">
         <div className="container">
-          <RelatedLinks title='Keep reading' items={[['/en/services/seo-valencia/', 'SEO service in Valencia', 'Online visibility for your company.'], ['/en/ecosystem/accelerators/', 'Startup accelerators in Valencia', 'How to choose by stage.'], ['/en/ecosystem/grants/', 'Grants to digitalise your SME', 'Kit Digital and IVACE Digitaliza.'], ['/en/events/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 and 21 October 2027.']]} />
+          <RelatedLinks title='Keep reading' items={[['/en/services/seo-valencia/', 'SEO service in Valencia', 'Online visibility for your company.'], ['/en/ecosystem/accelerators/', 'Startup accelerators in Valencia', 'How to choose by stage.'], ['/en/ecosystem/grants/', 'Grants to digitalise your SME', 'Kit Digital and IVACE Digitaliza.'], ['/en/events/valencia-digital-summit/', 'Valencia Digital Summit 2027', '20 and 21 October 2027.'], ['/en/events/', 'Digital events in Valencia', 'Dates confirmed by the organiser.'], ['/en/services/branding-valencia/', 'Branding for your startup', 'Positioning, message and visual identity.']]} />
         </div>
       </section>
     </main>

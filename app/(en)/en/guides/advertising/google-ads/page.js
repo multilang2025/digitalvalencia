@@ -51,7 +51,7 @@ export default function GoogleAdsEn() {
             </p>
           </AnswerBox>
 
-          <h2>Campaign types</h2>
+          <h2>Google Ads campaign types</h2>
           <div className="grid grid-2">
             {TYPES.map(([t, d]) => (
               <div key={t} className="card">
@@ -61,7 +61,7 @@ export default function GoogleAdsEn() {
             ))}
           </div>
 
-          <h2>Keys for a local business in Valencia</h2>
+          <h2>Google Ads essentials for a local business in Valencia</h2>
           <ul>
             {LOCAL.map((s) => <li key={s}>{s}</li>)}
           </ul>

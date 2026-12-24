@@ -36,3 +36,13 @@ Leads stay in `digitalvalencia_quote_submissions` (extended: `reference` DV-, `t
 
 ### Slack card buttons (2026-12-23)
 Edge Function `dv-lead-assign` handles `dv_` buttons on DV cards: assign (record and re-render only, nothing sent anywhere), Replied toggle, Send to spam (card stays, 🚫 banner; the app then drops new submissions from that email silently; `Send back to leads` undoes it). `dv-lead-notifier` v2 posts cards with these buttons. Slack has one Interactivity URL (ValenciaMove's `slack-lead-assign`), so that function needs a ~17-line shim forwarding `dv_` payloads to `dv-lead-assign` (raw body and Slack headers untouched). **Shim status: live since 2026-12-23 (`slack-lead-assign` v26, deployed with the Supabase CLI; live source = v25 + the shim only).** Rollback of the shim: redeploy the saved v25 source of `slack-lead-assign`.
+
+## AI answers and schema pass (2026-12-24)
+
+- Every service page has a key-facts table (what it is, price, area, languages, lead, terms). Definitions and tariffs: `app/data/service-facts.js`; a new service must be added there or the build stops.
+- Schema: each page's `WebPage` points to its main Service, Article, Event or list (`mainEntity`); published "desde" tariffs are Offers; guide Articles cite their sources. Robots allow full snippets and large images.
+- When page content changes, update `MODIFIED` in `app/data/seo.js` (also feeds the sitemap).
+
+## Private page: competitor backlinks (2026-12-24)
+
+`/api/privado/enlaces/`, password-protected, noindex, not linked anywhere. The code holds no data: the list lives in the `digitalvalencia_private_docs` table (migration `20261224000000`) and is loaded from `private/` with `scripts/push-private-doc.mjs`. Password: `PRIVATE_PAGE_PASSWORD`, server only. Keep it under `/api/`: the Cloudflare HTML cache rule skips only `/api/*`.

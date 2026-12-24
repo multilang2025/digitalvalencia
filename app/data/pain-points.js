@@ -192,7 +192,7 @@ export const PAIN_ES = {
       [
         'Crecer significa contratar para teclear más',
         'Cuando sube el volumen, el trabajo manual sube con él. La ventaja de automatizar un proceso con reglas claras es que el doble de pedidos deja de significar el doble de copias, y las personas revisan solo los casos raros.',
-        'Lo sensato es empezar por un único proceso, con alcance, precio y fecha por escrito, y comprobar el resultado antes de seguir con el siguiente. Describe el que más te desespera y [pide una propuesta de automatización](/presupuesto/?servicio=ia).',
+        'Lo sensato es empezar por un único proceso, con alcance y precio por escrito, y comprobar el resultado antes de seguir con el siguiente. Describe el que más te desespera y [pide una propuesta de automatización](/presupuesto/?servicio=ia).',
       ],
     ],
   },

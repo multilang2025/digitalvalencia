@@ -3,6 +3,7 @@
 import { SITEMAP_CATEGORIES } from '../data/sitemap-pages'
 import { SERVICES } from '../data/services'
 import { SERVICES_EN } from '../data/services-en'
+import { DEFINITIONS } from '../data/service-facts'
 import { GUIDES } from '../data/guides'
 import { ABOUT } from '../data/about'
 import { SEO_FROM, eur, eurEn } from '../data/pricing'
@@ -12,10 +13,10 @@ export const dynamic = 'force-static'
 
 const SITE = 'https://digitalvalencia.com'
 
-// path -> one-line description, from the page's own meta description.
+// path -> one-line description: the service definition, or the page's own meta description.
 const DESC = Object.fromEntries([
-  ...SERVICES.map((s) => [`/servicios/${s.slug}/`, s.description]),
-  ...SERVICES_EN.map((s) => [`/en/services/${s.slug}/`, s.description]),
+  ...SERVICES.map((s) => [`/servicios/${s.slug}/`, DEFINITIONS[s.slug][0]]),
+  ...SERVICES_EN.map((s) => [`/en/services/${s.slug}/`, DEFINITIONS[s.es][1]]),
   ...[...Object.values(GUIDES), ABOUT].flatMap((g) => [g.es, g.en]).filter((g) => g?.path).map((g) => [g.path, g.description]),
 ])
 

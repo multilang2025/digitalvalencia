@@ -52,7 +52,7 @@ export default function Cookies() {
           </p>
 
           <h2>Cómo cambiar tu elección</h2>
-          <p>Puedes cambiarla cuando quieras con este botón o con « Configurar cookies » al pie de cualquier página. Si rechazas, se borran las cookies de análisis. Volvemos a preguntarte como máximo a los 24 meses.</p>
+          <p>Puedes cambiarla cuando quieras con este botón o con «Configurar cookies» al pie de cualquier página. Si rechazas, se borran las cookies de análisis. Volvemos a preguntarte como máximo a los 24 meses.</p>
           <CookieSettings />
           <p style={{ marginTop: 16 }}>
             También puedes borrar o bloquear las cookies desde la configuración de tu navegador.

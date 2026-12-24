@@ -26,7 +26,7 @@ const STEPS = [
   ['doc', 'Digital voucher application', 'The application was filed on the Red.es electronic office with a digital certificate.'],
   ['search', 'Choice of digitalisation agent', 'The company picked a registered agent and the solutions that fitted its business.'],
   ['send', 'Service agreement', 'The agent submitted the service agreement and Red.es validated it.'],
-  ['check', 'Delivery and justification', 'The agent delivered the solution and justified the grant.'],
+  ['check', 'Delivery and grant reporting', 'The agent delivered the solution and submitted the paperwork for the grant.'],
 ]
 
 const FAQ = [
@@ -58,7 +58,7 @@ export default function KitDigitalEn() {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Digital voucher amounts by company size</h2>
+          <h2>Kit Digital amounts by company size</h2>
           <div className="table-wrap">
             <table>
               <thead><tr><th>Segment</th><th>Size</th><th className="r">Digital voucher</th><th>Source</th></tr></thead>
@@ -81,7 +81,7 @@ export default function KitDigitalEn() {
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>
           <div>
-            <h2>How the process worked</h2>
+            <h2>How companies applied for Kit Digital, step by step</h2>
             <ol className="timeline">
               {STEPS.map(([icon, t, d]) => (
                 <li key={t}>

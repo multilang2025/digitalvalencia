@@ -7,7 +7,7 @@ export const ORG_ID = `${SITE}/#organization`
 export const PERSON_ID = `${SITE}/#mike-bastin`
 export const WEBSITE_ID = `${SITE}/#website`
 
-const MODIFIED = '2026-12-20'
+export const MODIFIED = '2026-12-24'
 
 // Pages marked up as articles -> date first published (git history).
 const PUBLISHED = {
@@ -76,12 +76,17 @@ export function pageMeta(meta) {
   }
 }
 
-// "Desde" monthly SEO tariff (app/data/pricing.js) as an Offer.
-export function seoOffer(from, pricingPath) {
+// "Desde" tariff (app/data/pricing.js) as an Offer; `month` for a monthly one. Development tariffs exclude VAT.
+export function fromOffer(from, pricingPath, unit) {
   return {
     '@type': 'Offer',
     url: SITE + pricingPath,
     priceCurrency: 'EUR',
-    priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: from, priceCurrency: 'EUR', unitCode: 'MON' },
+    priceSpecification: {
+      '@type': unit ? 'UnitPriceSpecification' : 'PriceSpecification',
+      minPrice: from,
+      priceCurrency: 'EUR',
+      ...(unit ? { unitCode: 'MON' } : { valueAddedTaxIncluded: false }),
+    },
   }
 }

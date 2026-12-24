@@ -51,7 +51,7 @@ export default function GoogleTagManagerEn() {
             </p>
           </AnswerBox>
 
-          <h2>The four pieces of GTM</h2>
+          <h2>The four pieces of Google Tag Manager</h2>
           <div className="grid grid-2">
             {PARTS.map(([t, d]) => (
               <div key={t} className="card">
@@ -61,12 +61,12 @@ export default function GoogleTagManagerEn() {
             ))}
           </div>
 
-          <h2>Basic setup, step by step</h2>
+          <h2>How to set up Google Tag Manager, step by step</h2>
           <ol>
             {STEPS.map((s) => <li key={s}>{s}</li>)}
           </ol>
 
-          <h2>Common mistakes</h2>
+          <h2>Common mistakes with Google Tag Manager</h2>
           <ul>
             <li>Installing GA4 twice (in the code and in GTM) and doubling the visits.</li>
             <li>Publishing without testing in Preview.</li>

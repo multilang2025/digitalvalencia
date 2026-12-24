@@ -6,7 +6,8 @@ export const metadataEs = {
   },
   description:
     'Agencia de marketing digital en Valencia: SEO, web, publicidad y analítica para la transformación digital de tu empresa.',
-  robots: { index: true, follow: true },
+  // Lets Google show full snippets and large images, in classic results and in AI answers.
+  robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large', 'max-video-preview': -1 },
   openGraph: {
     type: 'website',
     siteName: 'Digital Valencia',

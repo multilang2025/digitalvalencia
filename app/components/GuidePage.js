@@ -1,4 +1,5 @@
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from './ui'
+import Rich from './Rich'
 import PageJsonLd from './PageJsonLd'
 import Cta from './Cta'
 import GuideImage from './GuideImage'
@@ -7,7 +8,7 @@ import { GUIDES } from '../data/guides'
 import { pageMeta } from '../data/seo'
 
 const T = {
-  es: { home: ['/', 'Inicio'], hub: ['/guias/', 'Guías'], crumbs: 'Migas de pan', updated: 'diciembre 2026', label: 'Actualizado', mistakes: 'Errores habituales', faq: 'Preguntas frecuentes', more: 'Sigue leyendo', source: 'Fuente', lang: 'es' },
+  es: { home: ['/', 'Inicio'], hub: ['/guias/', 'Guías'], crumbs: 'Migas de pan', updated: 'diciembre de 2026', label: 'Actualizado', mistakes: 'Errores habituales', faq: 'Preguntas frecuentes', more: 'Sigue leyendo', source: 'Fuente', lang: 'es' },
   en: { home: ['/en/', 'Home'], hub: ['/en/guides/', 'Guides'], crumbs: 'Breadcrumbs', updated: 'December 2026', label: 'Updated', mistakes: 'Common mistakes', faq: 'Frequently asked questions', more: 'Keep reading', source: 'Source', lang: 'en' },
 }
 
@@ -15,10 +16,13 @@ const T = {
 export default function GuidePage({ guide, lang = 'es' }) {
   const g = GUIDES[guide][lang]
   const t = T[lang]
+  const topic = g.title.split(':')[0]
+  const sources = g.sections.flatMap((sec) => sec.sources || (sec.source ? [sec.source] : []))
+  const citations = [...new Map(sources.map((x) => [x[1], x])).values()]
   return (
     <main>
       <PageJsonLd meta={guideMetadata(guide, lang)} />
-      <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} image={GUIDE_IMAGES[guide]?.src} />
+      <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} image={GUIDE_IMAGES[guide]?.src} citations={citations} />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs path={g.path} label={t.crumbs} items={[t.home, t.hub, ['', g.title.split(':')[0]]]} />
         <article className="section" style={{ paddingTop: 24 }}>
@@ -30,7 +34,7 @@ export default function GuidePage({ guide, lang = 'es' }) {
           {g.sections.map((sec) => (
             <section key={sec.h2}>
               <h2>{sec.h2}</h2>
-              {sec.intro && <p>{sec.intro}</p>}
+              {sec.intro && <p><Rich text={sec.intro} /></p>}
               {sec.items && (
                 <div className="grid grid-3">
                   {sec.items.map(([term, text]) => (
@@ -38,8 +42,8 @@ export default function GuidePage({ guide, lang = 'es' }) {
                   ))}
                 </div>
               )}
-              {sec.steps && <ol>{sec.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
-              {sec.note && <p style={{ marginTop: 16 }}>{sec.note}</p>}
+              {sec.steps && <ol>{sec.steps.map((s) => <li key={s}><Rich text={s} /></li>)}</ol>}
+              {sec.note && <p style={{ marginTop: 16 }}><Rich text={sec.note} /></p>}
               {(sec.sources || (sec.source && [sec.source])) && (
                 <p className="source">{t.source}: {(sec.sources || [sec.source]).map(([label, url], i) => (
                   <span key={label}>{i > 0 && ' · '}<a href={url} rel="noopener" target="_blank">{label}</a></span>
@@ -48,10 +52,10 @@ export default function GuidePage({ guide, lang = 'es' }) {
             </section>
           ))}
 
-          <h2>{g.mistakesTitle || t.mistakes}</h2>
-          <ul>{g.mistakes.map((m) => <li key={m}>{m}</li>)}</ul>
+          <h2>{g.mistakesTitle || `${topic}: ${t.mistakes.toLowerCase()}`}</h2>
+          <ul>{g.mistakes.map((m) => <li key={m}><Rich text={m} /></li>)}</ul>
 
-          <h2>{g.faqTitle || `${g.title.split(':')[0]}: ${t.faq.toLowerCase()}`}</h2>
+          <h2>{g.faqTitle || `${topic}: ${t.faq.toLowerCase()}`}</h2>
           <Faq items={g.faq} />
 
           <div style={{ marginTop: 32 }}><Cta href={g.service[0]} variant="outline">{g.service[1]}</Cta></div>

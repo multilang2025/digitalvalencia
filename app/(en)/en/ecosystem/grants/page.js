@@ -20,17 +20,17 @@ const STATUS = [
 
 const DETAILS = [
   ['Who can apply', 'Industrial and industrial-services SMEs with a registered office or production site in the Valencian Community.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52246_es.pdf', 'DOGV, 26 December 2025'],
-  ['How much it covers', '45% of eligible cost for small companies and 35% for medium ones, up to EUR 175,000 per beneficiary, with eligible budgets from EUR 20,000.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
+  ['How much it covers', '45% of eligible cost for small companies and 35% for medium ones, up to €175,000 per beneficiary, with eligible budgets from €20,000.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
   ['Which projects', 'Investment in information technology, communications and electronics to implement Industry 4.0.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
   ['Execution period', '1 January 2025 to 31 December 2026.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
   ['Advance payment', 'The call added the option to request a 75% advance of the grant.', 'https://valencianews.es/economia/ayudas-digitaliza-ivace-pymes-anticipo-2026/', 'Valencia News, 27 December 2025'],
 ]
 
 const FAQ = [
-  ['Is there a grant open right now to digitalise my SME?', 'No open call is confirmed that we can cite. Kit Digital is closed and the IVACE Digitaliza-CV deadline ended on 3 March 2026. Check ivace.es, which publishes each new line.'],
+  ['Is there a grant open right now to digitalise my SME?', 'No open call is confirmed that we can cite. Kit Digital is closed and the IVACE Digitaliza-CV application period ended on 3 March 2026. Check ivace.es, which publishes each new line.'],
   ['Can an agency handle my grant application?', 'It can support you with the digital side of the project. Your company signs the application with a digital certificate on the awarding body\'s online portal.'],
   ['Does my SEO or website project fit IVACE Digitaliza-CV?', 'The line targets industrial digitalisation investment. Compare your project with the call rules before counting on the grant, and ask IVACE if in doubt.'],
-  ['How many projects did the last call fund?', 'Ivace+i reported EUR 7.1 million granted to 231 SME digitalisation projects, according to Valencia News (4 December 2026).'],
+  ['How many projects did the last call fund?', 'Ivace+i reported €7.1 million granted to 231 SME digitalisation projects, according to Valencia News (4 December 2026).'],
 ]
 
 export default function GrantsEn() {
@@ -42,15 +42,15 @@ export default function GrantsEn() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Grants']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digitalisation grants for Valencia SMEs: current status</h1>
-          <AnswerBox updated="December 2026">
+          <AnswerBox updated="December 2026" label="Updated">
             <p>
               No grant is confirmed open right now: <Link href="/en/ecosystem/grants/kit-digital/">Kit Digital</Link> closed in October 2025 and
               the last <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> call was open from 15 January to 3 March 2026.
-              If your company is industrial or industrial services, prepare the project now and watch ivace.es so you can act as soon as the next call is published.
+              If your company works in industry or industrial services, prepare the project now and watch ivace.es so you can act as soon as the next call is published.
             </p>
           </AnswerBox>
 
-          <h2>Status of each grant</h2>
+          <h2>Status of each digitalisation grant for SMEs</h2>
           <div className="stack">
             {STATUS.map(([n, state, desc, href]) => (
               <div key={n} className="card">

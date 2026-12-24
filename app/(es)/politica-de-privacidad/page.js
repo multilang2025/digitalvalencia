@@ -89,7 +89,7 @@ export default function Privacidad() {
 
           <h2>Tus derechos</h2>
           <p>
-            Puedes pedir el acceso, la rectificación, la supresión, la limitación, la portabilidad de tus datos y oponerte a su
+            Puedes pedir el acceso, la rectificación, la supresión, la limitación y la portabilidad de tus datos, y oponerte a su
             tratamiento, así como retirar tu consentimiento en cualquier momento, escribiendo a{' '}
             <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>. Te responderemos en un mes como máximo (prorrogable dos meses si
             la solicitud es compleja) y es gratuito. Si consideras que no tratamos bien tus datos, puedes reclamar ante la{' '}

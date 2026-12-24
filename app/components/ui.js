@@ -72,7 +72,7 @@ export function AuthorBox({ lang = 'es' }) {
     <aside className="card author" aria-label={en ? 'Author' : 'Autor'}>
       <Image src="mike-bastin" alt="Mike Bastin" width={96} height={96} className="avatar avatar-photo" />
       <div>
-        <p className="title-md">Mike Bastin</p>
+        <p className="title-md"><Link href={en ? '/en/about/' : '/sobre-nosotros/'}>Mike Bastin</Link></p>
         <p className="small muted" style={{ margin: 0 }}>
           {en
             ? <>Founder of <a href="https://betranslated.es/" rel="noopener" target="_blank">BeTranslated</a>, with more than two decades in multilingual search. More at <a href="https://mikebastin.com/" rel="noopener" target="_blank">mikebastin.com</a>.</>
@@ -90,9 +90,10 @@ export function Icon({ name, size = 22 }) {
   return Glyph ? <Glyph size={size} strokeWidth={1.75} aria-hidden="true" /> : null
 }
 
+// `citations`: official sources linked on the page, [[label, url]].
 // `image`: the page's own photo, if it has one; the social card is always listed.
 // Article markup for guides and informational pages. Author is the Person node defined in OrganizationJsonLd (Mike Bastin).
-export function ArticleJsonLd({ headline, description, path, lang = 'es', image }) {
+export function ArticleJsonLd({ headline, description, path, lang = 'es', image, citations = [] }) {
   const dates = articleDates(path)
   return (
     <JsonLd
@@ -106,6 +107,7 @@ export function ArticleJsonLd({ headline, description, path, lang = 'es', image 
         ...(dates && { datePublished: dates.published, dateModified: dates.modified }),
         image: [...(image ? [SITE + imageUrl(image, 1600)] : []), cardUrl(path)],
         mainEntityOfPage: { '@id': `${SITE}${path}#webpage` },
+        ...(citations.length && { citation: citations.map(([name, url]) => ({ '@type': 'CreativeWork', name, url })) }),
         author: { '@type': 'Person', '@id': PERSON_ID, name: 'Mike Bastin', url: 'https://mikebastin.com/' },
         publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'Digital Valencia' },
       }}

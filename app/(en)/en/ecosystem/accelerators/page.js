@@ -16,14 +16,14 @@ export const metadata = pageMeta({
 const ORGS = [
   ['Lanzadera', 'Business accelerator', 'Part of Marina de Empresas with EDEM and Angels. Its site presents an acceleration programme, an innovation programme and a programme for alumni, and runs open days with online registration.', 'https://lanzadera.es/'],
   ['Demium', 'Incubator and early-stage fund', 'Started in 2013 as a Valencian incubator. Its current site presents it as an early-stage venture capital investor, so confirm there how it works with new startups.', 'https://www.demium.com/'],
-  ['València Innovation Capital', 'Public innovation ecosystem', 'Brings together the support programmes of Valencia City Council, with Las Naves and La Harinera as spaces. It publishes its acceleration, training and grants programming every year.', 'https://valenciainnovationcapital.com/'],
+  ['València Innovation Capital', 'Public innovation ecosystem', 'Brings together the support programmes of Valencia City Council, with Las Naves and La Harinera as spaces. It publishes its acceleration, training and grants schedule every year.', 'https://valenciainnovationcapital.com/'],
 ]
 
 // From the VIC 2025 programming document. Dates, grants and eligibility change with each call: confirm on the official page before applying.
 const VIC = [
-  ['Acceleration Programme for SEED startups', 'Early-stage startups', 'Coworking at La Harinera, workshops, mentoring, networking events and investor access. The 2025 document lists EUR 25,000 per startup over 12 months.'],
-  ['AGRO·LAB', 'Agri-food innovation', 'Four months, focused on food-waste prevention, with EUR 10,000 in prizes and funding.'],
-  ['FU-Tourism', 'Tourism SMEs and startups', 'Six months for sustainable and digital tourism solutions, with EUR 20,000 plus up to EUR 30,000 more in 2025.'],
+  ['Acceleration Programme for SEED startups', 'Early-stage startups', 'Coworking at La Harinera, workshops, mentoring, networking events and investor access. The 2025 document lists €25,000 per startup over 12 months.'],
+  ['AGRO·LAB', 'Agri-food innovation', 'Four months, focused on food-waste prevention, with €10,000 in prizes and funding.'],
+  ['FU-Tourism', 'Tourism SMEs and startups', 'Six months for sustainable and digital tourism solutions, with €20,000 plus up to €30,000 more in 2025.'],
   ['Gaming Acceleration Programme', 'Video game developers', 'A 2025 call open to developers and also to unemployed people with a new idea.'],
   ['AI Acceleration Programme', 'Innovative entrepreneurs, preferably in AI', 'A 2024 and 2025 call for new or early-stage companies.'],
   ['SKYLAB and cybersecurity', 'Tech and cybersecurity startups', 'Acceleration of up to six months with Cámara Valencia, Startup Valencia and CEEI, with training, networking and prizes.'],
@@ -31,7 +31,7 @@ const VIC = [
 
 const FAQ = [
   ['Which accelerator fits me if I only have an idea?', 'Start with the public programmes of València Innovation Capital: some accept people who only have the idea and offer mentoring and coworking. Once you have a product and first customers, compare with Lanzadera.'],
-  ['Does joining an accelerator cost money?', 'It depends on each programme and call. The public programmes in the VIC 2025 document list no entry fee; confirm the terms in the current call.'],
+  ['Does joining an accelerator cost money?', 'It depends on each programme and call. The public programmes in the València Innovation Capital 2025 document list no entry fee; confirm the terms in the current call.'],
   ['Where do I see if a call is open?', "On each organisation's website. The 2024 and 2025 dates on this page are historical and change every year."],
   ['How do customers find me while I am in a programme?', 'Look after local SEO and your business profile from day one. The local SEO guide explains how.'],
 ]
@@ -45,7 +45,7 @@ export default function AcceleratorsEn() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Accelerators']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Startup accelerators in Valencia: how to choose yours</h1>
-          <AnswerBox updated="December 2026">
+          <AnswerBox updated="December 2026" label="Updated">
             <p>
               If your startup is in Valencia you have three doors: <a href="https://lanzadera.es/" rel="noopener" target="_blank">Lanzadera</a> if you already have a product,
               {' '}<a href="https://valenciainnovationcapital.com/" rel="noopener" target="_blank">València Innovation Capital</a> if you want public programmes by stage or sector, and
@@ -54,7 +54,7 @@ export default function AcceleratorsEn() {
             </p>
           </AnswerBox>
 
-          <h2>The three organisations worth knowing</h2>
+          <h2>Accelerators and startup support in Valencia: three key organisations</h2>
           <div className="stack">
             {ORGS.map(([name, type, desc, url]) => (
               <div key={name} className="card">
@@ -66,10 +66,10 @@ export default function AcceleratorsEn() {
             ))}
           </div>
 
-          <h2>Programmes by sector and stage in the 2025 programming</h2>
+          <h2>Programmes by sector and stage in the 2025 schedule</h2>
           <p>
             València Innovation Capital published a{' '}
-            <a href="https://valenciainnovationcapital.com/wp-content/uploads/2025/07/VIC-Programming-25_EN_Optimizado.pdf" rel="noopener" target="_blank">2025 programming with several acceleration programmes</a>.
+            <a href="https://valenciainnovationcapital.com/wp-content/uploads/2025/07/VIC-Programming-25_EN_Optimizado.pdf" rel="noopener" target="_blank">2025 schedule with several acceleration programmes</a>.
             Use this table to see what kind of support exists, then look for the current edition on their site.
           </p>
           <div className="table-wrap">
@@ -82,9 +82,9 @@ export default function AcceleratorsEn() {
               </tbody>
             </table>
           </div>
-          <p className="source">Source: València Innovation Capital 2025 programming. Amounts and deadlines are those of that edition.</p>
+          <p className="source">Source: València Innovation Capital 2025 schedule. Amounts and deadlines are those of that edition.</p>
 
-          <h2>How to choose by stage</h2>
+          <h2>How to choose an accelerator by startup stage</h2>
           <div className="stack">
             <div className="card"><p className="title-md">You only have the idea</p><p className="small muted">Prioritise the public València Innovation Capital programmes: they offer mentoring, coworking and ecosystem contacts to validate before you invest.</p></div>
             <div className="card"><p className="title-md">You have a product and first customers</p><p className="small muted">Compare Lanzadera's acceleration programme with the sector programmes if your business is in tourism, agri-food, gaming, AI or cybersecurity.</p></div>

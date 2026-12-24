@@ -527,7 +527,7 @@ h3 { font-size: 22px; line-height: 28px; font-weight: 700; }
 .avatar { background: linear-gradient(135deg, var(--primary-container), var(--primary)); color: var(--on-primary); border: 0; font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: 20px; }
 .avatar-photo { width: 96px; height: 96px; object-fit: cover; }
 .guide-image { display: block; width: 100%; height: auto; margin: 24px 0; border: 1px solid var(--outline-variant); border-radius: var(--r-lg, 16px); }
-@media (max-width: 767px) { .table-wrap table { min-width: 620px; } }
+@media (max-width: 767px) { .table-wrap:not(.facts) table { min-width: 620px; } } /* .facts: two columns, fits a phone */
 
 /* Small phones (320-400px): the logo and the three header buttons must fit on one line; no sideways scroll anywhere */
 html, body { overflow-x: clip; }

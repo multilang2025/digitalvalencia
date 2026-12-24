@@ -6,7 +6,7 @@ import { ClipboardCheck } from 'lucide-react'
 import { PaintBrush, Translate, SlidersHorizontal, Camera, TreeStructure, UsersThree } from '@phosphor-icons/react/dist/ssr'
 import { SEO_FROM, DEV_FROM, eur } from '../../../data/pricing'
 import { hreflang } from '../../../data/i18n'
-import { SITE, ORG_ID, pageMeta, seoOffer } from '../../../data/seo'
+import { SITE, ORG_ID, pageMeta, fromOffer } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
@@ -31,7 +31,7 @@ const FAQ = [
   ['¿Cuánto cuesta una página web?', 'Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes el alcance y el presupuesto por escrito después de la auditoría gratuita.'],
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
   ['¿Puedo pagar la web con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en la guía del Kit Digital.'],
-  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Empezamos con una auditoría gratuita de 20 minutos.'],
+  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Se empieza con una auditoría gratuita de 20 minutos.'],
 ]
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.
@@ -42,7 +42,7 @@ const seoTariffs = {
   name: 'Servicio de SEO en Valencia',
   url: `${SITE}/servicios/seo-valencia/`,
   provider: { '@type': 'ProfessionalService', '@id': ORG_ID, name: 'Digital Valencia' },
-  offers: SEO_FROM.map((from) => seoOffer(from, metadata.alternates.canonical)),
+  offers: SEO_FROM.map((from) => fromOffer(from, metadata.alternates.canonical, 'month')),
 }
 
 export default function PrecioWeb() {
@@ -55,7 +55,7 @@ export default function PrecioWeb() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Precios de SEO y de páginas web en Valencia</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               El SEO mensual empieza <strong className="num">desde {eur(SEO_FROM[0])} al mes</strong>, con niveles de
               {' '}<strong className="num">{eur(SEO_FROM[1])}</strong> y <strong className="num">{eur(SEO_FROM[2])}</strong> al mes
@@ -81,7 +81,7 @@ export default function PrecioWeb() {
 
       <section className="section section-alt">
         <div className="container">
-          <h2>Desarrollo a medida: tarifas desde</h2>
+          <h2>Desarrollo a medida: desde 1.500, 4.000 y 9.000 €</h2>
           <div className="grid grid-3">
             {DEV_FROM.map((d, i) => {
               const [title, text, href] = d.es
@@ -123,7 +123,7 @@ export default function PrecioWeb() {
 
       <section className="section">
         <div className="container">
-          <h2>Qué hace subir o bajar el precio</h2>
+          <h2>Qué hace subir o bajar el precio de una web</h2>
           <div className="grid grid-3">
             {FACTORS.map(([Glyph, t, d]) => (
               <div key={t} className="card">

@@ -42,7 +42,7 @@ export default function GoogleAds() {
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Ads para negocios de Valencia: cómo funciona y por dónde empezar</h1>
           <GuideImage guide="google-ads" lang="es" />
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               Google Ads (antes Google AdWords) es la plataforma de publicidad de Google: muestras anuncios en el buscador,
               YouTube, Maps y webs asociadas, y pagas normalmente solo cuando alguien hace clic. Para un negocio local, lo
@@ -50,7 +50,7 @@ export default function GoogleAds() {
             </p>
           </AnswerBox>
 
-          <h2>Tipos de campaña</h2>
+          <h2>Tipos de campaña de Google Ads</h2>
           <div className="grid grid-2">
             {TYPES.map(([t, d]) => (
               <div key={t} className="card">
@@ -60,7 +60,7 @@ export default function GoogleAds() {
             ))}
           </div>
 
-          <h2>Claves para un negocio local en Valencia</h2>
+          <h2>Claves de Google Ads para un negocio local en Valencia</h2>
           <ul>
             {LOCAL.map((s) => <li key={s}>{s}</li>)}
           </ul>

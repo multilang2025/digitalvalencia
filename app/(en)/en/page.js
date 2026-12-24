@@ -24,7 +24,7 @@ export const metadata = pageMeta({
 
 const PROOF = [
   ['20 min', 'free audit'],
-  ['€300', 'SEO from, per month'],
+  ['€300', 'starting price for monthly SEO'],
   ['No', 'lock-in, month to month'],
   ['1 report', 'every month, in writing'],
 ]
@@ -37,10 +37,11 @@ const LENSES = [
 ]
 
 const FAQ = [
+  ['What is Digital Valencia?', 'Digital Valencia is an SEO and digital marketing agency based in Valencia, Spain. It works with freelancers and small businesses on SEO, SEO for AI, Google Ads, web analytics, web design and automation. Every project is led by Mike Bastin, with more than 20 years in search, and Digital Valencia is a trade name of BeTranslated SL.'],
   ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. It starts with a free 20-minute audit.'],
-  ['What does the SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
-  ['Is there a lock-in contract?', 'No lock-in: either side can end the service with fair notice.'],
-  ['Do you also do SEO for AI?', 'Yes. Your pages are prepared so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
+  ['What does the monthly SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
+  ['Does monthly SEO have a lock-in contract?', 'No lock-in: either side can end the service with fair notice.'],
+  ['Does the service include SEO for ChatGPT and other AI?', 'Yes. Your pages are prepared so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
 ]
 
 export default function HomeEn() {
@@ -102,7 +103,7 @@ export default function HomeEn() {
 
       <section className="section">
         <div className="container">
-          <p className="eyebrow">How we think</p>
+          <p className="eyebrow">The approach</p>
           <h2>Four ways of looking at your site, <em className="accent-em">one plan</em></h2>
           <div className="grid lenses">
             {LENSES.map(([Icon, t, d]) => (
@@ -118,7 +119,7 @@ export default function HomeEn() {
       <section className="section">
         <div className="container">
           <div className="row between" style={{ marginBottom: 24 }}>
-            <h2 style={{ margin: 0 }}>Guides to decide better</h2>
+            <h2 style={{ margin: 0 }}>Guides to help you decide</h2>
             <Cta href="/en/guides/" variant="ghost">See all guides</Cta>
           </div>
           <div className="grid grid-2">
@@ -148,7 +149,7 @@ export default function HomeEn() {
 
       <section className="section">
         <div className="container">
-          <h2>How the process works</h2>
+          <h2>How your SEO project works, step by step</h2>
           <ol className="timeline" style={{ maxWidth: 720 }}>
             {WAY_OF_WORKING_EN.map(([icon, t, d]) => (
               <li key={t}>

@@ -72,7 +72,7 @@ export default function VDS() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/eventos/', 'Eventos'], ['', 'Valencia Digital Summit']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Valencia Digital Summit (VDS) 2027: fechas, sede y cómo asistir</h1>
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               Valencia Digital Summit (VDS) es el gran evento tecnológico internacional de Valencia: reúne startups,
               corporaciones e inversores de Europa, Latinoamérica y Estados Unidos. La edición de 2027, la del 10.º
@@ -80,7 +80,7 @@ export default function VDS() {
             </p>
           </AnswerBox>
 
-          <h2>Datos clave</h2>
+          <h2>VDS 2027: fechas, sede y datos clave</h2>
           <div className="table-wrap">
             <table>
               <tbody>
@@ -94,7 +94,7 @@ export default function VDS() {
             Fuente: <a href="https://vds.tech/" rel="noopener" target="_blank">vds.tech</a>, web oficial (consultada el 18/12/2026).
           </p>
 
-          <h2>Para quién es</h2>
+          <h2>Para quién es Valencia Digital Summit</h2>
           <div className="grid grid-3">
             <div className="card"><p className="title-md">Startups</p><p className="small muted" style={{ margin: 0 }}>Visibilidad, clientes corporativos y acceso a inversión.</p></div>
             <div className="card"><p className="title-md">Corporaciones</p><p className="small muted" style={{ margin: 0 }}>Innovación abierta y búsqueda de proveedores y socios tecnológicos.</p></div>
@@ -105,12 +105,12 @@ export default function VDS() {
             en activos gestionados, y prevé unos 12.000 asistentes de más de 120 países.
           </p>
 
-          <h2>Temáticas de 2027</h2>
+          <h2>Temáticas de Valencia Digital Summit 2027</h2>
           <ul>
             {TRACKS.map((t) => <li key={t}>{t}</li>)}
           </ul>
 
-          <h2>Cómo sacarle partido</h2>
+          <h2>Cómo sacar partido a Valencia Digital Summit</h2>
           <ul>
             <li>Pide las reuniones antes del evento: VDS organiza encuentros entre startups, empresas e inversores.</li>
             <li>Lleva una propuesta de una frase y un caso concreto; hay muchas conversaciones y poco tiempo.</li>

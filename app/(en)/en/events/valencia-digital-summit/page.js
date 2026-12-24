@@ -80,7 +80,7 @@ export default function VDSEn() {
             </p>
           </AnswerBox>
 
-          <h2>Key facts</h2>
+          <h2>VDS 2027: dates, venue and key facts</h2>
           <div className="table-wrap">
             <table>
               <tbody>
@@ -91,10 +91,10 @@ export default function VDSEn() {
             </table>
           </div>
           <p className="source">
-            Source: <a href="https://vds.tech/" rel="noopener" target="_blank">vds.tech</a>, official website (read on 18 Dec 2026).
+            Source: <a href="https://vds.tech/" rel="noopener" target="_blank">vds.tech</a>, official website (checked on 18 Dec 2026).
           </p>
 
-          <h2>Who it is for</h2>
+          <h2>Who Valencia Digital Summit is for</h2>
           <div className="grid grid-3">
             <div className="card"><p className="title-md">Startups</p><p className="small muted" style={{ margin: 0 }}>Visibility, corporate clients and access to investment.</p></div>
             <div className="card"><p className="title-md">Corporates</p><p className="small muted" style={{ margin: 0 }}>Open innovation and a search for technology suppliers and partners.</p></div>
@@ -112,7 +112,7 @@ export default function VDSEn() {
 
           <h2>How to get the most out of it</h2>
           <ul>
-            <li>Book meetings before the event: VDS organises encounters between startups, companies and investors.</li>
+            <li>Book meetings before the event: VDS organises meetings between startups, companies and investors.</li>
             <li>Bring a one-sentence proposal and a concrete case; there are many conversations and little time.</li>
             <li>Have your website and LinkedIn profile ready in English: the audience is international.</li>
           </ul>

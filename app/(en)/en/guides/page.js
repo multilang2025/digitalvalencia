@@ -8,7 +8,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/en/guides/', languages: hreflang('/guias/') },
   title: 'Digital marketing guides in Valencia',
-  description: 'Practical guides to web analytics, online advertising and public grants for companies in Valencia, Spain.',
+  description: 'Practical guides to local SEO, Google Analytics 4, Google Ads and public grants for companies in Valencia, Spain.',
 })
 
 const GUIDES = [
@@ -21,6 +21,8 @@ const GUIDES = [
   ['/en/guides/admin/digital-certificate-valencia/', 'Admin', 'Digital certificate in Valencia: how to get one'],
   ['/en/guides/remote-work/digital-nomad-valencia/', 'Remote work', 'What is it like to be a digital nomad in Valencia?'],
   ['/en/ecosystem/grants/kit-digital/', 'Grants', 'Kit Digital: grant amounts and current status'],
+  ['/en/ecosystem/grants/', 'Grants', 'Grants to digitalise your SME: current status'],
+  ['/en/ecosystem/accelerators/', 'Ecosystem', 'Startup accelerators in Valencia: how to choose'],
   ['/en/ecosystem/startups-valencia/', 'Ecosystem', 'Startup ecosystem in Valencia'],
 ]
 
@@ -36,7 +38,7 @@ export default function GuidesEn() {
           <div className="section" style={{ paddingTop: 24 }}>
             <h1>Digital marketing guides</h1>
             <p className="muted" style={{ maxWidth: 720 }}>
-              Practical guides to decide and execute better: analytics, advertising and grants, written for companies in Valencia.
+              Practical guides to decide and execute better: analytics, advertising, SEO and grants, written for companies in Valencia.
             </p>
           </div>
         </div>

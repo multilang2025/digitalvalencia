@@ -9,35 +9,28 @@ import Cta from './Cta'
 import ServiceImage from './ServiceImage'
 import PainPoints from './PainPoints'
 import PageJsonLd from './PageJsonLd'
-import { SITE, ORG_ID, cardUrl, pageMeta, seoOffer } from '../data/seo'
-import { SEO_FROM } from '../data/pricing'
+import { SITE, ORG_ID, cardUrl, pageMeta, fromOffer } from '../data/seo'
+import { serviceFacts, tariffOf } from '../data/service-facts'
+import { relatedServices, supportPages } from '../data/internal-links'
+import Rich, { plain } from './Rich'
 import { ClipboardCheck } from 'lucide-react'
-
-// Guide that supports each service: [es label, en label, es path, en path]
-const GUIDE_FOR = {
-  'seo-valencia': ['Guía: SEO local, cómo aparecer cuando te buscan cerca', 'Guide: local SEO, how to show up when customers search nearby', '/guias/seo/seo-local/', '/en/guides/seo/local-seo/'],
-  'seo-tecnico': ['Guía: Core Web Vitals, qué son y qué valores debe tener tu web', 'Guide: Core Web Vitals, what they are and what values to aim for', '/guias/web/core-web-vitals/', '/en/guides/web/core-web-vitals/'],
-  'seo-local-valencia': ['Guía: Google Business Profile, cómo optimizar tu ficha', 'Guide: Google Business Profile, how to optimise your listing', '/guias/seo/google-business-profile/', '/en/guides/seo/google-business-profile/'],
-  'google-ads-valencia': ['Guía: Google Ads para negocios de Valencia', 'Guide: Google Ads for businesses in Valencia', '/guias/publicidad/google-ads/', '/en/guides/advertising/google-ads/'],
-  'analitica-web-valencia': ['Guía: Google Tag Manager, qué es y cómo configurarlo', 'Guide: Google Tag Manager, what it is and how to set it up', '/guias/analitica-web/google-tag-manager/', '/en/guides/web-analytics/google-tag-manager/'],
-}
 
 // includes / how / get / faq follow the service name ("SEO local: qué incluye"), so each H2 makes sense on its own to readers and AI assistants.
 const UI = {
   es: {
     home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'qué incluye', how: 'cómo es el proceso',
-    get: 'qué recibes', cases: 'Casos reales', faq: 'preguntas frecuentes', related: 'Servicios relacionados',
+    get: 'qué recibes', cases: 'casos reales', faq: 'preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
-    who: <>Dirige cada proyecto Mike Bastin, con más de dos décadas en búsqueda multilingüe y fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
+    who: <>Dirige cada proyecto <Link href="/sobre-nosotros/">Mike Bastin</Link>, fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>, con más de dos décadas en búsqueda multilingüe. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', homeHref: '/',
     partOf: 'Este servicio forma parte de Digital Valencia, la agencia SEO en Valencia.',
     more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y desarrollo a medida desde 1.500 €.', guidesLabel: 'Guías de marketing digital',
   },
   en: {
     home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what is included', how: 'how the process works',
-    get: 'what you get', cases: 'Real cases', faq: 'frequently asked questions', related: 'Related services',
+    get: 'what you get', cases: 'real cases', faq: 'frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
-    who: <>Every project is led by Mike Bastin, with more than two decades in multilingual search and founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
+    who: <>Every project is led by <Link href="/en/about/">Mike Bastin</Link>, founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>, with more than two decades in multilingual search. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
     quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', homeHref: '/en/',
     partOf: 'This service is part of Digital Valencia, the SEO agency in Valencia.',
     more: 'Learn more', pricingLabel: 'SEO and website prices', pricingDesc: 'Monthly SEO from €300 and custom development from €1,500.', guidesLabel: 'Digital marketing guides',
@@ -61,16 +54,17 @@ export default function ServicePage({ slug, lang = 'es' }) {
   const CASE_LIST = en ? CASES_EN : CASES
   const WAY = s.way || (en ? WAY_OF_WORKING_EN : WAY_OF_WORKING)
   const cases = s.caseNames ? CASE_LIST.filter((x) => s.caseNames.includes(x.name)) : CASE_LIST
-  const find = en ? bySlugEn : bySlug
   const esKey = en ? s.es : s.slug
   const path = `${u.base}${s.slug}/`
+  const facts = serviceFacts(esKey, lang)
+  const tariff = tariffOf(esKey)
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
     '@id': `${SITE}${path}#service`,
     name: s.h1,
     serviceType: s.short,
-    description: s.description,
+    description: facts.definition,
     url: SITE + path,
     image: cardUrl(path),
     areaServed: { '@type': 'City', name: 'Valencia', sameAs: 'https://www.wikidata.org/wiki/Q8818' },
@@ -79,9 +73,9 @@ export default function ServicePage({ slug, lang = 'es' }) {
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: s.h1,
-      itemListElement: s.includes.map(([name, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description } })),
+      itemListElement: s.includes.map(([name, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description: plain(description) } })),
     },
-    ...(s.slug === 'seo-valencia' && { offers: seoOffer(SEO_FROM[0], u.pricing) }),
+    ...(tariff && { offers: fromOffer(tariff[0], u.pricing, tariff[1]) }),
   }
   const cta = `${u.quote}?${en ? 'service' : 'servicio'}=${s.ctaService}`
 
@@ -111,17 +105,31 @@ export default function ServicePage({ slug, lang = 'es' }) {
         </div>
       </div>
 
+      <section className="section">
+        <div className="container">
+          <h2>{s.short}: {facts.title}</h2>
+          <div className="table-wrap facts">
+            <table>
+              <tbody>
+                {facts.rows.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}
+              </tbody>
+            </table>
+          </div>
+          <p className="source">{facts.updated}</p>
+        </div>
+      </section>
+
       <PainPoints data={(en ? PAIN_EN : PAIN_ES)[esKey]} />
 
       <section className="section section-alt">
         <div className="container">
           <h2>{s.short}: {u.includes}</h2>
-          <p className="muted" style={{ maxWidth: 720 }}>{s.forWho}</p>
+          <p className="muted" style={{ maxWidth: 720 }}><Rich text={s.forWho} /></p>
           <div className="grid grid-3">
             {s.includes.map(([t, d]) => (
               <div key={t} className="card brackets">
                 <h3>{t}</h3>
-                <p className="muted" style={{ margin: 0 }}>{d}</p>
+                <p className="muted" style={{ margin: 0 }}><Rich text={d} /></p>
               </div>
             ))}
           </div>
@@ -154,7 +162,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
 
       {cases.length > 0 && <section className="section section-alt">
         <div className="container">
-          <h2>{u.cases}</h2>
+          <h2>{s.short}: {u.cases}</h2>
           <div className="grid grid-2">
             {cases.map((c) => (
               <div key={c.name} className="card">
@@ -174,15 +182,12 @@ export default function ServicePage({ slug, lang = 'es' }) {
           </div>
           <div className="stack">
             <h2>{u.related}</h2>
-            {s.related.map((r) => {
-              const x = find(r)
-              return (
-                <Link key={r} href={`${u.base}${r}/`} className="card card-link">
-                  <p className="title-md" style={{ margin: 0 }}>{x.short}</p>
-                  <p className="small muted" style={{ margin: 0 }}>{x.card}</p>
-                </Link>
-              )
-            })}
+            {relatedServices(esKey, lang).map((x) => (
+              <Link key={x.slug} href={`${u.base}${x.slug}/`} className="card card-link">
+                <p className="title-md" style={{ margin: 0 }}>{x.short}</p>
+                <p className="small muted" style={{ margin: 0 }}>{x.card}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -193,7 +198,8 @@ export default function ServicePage({ slug, lang = 'es' }) {
             title={u.more}
             items={[
               ...(s.noPricing ? [] : [[u.pricing, u.pricingLabel, u.pricingDesc]]),
-              ...(GUIDE_FOR[esKey] ? [[GUIDE_FOR[esKey][en ? 3 : 2], GUIDE_FOR[esKey][en ? 1 : 0]]] : [[en ? '/en/guides/' : '/guias/', u.guidesLabel]]),
+              ...supportPages(esKey, lang),
+              [en ? '/en/guides/' : '/guias/', u.guidesLabel],
             ]}
           />
         </div>

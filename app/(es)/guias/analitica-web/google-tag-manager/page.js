@@ -44,7 +44,7 @@ export default function GoogleTagManager() {
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Tag Manager: qué es, para qué sirve y cómo configurarlo</h1>
           <GuideImage guide="google-tag-manager" lang="es" />
-          <AnswerBox updated="diciembre 2026">
+          <AnswerBox updated="diciembre de 2026">
             <p>
               Google Tag Manager (GTM) es una herramienta gratuita de Google para instalar y gestionar las etiquetas de
               medición y publicidad de una web desde un panel, sin editar el código cada vez. Se instala un contenedor una
@@ -52,7 +52,7 @@ export default function GoogleTagManager() {
             </p>
           </AnswerBox>
 
-          <h2>Las cuatro piezas de GTM</h2>
+          <h2>Las cuatro piezas de Google Tag Manager</h2>
           <div className="grid grid-2">
             {PARTS.map(([t, d]) => (
               <div key={t} className="card">
@@ -62,12 +62,12 @@ export default function GoogleTagManager() {
             ))}
           </div>
 
-          <h2>Configuración básica, paso a paso</h2>
+          <h2>Cómo configurar Google Tag Manager, paso a paso</h2>
           <ol>
             {STEPS.map((s) => <li key={s}>{s}</li>)}
           </ol>
 
-          <h2>Errores habituales</h2>
+          <h2>Errores habituales con Google Tag Manager</h2>
           <ul>
             <li>Instalar GA4 dos veces (en el código y en GTM) y duplicar las visitas.</li>
             <li>Publicar sin probar en Vista previa.</li>

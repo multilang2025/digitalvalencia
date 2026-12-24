@@ -31,7 +31,7 @@ const RESOURCE_ICONS = { guias: BookOpen, ayudas: HandCoins }
 
 const PROOF = [
   ['20 min', 'auditoría gratuita'],
-  ['300 €', 'SEO desde, al mes'],
+  ['300 €', 'precio mensual de SEO, desde'],
   ['Sin', 'permanencia, mes a mes'],
   ['1 informe', 'mensual por escrito'],
 ]
@@ -44,10 +44,11 @@ const LENSES = [
 ]
 
 const FAQ = [
+  ['¿Qué es Digital Valencia?', 'Digital Valencia es una agencia SEO y de marketing digital con sede en Valencia (España). Trabaja con autónomos y pymes en SEO, SEO para IA, Google Ads, analítica web, diseño web y automatización. Cada proyecto lo dirige Mike Bastin, con más de 20 años en búsqueda, y Digital Valencia es un nombre comercial de BeTranslated SL.'],
   ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Se empieza con una auditoría gratuita de 20 minutos.'],
-  ['¿Qué incluye el servicio de SEO?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
-  ['¿Hay permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio avisando con tiempo.'],
-  ['¿Trabajáis también el SEO para IA?', 'Sí. Tus páginas se preparan para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
+  ['¿Qué incluye el servicio de SEO mensual?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
+  ['¿El SEO mensual tiene permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio avisando con tiempo.'],
+  ['¿El servicio incluye SEO para ChatGPT y otras IA?', 'Sí. Tus páginas se preparan para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
 ]
 
 export default function Home() {
@@ -122,7 +123,7 @@ export default function Home() {
       {/* Method */}
       <section className="section section-alt home-grid-bg">
         <div className="container">
-          <h2>Un método claro, paso a paso</h2>
+          <h2>Cómo se trabaja tu SEO, paso a paso</h2>
           <ol className="steps">
             {STEPS.map((st) => {
               const Icon = STEP_ICONS[st.key]
@@ -141,7 +142,7 @@ export default function Home() {
       {/* Four lenses */}
       <section className="section">
         <div className="container">
-          <p className="eyebrow">Cómo pensamos</p>
+          <p className="eyebrow">El enfoque</p>
           <h2>Cuatro miradas a tu web, <em className="accent-em">un solo plan</em></h2>
           <div className="grid lenses">
             {LENSES.map(([Icon, t, d]) => (
