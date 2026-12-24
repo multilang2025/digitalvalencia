@@ -603,6 +603,11 @@ html, body { overflow-x: clip; }
 .pa-pin, .pa-dot { fill: var(--accent); }
 .pa-hole { fill: var(--background); }
 .pa-node { fill: var(--surface-lowest); stroke: var(--accent); stroke-width: 2; }
+.pa-block { fill: var(--surface-low); stroke: var(--outline-variant); stroke-width: 2; }
+.pa-block-on { fill: color-mix(in srgb, var(--accent) 22%, transparent); stroke: var(--accent); }
+
+/* Service image on top of a price card */
+.card-image { display: block; width: 100%; height: auto; margin: 0 0 var(--g-md); border: 1px solid var(--outline-variant); border-radius: var(--r-md); }
 .all-services { list-style: none; padding: 0; margin: var(--g-lg) 0 0; display: flex; flex-wrap: wrap; gap: var(--g-sm); }
 .all-services a { text-decoration: none; min-height: 44px; }
 .all-services a:hover { border-color: var(--accent); color: var(--on-surface); }

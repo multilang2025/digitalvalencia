@@ -13,9 +13,11 @@ One line per action, newest last. Times CET. Never log passwords, API secrets or
 | 2026-12-18 | Search Console | Mike clicked Verify (HTML file method) | Done | Mike |
 | 2026-12-18 | Bing Webmaster Tools | Mike signed in; added `https://digitalvalencia.com/`; verified with `msvalidate.01` meta tag (in `app/layout.js`) + `public/BingSiteAuth.xml` | **Verified.** Keep both files after launch | Claude |
 | 2026-12-18 | GA4 | Started moving the property out of the BeTranslated.es account: new GA account "Digital Valencia" filled in (optional data sharing with Google products and business recommendations turned off) | **Waiting for Mike to accept Google's terms**; then use "Move property" to move 570886793 into it. Measurement ID G-CHE8C2CHZH stays the same | Claude |
+| 2026-12-22 | GA4 + Ahrefs | Duplicate property 570953164 (stream 16579435864, "Digital Valencia" account) unlinked from Ahrefs Web Analytics and moved to the GA trash, at Mike's request | Kept: **570886793** / G-CHE8C2CHZH, still linked in Ahrefs. Restorable from the GA trash for 35 days | Claude |
+| 2026-12-24 | GA4 | Property 570886793 moved from the "BeTranslated.es" account to the "Digital Valencia" account, existing permissions kept | Same property ID and data; terms confirmation accepted by Mike | Claude |
 
 ## Open
-- [ ] Mike: accept Google Analytics terms for the new "Digital Valencia" account; Claude then moves the property.
+- [x] Mike: accept Google Analytics terms for the new "Digital Valencia" account; Claude then moves the property.
 - [x] itsdeco: GA4 tag + consent banner (issue #2, closed).
 - [ ] Later (seo-technical): submit sitemap to GSC and Bing at launch; IndexNow key (recipe in docs/07).
 
