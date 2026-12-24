@@ -72,6 +72,7 @@ export const GUIDES = {
       ],
       mistakes: ['Leaving the profile unverified.', 'Out-of-date hours or phone number.', 'Not responding to reviews.', 'A single services page for the whole city, with no service-and-area pages.'],
       faq: [
+        ['How do I appear in "near me" searches?', 'With a verified and complete Google Business Profile, reviews and a page for each service and area. Google weighs relevance, distance and prominence, so you cannot control how far the customer is, but you can work on the other two.'],
         ['Can I pay to rank first in local results?', 'No. Google states that there is no way to request or pay for a better local ranking.'],
         ['What is the difference between local SEO and general SEO?', 'Local SEO works on the Google Business Profile, reviews and service-and-area pages, so you appear when your customer searches near you; general SEO works on your website\'s visibility across all searches.'],
         ['Where do I start?', 'By verifying your profile and completing it. It is the base that reviews and local pages build on.'],
@@ -155,6 +156,7 @@ export const GUIDES = {
       mistakes: ['Measuring only on your computer and not on mobile.', 'Adding third-party tags and scripts without checking their weight.', 'Uploading images without reducing their size.', 'Not measuring again after each change.'],
       faq: [
         ['What are Core Web Vitals?', 'Three Google metrics about a page\'s user experience: LCP (loading), INP (responsiveness) and CLS (visual stability).'],
+        ['How do I see my Core Web Vitals score?', 'There is no single score: PageSpeed Insights shows whether a page passes the assessment, which means all three metrics are good. The Core Web Vitals report in Search Console groups your URLs as good, needs improvement or poor.'],
         ['Which values count as good?', 'LCP within 2.5 seconds, INP of 200 milliseconds or less and CLS of 0.1 or less, at the 75th percentile.'],
         ['Who fixes them?', 'Some of the fixes are on the website itself (images, code) and some are in the scripts you load. They are covered in a technical SEO audit.'],
       ],

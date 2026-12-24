@@ -74,9 +74,9 @@ export const SERVICES_EN = [
     slug: 'technical-seo',
     es: 'seo-tecnico',
     short: 'Technical SEO',
-    title: 'Technical SEO: audit and fixes for your website',
+    title: 'Technical SEO audit services and fixes for your website',
     description:
-      'Technical SEO from Valencia: written audit, fixes on WordPress, Shopify or Webflow, migrations with verified redirects and monthly monitoring.',
+      'Technical SEO audit services from Valencia: written audit, fixes on WordPress, Shopify or Webflow, migrations with verified redirects and monthly monitoring.',
     h1: 'Technical SEO: audits, fixes and monitoring for your website',
     card: 'If Google cannot crawl or understand your site, it cannot find you: you get the fixes done and verified.',
     answer: [
@@ -147,10 +147,10 @@ export const SERVICES_EN = [
     slug: 'international-seo',
     es: 'seo-internacional',
     short: 'International SEO',
-    title: 'International and multilingual SEO for companies',
+    title: 'Multilingual SEO services for European markets',
     description:
-      'International SEO from Valencia: one plan for all your markets, with native keywords and copy per language, hreflang and domain structure.',
-    h1: 'International and multilingual SEO from Valencia',
+      'Multilingual SEO services for European markets: one plan for every country, with native keywords and copy per language, hreflang and domain structure.',
+    h1: 'International and multilingual SEO services for European markets',
     card: 'Do you sell abroad but your other-language sites bring no enquiries? One plan for all your markets, with native copy.',
     answer: [
       'Do you sell in several countries while your other-language sites generate no enquiries? International SEO is a single plan for every European market you sell in: each language gets its own keyword research and native copywriting, and the whole site shares a common structure so every new language fits the existing ones.',
@@ -173,6 +173,7 @@ export const SERVICES_EN = [
       'Monthly report per market: rankings, AI answers and enquiries',
     ],
     faq: [
+      ['What do multilingual SEO services include?', 'Keyword research and native copywriting for each language, the domain structure, hreflang and sitemaps per language, local links and a monthly report per market.'],
       ['Which languages does the international SEO service cover?', 'English, French, Spanish and Dutch are written in-house. German, Italian, Portuguese and others are written by natives from the BeTranslated network.'],
       ['Which is better: country domain, subdomain or subdirectory?', 'We decide with you based on your markets and current site. It is one of the decisions made at the start of the plan.'],
       ['How many markets should I open at once?', 'We recommend entering three or four first and keeping a second wave as a test.'],
@@ -223,7 +224,7 @@ export const SERVICES_EN = [
     slug: 'web-analytics-valencia',
     es: 'analitica-web-valencia',
     short: 'Web analytics',
-    title: 'Web analytics in Valencia: GA4 and conversion tracking',
+    title: 'Web analytics in Valencia: GA4 and Tag Manager setup',
     description:
       'Web analytics from Valencia: GA4, Google Tag Manager and conversion tracking with CRM, consent mode and a monthly report per market.',
     h1: 'Web analytics and conversion tracking from Valencia',
@@ -235,7 +236,7 @@ export const SERVICES_EN = [
     forWho:
       'Companies that do not know where their enquiries come from, whose Google Ads and Analytics numbers do not match, or that sell in several languages and markets.',
     includes: [
-      ['GA4 and Tag Manager', 'Setup with key events defined once and applied in every language.'],
+      ['Google Tag Manager and GA4 setup', '[Tag Manager container](/en/guides/web-analytics/google-tag-manager/), tags and triggers, with key events defined once and applied in every language.'],
       ['Google Ads conversions', 'Tied to the same definitions, so campaigns and analytics count the same things.'],
       ['Offline conversions', 'Results from your CRM flow back into GA4 and Google Ads, so [bids reflect real value](/en/services/google-ads-valencia/).'],
       ['Consent mode', 'Consent Mode per market, with consent rates in the report.'],
@@ -249,6 +250,7 @@ export const SERVICES_EN = [
       'Monthly report with consent rates and budget recommendations',
     ],
     faq: [
+      ['What does the Google Tag Manager service include?', 'A review of your current container, the GA4 and Google Ads tags, the triggers for your key events and consent mode, all tested before the first report. If you do not have a container yet, it is created and installed.'],
       ['What is conversion tracking?', 'It means measuring the actions you care about (an enquiry, a call, a purchase) and which channel, campaign or language they come from.'],
       ['How is a website measured when cookie consent is required?', 'We set up Consent Mode for each market and report consent rates alongside the results.'],
       ['Can I measure sales I close outside the website?', 'Yes. We connect your CRM to send the results to GA4 and Google Ads.'],
@@ -263,7 +265,7 @@ export const SERVICES_EN = [
     short: 'AI consulting',
     title: 'AI consulting in Valencia: what to automate first',
     description:
-      'AI consulting in Valencia, Spain: free 20-minute audit, a written plan on what to automate first, with which tools and with human review.',
+      'AI consulting in Valencia, Spain: free 20-minute audit and a written plan on what to automate first, from conversational AI to internal tasks.',
     h1: 'AI consulting in Valencia',
     card: 'Not sure where to start with AI in your company? A written plan with the first task worth automating.',
     answer: [
@@ -275,7 +277,7 @@ export const SERVICES_EN = [
     includes: [
       ['First task to automate', 'We go through your tools and workflow and point to [where AI gives you the most hours back](/en/services/process-automation/).'],
       ['Reviewed machine translation', 'An engine tuned to your sector prepares the first draft and a person who reads the language reviews it where there is risk.'],
-      ['Multilingual customer service', 'An assistant answers repetitive questions in the customer’s language, based on your own material, and hands over to a person when the question is too much for it.'],
+      ['Conversational AI for customer service', 'A multilingual assistant answers repetitive questions in the customer’s language, based on your own material, and hands over to a person when the question is too much for it.'],
       ['Reading what your markets say', 'Analysis of reviews, tickets and mentions language by language, to spot patterns a manual review would take weeks to find.'],
       ['Visibility in AI answers', 'Pages and structured data built so that ChatGPT, Claude, Gemini and Perplexity can cite you, with [its own SEO for AI service](/en/services/ai-seo-geo/).'],
       ['Measurement', 'Accuracy on a checked sample, turnaround, cost per published page and results by market.'],
@@ -288,6 +290,7 @@ export const SERVICES_EN = [
     ],
     faq: [
       ['How does AI consulting start?', 'With a free 20-minute audit, in person in Valencia or by video call. Your tools and workflow are reviewed and you get the scope of the first quarter in writing.'],
+      ['Does the AI consultancy cover conversational AI?', 'Yes. The plan can include an assistant that answers repetitive questions in the customer’s language, based on your own material, and hands over to a person when the question is too much for it.'],
       ['Does AI replace the person who translates or writes?', 'You do not have to choose. The machine can prepare the first draft and a person who reads the language checks it is accurate before it is published.'],
       ['Is it only for companies in Valencia?', 'No. It serves companies in Valencia, the rest of Spain and other European countries, in every language they sell in.'],
       ['How much does AI consulting cost?', 'Each fee is set in writing after the free audit. The work is month to month and either side can end it with fair notice.'],
@@ -421,7 +424,7 @@ export const SERVICES_EN = [
     "es": "diseno-web-valencia",
     "short": "Web design",
     "title": "Web design in Valencia for freelancers and small firms",
-    "description": "Web design in Valencia for freelancers and small businesses: a new site or redesign that is fast, clear on mobile and ready for Google. Price in writing.",
+    "description": "Website design in Valencia for freelancers and small businesses: a new site or redesign that is fast, clear on mobile and ready for Google.",
     "h1": "Web design in Valencia",
     "card": "Does your website look dated or bring no enquiries? A new site or redesign, with scope and price in writing.",
     "answer": [
@@ -457,7 +460,7 @@ export const SERVICES_EN = [
     ],
     "deliverables": [
       "Scope and price in writing",
-      "You get the scope and the price in writing before the work starts.",
+      "Website live and checked on mobile and desktop",
       "301 redirects from old addresses",
       "Access details and instructions to manage the site"
     ],
@@ -517,7 +520,7 @@ export const SERVICES_EN = [
     "slug": "odoo-valencia",
     "es": "odoo-valencia",
     "short": "Odoo",
-    "title": "Odoo setup and maintenance in Valencia",
+    "title": "Odoo in Valencia: setup, migration and maintenance",
     "description": "Odoo setup and maintenance in Valencia: modules, data migration, training, updates and support, with scope and price in writing.",
     "h1": "Odoo setup and maintenance in Valencia",
     "card": "Customers, invoices and stock in loose spreadsheets? Odoo set up and maintained, with a written scope.",
@@ -554,7 +557,7 @@ export const SERVICES_EN = [
     ],
     "deliverables": [
       "Scope and price in writing",
-      "You get the scope and the price in writing before the work starts.",
+      "Odoo set up with your data",
       "User guide for your team",
       "Maintenance plan stating what it covers"
     ],
@@ -838,7 +841,7 @@ export const SERVICES_EN = [
     ],
     "deliverables": [
       "Scope and price in writing",
-      "You get the scope and the price in writing before the work starts.",
+      "Shop live and tested with test orders",
       "Guide to managing products and orders"
     ],
     "faq": [

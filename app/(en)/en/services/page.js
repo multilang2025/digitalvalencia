@@ -10,7 +10,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/services/', languages: hreflang('/servicios/') },
-  title: { absolute: 'Digital marketing in Valencia: SEO, Google Ads and analytics' },
+  title: { absolute: 'Digital marketing agency in Valencia, Spain: services' },
   description:
     'Digital marketing agency in Valencia, Spain: SEO, SEO for AI, Google Ads and web analytics. Free 20-minute audit, written plan and no lock-in.',
 })
@@ -23,10 +23,10 @@ export default function Services() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Services']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Digital marketing services in Valencia</h1>
+          <h1>Digital marketing agency in Valencia: services</h1>
           <AnswerBox>
             <p>
-              Is your Valencia company not winning the customers it expects online? With SEO, SEO for AI, Google advertising and
+              Looking for a marketing agency in Valencia because your company is not winning the customers it expects online? With SEO, SEO for AI, Google advertising and
               analytics you start with a free 20-minute audit, get the scope in writing and work month to month, with
               no lock-in.
             </p>

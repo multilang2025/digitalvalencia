@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../../components/ui'
 import GuideImage from '../../../../../components/GuideImage'
 import { hreflang } from '../../../../../data/i18n'
@@ -7,7 +8,7 @@ import PageJsonLd from '../../../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/en/guides/web-analytics/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
   title: { absolute: 'Google Tag Manager: what it is and how to set it up' },
-  description: 'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.',
+  description: 'What Google Tag Manager is, whether it is free, where to find your container ID and how to set it up step by step with GA4 and consent mode.',
 })
 
 const PARTS = [
@@ -27,6 +28,9 @@ const STEPS = [
 ]
 
 const FAQ = [
+  ['Is Google Tag Manager free?', 'Yes, the standard version is free. What can cost money is the work of setting it up and maintaining it, or the hosting if you add server-side tagging.'],
+  ['Where do I find my Google Tag Manager container ID?', 'In the top bar of your workspace, next to the container name. It starts with GTM- and is the same ID that appears in the code snippet installed on your website.'],
+  ['What is the difference between the Google tag and Google Tag Manager?', 'The Google tag is a single piece of code that sends data to products such as GA4 and Google Ads. Tag Manager is the tool that manages that tag and any others from one dashboard.'],
   ['Does GTM replace Google Analytics?', 'No. Tag Manager is the tool that installs and manages tags; Google Analytics 4 collects and analyses the data. The two are normally used together.'],
   ['Does it slow the website down?', 'The container itself is light. What can slow a site down is piling up many third-party tags: review and remove the ones you no longer use.'],
   ['What is the dataLayer?', 'A JavaScript object where the website leaves structured data (for example, an order amount) so GTM can read it reliably without depending on the page design.'],
@@ -65,6 +69,11 @@ export default function GoogleTagManagerEn() {
           <ol>
             {STEPS.map((s) => <li key={s}>{s}</li>)}
           </ol>
+
+          <p>
+            Prefer to have it done for you? The <Link href="/en/services/web-analytics-valencia/">Google Tag Manager setup service</Link> covers
+            the container, GA4, Google Ads conversions and consent mode.
+          </p>
 
           <h2>Common mistakes with Google Tag Manager</h2>
           <ul>
