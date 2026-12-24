@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import Cta from '../../../../components/Cta'
+import { CardImage, LevelArt } from '../../../../components/PriceArt'
 import { ClipboardCheck } from 'lucide-react'
+import { PaintBrush, Translate, SlidersHorizontal, Camera, TreeStructure, UsersThree } from '@phosphor-icons/react/dist/ssr'
 import { SEO_FROM, DEV_FROM, eurEn } from '../../../../data/pricing'
 import { hreflang } from '../../../../data/i18n'
 import { SITE, ORG_ID, pageMeta, seoOffer } from '../../../../data/seo'
@@ -14,13 +16,16 @@ export const metadata = pageMeta({
 })
 
 const FACTORS = [
-  ['Custom design or template', 'A custom design costs more than an adapted template.'],
-  ['Number of pages and languages', 'Each language adds translation, review and international SEO (hreflang).'],
-  ['Features', 'Bookings, payments, private areas or ERP/CRM integrations raise the cost.'],
-  ['Content and photos', 'Copywriting, photography and video are usually quoted separately.'],
-  ['SEO foundations', 'Architecture, speed and structured data from the start avoid rebuilding later.'],
-  ['Who builds it', 'Freelancer, studio or agency: price, timeline and support all change.'],
+  [PaintBrush, 'Custom design or template', 'A custom design costs more than an adapted template.'],
+  [Translate, 'Number of pages and languages', 'Each language adds translation, review and international SEO (hreflang).'],
+  [SlidersHorizontal, 'Features', 'Bookings, payments, private areas or ERP/CRM integrations raise the cost.'],
+  [Camera, 'Content and photos', 'Copywriting, photography and video are usually quoted separately.'],
+  [TreeStructure, 'SEO foundations', 'Architecture, speed and structured data from the start avoid rebuilding later.'],
+  [UsersThree, 'Who builds it', 'Freelancer, studio or agency: price, timeline and support all change.'],
 ]
+
+// Same order as DEV_FROM: whose service image goes on each card.
+const DEV_IMAGES = ['automatizacion-de-procesos', 'desarrollo-software-a-medida-valencia', 'seo-internacional']
 
 const FAQ = [
   ['How much does a website cost?', 'It depends on the number of pages, languages and features such as bookings or a shop. You get the scope and the price in writing after the free audit.'],
@@ -61,8 +66,9 @@ export default function PricingEn() {
 
           <h2>Monthly SEO: from €300, €600 and €1,200 a month</h2>
           <div className="grid grid-3">
-            {SEO_FROM.map((n) => (
+            {SEO_FROM.map((n, i) => (
               <div key={n} className="card">
+                <LevelArt level={i + 1} />
                 <p className="title-md">From</p>
                 <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eurEn(n)}<span className="small muted"> /month</span></p>
                 <p className="small muted" style={{ margin: 0 }}>Written plan, monthly report and no lock-in.</p>
@@ -77,10 +83,11 @@ export default function PricingEn() {
         <div className="container">
           <h2>Custom development: starting prices</h2>
           <div className="grid grid-3">
-            {DEV_FROM.map((d) => {
+            {DEV_FROM.map((d, i) => {
               const [title, text, href] = d.en
               return (
                 <Link key={title} href={href} className="card card-link">
+                  <CardImage service={DEV_IMAGES[i]} />
                   <p className="title-md">From</p>
                   <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eurEn(d.from)}</p>
                   <p className="small" style={{ margin: '0 0 4px', fontWeight: 700 }}>{title}</p>
@@ -98,11 +105,13 @@ export default function PricingEn() {
           <h2>Websites and online shops: quoted in writing</h2>
           <div className="grid grid-2">
             <Link href="/en/services/web-design-valencia/" className="card card-link">
+              <CardImage service="diseno-web-valencia" sizes="(max-width: 767px) 100vw, 600px" />
               <p className="title-md">Website</p>
               <p className="small muted">A new site or redesign, fast, clear on phones and ready for Google.</p>
               <p className="small" style={{ margin: 0, fontWeight: 700 }}>Quoted in writing</p>
             </Link>
             <Link href="/en/services/online-shop-valencia/" className="card card-link">
+              <CardImage service="tienda-online-valencia" sizes="(max-width: 767px) 100vw, 600px" />
               <p className="title-md">Online shop</p>
               <p className="small muted">Catalogue, payments, shipping, legal texts and sales tracking.</p>
               <p className="small" style={{ margin: 0, fontWeight: 700 }}>Quoted in writing</p>
@@ -116,9 +125,12 @@ export default function PricingEn() {
         <div className="container">
           <h2>What raises or lowers the price</h2>
           <div className="grid grid-3">
-            {FACTORS.map(([t, d]) => (
+            {FACTORS.map(([Glyph, t, d]) => (
               <div key={t} className="card">
-                <p className="title-md">{t}</p>
+                <div className="card-head">
+                  <span className="icon-tile" aria-hidden="true"><Glyph size={28} weight="duotone" /></span>
+                  <p className="title-md" style={{ margin: 0 }}>{t}</p>
+                </div>
                 <p className="small muted" style={{ margin: 0 }}>{d}</p>
               </div>
             ))}
