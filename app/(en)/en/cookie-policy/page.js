@@ -12,7 +12,7 @@ export const metadata = pageMeta({
   description: 'Which cookies and browser storage digitalvalencia.com uses, what for, and how to change your choice.',
 })
 
-// Must match what the site loads: app/ConsentBanner.js (cookie-consent) and app/GoogleAnalytics.js (GA4, Consent Mode v2).
+// Must match what the site loads: app/ConsentBanner.js (cookie-consent), app/GoogleAnalytics.js (GA4, Consent Mode v2) and loadAhrefs in app/lib-consent.js (no cookies).
 const ROWS = [
   ['cookie-consent, cookie-consent-at', 'Digital Valencia', 'Stores your choice in the cookie notice (local storage, not a cookie).', 'Up to 24 months', 'Necessary'],
   ['_ga, _ga_*', 'Google Analytics 4', 'Tells visitors apart to produce usage statistics.', 'Up to 2 years', 'Analytics, only with consent'],
@@ -26,7 +26,7 @@ export default function CookiePolicy() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Cookie policy']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Cookie policy</h1>
-          <p className="small muted">Last updated: 22 December 2026</p>
+          <p className="small muted">Last updated: 24 December 2026</p>
 
           <h2>What cookies are</h2>
           <p>
@@ -45,8 +45,8 @@ export default function CookiePolicy() {
 
           <h2>Analytics, only if you accept</h2>
           <p>
-            Google Analytics loads only if you accept in the cookie notice. Until you accept, it is not downloaded, it receives no
-            data about your visit and no analytics cookies are installed. Fonts are served from our own server, with no connections to third parties.
+            Google Analytics and Ahrefs Web Analytics load only if you accept in the cookie notice. Until you accept, they are not
+            downloaded, they receive no data about your visit and no analytics cookies are installed. Ahrefs Web Analytics does not use cookies. Fonts are served from our own server, with no connections to third parties.
           </p>
 
           <h2>How to change your choice</h2>

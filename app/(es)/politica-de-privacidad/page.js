@@ -43,8 +43,8 @@ export default function Privacidad() {
                   <td>Interés legítimo</td>
                 </tr>
                 <tr>
-                  <td>Aceptas las cookies de análisis</td>
-                  <td>Identificadores de Google Analytics y datos de uso de la web</td>
+                  <td>Aceptas el análisis de uso</td>
+                  <td>Identificadores de Google Analytics y datos de uso de la web (Google Analytics y Ahrefs Web Analytics)</td>
                   <td>Estadísticas de uso para mejorar los contenidos</td>
                   <td>Consentimiento</td>
                 </tr>
@@ -72,6 +72,7 @@ export default function Privacidad() {
           <ul>
             <li><strong>Proveedor de alojamiento web</strong>, que guarda los registros técnicos del servidor como encargado del tratamiento.</li>
             <li><strong>Google</strong> (Google Analytics), solo si aceptas las cookies de análisis. Google puede tratar datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo.</li>
+            <li><strong>Ahrefs</strong> (Ahrefs Web Analytics, sin cookies), solo si aceptas el análisis de uso. Puede tratar datos fuera del Espacio Económico Europeo.</li>
             <li><strong>Supabase</strong>, donde guardamos las solicitudes del formulario de presupuesto, como encargado del tratamiento. Puede tratar datos fuera del Espacio Económico Europeo.</li>
             <li><strong>Resend</strong>, que envía por correo el aviso al equipo y la confirmación de tu solicitud, como encargado del tratamiento. Puede tratar datos fuera del Espacio Económico Europeo.</li>
             <li><strong>Slack</strong>, donde el equipo recibe el aviso de cada solicitud del formulario de presupuesto.</li>

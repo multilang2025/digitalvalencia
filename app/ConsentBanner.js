@@ -1,18 +1,18 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { OPEN_EVENT, readChoice, saveChoice, dropAnalyticsCookies } from './lib-consent'
+import { OPEN_EVENT, readChoice, saveChoice, dropAnalyticsCookies, loadAhrefs } from './lib-consent'
 
 const COPY = {
   es: {
-    text: 'Digital Valencia (BeTranslated SL) usa cookies de análisis de Google Analytics para saber cómo se usa el sitio. Solo se activan si las aceptas.',
+    text: 'Digital Valencia (BeTranslated SL) usa Google Analytics (con cookies) y Ahrefs Web Analytics para saber cómo se usa el sitio. Solo se activan si los aceptas.',
     accept: 'Aceptar',
     reject: 'Rechazar',
     more: 'Política de cookies',
     href: '/politica-de-cookies/',
   },
   en: {
-    text: 'Digital Valencia (BeTranslated SL) uses Google Analytics cookies to see how the site is used. They are only switched on if you accept.',
+    text: 'Digital Valencia (BeTranslated SL) uses Google Analytics (with cookies) and Ahrefs Web Analytics to see how the site is used. They are only switched on if you accept.',
     accept: 'Accept',
     reject: 'Reject',
     more: 'Cookie policy',
@@ -37,8 +37,10 @@ function updateConsent(granted) {
   window.gtag('consent', 'update', {
     analytics_storage: granted ? 'granted' : 'denied',
   })
-  if (granted) window.loadAnalytics?.() // Google Analytics is downloaded only now (app/GoogleAnalytics.js)
-  else dropAnalyticsCookies()
+  if (granted) {
+    window.loadAnalytics?.() // Google Analytics is downloaded only now (app/GoogleAnalytics.js)
+    loadAhrefs()
+  } else dropAnalyticsCookies()
 }
 
 // lang: 'es' | 'en' | 'va', defaults to 'es' until real i18n routing exists (RFC 0001 #7)
@@ -58,6 +60,7 @@ export default function ConsentBanner({ lang = 'es' }) {
     saveChoice(granted ? 'granted' : 'denied')
     updateConsent(granted)
     setVisible(false)
+    if (!granted && window.ahrefsLoaded) window.location.reload() // consent withdrawn: unload Ahrefs
   }
 
   if (!visible) return null

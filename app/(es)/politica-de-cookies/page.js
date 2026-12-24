@@ -12,7 +12,7 @@ export const metadata = pageMeta({
   description: 'Qué cookies y almacenamiento del navegador usa digitalvalencia.com, para qué y cómo cambiar tu elección.',
 })
 
-// Must match what the site loads: app/ConsentBanner.js (cookie-consent) and app/GoogleAnalytics.js (GA4, Consent Mode v2).
+// Must match what the site loads: app/ConsentBanner.js (cookie-consent), app/GoogleAnalytics.js (GA4, Consent Mode v2) and loadAhrefs in app/lib-consent.js (no cookies).
 const ROWS = [
   ['cookie-consent, cookie-consent-at', 'Digital Valencia', 'Guarda tu elección en el aviso de cookies (almacenamiento local, no es una cookie).', 'Hasta 24 meses', 'Necesaria'],
   ['_ga, _ga_*', 'Google Analytics 4', 'Distingue visitantes para generar estadísticas de uso.', 'Hasta 2 años', 'Análisis, solo con consentimiento'],
@@ -26,7 +26,7 @@ export default function Cookies() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Política de cookies']]} />
         <article className="section legal" style={{ paddingTop: 24 }}>
           <h1>Política de cookies</h1>
-          <p className="small muted">Última actualización: 22 de diciembre de 2026</p>
+          <p className="small muted">Última actualización: 24 de diciembre de 2026</p>
 
           <h2>Qué son las cookies</h2>
           <p>
@@ -46,8 +46,8 @@ export default function Cookies() {
 
           <h2>Análisis, solo si aceptas</h2>
           <p>
-            Google Analytics solo se carga si aceptas en el aviso de cookies. Mientras no aceptes, no se descarga, no recibe datos
-            de tu visita y no se instalan cookies de análisis. Las fuentes tipográficas se sirven desde nuestro propio servidor, sin
+            Google Analytics y Ahrefs Web Analytics solo se cargan si aceptas en el aviso de cookies. Mientras no aceptes, no se
+            descargan, no reciben datos de tu visita y no se instalan cookies de análisis. Ahrefs Web Analytics no usa cookies. Las fuentes tipográficas se sirven desde nuestro propio servidor, sin
             conexiones a terceros.
           </p>
 

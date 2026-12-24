@@ -41,8 +41,8 @@ export default function PrivacyPolicy() {
                   <td>Legitimate interest</td>
                 </tr>
                 <tr>
-                  <td>You accept analytics cookies</td>
-                  <td>Google Analytics identifiers and website usage data</td>
+                  <td>You accept analytics</td>
+                  <td>Google Analytics identifiers and website usage data (Google Analytics and Ahrefs Web Analytics)</td>
                   <td>Usage statistics to improve our content</td>
                   <td>Consent</td>
                 </tr>
@@ -70,6 +70,7 @@ export default function PrivacyPolicy() {
           <ul>
             <li><strong>Web hosting provider</strong>, which keeps the server's technical logs as a data processor.</li>
             <li><strong>Google</strong> (Google Analytics), only if you accept analytics cookies. Google may process data outside the European Economic Area under the EU-US Data Privacy Framework and standard contractual clauses.</li>
+            <li><strong>Ahrefs</strong> (Ahrefs Web Analytics, no cookies), only if you accept analytics. It may process data outside the European Economic Area.</li>
             <li><strong>Supabase</strong>, where we store quote form requests, as a data processor. It may process data outside the European Economic Area.</li>
             <li><strong>Resend</strong>, which emails the team and sends you the confirmation of your request, as a data processor. It may process data outside the European Economic Area.</li>
             <li><strong>Slack</strong>, where the team is notified of each quote form request.</li>
