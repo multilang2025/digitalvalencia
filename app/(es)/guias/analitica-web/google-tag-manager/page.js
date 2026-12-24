@@ -8,7 +8,7 @@ import PageJsonLd from '../../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/guias/analitica-web/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
   title: { absolute: 'Google Tag Manager: qué es y cómo configurarlo' },
-  description: 'Guía práctica de Google Tag Manager: contenedor, etiquetas, activadores, variables, dataLayer, GA4 y modo de consentimiento.',
+  description: 'Qué es Google Tag Manager, para qué sirve, si es gratis, dónde está el ID de contenedor y cómo configurarlo paso a paso con GA4 y consentimiento.',
 })
 
 const PARTS = [
@@ -28,6 +28,9 @@ const STEPS = [
 ]
 
 const FAQ = [
+  ['¿Google Tag Manager es gratis?', 'Sí, la versión estándar es gratuita. Lo que puede tener coste es el trabajo de configurarlo y mantenerlo, o el alojamiento si añades etiquetado en servidor.'],
+  ['¿Dónde está el ID de contenedor de Google Tag Manager?', 'En la barra superior del espacio de trabajo, junto al nombre del contenedor. Empieza por GTM- y es el mismo que aparece en el código instalado en tu web.'],
+  ['¿Qué diferencia hay entre la etiqueta de Google y Google Tag Manager?', 'La etiqueta de Google es un fragmento de código que envía datos a productos como GA4 y Google Ads. Tag Manager es la herramienta que gestiona esa etiqueta y todas las demás desde un panel.'],
   ['¿GTM sustituye a Google Analytics?', 'No. Tag Manager es la herramienta que instala y gestiona las etiquetas; Google Analytics 4 es la que recoge y analiza los datos. Lo habitual es usar los dos juntos.'],
   ['¿Ralentiza la web?', 'El contenedor en sí pesa poco. Lo que puede ralentizar es acumular muchas etiquetas de terceros: revisa y elimina las que ya no uses.'],
   ['¿Qué es el dataLayer?', 'Un objeto de JavaScript donde la web deja datos estructurados (por ejemplo, el importe de un pedido) para que GTM los lea de forma fiable sin depender del diseño de la página.'],
@@ -66,6 +69,11 @@ export default function GoogleTagManager() {
           <ol>
             {STEPS.map((s) => <li key={s}>{s}</li>)}
           </ol>
+
+          <p>
+            ¿Prefieres que lo haga un especialista? El <Link href="/servicios/analitica-web-valencia/">servicio de implementación de Google Tag Manager</Link> cubre
+            el contenedor, GA4, las conversiones de Google Ads y el modo de consentimiento.
+          </p>
 
           <h2>Errores habituales con Google Tag Manager</h2>
           <ul>

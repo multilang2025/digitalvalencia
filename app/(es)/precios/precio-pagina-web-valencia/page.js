@@ -11,7 +11,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/precios/precio-pagina-web-valencia/', languages: hreflang('/precios/precio-pagina-web-valencia/') },
-  title: { absolute: 'Precios de SEO y de páginas web en Valencia' },
+  title: { absolute: 'Precio de páginas web y SEO en Valencia: tarifas' },
   description: 'Tarifas de Digital Valencia: SEO mensual desde 300, 600 y 1.200 € al mes, automatización desde 1.500 € y apps a medida desde 4.000 €. Webs, con presupuesto.',
 })
 
@@ -28,9 +28,9 @@ const FACTORS = [
 const DEV_IMAGES = ['automatizacion-de-procesos', 'desarrollo-software-a-medida-valencia', 'seo-internacional']
 
 const FAQ = [
-  ['¿Cuánto cuesta una página web?', 'Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes el alcance y el presupuesto por escrito después de la auditoría gratuita.'],
+  ['¿Cuánto cuesta una página web en Valencia?', 'Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes el alcance y el presupuesto por escrito después de la auditoría gratuita.'],
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
-  ['¿Puedo pagar la web con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en la guía del Kit Digital.'],
+  ['¿Puedo pagar la web, la tienda online o el SEO con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en la guía del Kit Digital.'],
   ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Se empieza con una auditoría gratuita de 20 minutos.'],
 ]
 
@@ -50,11 +50,11 @@ export default function PrecioWeb() {
     <main>
       <PageJsonLd meta={metadata} />
       <JsonLd data={seoTariffs} />
-      <ArticleJsonLd headline={'Precios de SEO y de páginas web en Valencia'} description={'Tarifas de Digital Valencia: SEO mensual desde 300, 600 y 1.200 € al mes, automatización desde 1.500 € y apps a medida desde 4.000 €. Webs, con presupuesto.'} path={'/precios/precio-pagina-web-valencia/'} lang={'es'} />
+      <ArticleJsonLd headline={'Precio de páginas web y SEO en Valencia'} description={'Tarifas de Digital Valencia: SEO mensual desde 300, 600 y 1.200 € al mes, automatización desde 1.500 € y apps a medida desde 4.000 €. Webs, con presupuesto.'} path={'/precios/precio-pagina-web-valencia/'} lang={'es'} />
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Precios de SEO y de páginas web en Valencia</h1>
+          <h1>Precio de páginas web y SEO en Valencia</h1>
           <AnswerBox updated="diciembre de 2026">
             <p>
               El SEO mensual empieza <strong className="num">desde {eur(SEO_FROM[0])} al mes</strong>, con niveles de

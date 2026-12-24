@@ -7,7 +7,7 @@ import PageJsonLd from '../../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/guias/publicidad/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
-  title: { absolute: 'Google Ads en Valencia: cómo funciona y cómo empezar' },
+  title: { absolute: 'Google Ads para negocios locales: cómo funciona' },
   description: 'Guía práctica de Google Ads (antes Google AdWords): tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.',
 })
 
@@ -36,11 +36,11 @@ export default function GoogleAds() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Google Ads para negocios de Valencia: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} image="guides/google-ads" />
+      <ArticleJsonLd headline={'Google Ads para negocios locales: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} image="guides/google-ads" />
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
-          <h1>Google Ads para negocios de Valencia: cómo funciona y por dónde empezar</h1>
+          <h1>Google Ads para negocios locales: cómo funciona y por dónde empezar</h1>
           <GuideImage guide="google-ads" lang="es" />
           <AnswerBox updated="diciembre de 2026">
             <p>
@@ -73,7 +73,7 @@ export default function GoogleAds() {
 
           <div className="band" style={{ marginTop: 32 }}>
             <h2 style={{ marginTop: 0 }}>¿Prefieres que lo lleve un profesional?</h2>
-            <p>Describe tu caso y recibes una propuesta para plantear tus campañas de Google Ads.</p>
+            <p>Mira qué incluye la <Link href="/servicios/google-ads-valencia/">agencia de Google Ads en Valencia</Link>, o describe tu caso y recibes una propuesta para plantear tus campañas.</p>
             <Link href="/presupuesto/" className="btn btn-outline">Pedir presupuesto</Link>
           </div>
 

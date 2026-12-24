@@ -19,8 +19,8 @@ const nextConfig = {
       // Former organisers' profile pages: never recreated (no people pages for third parties).
       r('/organizadores/:path*', '/eventos/'),
       // Directory removed (site is now our own agency site): old URLs go to the SEO service page.
-      r('/directorio/', '/servicios/seo-valencia/'),
-      r('/directorio/:path*', '/servicios/seo-valencia/'),
+      r('/directorio/', '/servicios/'),
+      r('/directorio/:path*', '/servicios/'),
       r('/noticias/:path*', '/'),
       // Old event pages that were never recreated: anything under /eventos/ except the pages that exist today.
       r('/eventos/:slug((?!valencia-digital-summit)[^/]+)/', '/eventos/'),

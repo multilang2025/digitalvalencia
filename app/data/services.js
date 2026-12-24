@@ -40,7 +40,7 @@ export const SERVICES = [
     mainKeyword: 'servicio seo valencia',  // the head term 'agencia seo valencia' belongs to the home page
     title: 'Servicio de SEO en Valencia: local, técnico y contenidos',
     description:
-      'Servicio mensual de SEO en Valencia: SEO local, técnico y de contenidos, con plan por escrito, informe mensual y sin permanencia. Auditoría gratuita.',
+      'Posicionamiento SEO en Valencia: servicio mensual local, técnico y de contenidos, con plan por escrito y sin permanencia. Desde 300 € al mes.',
     h1: 'Servicio de SEO en Valencia',
     card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
@@ -65,7 +65,7 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Cuánto tarda el SEO en dar resultados?', 'Suele verse una tendencia al cabo de unos meses, según la competencia y el estado de la web. Lo primero que verás es el orden de las correcciones y el informe mensual.'],
-      ['¿Cuánto cuesta el SEO?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])} según las páginas, los mercados y el trabajo técnico. El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
+      ['¿Cuánto cuesta el posicionamiento SEO en Valencia?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])} según las páginas, los mercados y el trabajo técnico. El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
       ['¿El servicio de SEO tiene permanencia?', 'No. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
       ['¿En qué se diferencia el SEO local del SEO general?', 'El SEO local trabaja la ficha de Google Business Profile, las reseñas, las citaciones locales y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti.'],
       ['¿Trabajáis también la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: SEO para IA (GEO).'],
@@ -77,7 +77,7 @@ export const SERVICES = [
     slug: 'seo-tecnico',
     short: 'SEO técnico',
     mainKeyword: 'seo técnico',
-    title: 'SEO técnico: auditoría y correcciones para tu web',
+    title: 'SEO técnico y auditoría SEO en Valencia para tu web',
     description:
       'SEO técnico en Valencia: auditoría escrita, correcciones en WordPress, Shopify o Webflow, migraciones con redirecciones verificadas y monitorización mensual.',
     h1: 'SEO técnico: auditoría, correcciones y seguimiento de tu web',
@@ -101,6 +101,7 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Qué es el SEO técnico?', 'Es el trabajo sobre la parte técnica de una web (rastreo, indexación, velocidad, redirecciones, datos estructurados) para que los buscadores puedan leerla bien.'],
+      ['¿Qué revisa una auditoría SEO?', 'La indexación, las redirecciones, las canónicas, los sitemaps, la velocidad, los datos estructurados y, si tu web tiene varios idiomas, el hreflang. Recibes el resultado por escrito, con cada corrección ordenada por valor.'],
       ['¿El SEO técnico incluye las correcciones o solo la auditoría?', 'Las dos cosas. Las aplicamos directamente en tu web o las pasamos por escrito a tu equipo de desarrollo, según prefieras.'],
       ['¿En qué plataformas se hace el SEO técnico?', 'El SEO técnico se aplica en WordPress (con WPML, Polylang, TranslatePress o Weglot), Shopify y Webflow. En otras plataformas, las correcciones se pasan por escrito a tu equipo de desarrollo.'],
       ['Voy a cambiar de web o de dominio: ¿cómo evito perder posiciones?', 'Asignamos cada URL antigua a su nueva dirección y comprobamos las redirecciones antes y después del lanzamiento.'],
@@ -226,7 +227,7 @@ export const SERVICES = [
     slug: 'analitica-web-valencia',
     short: 'Analítica web',
     mainKeyword: 'analítica web valencia',
-    title: 'Analítica web en Valencia: GA4 y seguimiento de conversiones',
+    title: 'Analítica web en Valencia: GA4 y Google Tag Manager',
     description:
       'Analítica web en Valencia: GA4, Google Tag Manager y seguimiento de conversiones con CRM, modo de consentimiento e informe mensual por mercado.',
     h1: 'Analítica web y seguimiento de conversiones en Valencia',
@@ -238,7 +239,7 @@ export const SERVICES = [
     forWho:
       'Empresas que no saben de dónde vienen sus consultas, que tienen datos que no cuadran entre Google Ads y Analytics, o que venden en varios idiomas y mercados.',
     includes: [
-      ['GA4 y Tag Manager', 'Configuración con los eventos clave definidos una vez y aplicados en cada idioma.'],
+      ['Implementación de Google Tag Manager y GA4', '[Contenedor de Tag Manager](/guias/analitica-web/google-tag-manager/), etiquetas y activadores, con los eventos clave definidos una vez y aplicados en cada idioma.'],
       ['Conversiones de Google Ads', 'Ligadas a las mismas definiciones, para que campañas y analítica cuenten lo mismo.'],
       ['Conversiones offline', 'Los resultados de tu CRM vuelven a GA4 y a Google Ads, para que [las pujas reflejen el valor real](/servicios/google-ads-valencia/).'],
       ['Modo de consentimiento', 'Consent Mode por mercado, con las tasas de consentimiento en el informe.'],
@@ -252,6 +253,7 @@ export const SERVICES = [
       'Informe mensual con tasas de consentimiento y recomendaciones de presupuesto',
     ],
     faq: [
+      ['¿Qué hace un consultor de Google Tag Manager?', 'Revisa tu contenedor actual, instala las etiquetas de GA4 y Google Ads, define los activadores de tus eventos clave y configura el modo de consentimiento. Todo se prueba antes del primer informe y, si no tienes contenedor, se crea y se instala.'],
       ['¿Qué es el seguimiento de conversiones?', 'Es medir las acciones que te interesan (una consulta, una llamada, una compra) y a qué canal, campaña o idioma se deben.'],
       ['¿Cómo se mide la web si hay que pedir consentimiento de cookies?', 'Configuramos Consent Mode para cada mercado e informamos de las tasas de consentimiento junto a los resultados.'],
       ['¿Puedo medir las ventas que cierro fuera de la web?', 'Sí. Conectamos tu CRM para enviar los resultados a GA4 y a Google Ads.'],
@@ -616,7 +618,7 @@ export const SERVICES = [
     "short": "Consultoría de marketing",
     "mainKeyword": "consultor marketing digital valencia",
     "title": "Consultor de marketing digital en Valencia: qué hacer primero",
-    "description": "Consultoría de marketing digital en Valencia: diagnóstico de canales, prioridades, presupuesto e indicadores, con un plan por escrito.",
+    "description": "Consultoría de marketing digital en Valencia: diagnóstico de canales, estrategia y plan de marketing digital por escrito, con prioridades e indicadores.",
     "h1": "Consultoría de marketing digital en Valencia",
     "card": "¿Inviertes en marketing sin saber qué trae clientes? Diagnóstico y plan por escrito.",
     "answer": [
@@ -653,6 +655,10 @@ export const SERVICES = [
         "Revisa cómo consigues clientes, decide contigo qué canales merecen inversión y deja un plan con prioridades e indicadores. La ejecución puede hacerla tu equipo o quedar incluida en el alcance."
       ],
       [
+        "¿Qué incluye un plan de marketing digital?",
+        "El diagnóstico de tus canales, las acciones ordenadas por esfuerzo y valor, el presupuesto y los indicadores para seguir el avance. Lo recibes por escrito y puede ejecutarlo tu equipo o tu proveedor."
+      ],
+      [
         "¿Cuánto cuesta una consultoría de marketing?",
         "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
       ],
@@ -675,7 +681,7 @@ export const SERVICES = [
     "short": "Transformación digital",
     "mainKeyword": "asesoría en transformación digital valencia",
     "title": "Digitalización de pymes y transformación digital en Valencia",
-    "description": "Digitalización de empresas en Valencia: revisión de procesos, plan de digitalización por fases y acompañamiento para tu equipo. Asesoría para pymes.",
+    "description": "Consultoría digital y digitalización de pymes en Valencia: revisión de procesos, plan de digitalización por fases y acompañamiento para tu equipo.",
     "h1": "Asesoría en transformación digital en Valencia",
     "card": "¿Papel, hojas sueltas y tareas repetidas? Plan por fases para la digitalización de tu empresa.",
     "answer": [
@@ -733,7 +739,7 @@ export const SERVICES = [
       ],
       [
         "¿Hay ayudas para digitalizarse?",
-        "Depende de las convocatorias abiertas en cada momento. La guía de ayudas de esta web recoge las revisadas y su estado."
+        "Depende de las convocatorias abiertas en cada momento. El Kit Digital ya no admite solicitudes. La guía de ayudas de esta web recoge las líneas revisadas y su estado."
       ]
     ],
     "ctaService": "ia",

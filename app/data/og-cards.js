@@ -56,7 +56,7 @@ const CARDS = {
   '/guias/web/core-web-vitals/': ['Core Web Vitals: qué son y qué valores debe tener tu web', 'Guía · Rendimiento web'],
   '/precios/precio-pagina-web-valencia/': ['Precios de SEO y de páginas web en Valencia', 'SEO desde 300 € al mes'],
   '/presupuesto/': ['Pide presupuesto o una auditoría gratuita', 'Auditoría gratuita de 20 minutos'],
-  '/servicios/': ['Marketing digital en Valencia: SEO, Google Ads y analítica', 'Servicios · Auditoría gratuita'],
+  '/servicios/': ['Agencia de marketing digital en Valencia', 'Servicios · Auditoría gratuita'],
   '/servicios/agencia-publicidad-valencia/': ['Agencia de publicidad online en Valencia', 'Publicidad online · Servicio'],
   '/servicios/analitica-web-valencia/': ['Analítica web: GA4 y Tag Manager', 'Analítica · Servicio'],
   '/servicios/automatizacion-de-procesos/': ['Automatización de procesos con IA', 'Automatización · Servicio'],

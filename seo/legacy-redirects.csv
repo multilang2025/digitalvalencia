@@ -10,6 +10,6 @@ from,to,status,notes
 /eventos/*,/eventos/,301,catch-all except /eventos/valencia-digital-summit/ (negative lookahead in next.config.js)
 /noticias/*,/,301,catch-all (/actualidad/ not built yet; repoint when it exists)
 /organizadores/*,/eventos/,301,do NOT recreate people pages for former organisers
-/directorio/*,/servicios/seo-valencia/,301,directory removed 2026-12-20 (site is our own agency)
+/directorio/*,/servicios/,301,directory removed 2026-12-20 (site is our own agency); target moved from the SEO service to the services hub 2026-12-24
 /sitemap/,/mapa-del-sitio/,301,old HTML sitemap address
 /mapa-del-sitio.html,/mapa-del-sitio/,301,

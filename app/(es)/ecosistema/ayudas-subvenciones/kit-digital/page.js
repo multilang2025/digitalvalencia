@@ -8,8 +8,8 @@ import PageJsonLd from '../../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
-  title: { absolute: 'Kit Digital: importes por segmento y estado actual' },
-  description: 'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa, cómo funcionaba y qué hacer ahora.',
+  title: { absolute: 'Kit Digital en Valencia: estado actual e importes' },
+  description: 'El Kit Digital ya no se puede solicitar en Valencia: el plazo cerró en octubre de 2025. Importes del bono digital, cómo funcionaba y qué hacer ahora.',
 })
 
 // Figures and status checked 2026-12-20 against the official sources linked in each row (BOE, digital.gob.es, espanadigital.gob.es).
@@ -31,6 +31,9 @@ const STEPS = [
 
 const FAQ = [
   ['¿El Kit Digital sigue abierto?', 'No. A finales de octubre de 2025 terminó el plazo de las dos últimas convocatorias abiertas, y con ello el periodo de solicitudes del programa. Quien ya tiene un bono concedido debe seguir las condiciones de su resolución en acelerapyme.gob.es.'],
+  ['¿Puedo solicitar el Kit Digital en Valencia, Castellón o Alicante?', 'Ya no. Era un programa estatal de Red.es con las mismas bases en toda España, así que el cierre de octubre de 2025 vale también para la Comunitat Valenciana.'],
+  ['¿Puedo conseguir un ordenador con el Kit Digital?', 'Ya no. La categoría «Puesto de trabajo seguro» incluía un portátil o un equipo de sobremesa con monitor para empresas de menos de 3 empleados, según Red.es, y se cerró con el resto del programa.'],
+  ['¿Necesito un agente digitalizador en Valencia?', 'Solo si ya tienes un bono concedido: en ese caso debe ser un agente adherido, y el catálogo oficial está en acelerapyme.gob.es. Para un proyecto nuevo, sin bono, puedes trabajar con cualquier proveedor.'],
   ['¿Cuánto daba el Kit Digital?', 'Entre 3.000 € y 29.000 € de bono digital, según el número de empleados de la empresa. La tabla de esta página recoge el importe de cada segmento.'],
   ['¿Qué soluciones cubría?', 'Entre otras: sitio web y presencia básica en internet, comercio electrónico y gestión de redes sociales.'],
   ['¿Habrá una ayuda parecida?', 'No hay una convocatoria equivalente confirmada que podamos citar. Consulta acelerapyme.gob.es y la sede de Red.es, y si aparece una nueva, actualizaremos esta guía.'],
@@ -40,11 +43,11 @@ export default function KitDigital() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Kit Digital: importes por segmento y estado actual'} description={'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa y qué hacer ahora.'} path={'/ecosistema/ayudas-subvenciones/kit-digital/'} lang={'es'} />
+      <ArticleJsonLd headline={'Kit Digital en Valencia: estado actual e importes por segmento'} description={'El Kit Digital cerró el plazo de solicitud en octubre de 2025. Importes del bono digital por tamaño de empresa y qué hacer ahora.'} path={'/ecosistema/ayudas-subvenciones/kit-digital/'} lang={'es'} />
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Kit Digital: importes por segmento y estado actual</h1>
+          <h1>Kit Digital en Valencia: estado actual e importes por segmento</h1>
           <AnswerBox updated="diciembre de 2026">
             <p>
               El Kit Digital cerró su periodo de solicitudes: a finales de octubre de 2025 terminó el plazo de las dos últimas
@@ -98,7 +101,7 @@ export default function KitDigital() {
             <h2>¿Quieres digitalizar tu empresa?</h2>
             <div className="card stack">
               <p style={{ margin: 0 }}>
-                ¿No sabes qué soluciones digitales te convienen (web, SEO, publicidad, analítica) ni cómo ponerlas en marcha? Empiezas con una auditoría gratuita y tienes <Link href="/precios/precio-pagina-web-valencia/">precios desde 300 € al mes</Link>.
+                ¿No sabes qué soluciones digitales te convienen (web, SEO, publicidad, analítica) ni cómo ponerlas en marcha? Aunque no haya bono, puedes avanzar con un <Link href="/servicios/consultoria-transformacion-digital/">plan de digitalización para tu pyme</Link>. Empiezas con una auditoría gratuita y tienes <Link href="/precios/precio-pagina-web-valencia/">precios desde 300 € al mes</Link>.
               </p>
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
             </div>

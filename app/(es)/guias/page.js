@@ -17,7 +17,7 @@ const GUIDES = [
   ['/guias/web/core-web-vitals/', 'Web', 'Core Web Vitals: qué son y qué valores debe tener tu web'],
   ['/guias/analitica-web/ga4/', 'Analítica web', 'Configurar Google Analytics 4: pasos para tu web'],
   ['/guias/analitica-web/google-tag-manager/', 'Analítica web', 'Google Tag Manager: qué es y cómo configurarlo'],
-  ['/guias/publicidad/google-ads/', 'Publicidad', 'Google Ads para negocios de Valencia'],
+  ['/guias/publicidad/google-ads/', 'Publicidad', 'Google Ads para negocios locales'],
   ['/guias/marketing/marca-blanca/', 'Marketing', 'Marca blanca o trato directo: quién hace tu marketing'],
   ['/guias/tramites/certificado-digital-valencia/', 'Trámites', 'Certificado digital en Valencia: cómo sacarlo paso a paso'],
   ['/ecosistema/ayudas-subvenciones/kit-digital/', 'Ayudas', 'Kit Digital: importes y estado actual'],

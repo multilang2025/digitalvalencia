@@ -10,7 +10,7 @@ Next.js site for `digitalvalencia.com`. Deploys automatically to production on e
 
 Digital Valencia is **our own digital marketing agency site**, not a comparison guide. Goal: help companies in Valencia with their
 digital transformation and sell the SEO / digital marketing services we already offer (see mikebastin.com and the BeTranslated sites).
-- **No directory, no ranking or promotion of competing agencies.** `/directorio/` was removed (301 to `/servicios/seo-valencia/`).
+- **No directory, no ranking or promotion of competing agencies.** `/directorio/` was removed (301 to `/servicios/`).
 - Any list of competitors (B1) is private business intelligence: never commit it to this public repo; keep it in `private/`.
 - Published prices are **our own "desde" tariffs** (Mike to supply the real figures). Market price data (B2) is an internal benchmark only.
 - Case studies come from mikebastin.com, reused only with the client's agreement.

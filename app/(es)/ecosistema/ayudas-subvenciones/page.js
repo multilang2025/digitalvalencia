@@ -28,6 +28,7 @@ const DETAILS = [
 
 const FAQ = [
   ['¿Hay ahora mismo una ayuda abierta para digitalizar mi pyme?', 'No hay una convocatoria abierta confirmada que podamos citar. El Kit Digital está cerrado y el plazo de IVACE Digitaliza-CV terminó el 3 de marzo de 2026. Consulta ivace.es, que publica cada nueva línea.'],
+  ['¿Dónde se solicitan las ayudas a la digitalización en Valencia?', 'En la sede electrónica de la administración que convoca: el IVACE para las líneas de la Comunitat Valenciana y Red.es para las estatales. Las condiciones y los plazos están en las bases de cada convocatoria.'],
   ['¿Una agencia puede tramitar mi ayuda?', 'Puede acompañarte con la parte digital del proyecto. La solicitud la firma tu empresa con certificado digital en la sede electrónica de la administración convocante.'],
   ['¿Mi proyecto de SEO o de web encaja en IVACE Digitaliza-CV?', 'La línea se dirige a inversiones de digitalización industrial. Compara tu proyecto con las bases de la convocatoria antes de contar con la ayuda, y consulta al IVACE si tienes dudas.'],
   ['¿Cuántos proyectos financió la última convocatoria?', 'El Ivace+i informó de 7,1 millones de euros concedidos a 231 proyectos de digitalización de pymes, según Valencia News (4 de diciembre de 2026).'],

@@ -35,7 +35,7 @@ const PAGES = {
   seoLocal: guide('seo-local'), gbp: guide('google-business-profile'), cwv: guide('core-web-vitals'), ga4: guide('ga4'),
   certificate: guide('certificado-digital'), direct: guide('marca-blanca'), nomad: guide('digital-nomad'),
   gtm: { es: ['/guias/analitica-web/google-tag-manager/', 'Google Tag Manager: qué es y cómo configurarlo'], en: ['/en/guides/web-analytics/google-tag-manager/', 'Google Tag Manager: what it is and how to set it up'] },
-  ads: { es: ['/guias/publicidad/google-ads/', 'Google Ads para negocios de Valencia'], en: ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia'] },
+  ads: { es: ['/guias/publicidad/google-ads/', 'Google Ads para negocios locales'], en: ['/en/guides/advertising/google-ads/', 'Google Ads for businesses in Valencia'] },
   grants: { es: ['/ecosistema/ayudas-subvenciones/', 'Ayudas para digitalizar tu pyme'], en: ['/en/ecosystem/grants/', 'Grants to digitalise your SME'] },
   startups: { es: ['/ecosistema/startups-valencia/', 'Ecosistema de startups de Valencia'], en: ['/en/ecosystem/startups-valencia/', 'Startup ecosystem in Valencia'] },
 }

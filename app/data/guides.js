@@ -53,6 +53,7 @@ export const GUIDES = {
       ],
       mistakes: ['Dejar la ficha sin verificar.', 'Horarios o teléfono desactualizados.', 'No responder a las reseñas.', 'Una sola página de servicios para toda la ciudad, sin páginas por servicio y zona.'],
       faq: [
+        ['¿Cómo aparezco en las búsquedas «cerca de mí»?', 'Con la ficha de Google Business Profile verificada y completa, reseñas y una página por servicio y zona. Google tiene en cuenta la relevancia, la distancia y la prominencia: no controlas a qué distancia está el cliente, pero sí puedes trabajar las otras dos.'],
         ['¿Puedo pagar para salir primero en los resultados locales?', 'No. Google indica que no hay forma de pedir ni de pagar un mejor posicionamiento local.'],
         ['¿Qué diferencia hay entre SEO local y SEO general?', 'El SEO local trabaja la ficha de Google Business Profile, las reseñas y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti; el SEO general trabaja la visibilidad de tu web en todas las búsquedas.'],
         ['¿Por dónde empiezo?', 'Por verificar tu ficha y completarla. Es la base sobre la que se apoyan las reseñas y las páginas locales.'],
@@ -137,6 +138,7 @@ export const GUIDES = {
       mistakes: ['Medir solo en tu ordenador y no en móvil.', 'Añadir etiquetas y scripts de terceros sin revisar su peso.', 'Subir imágenes sin reducir su tamaño.', 'No volver a medir después de cada cambio.'],
       faq: [
         ['¿Qué son los Core Web Vitals?', 'Tres métricas de Google sobre la experiencia de uso de una página: LCP (carga), INP (respuesta) y CLS (estabilidad visual).'],
+        ['¿Cómo veo la puntuación de Core Web Vitals?', 'No hay una puntuación única: PageSpeed Insights indica si la página supera la evaluación, es decir, si las tres métricas son buenas. El informe de Core Web Vitals de Search Console agrupa tus URLs en buenas, mejorables o deficientes.'],
         ['¿Qué valores se consideran buenos?', 'LCP dentro de 2,5 segundos, INP de 200 milisegundos o menos y CLS de 0,1 o menos, en el percentil 75.'],
         ['¿Quién los corrige?', 'Parte de las correcciones son de la web (imágenes, código) y parte de los scripts que cargas. Se incluyen en una auditoría de SEO técnico.'],
       ],

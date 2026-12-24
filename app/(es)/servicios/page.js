@@ -10,9 +10,9 @@ import PageJsonLd from '../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/servicios/', languages: hreflang('/servicios/') },
-  title: { absolute: 'Marketing digital en Valencia: SEO, Google Ads y analítica' },
+  title: { absolute: 'Agencia de marketing digital en Valencia: servicios' },
   description:
-    'Servicios de marketing digital en Valencia: SEO, SEO para IA, Google Ads y analítica web. Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.',
+    'Agencia de marketing digital en Valencia: SEO, SEO para IA, Google Ads y analítica web. Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.',
 })
 
 export default function Servicios() {
@@ -23,10 +23,10 @@ export default function Servicios() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Servicios']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Servicios de marketing digital en Valencia</h1>
+          <h1>Agencia de marketing digital en Valencia: servicios</h1>
           <AnswerBox>
             <p>
-              ¿Tu empresa de Valencia no consigue los clientes online que espera? Con SEO, SEO para IA, publicidad en
+              ¿Buscas una agencia de marketing en Valencia porque tu empresa no consigue los clientes online que espera? Con SEO, SEO para IA, publicidad en
               Google y analítica empiezas con una auditoría gratuita de 20 minutos, recibes el alcance por escrito y
               trabajas mes a mes, sin permanencia.
             </p>
