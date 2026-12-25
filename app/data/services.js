@@ -40,7 +40,7 @@ export const SERVICES = [
     mainKeyword: 'servicio seo valencia',  // the head term 'agencia seo valencia' belongs to the home page
     title: 'Servicio de SEO en Valencia: local, técnico y contenidos',
     description:
-      'Posicionamiento SEO en Valencia: servicio mensual local, técnico y de contenidos, con plan por escrito y sin permanencia. Desde 300 € al mes.',
+      'Posicionamiento web y SEO en Valencia: servicio mensual local, técnico y de contenidos, con plan por escrito y sin permanencia. Desde 300 € al mes.',
     h1: 'Servicio de SEO en Valencia',
     card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
@@ -268,7 +268,7 @@ export const SERVICES = [
     mainKeyword: 'consultoría ia valencia',
     title: 'Consultoría de IA en Valencia: qué automatizar primero',
     description:
-      'Consultoría de IA en Valencia: auditoría gratuita de 20 minutos, plan por escrito de qué automatizar primero, con qué herramientas y con revisión humana.',
+      'Consultoría y agencia de IA en Valencia: auditoría gratuita de 20 minutos y plan por escrito de qué automatizar primero, con qué herramientas y con revisión humana.',
     h1: 'Consultoría de IA en Valencia',
     card: '¿No sabes por dónde empezar con la IA en tu empresa? Un plan por escrito con la primera tarea que merece automatizarse.',
     answer: [
@@ -923,7 +923,7 @@ export const SERVICES = [
     "slug": "redes-sociales-valencia",
     "short": "Redes sociales",
     "mainKeyword": "agencia redes sociales valencia",
-    "title": "Agencia de redes sociales en Valencia: contenidos con criterio",
+    "title": "Community manager y agencia de redes sociales en Valencia",
     "description": "Gestión de redes sociales en Valencia: plan de contenidos, publicaciones, respuesta a mensajes e informe mensual.",
     "h1": "Gestión de redes sociales en Valencia",
     "card": "¿Perfiles parados? Plan de contenidos, publicaciones e informe mensual.",
@@ -956,6 +956,10 @@ export const SERVICES = [
       "Informe mensual"
     ],
     "faq": [
+      [
+        "¿Qué hace un community manager para una empresa de Valencia?",
+        "Prepara el plan de contenidos, publica en tus perfiles, responde a los mensajes y te entrega un informe mensual con lo que funcionó. Tú apruebas las publicaciones antes de que salgan y decides qué redes se llevan."
+      ],
       [
         "¿En qué redes sociales conviene que esté mi empresa?",
         "En las que usa tu cliente. Es preferible cuidar una o dos que abrir perfiles que quedan vacíos."
