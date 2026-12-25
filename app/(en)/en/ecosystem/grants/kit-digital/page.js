@@ -5,6 +5,7 @@ import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../../data/i18n'
 import { pageMeta } from '../../../../../data/seo'
 import PageJsonLd from '../../../../../components/PageJsonLd'
+import { HeadArt, BlockArt } from '../../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/grants/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
@@ -15,8 +16,8 @@ export const metadata = pageMeta({
 // Figures and status checked 2026-12-20 against the official sources linked in each row (BOE, digital.gob.es, espanadigital.gob.es).
 const AMOUNTS = [
   { seg: 'Segment III', size: '0 to under 3 employees', amount: '€3,000', url: 'https://www.boe.es/boe/dias/2024/05/11/pdfs/BOE-A-2024-9523.pdf', src: 'Official State Gazette, May 2024 (raised from €2,000 to €3,000)' },
-  { seg: 'Segment II', size: '3 to under 10 employees', amount: '€6,000', url: 'https://www.ferchau.com/cdn/fe/documents/v5/es/print/customer/Kit_Digital_ES.pdf', src: 'Ferchau guide (third-party document)' },
-  { seg: 'Segment I', size: '10 to under 50 employees', amount: '€12,000', url: 'https://boe.gob.es/boe/dias/2022/02/26/pdfs/BOE-B-2022-6065.pdf', src: 'Official State Gazette, 2022 call' },
+  { seg: 'Segment II', size: '3 to under 10 employees', amount: '€6,000', url: 'https://www.boe.es/boe/dias/2024/05/11/pdfs/BOE-A-2024-9523.pdf', src: 'Official State Gazette, May 2024' },
+  { seg: 'Segment I', size: '10 to under 50 employees', amount: '€12,000', url: 'https://www.boe.es/boe/dias/2022/02/26/pdfs/BOE-B-2022-6065.pdf', src: 'Official State Gazette, 2022 call' },
   { seg: 'Segment IV', size: '50 to under 100 employees', amount: '€25,000', url: 'https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2024/12/2024-12-09/NdPkitdigitalmedianas.pdf', src: 'Ministry for Digital Transformation, December 2024' },
   { seg: 'Segment V', size: '100 to under 250 employees', amount: '€29,000', url: 'https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2024/12/2024-12-09/NdPkitdigitalmedianas.pdf', src: 'Ministry for Digital Transformation, December 2024' },
 ]
@@ -44,7 +45,7 @@ export default function KitDigitalEn() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Ecosystem'], ['/en/ecosystem/grants/', 'Grants'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Kit Digital: grant amounts by company size and current status</h1>
+          <div className="head-row"><h1>Kit Digital: grant amounts by company size and current status</h1><HeadArt kind="grants" /></div>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
               Kit Digital has stopped taking applications: the period of the last two open calls ended in late October 2025
@@ -102,6 +103,7 @@ export default function KitDigitalEn() {
               </p>
               <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
             </div>
+            <BlockArt kind="signal" />
           </div>
         </div>
       </section>

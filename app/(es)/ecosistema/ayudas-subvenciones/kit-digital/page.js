@@ -5,6 +5,7 @@ import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../data/i18n'
 import { pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { HeadArt, BlockArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
@@ -15,8 +16,8 @@ export const metadata = pageMeta({
 // Figures and status checked 2026-12-20 against the official sources linked in each row (BOE, digital.gob.es, espanadigital.gob.es).
 const AMOUNTS = [
   { seg: 'Segmento III', size: '0 a menos de 3 empleados', amount: '3.000 €', url: 'https://www.boe.es/boe/dias/2024/05/11/pdfs/BOE-A-2024-9523.pdf', src: 'BOE, mayo de 2024 (subida de 2.000 a 3.000 €)' },
-  { seg: 'Segmento II', size: '3 a menos de 10 empleados', amount: '6.000 €', url: 'https://www.ferchau.com/cdn/fe/documents/v5/es/print/customer/Kit_Digital_ES.pdf', src: 'Guía de Ferchau (documento de terceros)' },
-  { seg: 'Segmento I', size: '10 a menos de 50 empleados', amount: '12.000 €', url: 'https://boe.gob.es/boe/dias/2022/02/26/pdfs/BOE-B-2022-6065.pdf', src: 'BOE, convocatoria de 2022' },
+  { seg: 'Segmento II', size: '3 a menos de 10 empleados', amount: '6.000 €', url: 'https://www.boe.es/boe/dias/2024/05/11/pdfs/BOE-A-2024-9523.pdf', src: 'BOE, mayo de 2024' },
+  { seg: 'Segmento I', size: '10 a menos de 50 empleados', amount: '12.000 €', url: 'https://www.boe.es/boe/dias/2022/02/26/pdfs/BOE-B-2022-6065.pdf', src: 'BOE, convocatoria de 2022' },
   { seg: 'Segmento IV', size: '50 a menos de 100 empleados', amount: '25.000 €', url: 'https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2024/12/2024-12-09/NdPkitdigitalmedianas.pdf', src: 'Ministerio para la Transformación Digital, diciembre de 2024' },
   { seg: 'Segmento V', size: '100 a menos de 250 empleados', amount: '29.000 €', url: 'https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2024/12/2024-12-09/NdPkitdigitalmedianas.pdf', src: 'Ministerio para la Transformación Digital, diciembre de 2024' },
 ]
@@ -47,7 +48,7 @@ export default function KitDigital() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Kit Digital en Valencia: estado actual e importes por segmento</h1>
+          <div className="head-row"><h1>Kit Digital en Valencia: estado actual e importes por segmento</h1><HeadArt kind="grants" /></div>
           <AnswerBox updated="diciembre de 2026">
             <p>
               El Kit Digital cerró su periodo de solicitudes: a finales de octubre de 2025 terminó el plazo de las dos últimas
@@ -105,6 +106,7 @@ export default function KitDigital() {
               </p>
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
             </div>
+            <BlockArt kind="signal" />
           </div>
         </div>
       </section>

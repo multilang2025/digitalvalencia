@@ -3,6 +3,7 @@ import { hreflang } from '../../../data/i18n'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq } from '../../../components/ui'
 import { SITE, cardUrl, pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
+import { SideArt } from '../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/eventos/valencia-digital-summit/', languages: hreflang('/eventos/valencia-digital-summit/') },
@@ -69,6 +70,7 @@ export default function VDS() {
       <PageJsonLd meta={metadata} />
       <JsonLd data={jsonLd} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="calendar" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/eventos/', 'Eventos'], ['', 'Valencia Digital Summit']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Valencia Digital Summit (VDS) 2027: fechas, sede y cómo asistir</h1>
@@ -101,8 +103,8 @@ export default function VDS() {
             <div className="card"><p className="title-md">Inversores</p><p className="small muted" style={{ margin: 0 }}>Flujo de proyectos del ecosistema valenciano e internacional.</p></div>
           </div>
           <p>
-            Según la organización, la última edición reunió a más de 800 inversores, con más de 300.000 millones de euros
-            en activos gestionados, y prevé unos 12.000 asistentes de más de 120 países.
+            Según la organización, la edición de 2027 prevé más de 12.000 asistentes de más de 120 países y más de 800 inversores,
+            que gestionan más de 300.000 millones de euros.
           </p>
 
           <h2>Temáticas de Valencia Digital Summit 2027</h2>

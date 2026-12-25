@@ -8,7 +8,7 @@ import PageJsonLd from '../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/presupuesto/', languages: hreflang('/presupuesto/') },
-  title: 'Pide presupuesto o una auditoría gratuita',
+  title: { absolute: 'Presupuesto de SEO, página web y publicidad en Valencia' },
   description: 'Pide presupuesto de SEO, web, publicidad o automatización en Valencia en tres pasos, o empieza con una auditoría gratuita de 20 minutos.',
 })
 

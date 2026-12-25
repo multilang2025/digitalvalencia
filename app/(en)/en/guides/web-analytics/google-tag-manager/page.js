@@ -4,6 +4,7 @@ import GuideImage from '../../../../../components/GuideImage'
 import { hreflang } from '../../../../../data/i18n'
 import { pageMeta } from '../../../../../data/seo'
 import PageJsonLd from '../../../../../components/PageJsonLd'
+import { SideArt } from '../../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/guides/web-analytics/google-tag-manager/', languages: hreflang('/guias/analitica-web/google-tag-manager/') },
@@ -43,6 +44,7 @@ export default function GoogleTagManagerEn() {
       <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Google Tag Manager: what it is, what it is for and how to set it up'} description={'Practical Google Tag Manager guide: container, tags, triggers, variables, dataLayer, GA4 and consent mode.'} path={'/en/guides/web-analytics/google-tag-manager/'} lang={'en'} image="guides/google-tag-manager" />
       <div className="container" style={{ maxWidth: 880 }}>
+        <SideArt kind="signal" />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Tag Manager']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Tag Manager: what it is, what it is for and how to set it up</h1>

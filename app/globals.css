@@ -694,12 +694,11 @@ html, body { overflow-x: clip; }
 
 /* Customer pain points: heading beside a reading column */
 .pain-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 32px 64px; align-items: start; }
-.pain-grid > h2 { margin: 0; position: sticky; top: 104px; text-wrap: balance; }
 .pain-block + .pain-block { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--outline-variant); }
 .pain-block h3 { margin: 0 0 12px; }
 .pain-block p { font-size: 17px; line-height: 28px; }
 .pain-block p:last-child { margin-bottom: 0; }
-@media (max-width: 1023px) { .pain-grid { grid-template-columns: 1fr; } .pain-grid > h2 { position: static; } }
+@media (max-width: 1023px) { .pain-grid { grid-template-columns: 1fr; } }
 
 /* Lazy rendering: the browser skips layout and paint of sections far below the screen until the visitor gets near.
    The text stays in the HTML, so search engines, find-in-page and anchor links still see it. */
@@ -785,3 +784,62 @@ html, body { overflow-x: clip; }
 
 .footer-cookie-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; }
 .footer-cookie-btn:hover { text-decoration: underline; }
+
+/* Decorative animated SVG in the empty areas of wide screens (app/components/VoidArt.js). Never on phones or tablets:
+   there the columns stack and nothing is empty. All motion stops with prefers-reduced-motion (rule above). */
+.void-art { display: none; fill: none; overflow: visible; pointer-events: none; }
+.va-line { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.va-soft { stroke: var(--amber); stroke-width: 1.5; stroke-linecap: round; opacity: 0.6; }
+.va-faint { stroke: var(--outline); stroke-width: 1.5; stroke-linecap: round; opacity: 0.55; }
+.va-fill { fill: color-mix(in srgb, var(--secondary-fill) 30%, transparent); stroke: var(--secondary); stroke-width: 1.5; }
+.va-card { fill: var(--surface-high); stroke: var(--outline); stroke-width: 1.5; }
+.va-card-on { stroke: var(--accent); }
+.va-node { fill: var(--surface-lowest); stroke: var(--accent); stroke-width: 2; }
+.va-dot, .va-pin { fill: var(--accent); }
+.va-hole { fill: var(--background); }
+.va-check { stroke: var(--on-surface); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.va-star { fill: var(--secondary); animation: va-blink 3.2s ease-in-out infinite; }
+.va-bar { fill: color-mix(in srgb, var(--secondary-fill) 45%, transparent); transform-box: fill-box; transform-origin: bottom; animation: va-breathe 5s ease-in-out infinite; }
+.va-cell { fill: var(--surface-high); }
+.va-cell-on { fill: var(--accent); }
+.va-ring { stroke: var(--amber); stroke-width: 1.5; }
+.va-flow { stroke-dasharray: 6 10; animation: va-flow 2.6s linear infinite; }
+.va-flow.va-slow { animation-duration: 6s; }
+.va-pulse { transform-box: fill-box; transform-origin: center; animation: va-pulse 3s ease-out infinite; }
+.va-blink { animation: va-blink 4s ease-in-out infinite; }
+.va-spin { transform-origin: 120px 120px; animation: va-spin 14s linear infinite; }
+.va-spin.va-slow { animation-duration: 26s; }
+.va-spin.va-back { animation-direction: reverse; }
+.va-float { animation: va-float 6s ease-in-out infinite; }
+.va-float.va-late { animation-delay: -3s; }
+@keyframes va-flow { to { stroke-dashoffset: -32; } }
+@keyframes va-pulse { 0% { opacity: 0.9; transform: scale(1); } 80%, 100% { opacity: 0; transform: scale(2.4); } }
+@keyframes va-blink { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@keyframes va-spin { to { transform: rotate(360deg); } }
+@keyframes va-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes va-breathe { 0%, 100% { transform: scaleY(0.86); } 50% { transform: scaleY(1); } }
+
+.head-row { display: block; }
+.side-art { display: none; }
+@media (min-width: 1100px) {
+  .head-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 32px; align-items: center; }
+  .head-row > h1, .head-row > h2 { margin-bottom: 0; }
+  .head-row + * { margin-top: 24px; }
+  .head-art { display: block; width: 100%; height: 190px; justify-self: end; }
+  .block-art { display: block; width: min(100%, 300px); height: auto; margin: 32px auto 0; opacity: 0.9; }
+  .pain-head { position: sticky; top: 104px; }
+  .pain-head > h2 { margin: 0; text-wrap: balance; }
+  .pain-head .block-art { margin: 40px 0 0; width: min(100%, 260px); }
+}
+@media (max-width: 1099px) { .pain-head > h2 { margin: 0; } }
+@media (min-width: 1360px) {
+  .container:has(> .side-art) { position: relative; }
+  .side-art { display: block; position: absolute; top: 96px; bottom: 96px; width: 180px; pointer-events: none; }
+  .side-left { right: calc(100% + 36px); }
+  .side-right { left: calc(100% + 36px); }
+  .side-art > .void-art { display: block; position: sticky; top: 132px; width: 100%; height: auto; }
+  .side-art > .side-tail { top: 320px; margin-top: 12px; }
+  .side-art.side-960, .side-art.side-1040 { display: none; }
+}
+@media (min-width: 1400px) { .side-art.side-960 { display: block; } }
+@media (min-width: 1480px) { .side-art.side-1040 { display: block; } }

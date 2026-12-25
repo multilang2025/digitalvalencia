@@ -55,6 +55,7 @@ Two pages must never target the same head term. Current map (change it here firs
 | Page | Head term | Notes |
 |---|---|---|
 | `/` and `/en/` | agencia SEO Valencia / SEO agency Valencia | H1, title, meta and OG card say it. Links to the service use a descriptive anchor ("ver el servicio de SEO"), never the head term. |
+| `/sobre-nosotros/` and `/en/about/` | consultor SEO Valencia / SEO consultant Valencia | Mike's decision, 2026-12-25. The home keeps "agencia SEO Valencia"; no other page uses "consultor SEO" in its title or H1. |
 | `/servicios/` | agencia de marketing digital Valencia / agencia de marketing Valencia | ES hub (Search Console, 2026-12-24). The home keeps "agencia SEO Valencia". |
 | `/guias/publicidad/google-ads/` | Google Ads para negocios locales | Informational. "Agencia Google Ads Valencia" belongs to `/servicios/google-ads-valencia/`. |
 | `/ecosistema/ayudas-subvenciones/kit-digital/` | Kit Digital Valencia | Always say it is closed. |

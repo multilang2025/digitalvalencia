@@ -3,6 +3,7 @@ import { Breadcrumbs, JsonLd, AnswerBox, Faq } from '../../../../components/ui'
 import { hreflang } from '../../../../data/i18n'
 import { SITE, cardUrl, pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { SideArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/events/valencia-digital-summit/', languages: hreflang('/eventos/valencia-digital-summit/') },
@@ -69,6 +70,7 @@ export default function VDSEn() {
       <PageJsonLd meta={metadata} />
       <JsonLd data={jsonLd} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="calendar" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/events/', 'Events'], ['', 'Valencia Digital Summit']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Valencia Digital Summit (VDS) 2027: dates, venue and how to attend</h1>
@@ -101,8 +103,8 @@ export default function VDSEn() {
             <div className="card"><p className="title-md">Investors</p><p className="small muted" style={{ margin: 0 }}>Deal flow from the Valencian and international ecosystem.</p></div>
           </div>
           <p>
-            According to the organiser, the last edition brought together more than 800 investors, with more than 300 billion euros
-            in assets under management, and it expects about 12,000 attendees from more than 120 countries.
+            According to the organiser, the 2027 edition expects more than 12,000 attendees from over 120 countries and more than 800 investors
+            managing over 300 billion euros.
           </p>
 
           <h2>Themes for 2027</h2>

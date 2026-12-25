@@ -40,7 +40,7 @@ export const SERVICES = [
     mainKeyword: 'servicio seo valencia',  // the head term 'agencia seo valencia' belongs to the home page
     title: 'Servicio de SEO en Valencia: local, técnico y contenidos',
     description:
-      'Posicionamiento SEO en Valencia: servicio mensual local, técnico y de contenidos, con plan por escrito y sin permanencia. Desde 300 € al mes.',
+      'Posicionamiento web y SEO en Valencia: servicio mensual local, técnico y de contenidos, con plan por escrito y sin permanencia. Desde 300 € al mes.',
     h1: 'Servicio de SEO en Valencia',
     card: '¿Tu web no te trae consultas desde Google? Un plan por escrito, informe mensual y sin permanencia.',
     answer: [
@@ -50,12 +50,12 @@ export const SERVICES = [
     forWho:
       'Empresas de Valencia y alrededores que quieren que su web genere consultas desde Google y desde asistentes de IA, y que prefieren un plan claro y medible antes que promesas.',
     includes: [
-      ['Auditoría y plan', 'Revisamos tu web, tu visibilidad en Google y en asistentes de IA, y te entregamos un plan por escrito ordenado por valor.'],
-      ['Palabras clave por intención', 'Investigamos qué busca tu cliente en cada fase, con foco en búsquedas comerciales y locales.'],
+      ['Auditoría y plan', 'Recibes una revisión de tu web y de tu visibilidad en Google y en asistentes de IA, con un plan por escrito ordenado por valor.'],
+      ['Palabras clave por intención', 'Sabes qué busca tu cliente en cada fase, con foco en búsquedas comerciales y locales.'],
       ['SEO técnico', '[Rastreo, indexación, velocidad](/servicios/seo-tecnico/), redirecciones, sitemaps y datos estructurados corregidos y verificados.'],
       ['Contenidos', '[Páginas de servicio y artículos](/servicios/marketing-contenidos-valencia/) escritos para responder a lo que busca tu cliente.'],
       ['SEO local', '[Ficha de Google Business Profile](/servicios/seo-local-valencia/), reseñas y citaciones locales, y páginas por servicio y zona cuando aplica.'],
-      ['Seguimiento en IA', 'Medimos si ChatGPT, Claude, Perplexity y [los AI Overviews de Google te citan](/servicios/seo-para-ia-geo/), y qué consultas generan.'],
+      ['Seguimiento en IA', 'Cada mes ves si ChatGPT, Claude, Perplexity y [los AI Overviews de Google te citan](/servicios/seo-para-ia-geo/), y qué consultas generan.'],
     ],
     deliverables: [
       'Informe de auditoría con las correcciones ordenadas por valor',
@@ -65,10 +65,10 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Cuánto tarda el SEO en dar resultados?', 'Suele verse una tendencia al cabo de unos meses, según la competencia y el estado de la web. Lo primero que verás es el orden de las correcciones y el informe mensual.'],
-      ['¿Cuánto cuesta el posicionamiento SEO en Valencia?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])} según las páginas, los mercados y el trabajo técnico. El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
+      ['¿Cuánto cuesta el posicionamiento SEO en Valencia?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])} según las páginas, los mercados y el trabajo técnico, con el detalle en [las tarifas](/precios/precio-pagina-web-valencia/). El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
       ['¿El servicio de SEO tiene permanencia?', 'No. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
-      ['¿En qué se diferencia el SEO local del SEO general?', 'El SEO local trabaja la ficha de Google Business Profile, las reseñas, las citaciones locales y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti.'],
-      ['¿Trabajáis también la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: SEO para IA (GEO).'],
+      ['¿En qué se diferencia el SEO local del SEO general?', 'El SEO local trabaja la [ficha de Google Business Profile](/guias/seo/google-business-profile/), las reseñas, las citaciones locales y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti.'],
+      ['¿Trabajáis también la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/).'],
     ],
     ctaService: 'seo',
     ctaLabel: 'Auditoría SEO gratis',
@@ -89,7 +89,7 @@ export const SERVICES = [
       'Webs que no rinden como deberían, empresas que van a cambiar de plataforma, dominio o URLs, y negocios con [una web en varios idiomas](/servicios/seo-internacional/) que quieren que cada versión funcione.',
     includes: [
       ['Auditoría escrita', 'Hreflang, canónicas, redirecciones, sitemaps, indexación, velocidad y datos estructurados, revisados en Search Console y con un rastreo completo del sitio.'],
-      ['Correcciones hechas', 'Las aplicamos en WordPress (con WPML, Polylang, TranslatePress o Weglot), Shopify o Webflow, o las pasamos a tu equipo de desarrollo, y comprobamos cada cambio.'],
+      ['Correcciones hechas', 'Se aplican en WordPress (con WPML, Polylang, TranslatePress o Weglot), Shopify o Webflow, o se entregan a tu equipo de desarrollo, y cada cambio se comprueba.'],
       ['Monitorización mensual', 'Rastreo, indexación y posiciones vigilados cada mes, con un informe por idioma si tu web tiene varios.'],
       ['Migraciones', 'Cambio de plataforma, dominio o URLs: cada dirección antigua se asigna a la nueva y las redirecciones se comprueban antes y después del lanzamiento.'],
     ],
@@ -100,11 +100,11 @@ export const SERVICES = [
       'Informe mensual de rastreo, indexación y posiciones',
     ],
     faq: [
-      ['¿Qué es el SEO técnico?', 'Es el trabajo sobre la parte técnica de una web (rastreo, indexación, velocidad, redirecciones, datos estructurados) para que los buscadores puedan leerla bien.'],
+      ['¿Qué es el SEO técnico?', 'Es el trabajo sobre la parte técnica de una web (rastreo, indexación, [velocidad](/guias/web/core-web-vitals/), redirecciones, datos estructurados) para que los buscadores puedan leerla bien.'],
       ['¿Qué revisa una auditoría SEO?', 'La indexación, las redirecciones, las canónicas, los sitemaps, la velocidad, los datos estructurados y, si tu web tiene varios idiomas, el hreflang. Recibes el resultado por escrito, con cada corrección ordenada por valor.'],
-      ['¿El SEO técnico incluye las correcciones o solo la auditoría?', 'Las dos cosas. Las aplicamos directamente en tu web o las pasamos por escrito a tu equipo de desarrollo, según prefieras.'],
+      ['¿El SEO técnico incluye las correcciones o solo la auditoría?', 'Las dos cosas. Las correcciones se aplican directamente en tu web o se entregan por escrito a tu equipo de desarrollo, según prefieras.'],
       ['¿En qué plataformas se hace el SEO técnico?', 'El SEO técnico se aplica en WordPress (con WPML, Polylang, TranslatePress o Weglot), Shopify y Webflow. En otras plataformas, las correcciones se pasan por escrito a tu equipo de desarrollo.'],
-      ['Voy a cambiar de web o de dominio: ¿cómo evito perder posiciones?', 'Asignamos cada URL antigua a su nueva dirección y comprobamos las redirecciones antes y después del lanzamiento.'],
+      ['Voy a cambiar de web o de dominio: ¿cómo evito perder posiciones?', 'Cada URL antigua se asigna a su nueva dirección, y las redirecciones se comprueban antes y después del lanzamiento.'],
     ],
     ctaService: 'seo',
     ctaLabel: 'Auditoría técnica gratis',
@@ -130,7 +130,7 @@ export const SERVICES = [
       ['Nombres coherentes', 'Tu empresa, tus servicios y tus afirmaciones se llaman igual en la web, en los perfiles y en las plataformas de tu mercado.'],
       ['Datos estructurados', 'Schema validado y limitado a lo que la página realmente afirma.'],
       ['Menciones en medios', 'Cobertura ganada en publicaciones de tu mercado.'],
-      ['Seguimiento mensual', 'Medimos las citas en ChatGPT, Claude, Perplexity y AI Overviews y [las relacionamos con las consultas recibidas](/servicios/analitica-web-valencia/).'],
+      ['Seguimiento mensual', 'Las citas en ChatGPT, Claude, Perplexity y AI Overviews se miden cada mes y [se relacionan con las consultas recibidas](/servicios/analitica-web-valencia/).'],
     ],
     deliverables: [
       'Auditoría GEO',
@@ -140,8 +140,8 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Qué es GEO o SEO para IA?', 'GEO significa optimización para motores generativos: preparar tu contenido para que ChatGPT, Perplexity o los AI Overviews de Google lo usen y lo citen en sus respuestas.'],
-      ['¿El SEO para IA es lo mismo que el SEO?', 'No es lo mismo, pero se apoya en él. Seguimos trabajando tus posiciones en Google y añadimos páginas pensadas para ser citadas.'],
-      ['¿Se puede garantizar que ChatGPT nombre a mi empresa?', 'Nadie puede garantizarlo. Lo que hacemos es auditar dónde puedes entrar, preparar las páginas y medir cada mes si te citan.'],
+      ['¿El SEO para IA es lo mismo que el SEO?', 'No es lo mismo, pero se apoya en él. Tus posiciones en Google se siguen trabajando y se añaden páginas pensadas para ser citadas.'],
+      ['¿Se puede garantizar que ChatGPT nombre a mi empresa?', 'Nadie puede garantizarlo. El trabajo consiste en auditar dónde puedes entrar, preparar las páginas y medir cada mes si te citan.'],
       ['¿En qué idiomas se hace el SEO para IA?', 'Español, inglés, francés y neerlandés en casa. Alemán, italiano, portugués y otros con redactores nativos de la red BeTranslated.'],
     ],
     ctaService: 'seo',
@@ -164,11 +164,11 @@ export const SERVICES = [
       'Empresas que ya venden fuera y quieren que sus versiones en otros idiomas generen consultas, o que están decidiendo en qué mercados entrar primero.',
     includes: [
       ['Mercados candidatos', 'Lista ordenada de mercados (normalmente entre 8 y 12), puntuados por volumen de búsqueda, competencia, encaje comercial, coste de localización y carga normativa.'],
-      ['Estructura de dominios', 'Te asesoramos entre dominio por país, subdominio o subdirectorio.'],
+      ['Estructura de dominios', 'Eliges entre dominio por país, subdominio o subdirectorio con una recomendación razonada.'],
       ['Aspectos técnicos', '[Hreflang, sitemaps por idioma](/servicios/seo-tecnico/) y datos estructurados localizados.'],
       ['Contenido nativo', 'Palabras clave, moneda, referencias legales y señales de confianza adaptadas a cada mercado.'],
       ['Enlaces y citas locales', 'Enlaces locales y seguimiento de citas en ChatGPT, Claude, Perplexity y AI Overviews.'],
-      ['Lanzamiento por oleadas', 'Entramos primero en tres o cuatro mercados y dejamos una segunda oleada como prueba.'],
+      ['Lanzamiento por oleadas', 'Empiezas por tres o cuatro mercados y queda una segunda oleada como prueba.'],
     ],
     deliverables: [
       'Lista ordenada de mercados candidatos',
@@ -178,8 +178,8 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Qué idiomas cubre el servicio de SEO internacional?', 'Inglés, francés, español y neerlandés se escriben en casa. Alemán, italiano, portugués y otros los redactan nativos de la red BeTranslated.'],
-      ['¿Qué conviene más: dominio por país, subdominio o subdirectorio?', 'Lo decidimos contigo según tus mercados y tu web actual. Es una de las decisiones que se toman al principio del plan.'],
-      ['¿Cuántos mercados conviene abrir a la vez?', 'Recomendamos entrar en tres o cuatro primero y dejar una segunda oleada como prueba.'],
+      ['¿Qué conviene más: dominio por país, subdominio o subdirectorio?', 'Se decide contigo según tus mercados y tu web actual. Es una de las decisiones que se toman al principio del plan.'],
+      ['¿Cuántos mercados conviene abrir a la vez?', 'Lo recomendable es entrar en tres o cuatro primero y dejar una segunda oleada como prueba.'],
       ['¿Traducir la web es lo mismo que hacer SEO internacional?', 'No. Cada idioma necesita su propia investigación de palabras clave y su redacción nativa; traducir sin más no suele captar lo que buscan los compradores de cada mercado.'],
     ],
     ctaService: 'seo',
@@ -205,7 +205,7 @@ export const SERVICES = [
       ['Anuncios nativos', 'Palabras clave, titulares y [páginas de destino](/servicios/generacion-leads-valencia/) escritos de forma nativa en cada idioma.'],
       ['Seguimiento hasta la consulta', '[GA4, Google Tag Manager y conexión con tu CRM](/servicios/analitica-web-valencia/), para medir el coste por consulta cualificada.'],
       ['Optimización mensual', 'Términos de búsqueda, palabras clave, negativas y pujas, con informe cada mes.'],
-      ['Cuándo conviene', 'Te decimos si te conviene empezar por publicidad, por SEO o por las dos a la vez.'],
+      ['Cuándo conviene', 'Sabes si te conviene empezar por publicidad, [por SEO](/servicios/seo-valencia/) o por las dos a la vez.'],
     ],
     deliverables: [
       'Revisión de tus cuentas actuales, o plan para empezar',
@@ -214,10 +214,10 @@ export const SERVICES = [
       'Informe mensual con coste por consulta cualificada',
     ],
     faq: [
-      ['¿Cuánto cuesta una agencia de Google Ads?', 'Hay dos costes: la inversión en anuncios, que pagas directamente a Google, y nuestra tarifa de gestión, que fijamos por escrito tras la auditoría gratuita según el alcance.'],
-      ['¿Qué presupuesto mínimo necesito para Google Ads?', 'Te recomendamos un presupuesto por mercado en el alcance por escrito, después de revisar tu caso y tu competencia.'],
+      ['¿Cuánto cuesta una agencia de Google Ads?', 'Hay dos costes: la inversión en anuncios, que pagas directamente a Google, y la tarifa de gestión, que se fija por escrito tras la auditoría gratuita según el alcance.'],
+      ['¿Qué presupuesto mínimo necesito para Google Ads?', 'Recibes un presupuesto recomendado por mercado en el alcance por escrito, después de la revisión de tu caso y tu competencia.'],
       ['¿Qué plataformas de anuncios se gestionan además de Google Ads?', 'Además de Google Ads, se gestionan campañas en Microsoft Advertising, Meta y LinkedIn.'],
-      ['¿Cómo sé si mis campañas de Google Ads funcionan?', 'Conectamos el seguimiento hasta la consulta cualificada y te informamos cada mes del coste por consulta.'],
+      ['¿Cómo sé si mis campañas de Google Ads funcionan?', 'El seguimiento queda conectado hasta la consulta cualificada y cada mes recibes el coste por consulta.'],
       ['¿La gestión de Google Ads tiene permanencia?', 'No. El trabajo es mes a mes, sin permanencia.'],
     ],
     ctaService: 'ads',
@@ -243,7 +243,7 @@ export const SERVICES = [
       ['Conversiones de Google Ads', 'Ligadas a las mismas definiciones, para que campañas y analítica cuenten lo mismo.'],
       ['Conversiones offline', 'Los resultados de tu CRM vuelven a GA4 y a Google Ads, para que [las pujas reflejen el valor real](/servicios/google-ads-valencia/).'],
       ['Modo de consentimiento', 'Consent Mode por mercado, con las tasas de consentimiento en el informe.'],
-      ['Definición de conversión', 'La acordamos contigo y con ventas: filtramos spam, pruebas y candidaturas de empleo.'],
+      ['Definición de conversión', 'Se acuerda contigo y con ventas, y deja fuera el spam, las pruebas y las candidaturas de empleo.'],
       ['Informe mensual', 'Qué mercados convierten y cuáles solo traen tráfico.'],
     ],
     deliverables: [
@@ -253,11 +253,11 @@ export const SERVICES = [
       'Informe mensual con tasas de consentimiento y recomendaciones de presupuesto',
     ],
     faq: [
-      ['¿Qué hace un consultor de Google Tag Manager?', 'Revisa tu contenedor actual, instala las etiquetas de GA4 y Google Ads, define los activadores de tus eventos clave y configura el modo de consentimiento. Todo se prueba antes del primer informe y, si no tienes contenedor, se crea y se instala.'],
+      ['¿Qué hace un consultor de Google Tag Manager?', 'Revisa tu contenedor actual, instala las [etiquetas de GA4](/guias/analitica-web/ga4/) y Google Ads, define los activadores de tus eventos clave y configura el modo de consentimiento. Todo se prueba antes del primer informe y, si no tienes contenedor, se crea y se instala.'],
       ['¿Qué es el seguimiento de conversiones?', 'Es medir las acciones que te interesan (una consulta, una llamada, una compra) y a qué canal, campaña o idioma se deben.'],
-      ['¿Cómo se mide la web si hay que pedir consentimiento de cookies?', 'Configuramos Consent Mode para cada mercado e informamos de las tasas de consentimiento junto a los resultados.'],
-      ['¿Puedo medir las ventas que cierro fuera de la web?', 'Sí. Conectamos tu CRM para enviar los resultados a GA4 y a Google Ads.'],
-      ['¿La analítica web sirve también para tiendas online?', 'Sí. Medimos también las acciones de carrito.'],
+      ['¿Cómo se mide la web si hay que pedir consentimiento de cookies?', 'Con Consent Mode configurado para cada mercado: las tasas de consentimiento aparecen en el informe junto a los resultados.'],
+      ['¿Puedo medir las ventas que cierro fuera de la web?', 'Sí. Tu CRM se conecta para enviar los resultados a GA4 y a Google Ads, de modo que las ventas cerradas por teléfono o en persona también cuentan.'],
+      ['¿La analítica web sirve también para tiendas online?', 'Sí. En una [tienda online](/servicios/tienda-online-valencia/) también se miden las acciones de carrito, como añadir un producto o iniciar la compra.'],
     ],
     ctaService: 'analitica',
     ctaLabel: 'Revisión gratuita',
@@ -268,7 +268,7 @@ export const SERVICES = [
     mainKeyword: 'consultoría ia valencia',
     title: 'Consultoría de IA en Valencia: qué automatizar primero',
     description:
-      'Consultoría de IA en Valencia: auditoría gratuita de 20 minutos, plan por escrito de qué automatizar primero, con qué herramientas y con revisión humana.',
+      'Consultoría y agencia de IA en Valencia: auditoría gratuita de 20 minutos y plan por escrito de qué automatizar primero, con revisión humana.',
     h1: 'Consultoría de IA en Valencia',
     card: '¿No sabes por dónde empezar con la IA en tu empresa? Un plan por escrito con la primera tarea que merece automatizarse.',
     answer: [
@@ -278,7 +278,7 @@ export const SERVICES = [
     forWho:
       'Empresas de Valencia y alrededores que atienden a clientes en castellano, en inglés o en otros idiomas y quieren usar la IA con criterio, sin perder la confianza de cada mercado.',
     includes: [
-      ['Primera tarea a automatizar', 'Repasamos tus herramientas y tu flujo de trabajo y señalamos [dónde la IA te devuelve más horas](/servicios/automatizacion-de-procesos/).'],
+      ['Primera tarea a automatizar', 'Un repaso de tus herramientas y tu flujo de trabajo señala [dónde la IA te devuelve más horas](/servicios/automatizacion-de-procesos/).'],
       ['Traducción automática revisada', 'Un motor ajustado a tu sector prepara el primer borrador y una persona que lee el idioma lo revisa donde hay riesgo.'],
       ['Atención al cliente multilingüe', 'Un asistente responde las preguntas repetitivas en el idioma del cliente, apoyado en tus materiales, y pasa a una persona cuando la consulta lo supera.'],
       ['Lectura de lo que dicen tus mercados', 'Análisis de reseñas, tickets y menciones idioma por idioma, para ver patrones que una revisión manual tardaría semanas en encontrar.'],
@@ -292,11 +292,11 @@ export const SERVICES = [
       'Revisión humana en cada idioma donde la IA publique algo con tu nombre',
     ],
     faq: [
-      ['¿Cómo empieza la consultoría de IA?', 'Con una auditoría gratuita de 20 minutos, en persona en Valencia o por videollamada. Se repasan tus herramientas y tu flujo de trabajo y recibes por escrito el alcance del primer trimestre.'],
+      ['¿Cómo empieza la consultoría de IA?', 'Con una auditoría gratuita de 20 minutos, en persona en Valencia o por videollamada. Se repasan [tus herramientas y tu flujo de trabajo](/servicios/consultoria-transformacion-digital/) y recibes por escrito el alcance del primer trimestre.'],
       ['¿La IA sustituye a quien traduce o redacta?', 'No hace falta elegir. La máquina puede preparar el primer borrador y una persona que lee el idioma comprueba que sea exacto antes de publicarlo.'],
       ['¿Es solo para empresas de Valencia?', 'No. Sirve a empresas de Valencia, del resto de España y de otros países de Europa, en cada idioma en que vendan.'],
       ['¿Cuánto cuesta la consultoría de IA?', 'Cada tarifa se fija por escrito después de la auditoría gratuita. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
-      ['¿También trabajáis para que ChatGPT me cite?', 'Sí, y tiene su propio servicio: SEO para IA (GEO), que se contrata aparte o junto a la consultoría.'],
+      ['¿También trabajáis para que ChatGPT me cite?', 'Sí, y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/), que se contrata aparte o junto a la consultoría.'],
     ],
     ctaService: 'ia',
     ctaLabel: 'Auditoría de IA gratis',
@@ -331,7 +331,7 @@ export const SERVICES = [
       'Una sesión de traspaso con tu equipo',
     ],
     faq: [
-      ['¿Qué proceso conviene automatizar primero?', 'El que se repite cada semana, mueve datos entre herramientas y tiene reglas claras: documentos, informes, altas de clientes o aprobaciones. En la auditoría gratuita se señala el primero.'],
+      ['¿Qué proceso conviene automatizar primero?', 'El que se repite cada semana, mueve datos entre herramientas y tiene reglas claras: documentos, informes, altas de clientes o aprobaciones. En la auditoría gratuita [se señala el primero](/servicios/consultoria-ia-valencia/).'],
       ['¿Cuánto tarda una automatización?', 'Depende del proceso y de las integraciones. El ritmo se acuerda contigo sin prisas, empezando por lo más sencillo, junto con el alcance.'],
       ['¿Cuánto cuesta automatizar un proceso?', `Automatizar un proceso manual de principio a fin cuesta desde ${eur(DEV_FROM[0].from)}, sin IVA. El alcance y el presupuesto se acuerdan por escrito antes de empezar y, si el alcance cambia a mitad de proyecto, el cambio se presupuesta antes de facturarlo.`],
       ['¿Funciona con las herramientas que ya uso?', 'Sí, a través de sus API: ERP, CRM, tiendas online, contabilidad y mensajería. Si un sistema no tiene API, se construyen puentes de importación y exportación.'],
@@ -375,7 +375,7 @@ export const SERVICES = [
       ['¿Cuánto tarda un proyecto de software a medida?', 'Depende de la herramienta. El ritmo se acuerda contigo sin prisas, junto con el alcance, y puedes empezar por una versión pequeña.'],
       ['¿Cuánto cuesta un software a medida?', `Una aplicación web a medida cuesta desde ${eur(DEV_FROM[1].from)} y una plataforma multilingüe desde ${eur(DEV_FROM[2].from)}, sin IVA. No se cobra por horas: el alcance y el presupuesto se acuerdan antes de empezar y, si el alcance cambia, el cambio se presupuesta por escrito antes de generar ningún coste extra.`],
       ['¿De quién es el código de un software a medida?', 'Tuyo, del todo: recibes el código fuente completo, el repositorio, la configuración de despliegue y la documentación, sin licencias ni cuotas por usuario.'],
-      ['¿Se puede integrar con los sistemas que ya uso?', 'Sí. Se conecta con ERP, CRM, tiendas online, contabilidad y mensajería a través de sus API, y se construyen puentes de importación y exportación cuando no hay API.'],
+      ['¿Se puede integrar con los sistemas que ya uso?', 'Sí. Se conecta con [ERP](/servicios/odoo-valencia/), CRM, tiendas online, contabilidad y mensajería a través de sus API, y se construyen puentes de importación y exportación cuando no hay API.'],
       ['¿Puedo reunirme en persona en Valencia?', 'Sí. Si tu empresa está en Valencia o alrededores, la reunión de definición puede ser en persona; el resto del proyecto, en persona o por videollamada.'],
     ],
     ctaService: 'software',
@@ -469,7 +469,7 @@ export const SERVICES = [
     "faq": [
       [
         "¿Cuánto cuesta una página web en Valencia?",
-        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes un presupuesto por escrito antes de empezar."
+        "Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes un presupuesto por escrito antes de empezar, y los factores que cambian la cifra están en [precios de páginas web en Valencia](/precios/precio-pagina-web-valencia/)."
       ],
       [
         "¿Puedo conservar mi posicionamiento al cambiar de web?",
@@ -477,7 +477,7 @@ export const SERVICES = [
       ],
       [
         "¿La web puede estar en varios idiomas?",
-        "Sí. Cada idioma tiene sus propias páginas y etiquetas hreflang, para que Google muestre la versión correcta a cada persona."
+        "Sí. Cada idioma tiene [sus propias páginas y etiquetas hreflang](/servicios/seo-internacional/), para que Google muestre la versión correcta a cada persona."
       ],
       [
         "¿Qué necesito preparar antes de empezar?",
@@ -530,7 +530,7 @@ export const SERVICES = [
       "¿Llevas clientes, facturas y stock en hojas sueltas, o tienes un Odoo que nadie mantiene? Consigues Odoo configurado para tu forma de trabajar, tus datos migrados y tu equipo formado, con mantenimiento para que siga funcionando.",
       "El alcance y el precio se fijan por escrito antes de empezar."
     ],
-    "forWho": "Pymes y autónomos de Valencia que quieren ordenar ventas, facturación o inventario, o que ya usan Odoo y necesitan quien lo cuide.",
+    "forWho": "Pymes y autónomos de Valencia que quieren [ordenar ventas, facturación o inventario](/servicios/consultoria-transformacion-digital/), o que ya usan Odoo y necesitan quien lo cuide.",
     "includes": [
       [
         "Análisis de procesos",
@@ -664,7 +664,7 @@ export const SERVICES = [
       ],
       [
         "¿Sirve una consultoría de marketing si ya tengo una agencia?",
-        "Sí. El diagnóstico da una segunda lectura de lo que se está haciendo y de cómo se mide, con recomendaciones que puedes trasladar a tu proveedor."
+        "Sí. El diagnóstico da [una segunda lectura de lo que se está haciendo](/guias/marketing/marca-blanca/) y de cómo se mide, con recomendaciones que puedes trasladar a tu proveedor."
       ],
       [
         "¿Qué tengo que preparar para una consultoría de marketing?",
@@ -719,7 +719,7 @@ export const SERVICES = [
       ],
       [
         "¿Por dónde empieza una transformación digital?",
-        "Por los procesos, antes que por los programas. Se anota qué tareas se repiten y dónde se pierde información, y se elige una primera mejora pequeña y comprobable."
+        "Por los procesos, antes que por los programas. Se anota qué tareas se repiten y dónde se pierde información, y se elige [una primera mejora pequeña y comprobable](/servicios/automatizacion-de-procesos/)."
       ],
       [
         "¿Qué incluye un plan de digitalización para una pyme?",
@@ -739,7 +739,7 @@ export const SERVICES = [
       ],
       [
         "¿Hay ayudas para digitalizarse?",
-        "Depende de las convocatorias abiertas en cada momento. El Kit Digital ya no admite solicitudes. La guía de ayudas de esta web recoge las líneas revisadas y su estado."
+        "Depende de las convocatorias abiertas en cada momento. [El Kit Digital ya no admite solicitudes](/ecosistema/ayudas-subvenciones/kit-digital/). La guía de ayudas de esta web recoge las líneas revisadas y su estado."
       ]
     ],
     "ctaService": "ia",
@@ -837,7 +837,7 @@ export const SERVICES = [
     "slug": "tienda-online-valencia",
     "short": "Tienda online",
     "mainKeyword": "empresa ecommerce valencia",
-    "title": "Tienda online en Valencia: diseño y puesta en marcha",
+    "title": "Tienda online y ecommerce en Valencia: diseño y lanzamiento",
     "description": "Creación de tiendas online en Valencia: catálogo, pagos, envíos, textos legales, SEO de base y medición de ventas, con precio por escrito.",
     "h1": "Tiendas online y ecommerce en Valencia",
     "card": "¿Vendes en local o por mensajes? Tienda online con pagos, envíos y medición.",
@@ -880,7 +880,7 @@ export const SERVICES = [
       ],
       [
         "¿Se puede conectar la tienda online con mi programa de gestión?",
-        "Depende del programa que uses. Se comprueba al definir el alcance, también si trabajas con Odoo."
+        "Depende del programa que uses. Se comprueba al definir el alcance, también si trabajas con [Odoo](/servicios/odoo-valencia/)."
       ],
       [
         "¿Qué textos legales necesita una tienda online?",
@@ -923,7 +923,7 @@ export const SERVICES = [
     "slug": "redes-sociales-valencia",
     "short": "Redes sociales",
     "mainKeyword": "agencia redes sociales valencia",
-    "title": "Agencia de redes sociales en Valencia: contenidos con criterio",
+    "title": "Community manager y agencia de redes sociales en Valencia",
     "description": "Gestión de redes sociales en Valencia: plan de contenidos, publicaciones, respuesta a mensajes e informe mensual.",
     "h1": "Gestión de redes sociales en Valencia",
     "card": "¿Perfiles parados? Plan de contenidos, publicaciones e informe mensual.",
@@ -957,6 +957,10 @@ export const SERVICES = [
     ],
     "faq": [
       [
+        "¿Qué hace un community manager para una empresa de Valencia?",
+        "Prepara el plan de contenidos, publica en tus perfiles, responde a los mensajes y te entrega un informe mensual con lo que funcionó. Tú apruebas las publicaciones antes de que salgan y decides qué redes se llevan."
+      ],
+      [
         "¿En qué redes sociales conviene que esté mi empresa?",
         "En las que usa tu cliente. Es preferible cuidar una o dos que abrir perfiles que quedan vacíos."
       ],
@@ -970,7 +974,7 @@ export const SERVICES = [
       ],
       [
         "¿La gestión de redes sociales incluye publicidad?",
-        "No. Este servicio cubre contenidos y gestión de perfiles."
+        "No. Este servicio cubre contenidos y gestión de perfiles; los anuncios de pago tienen su propio servicio de [publicidad online](/servicios/agencia-publicidad-valencia/)."
       ]
     ],
     "ctaService": "redes",
@@ -1025,7 +1029,7 @@ export const SERVICES = [
       ],
       [
         "¿La generación de leads sirve para vender a empresas?",
-        "Sí. En B2B pesan la búsqueda, los contenidos útiles y un seguimiento ordenado, porque la decisión tarda más."
+        "Sí. En B2B pesan la búsqueda, [los contenidos útiles](/servicios/marketing-contenidos-valencia/) y un seguimiento ordenado, porque la decisión tarda más."
       ],
       [
         "¿Cuánto cuesta un servicio de generación de leads?",
@@ -1127,7 +1131,7 @@ export const SERVICES = [
     "slug": "marketing-contenidos-valencia",
     "short": "Marketing de contenidos",
     "mainKeyword": "marketing de contenidos valencia",
-    "title": "Marketing de contenidos en Valencia: textos que traen consultas",
+    "title": "Marketing de contenidos y copywriting en Valencia",
     "description": "Creación de contenidos en Valencia: investigación de búsquedas, calendario, redacción, publicación e informe de visitas y consultas.",
     "h1": "Marketing de contenidos en Valencia",
     "card": "¿Un blog parado o que nadie lee? Temas elegidos por lo que busca tu cliente.",
@@ -1161,6 +1165,10 @@ export const SERVICES = [
     ],
     "faq": [
       [
+        "¿El marketing de contenidos incluye copywriting para la web?",
+        "Sí. Además de artículos, el servicio cubre el copywriting de tus páginas de servicio, de la home y de las páginas de destino, escrito a partir de [lo que busca tu cliente](/servicios/seo-valencia/) y revisado contigo antes de publicar."
+      ],
+      [
         "¿Cada cuánto conviene publicar contenidos en la web?",
         "Con un ritmo que puedas sostener. Pocas piezas útiles y bien enlazadas sirven más que muchas sin propósito."
       ],
@@ -1170,7 +1178,7 @@ export const SERVICES = [
       ],
       [
         "¿Se usa inteligencia artificial para redactar los contenidos?",
-        "Puede usarse como apoyo. Cada dato se comprueba y cada texto se revisa antes de publicar."
+        "Puede usarse como apoyo, [con criterio y revisión humana](/servicios/consultoria-ia-valencia/). Cada dato se comprueba y cada texto se revisa antes de publicar."
       ],
       [
         "¿Cuánto cuesta el marketing de contenidos?",

@@ -5,12 +5,13 @@ import { upcomingEvents } from '../../data/events'
 import { OWNER } from '../../data/legal'
 import { pageMeta } from '../../data/seo'
 import PageJsonLd from '../../components/PageJsonLd'
+import { SideArt } from '../../components/VoidArt'
 
 export const revalidate = 86400
 
 export const metadata = pageMeta({
   alternates: { canonical: '/eventos/', languages: hreflang('/eventos/') },
-  title: { absolute: 'Eventos digitales en Valencia: próximas citas' },
+  title: { absolute: 'Eventos de tecnología y startups en Valencia: próximas citas' },
   description: 'Eventos de tecnología, startups y marketing digital en Valencia, con fecha y sede confirmadas por la organización.',
 })
 
@@ -21,6 +22,7 @@ export default function Eventos() {
       <PageJsonLd meta={metadata} />
       <ItemListJsonLd path={metadata.alternates.canonical} items={events.map((e) => [e.slug || e.url, e.title])} />
       <div className="container" style={{ maxWidth: 1040 }}>
+        <SideArt kind="calendar" col={1040} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Eventos']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Eventos digitales en Valencia</h1>

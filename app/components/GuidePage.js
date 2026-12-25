@@ -6,6 +6,9 @@ import GuideImage from './GuideImage'
 import { GUIDE_IMAGES } from '../data/guide-images'
 import { GUIDES } from '../data/guides'
 import { pageMeta } from '../data/seo'
+import { SideArt } from './VoidArt'
+
+const SIDE_KIND = { 'seo-local': 'map', 'google-business-profile': 'map', 'certificado-digital': 'grants', 'digital-nomad': 'orbit', 'marca-blanca': 'people' }
 
 const T = {
   es: { home: ['/', 'Inicio'], hub: ['/guias/', 'Guías'], crumbs: 'Migas de pan', updated: 'diciembre de 2026', label: 'Actualizado', mistakes: 'Errores habituales', faq: 'Preguntas frecuentes', more: 'Sigue leyendo', source: 'Fuente', lang: 'es' },
@@ -24,6 +27,7 @@ export default function GuidePage({ guide, lang = 'es' }) {
       <PageJsonLd meta={guideMetadata(guide, lang)} />
       <ArticleJsonLd headline={g.h1} description={g.description} path={g.path} lang={lang} image={GUIDE_IMAGES[guide]?.src} citations={citations} />
       <div className="container" style={{ maxWidth: 880 }}>
+        <SideArt kind={SIDE_KIND[guide] || 'signal'} />
         <Breadcrumbs path={g.path} label={t.crumbs} items={[t.home, t.hub, ['', g.title.split(':')[0]]]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>{g.h1}</h1>

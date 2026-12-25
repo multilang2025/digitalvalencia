@@ -24,7 +24,7 @@ export default function AvisoLegal() {
           <h2>Quién es el titular de esta web</h2>
           <p>
             En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE),
-            te informamos de que digitalvalencia.com es un sitio web que opera bajo el nombre comercial {OWNER.tradeName}, perteneciente al <a href={OWNER.groupUrl}>{OWNER.group}</a>. Su titular es:
+            te informamos de que digitalvalencia.com es un sitio web que opera bajo el nombre comercial {OWNER.tradeName}, perteneciente al <a href={OWNER.groupUrl} target="_blank" rel="noopener">{OWNER.group}</a>. Su titular es:
           </p>
           <ul>
             <li><strong>Titular:</strong> {OWNER.name} (nombre comercial: {OWNER.tradeName})</li>

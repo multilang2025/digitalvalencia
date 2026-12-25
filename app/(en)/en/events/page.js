@@ -5,12 +5,13 @@ import { OWNER } from '../../../data/legal'
 import { hreflang } from '../../../data/i18n'
 import { pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
+import { SideArt } from '../../../components/VoidArt'
 
 export const revalidate = 86400
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/events/', languages: hreflang('/eventos/') },
-  title: { absolute: 'Digital events in Valencia: upcoming dates' },
+  title: { absolute: 'Tech and startup events in Valencia: upcoming dates' },
   description: 'Technology, startup and digital marketing events in Valencia, Spain, with dates and venues confirmed by the organiser.',
 })
 
@@ -21,6 +22,7 @@ export default function EventsEn() {
       <PageJsonLd meta={metadata} />
       <ItemListJsonLd path={metadata.alternates.canonical} items={events.map((e) => [e.slugEn || e.url, e.titleEn])} />
       <div className="container" style={{ maxWidth: 1040 }}>
+        <SideArt kind="calendar" col={1040} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Events']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digital events in Valencia</h1>

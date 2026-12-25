@@ -3,19 +3,20 @@ import { hreflang } from '../../../data/i18n'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
 import { pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
+import { SideArt } from '../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/startups-valencia/', languages: hreflang('/ecosistema/startups-valencia/') },
   title: { absolute: 'Startups en Valencia: aceleradoras, espacios y eventos' },
-  description: 'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves, Marina de Empresas y los principales eventos.',
+  description: 'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Mission (antes Demium), Las Naves, Marina de Empresas y los principales eventos.',
 })
 
 // One-line descriptions, checked 2026-12-20 against El Referente, Valencia Plaza, Emprendedores and the Ayuntamiento de València / Las Naves pages.
 const ORGS = [
   ['Startup Valencia', 'Asociación', 'Asociación que impulsa el ecosistema emprendedor tecnológico de la Comunitat Valenciana y organiza Valencia Digital Summit.', 'https://startupvalencia.org/'],
   ['Lanzadera', 'Aceleradora', 'Aceleradora de empresas impulsada por Juan Roig, enmarcada en Marina de Empresas.', 'https://lanzadera.es/'],
-  ['Demium', 'Incubadora', 'Incubadora de startups valenciana, creada en 2013.', 'https://www.demium.com/'],
-  ['Las Naves', 'Centro de innovación', 'Entidad pública dependiente del Ayuntamiento de València que promueve la innovación urbana.', 'https://www.lasnaves.com/'],
+  ['Mission (antes Demium)', 'Capital riesgo', 'Nació en Valencia en 2013 como la incubadora Demium y desde enero de 2026 opera como Mission, gestora de capital riesgo en fases iniciales.', 'https://www.demium.com/'],
+  ['Las Naves', 'Centro de innovación', 'Entidad pública dependiente del Ayuntamiento de València que promueve la innovación urbana, hoy presentada dentro de València Innovation Capital.', 'https://valenciainnovationcapital.com/'],
   ['Marina de Empresas', 'Polo emprendedor', 'Polo emprendedor del puerto de València que reúne a Lanzadera, la escuela EDEM y la sociedad de inversión Angels.', 'https://marinadeempresas.es/'],
 ]
 
@@ -29,8 +30,9 @@ export default function StartupsValencia() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Ecosistema de startups en Valencia: aceleradoras, espacios y eventos'} description={'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Demium, Las Naves y Marina de Empresas.'} path={'/ecosistema/startups-valencia/'} lang={'es'} />
+      <ArticleJsonLd headline={'Ecosistema de startups en Valencia: aceleradoras, espacios y eventos'} description={'Mapa del ecosistema emprendedor de Valencia: Startup Valencia, Lanzadera, Mission (antes Demium), Las Naves y Marina de Empresas.'} path={'/ecosistema/startups-valencia/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="orbit" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['', 'Startups en Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Ecosistema de startups en Valencia: aceleradoras, espacios y eventos</h1>

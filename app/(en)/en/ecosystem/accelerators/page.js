@@ -5,17 +5,18 @@ import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../
 import { hreflang } from '../../../../data/i18n'
 import { pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { SideArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/accelerators/', languages: hreflang('/ecosistema/aceleradoras/') },
   title: { absolute: 'Startup accelerators in Valencia: how to choose one' },
-  description: 'Lanzadera, Demium, València Innovation Capital and sector programmes: what each Valencia accelerator offers and how to pick the one that fits your stage.',
+  description: 'Lanzadera, Mission (formerly Demium), València Innovation Capital and sector programmes: what each Valencia accelerator offers and how to choose.',
 })
 
 // Checked 2026-12-20 against each organisation's own site and the VIC 2025 programming document. Dates and amounts change by call: every row points to the source.
 const ORGS = [
-  ['Lanzadera', 'Business accelerator', 'Part of Marina de Empresas with EDEM and Angels. Its site presents an acceleration programme, an innovation programme and a programme for alumni, and runs open days with online registration.', 'https://lanzadera.es/'],
-  ['Demium', 'Incubator and early-stage fund', 'Started in 2013 as a Valencian incubator. Its current site presents it as an early-stage venture capital investor, so confirm there how it works with new startups.', 'https://www.demium.com/'],
+  ['Lanzadera', 'Business accelerator', 'Part of Marina de Empresas with EDEM and Angels. Its site presents an acceleration programme and an open innovation programme, and runs open days with online registration.', 'https://lanzadera.es/'],
+  ['Mission (formerly Demium)', 'Early-stage venture capital', 'Started in 2013 as the Valencian incubator Demium. In January 2026 it was renamed Mission, and its site presents it as a pre-seed and seed venture capital investor, so confirm there how it works with new startups.', 'https://www.demium.com/'],
   ['València Innovation Capital', 'Public innovation ecosystem', 'Brings together the support programmes of Valencia City Council, with Las Naves and La Harinera as spaces. It publishes its acceleration, training and grants schedule every year.', 'https://valenciainnovationcapital.com/'],
 ]
 
@@ -26,7 +27,7 @@ const VIC = [
   ['FU-Tourism', 'Tourism SMEs and startups', 'Six months for sustainable and digital tourism solutions, with €20,000 plus up to €30,000 more in 2025.'],
   ['Gaming Acceleration Programme', 'Video game developers', 'A 2025 call open to developers and also to unemployed people with a new idea.'],
   ['AI Acceleration Programme', 'Innovative entrepreneurs, preferably in AI', 'A 2024 and 2025 call for new or early-stage companies.'],
-  ['SKYLAB and cybersecurity', 'Tech and cybersecurity startups', 'Acceleration of up to six months with Cámara Valencia, Startup Valencia and CEEI, with training, networking and prizes.'],
+  ['SKYLAB and cybersecurity', 'Tech and cybersecurity startups', 'SKYLAB: three to five months, run by Cámara Valencia with the support of Startup Valencia and CEEI, with training, networking and funding. Cybersecurity: up to six months, with €10,000 in prizes.'],
 ]
 
 const FAQ = [
@@ -40,8 +41,9 @@ export default function AcceleratorsEn() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Startup accelerators in Valencia: how to choose yours'} description={'What Lanzadera, Demium and València Innovation Capital offer, with the 2025 sector programmes, and how to choose by stage.'} path={'/en/ecosystem/accelerators/'} lang={'en'} />
+      <ArticleJsonLd headline={'Startup accelerators in Valencia: how to choose yours'} description={'What Lanzadera, Mission (formerly Demium) and València Innovation Capital offer, with the 2025 sector programmes, and how to choose by stage.'} path={'/en/ecosystem/accelerators/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="orbit" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Accelerators']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Startup accelerators in Valencia: how to choose yours</h1>
@@ -49,7 +51,7 @@ export default function AcceleratorsEn() {
             <p>
               If your startup is in Valencia you have three doors: <a href="https://lanzadera.es/" rel="noopener" target="_blank">Lanzadera</a> if you already have a product,
               {' '}<a href="https://valenciainnovationcapital.com/" rel="noopener" target="_blank">València Innovation Capital</a> if you want public programmes by stage or sector, and
-              {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Demium</a> if an early-stage investor interests you. Choose by stage and
+              {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Mission (formerly Demium)</a> if an early-stage investor interests you. Choose by stage and
               sector, and read the current call before applying: dates and amounts change every year.
             </p>
           </AnswerBox>
@@ -88,7 +90,7 @@ export default function AcceleratorsEn() {
           <div className="stack">
             <div className="card"><p className="title-md">You only have the idea</p><p className="small muted">Prioritise the public València Innovation Capital programmes: they offer mentoring, coworking and ecosystem contacts to validate before you invest.</p></div>
             <div className="card"><p className="title-md">You have a product and first customers</p><p className="small muted">Compare Lanzadera's acceleration programme with the sector programmes if your business is in tourism, agri-food, gaming, AI or cybersecurity.</p></div>
-            <div className="card"><p className="title-md">You are looking for investment</p><p className="small muted">First see which investors back each programme and which round stage they cover, and confirm on Demium's site how it selects startups today.</p></div>
+            <div className="card"><p className="title-md">You are looking for investment</p><p className="small muted">First see which investors back each programme and which round stage they cover, and confirm on the Mission (formerly Demium) site how it selects startups today.</p></div>
           </div>
 
           <h2>While you accelerate, let customers find you</h2>

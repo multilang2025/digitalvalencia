@@ -8,6 +8,9 @@ import { PAIN_EN } from '../data/pain-points-en'
 import Cta from './Cta'
 import ServiceImage from './ServiceImage'
 import PainPoints from './PainPoints'
+
+// Shape drawn under the pain-point heading on wide screens (VoidArt.js); 'signal' when a service is not listed.
+const PAIN_ART = { 'seo-local-valencia': 'map', 'consultoria-marketing-digital-valencia': 'people', 'consultoria-transformacion-digital': 'people', 'redes-sociales-valencia': 'people', 'consultoria-ia-valencia': 'orbit', 'automatizacion-de-procesos': 'orbit', 'seo-para-ia-geo': 'orbit', 'seo-internacional': 'orbit', 'email-marketing-valencia': 'calendar', 'odoo-valencia': 'grants' }
 import PageJsonLd from './PageJsonLd'
 import { SITE, ORG_ID, cardUrl, pageMeta, fromOffer } from '../data/seo'
 import { serviceFacts, tariffOf } from '../data/service-facts'
@@ -21,7 +24,7 @@ const UI = {
     home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'qué incluye', how: 'cómo es el proceso',
     get: 'qué recibes', cases: 'casos reales', faq: 'preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
-    who: <>Dirige cada proyecto <Link href="/sobre-nosotros/">Mike Bastin</Link>, fundador de{' '}<a href="https://betranslated.es/">BeTranslated</a>, con más de dos décadas en búsqueda multilingüe. Más información en{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
+    who: <>Dirige cada proyecto <Link href="/sobre-nosotros/">Mike Bastin</Link>, fundador de{' '}<a href="https://betranslated.es/" target="_blank" rel="noopener">BeTranslated</a>, con más de dos décadas en búsqueda multilingüe. Más información en{' '}<a href="https://mikebastin.com/" target="_blank" rel="noopener">mikebastin.com</a>.</>,
     quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', homeHref: '/',
     partOf: 'Este servicio forma parte de Digital Valencia, la agencia SEO en Valencia.',
     more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y desarrollo a medida desde 1.500 €.', guidesLabel: 'Guías de marketing digital',
@@ -30,7 +33,7 @@ const UI = {
     home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what is included', how: 'how the process works',
     get: 'what you get', cases: 'real cases', faq: 'frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
-    who: <>Every project is led by <Link href="/en/about/">Mike Bastin</Link>, founder of{' '}<a href="https://betranslated.es/">BeTranslated</a>, with more than two decades in multilingual search. More at{' '}<a href="https://mikebastin.com/">mikebastin.com</a>.</>,
+    who: <>Every project is led by <Link href="/en/about/">Mike Bastin</Link>, founder of{' '}<a href="https://betranslated.es/" target="_blank" rel="noopener">BeTranslated</a>, with more than two decades in multilingual search. More at{' '}<a href="https://mikebastin.com/" target="_blank" rel="noopener">mikebastin.com</a>.</>,
     quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', homeHref: '/en/',
     partOf: 'This service is part of Digital Valencia, the SEO agency in Valencia.',
     more: 'Learn more', pricingLabel: 'SEO and website prices', pricingDesc: 'Monthly SEO from €300 and custom development from €1,500.', guidesLabel: 'Digital marketing guides',
@@ -119,7 +122,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
         </div>
       </section>
 
-      <PainPoints data={(en ? PAIN_EN : PAIN_ES)[esKey]} />
+      <PainPoints data={(en ? PAIN_EN : PAIN_ES)[esKey]} art={PAIN_ART[esKey]} />
 
       <section className="section section-alt">
         <div className="container">

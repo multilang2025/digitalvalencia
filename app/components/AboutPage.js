@@ -6,6 +6,7 @@ import { pageMeta } from '../data/seo'
 import { ABOUT } from '../data/about'
 import { OWNER } from '../data/legal'
 import { hreflang } from '../data/i18n'
+import { HeadArt } from './VoidArt'
 
 export const aboutMetadata = (lang) => pageMeta({
   alternates: { canonical: ABOUT[lang].path, languages: hreflang(ABOUT.es.path) },
@@ -22,7 +23,7 @@ export default function AboutPage({ lang = 'es' }) {
       <div className="container">
         <Breadcrumbs path={a.path} items={[[home, homeLabel], ['', label]]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>{a.h1}</h1>
+          <div className="head-row"><h1>{a.h1}</h1><HeadArt kind="people" /></div>
           <AnswerBox><p>{a.answer}</p></AnswerBox>
           <div className="grid grid-3" style={{ marginTop: 32 }}>
             {a.blocks.map(([t, d]) => (

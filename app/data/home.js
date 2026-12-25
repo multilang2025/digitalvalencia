@@ -40,7 +40,7 @@ export const RESOURCES = [
   {
     key: 'ayudas',
     title: 'Ayudas públicas',
-    text: 'Subvenciones para digitalizar tu negocio.',
+    text: 'Kit Digital, IVACE y otras ayudas para digitalizar tu negocio en Valencia, con su estado actual.',
     href: '/ecosistema/ayudas-subvenciones/',
   },
 ]
