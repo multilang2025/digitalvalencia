@@ -12,25 +12,25 @@ export const metadata = pageMeta({
   description: 'Kit Digital (closed October 2025) and IVACE Digitaliza-CV: who can apply, what they cover, last call deadlines and where to watch for the next one.',
 })
 
-// Checked 2026-12-20 against the DOGV extract, the Cámara de Comercio de València summary and Valencia News. No open call is confirmed: read the next one on ivace.es.
+// Checked 2026-12-25 against the full DOGV call (2025_52080), the DOGV extension of 25 November 2026 and the Generalitat release of 4 December 2026. No open call is confirmed: read the next one on ivace.es.
 const STATUS = [
   ['Kit Digital', 'Closed', 'The application period ended in late October 2025.', '/en/ecosystem/grants/kit-digital/'],
   ['IVACE Digitaliza-CV', 'Last call closed', 'Applications from 15 January to 3 March 2026, for industrial and industrial-services SMEs in the Valencian Community.', ''],
 ]
 
 const DETAILS = [
-  ['Who can apply', 'Industrial and industrial-services SMEs with a registered office or production site in the Valencian Community.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52246_es.pdf', 'DOGV, 26 December 2025'],
-  ['How much it covers', '45% of eligible cost for small companies and 35% for medium ones, up to €175,000 per beneficiary, with eligible budgets from €20,000.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
+  ['Who can apply', 'SMEs with both a registered office and a production site in the Valencian Community and at least two employees, in industrial or industry-services activities (CNAE divisions 10 to 43 except property development, 49 to 52 and 72).', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52080_es.pdf', 'DOGV, 26 December 2025'],
+  ['How much it covers', 'Up to 45% of eligible cost for small companies and up to 35% for medium ones, with a maximum of €175,000 per beneficiary and eligible budgets from €20,000.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52080_es.pdf', 'DOGV, 26 December 2025'],
   ['Which projects', 'Investment in information technology, communications and electronics to implement Industry 4.0.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
-  ['Execution period', '1 January 2025 to 31 December 2026.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
-  ['Advance payment', 'The call added the option to request a 75% advance of the grant.', 'https://valencianews.es/economia/ayudas-digitaliza-ivace-pymes-anticipo-2026/', 'Valencia News, 27 December 2025'],
+  ['Execution period', '1 January 2025 to 31 March 2027, after the extension published in November 2026. Supporting documents are due by 4 May 2027.', 'https://dogv.gva.es/datos/2026/11/25/pdf/2026_36961_es.pdf', 'DOGV, 25 November 2026'],
+  ['Advance payment', 'The call lets micro and small companies request an advance of up to 75% of the grant, and medium ones up to 50%, with a guarantee of 25% of the amount advanced.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52080_es.pdf', 'DOGV, 26 December 2025'],
 ]
 
 const FAQ = [
   ['Is there a grant open right now to digitalise my SME?', 'No open call is confirmed that we can cite. Kit Digital is closed and the IVACE Digitaliza-CV application period ended on 3 March 2026. Check ivace.es, which publishes each new line.'],
   ['Can an agency handle my grant application?', 'It can support you with the digital side of the project. Your company signs the application with a digital certificate on the awarding body\'s online portal.'],
   ['Does my SEO or website project fit IVACE Digitaliza-CV?', 'The line targets industrial digitalisation investment. Compare your project with the call rules before counting on the grant, and ask IVACE if in doubt.'],
-  ['How many projects did the last call fund?', 'Ivace+i reported €7.1 million granted to 231 SME digitalisation projects, according to Valencia News (4 December 2026).'],
+  ['How many projects did the last call fund?', 'Ivace+i reported €7.1 million granted to 231 SME digitalisation projects, according to the Generalitat (4 December 2026).'],
 ]
 
 export default function GrantsEn() {

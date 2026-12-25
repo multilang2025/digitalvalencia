@@ -9,13 +9,13 @@ import PageJsonLd from '../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/aceleradoras/', languages: hreflang('/ecosistema/aceleradoras/') },
   title: { absolute: 'Aceleradoras de startups en Valencia: cómo elegir' },
-  description: 'Lanzadera, Demium, València Innovation Capital y programas sectoriales: qué ofrece cada aceleradora de Valencia y cómo elegir la que encaja con tu fase.',
+  description: 'Lanzadera, Mission (antes Demium), València Innovation Capital y programas sectoriales: qué ofrece cada aceleradora de Valencia y cómo elegir la que encaja con tu fase.',
 })
 
 // Checked 2026-12-20 against each organisation's own site and the VIC 2025 programming document. Programme dates and amounts change by call: every row points to the source.
 const ORGS = [
-  ['Lanzadera', 'Aceleradora de empresas', 'Forma parte de Marina de Empresas junto a EDEM y Angels. Su web presenta un programa de aceleración, un programa de innovación y un programa para antiguos alumnos, y organiza jornadas de puertas abiertas con inscripción online.', 'https://lanzadera.es/'],
-  ['Demium', 'Incubadora y fondo en fases iniciales', 'Nació en 2013 como incubadora valenciana. Su web actual se presenta como inversor de capital riesgo en fases tempranas, así que conviene confirmar allí cómo trabaja con startups nuevas.', 'https://www.demium.com/'],
+  ['Lanzadera', 'Aceleradora de empresas', 'Forma parte de Marina de Empresas junto a EDEM y Angels. Su web presenta un programa de aceleración y un programa de innovación abierta, y organiza jornadas de puertas abiertas (Open Day) con inscripción online.', 'https://lanzadera.es/'],
+  ['Mission (antes Demium)', 'Capital riesgo en fases iniciales', 'Nació en 2013 como la incubadora valenciana Demium. En enero de 2026 pasó a llamarse Mission y su web se presenta como inversor de capital riesgo en fases presemilla y semilla, así que conviene confirmar allí cómo trabaja con startups nuevas.', 'https://www.demium.com/'],
   ['València Innovation Capital', 'Ecosistema público de innovación', 'Agrupa los programas de apoyo del Ayuntamiento de València, con Las Naves y La Harinera como espacios. Publica cada año su programación de aceleración, formación y ayudas.', 'https://valenciainnovationcapital.com/'],
 ]
 
@@ -26,7 +26,7 @@ const VIC = [
   ['FU-Tourism', 'Pymes y startups de turismo', 'Seis meses para soluciones turísticas sostenibles y digitales, con 20.000 € y hasta 30.000 € adicionales en 2025.'],
   ['Programa de aceleración de videojuegos', 'Desarrolladores de videojuegos', 'Convocatoria de 2025 abierta a desarrolladores y también a personas desempleadas con una idea nueva.'],
   ['Programa de aceleración en IA', 'Emprendimiento innovador, preferentemente en IA', 'Convocatoria de 2024 y 2025 para empresas nuevas o en fase inicial.'],
-  ['SKYLAB y ciberseguridad', 'Startups tecnológicas y de ciberseguridad', 'Aceleración de hasta seis meses con Cámara Valencia, Startup Valencia y CEEI, con formación, networking y premios.'],
+  ['SKYLAB y ciberseguridad', 'Startups tecnológicas y de ciberseguridad', 'SKYLAB: de tres a cinco meses, de Cámara Valencia con el apoyo de Startup Valencia y CEEI, con formación, networking y financiación. Ciberseguridad: hasta seis meses, con 10.000 € en premios.'],
 ]
 
 const FAQ = [
@@ -40,7 +40,7 @@ export default function Aceleradoras() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Aceleradoras de startups en Valencia: cómo elegir la tuya'} description={'Qué ofrecen Lanzadera, Demium y València Innovation Capital, con los programas sectoriales de 2025, y cómo elegir según tu fase.'} path={'/ecosistema/aceleradoras/'} lang={'es'} />
+      <ArticleJsonLd headline={'Aceleradoras de startups en Valencia: cómo elegir la tuya'} description={'Qué ofrecen Lanzadera, Mission (antes Demium) y València Innovation Capital, con los programas sectoriales de 2025, y cómo elegir según tu fase.'} path={'/ecosistema/aceleradoras/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 960 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Aceleradoras']]} />
         <div className="section" style={{ paddingTop: 24 }}>
@@ -49,7 +49,7 @@ export default function Aceleradoras() {
             <p>
               Si tu startup está en Valencia, tienes tres puertas de entrada: <a href="https://lanzadera.es/" rel="noopener" target="_blank">Lanzadera</a> si ya tienes producto,
               {' '}<a href="https://valenciainnovationcapital.com/" rel="noopener" target="_blank">València Innovation Capital</a> si buscas programas públicos por fase o por sector, y
-              {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Demium</a> si te interesa un inversor en fases tempranas. Elige según tu fase y
+              {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Mission (antes Demium)</a> si te interesa un inversor en fases tempranas. Elige según tu fase y
               tu sector, y lee la convocatoria vigente antes de presentar tu candidatura: fechas e importes cambian cada año.
             </p>
           </AnswerBox>
@@ -88,7 +88,7 @@ export default function Aceleradoras() {
           <div className="stack">
             <div className="card"><p className="title-md">Solo tienes la idea</p><p className="small muted">Prioriza los programas públicos de València Innovation Capital: ofrecen mentoring, coworking y contacto con el ecosistema para validar antes de invertir.</p></div>
             <div className="card"><p className="title-md">Ya tienes producto y primeros clientes</p><p className="small muted">Compara el programa de aceleración de Lanzadera con los programas sectoriales si tu negocio es de turismo, agroalimentación, videojuegos, IA o ciberseguridad.</p></div>
-            <div className="card"><p className="title-md">Buscas inversión</p><p className="small muted">Mira primero qué inversores acompañan a cada programa y qué fase de ronda cubren, y confirma en la web de Demium cómo selecciona hoy a las startups.</p></div>
+            <div className="card"><p className="title-md">Buscas inversión</p><p className="small muted">Mira primero qué inversores acompañan a cada programa y qué fase de ronda cubren, y confirma en la web de Mission (antes Demium) cómo selecciona hoy a las startups.</p></div>
           </div>
 
           <h2>Mientras te aceleras, que te encuentren tus clientes</h2>

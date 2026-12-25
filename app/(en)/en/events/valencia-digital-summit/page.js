@@ -101,8 +101,8 @@ export default function VDSEn() {
             <div className="card"><p className="title-md">Investors</p><p className="small muted" style={{ margin: 0 }}>Deal flow from the Valencian and international ecosystem.</p></div>
           </div>
           <p>
-            According to the organiser, the last edition brought together more than 800 investors, with more than 300 billion euros
-            in assets under management, and it expects about 12,000 attendees from more than 120 countries.
+            According to the organiser, the 2027 edition expects more than 12,000 attendees from over 120 countries and more than 800 investors
+            managing over 300 billion euros.
           </p>
 
           <h2>Themes for 2027</h2>

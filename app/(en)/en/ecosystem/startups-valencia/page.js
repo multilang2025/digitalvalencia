@@ -7,15 +7,15 @@ import PageJsonLd from '../../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/startups-valencia/', languages: hreflang('/ecosistema/startups-valencia/') },
   title: { absolute: 'Startups in Valencia: accelerators, spaces and events' },
-  description: "Map of Valencia's startup ecosystem: Startup Valencia, Lanzadera, Demium, Las Naves, Marina de Empresas and the main events.",
+  description: "Map of Valencia's startup ecosystem: Startup Valencia, Lanzadera, Mission (formerly Demium), Las Naves, Marina de Empresas and the main events.",
 })
 
 // One-line descriptions, checked 2026-12-20 against El Referente, Valencia Plaza, Emprendedores and the Ayuntamiento de Valencia / Las Naves pages.
 const ORGS = [
   ['Startup Valencia', 'Association', 'Association that drives the tech entrepreneurial ecosystem of the Valencian Community and organises Valencia Digital Summit.', 'https://startupvalencia.org/'],
   ['Lanzadera', 'Accelerator', 'Business accelerator backed by Juan Roig, part of Marina de Empresas.', 'https://lanzadera.es/'],
-  ['Demium', 'Incubator', 'Valencian startup incubator, created in 2013.', 'https://www.demium.com/'],
-  ['Las Naves', 'Innovation centre', 'Public body under Valencia City Council that promotes urban innovation.', 'https://www.lasnaves.com/'],
+  ['Mission (formerly Demium)', 'Venture capital', 'Started in Valencia in 2013 as the incubator Demium and has operated since January 2026 as Mission, an early-stage venture capital firm.', 'https://www.demium.com/'],
+  ['Las Naves', 'Innovation centre', 'Public body under Valencia City Council that promotes urban innovation, now presented within València Innovation Capital.', 'https://valenciainnovationcapital.com/'],
   ['Marina de Empresas', 'Entrepreneurship hub', "Entrepreneurship hub in Valencia's port that brings together Lanzadera, the EDEM business school and the Angels investment company.", 'https://marinadeempresas.es/'],
 ]
 
@@ -29,7 +29,7 @@ export default function StartupsValenciaEn() {
   return (
     <main>
       <PageJsonLd meta={metadata} />
-      <ArticleJsonLd headline={'Startup ecosystem in Valencia: accelerators, spaces and events'} description={'Map of the Valencia startup ecosystem: Startup Valencia, Lanzadera, Demium, Las Naves and Marina de Empresas.'} path={'/en/ecosystem/startups-valencia/'} lang={'en'} />
+      <ArticleJsonLd headline={'Startup ecosystem in Valencia: accelerators, spaces and events'} description={'Map of the Valencia startup ecosystem: Startup Valencia, Lanzadera, Mission (formerly Demium), Las Naves and Marina de Empresas.'} path={'/en/ecosystem/startups-valencia/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Ecosystem'], ['', 'Startups in Valencia']]} />
         <div className="section" style={{ paddingTop: 24 }}>

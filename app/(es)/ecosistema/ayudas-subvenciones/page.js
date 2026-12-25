@@ -12,18 +12,18 @@ export const metadata = pageMeta({
   description: 'Kit Digital (cerrado en octubre de 2025) e IVACE Digitaliza-CV: quién puede pedirlas, cuánto cubren, plazos de la última convocatoria y la siguiente.',
 })
 
-// Checked 2026-12-20 against the DOGV extract, the Cámara de Comercio de València summary and Valencia News. No open call is confirmed: the next one must be read on ivace.es.
+// Checked 2026-12-25 against the full DOGV call (2025_52080), the DOGV extension of 25 November 2026 and the Generalitat release of 4 December 2026. No open call is confirmed: the next one must be read on ivace.es.
 const STATUS = [
   ['Kit Digital', 'Cerrado', 'Terminó el plazo de solicitud a finales de octubre de 2025.', '/ecosistema/ayudas-subvenciones/kit-digital/'],
   ['IVACE Digitaliza-CV', 'Última convocatoria cerrada', 'Solicitudes del 15 de enero al 3 de marzo de 2026, para pymes industriales y de servicios industriales de la Comunitat Valenciana.', ''],
 ]
 
 const DETAILS = [
-  ['Quién puede pedirla', 'Pymes de los sectores industrial y de servicios industriales con sede social o establecimiento de producción en la Comunitat Valenciana.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52246_es.pdf', 'DOGV, 26 de diciembre de 2025'],
-  ['Cuánto cubre', 'El 45 % del coste elegible en pequeñas empresas y el 35 % en medianas, hasta 175.000 € por beneficiario, con un presupuesto subvencionable a partir de 20.000 €.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
+  ['Quién puede pedirla', 'Pymes con sede social y establecimiento de producción en la Comunitat Valenciana y al menos dos personas en plantilla, con actividad industrial o de servicios a la industria (CNAE 10 a 43 salvo promoción inmobiliaria, 49 a 52 y 72).', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52080_es.pdf', 'DOGV, 26 de diciembre de 2025'],
+  ['Cuánto cubre', 'Hasta el 45 % del coste elegible en pequeñas empresas y hasta el 35 % en medianas, con un máximo de 175.000 € por beneficiario y un presupuesto subvencionable a partir de 20.000 €.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52080_es.pdf', 'DOGV, 26 de diciembre de 2025'],
   ['Qué proyectos cubre', 'Inversiones en tecnologías de la información, comunicaciones y electrónica para implantar la Industria 4.0.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
-  ['Plazo de ejecución', 'Del 1 de enero de 2025 al 31 de diciembre de 2026.', 'https://www.camaravalencia.com/wp-content/uploads/2023/04/AYUDAS-202425-54.pdf', 'Cámara de Comercio de València'],
-  ['Anticipo', 'La convocatoria incorporó la posibilidad de pedir un anticipo del 75 % de la ayuda.', 'https://valencianews.es/economia/ayudas-digitaliza-ivace-pymes-anticipo-2026/', 'Valencia News, 27 de diciembre de 2025'],
+  ['Plazo de ejecución', 'Del 1 de enero de 2025 al 31 de marzo de 2027, tras la ampliación publicada en noviembre de 2026. La justificación se presenta hasta el 4 de mayo de 2027.', 'https://dogv.gva.es/datos/2026/11/25/pdf/2026_36961_es.pdf', 'DOGV, 25 de noviembre de 2026'],
+  ['Anticipo', 'La convocatoria permite pedir un anticipo de hasta el 75 % de la ayuda a microempresas y pequeñas empresas y de hasta el 50 % a las medianas, con una garantía del 25 % del importe anticipado.', 'https://dogv.gva.es/datos/2025/12/26/pdf/2025_52080_es.pdf', 'DOGV, 26 de diciembre de 2025'],
 ]
 
 const FAQ = [
@@ -31,7 +31,7 @@ const FAQ = [
   ['¿Dónde se solicitan las ayudas a la digitalización en Valencia?', 'En la sede electrónica de la administración que convoca: el IVACE para las líneas de la Comunitat Valenciana y Red.es para las estatales. Las condiciones y los plazos están en las bases de cada convocatoria.'],
   ['¿Una agencia puede tramitar mi ayuda?', 'Puede acompañarte con la parte digital del proyecto. La solicitud la firma tu empresa con certificado digital en la sede electrónica de la administración convocante.'],
   ['¿Mi proyecto de SEO o de web encaja en IVACE Digitaliza-CV?', 'La línea se dirige a inversiones de digitalización industrial. Compara tu proyecto con las bases de la convocatoria antes de contar con la ayuda, y consulta al IVACE si tienes dudas.'],
-  ['¿Cuántos proyectos financió la última convocatoria?', 'El Ivace+i informó de 7,1 millones de euros concedidos a 231 proyectos de digitalización de pymes, según Valencia News (4 de diciembre de 2026).'],
+  ['¿Cuántos proyectos financió la última convocatoria?', 'El Ivace+i informó de 7,1 millones de euros concedidos a 231 proyectos de digitalización de pymes, según la Generalitat (4 de diciembre de 2026).'],
 ]
 
 export default function Ayudas() {
