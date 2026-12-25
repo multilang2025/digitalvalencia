@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone', // required by the Dockerfile — do not remove
+  // Year shown in the footer until the browser replaces it with the current one (app/components/FooterYear.js).
+  env: { NEXT_PUBLIC_BUILD_YEAR: String(new Date().getFullYear()) },
   trailingSlash: true, // URL plan in docs/02 uses /section/page/
   skipTrailingSlashRedirect: true, // Next's built-in slash redirect is a 308; proxy.js adds the slash with a 301
   images: { loader: 'custom', loaderFile: './app/image-loader.js', deviceSizes: [480, 640, 828, 1080, 1376, 1600], imageSizes: [96, 192] },

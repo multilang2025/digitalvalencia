@@ -1,5 +1,6 @@
 'use client'
 
+import FooterYear from './FooterYear';
 import Link from 'next/link'
 import useLang from './useLang'
 import Logo from './Logo'
@@ -151,7 +152,7 @@ export default function Footer() {
         </nav>
         <div className="footer-bottom row between">
           <span>
-            © {new Date().getFullYear()} {OWNER.tradeName} · {t.trade} {OWNER.name} · CIF {OWNER.nif}
+            © <FooterYear /> {OWNER.tradeName} · {t.trade} {OWNER.name} · CIF {OWNER.nif}
             <br />
             {OWNER.address}
           </span>
