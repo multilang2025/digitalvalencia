@@ -24,11 +24,7 @@ plan de marketing digital (link from the guides hub to the consulting page).
 |---|---|---|---|
 | 1 | `/auditoria-seo-gratis/` (or `/servicios/auditoria-seo-valencia/`) | auditoría seo (1,100, KD 1), auditoría seo gratis (300, KD 27), auditoria seo valencia (Search Console) | Nothing: it is our entry offer. Explains what the 20-minute audit covers and what the written plan looks like |
 | 2 | `/precios/precio-seo/` | precio seo (250, KD 0), cuánto cuesta el seo | Our three "desde" levels already exist. Split from the combined price page, which keeps "precio página web" |
-| 3 | `/precios/precio-tienda-online/` | precio tienda online (150, KD 0), cuánto cuesta una tienda online (150, KD 1) | Mike: a "desde" figure for a shop |
-| 4 | `/precios/precio-google-ads/` | precio google ads (150, KD 3), cuánto cuesta google ads (100) | Mike: a "desde" management fee |
-| 5 | `/servicios/mantenimiento-wordpress/` | mantenimiento wordpress (700, KD 0) | Mike: do we sell web maintenance, and from what price? |
-| 6 | `/sobre-nosotros/` retitled for "consultor SEO Valencia" | consultor seo valencia (300, KD 4) | Mike: agree that the about page takes this term (the home keeps "agencia SEO Valencia") |
-| 7 | Zone pages: Castellón, Alicante | agencia seo alicante (900, KD 0), marketing digital castellón (150, KD 0), agencia seo castellón (80) | Mike: do we want clients there? Real local proof before writing |
+| done | `/sobre-nosotros/` and `/en/about/` now target "consultor SEO Valencia" | consultor seo valencia (300, KD 4) | Done 2026-12-25 (Mike agreed) |
 
 ## B. Guides that feed a service
 | Priority | Guide | Query (volume, KD) | Leads to | Fact source |
@@ -52,10 +48,10 @@ plan de marketing digital (link from the guides hub to the consulting page).
 | Yearly figure page: "Valencia digital en cifras 2027" | no direct volume; made to be cited | Uses doc 08 and doc 14 sources (INE, CNMC, IAB, Cifras PYME, Observatorio Startup). One page, each figure linked to its source: the kind of page journalists and AI answers quote |
 
 ## Order proposed
-January: A1, A2, B1, B3. February: B2 (after reading AEAT), B4, C Kit Digital section, C Lanzadera. March: A3 to A5 once Mike
-gives the figures, B5, B6, the yearly figure page. English versions only for A1, B3 and the figure page.
+January: A1, A2, B1, B3. February: B2 (after reading AEAT), B4, C Kit Digital section, C Lanzadera. March: B5, B6, the yearly figure page. English versions only for A1, B3 and the figure page.
 
-## Waiting for Mike
-1. "Desde" figures: online shop, Google Ads management, web maintenance (and whether we sell maintenance).
-2. About page targeting "consultor SEO Valencia": yes or no.
-3. Castellón and Alicante pages: yes or no.
+## Decided by Mike (2026-12-25)
+1. No "desde" figures for online shops, Google Ads management or web maintenance: the three price and maintenance pages are parked.
+   The shop and Google Ads service pages keep "alcance y precio por escrito".
+2. The about page targets "consultor SEO Valencia": done.
+3. No Castellón or Alicante pages.

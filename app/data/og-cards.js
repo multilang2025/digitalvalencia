@@ -11,7 +11,7 @@ const CARDS = {
   '/ecosistema/ayudas-subvenciones/kit-digital/': ['Kit Digital: importes y estado actual', 'Guía de ayudas'],
   '/ecosistema/startups-valencia/': ['Startups en Valencia: aceleradoras, espacios y eventos', 'Ecosistema'],
   '/en/': ['SEO agency in Valencia', 'Free audit · SEO from €300 a month'],
-  '/en/about/': ['Who is behind Digital Valencia', 'About'],
+  '/en/about/': ['SEO consultant in Valencia: Mike Bastin', 'About'],
   '/en/ecosystem/accelerators/': ['Startup accelerators in Valencia', 'Ecosystem'],
   '/en/ecosystem/grants/': ['Digitalisation grants for Valencia SMEs', 'Grants guide'],
   '/en/ecosystem/grants/kit-digital/': ['Kit Digital: grant amounts and status', 'Grants guide'],
@@ -72,7 +72,7 @@ const CARDS = {
   '/servicios/seo-para-ia-geo/': ['SEO para IA: que ChatGPT te nombre', 'SEO para IA (GEO) · Servicio'],
   '/servicios/seo-tecnico/': ['SEO técnico para tu web', 'SEO técnico · Servicio'],
   '/servicios/seo-valencia/': ['Servicio de SEO en Valencia', 'SEO · Servicio'],
-  '/sobre-nosotros/': ['Quién está detrás de Digital Valencia', 'Sobre nosotros'],
+  '/sobre-nosotros/': ['Consultor SEO en Valencia: Mike Bastin', 'Sobre nosotros'],
 }
 
 const isEn = (path) => path.startsWith('/en/')

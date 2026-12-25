@@ -2,11 +2,11 @@
 export const ABOUT = {
   es: {
     path: '/sobre-nosotros/',
-    title: 'Sobre Digital Valencia: quién hace tu marketing',
-    description: 'Mike Bastin dirige cada proyecto de Digital Valencia: SEO y marketing digital desde Valencia, con más de 20 años en búsqueda. Trato directo y plan por escrito.',
+    title: 'Consultor SEO en Valencia: Mike Bastin, Digital Valencia',
+    description: 'Consultor SEO en Valencia: Mike Bastin dirige cada proyecto de Digital Valencia, con más de 20 años en búsqueda. Trato directo y plan por escrito.',
     crumb: ['/', 'Inicio', 'Sobre nosotros'],
-    h1: 'Quién está detrás de Digital Valencia',
-    answer: '¿Quieres saber quién va a tocar tu web antes de contratar? Cada proyecto lo dirige Mike Bastin desde Valencia, con más de 20 años en búsqueda, y hablas directamente con quien decide qué se hace.',
+    h1: 'Consultor SEO en Valencia: quién está detrás de Digital Valencia',
+    answer: '¿Quieres saber quién va a tocar tu web antes de contratar? Cada proyecto lo dirige Mike Bastin, consultor SEO en Valencia con más de 20 años en búsqueda, y hablas directamente con quien decide qué se hace.',
     blocks: [
       ['Trato directo con Mike Bastin', 'Mike Bastin dirige cada encargo, desde la primera conversación hasta el informe mensual. Es el fundador de BeTranslated, agencia de traducción con diez webs, una por país.'],
       ['Cuatro idiomas de trabajo', 'Los textos en español, inglés, francés y neerlandés se escriben en casa. Para alemán, italiano, portugués y otros idiomas entran redactores nativos de la red de BeTranslated.'],
@@ -20,11 +20,11 @@ export const ABOUT = {
   },
   en: {
     path: '/en/about/',
-    title: 'About Digital Valencia: who does your marketing',
-    description: 'Mike Bastin leads every Digital Valencia project: SEO and digital marketing from Valencia, with more than 20 years in search. Direct contact, written plan.',
+    title: 'SEO consultant in Valencia: Mike Bastin, Digital Valencia',
+    description: 'SEO consultant in Valencia: Mike Bastin leads every Digital Valencia project, with more than 20 years in search. Direct contact, written plan.',
     crumb: ['/en/', 'Home', 'About'],
-    h1: 'Who is behind Digital Valencia',
-    answer: 'Want to know who will work on your website before you hire anyone? Every project is led from Valencia by Mike Bastin, with more than 20 years in search, and you talk directly to the person who decides what gets done.',
+    h1: 'SEO consultant in Valencia: who is behind Digital Valencia',
+    answer: 'Want to know who will work on your website before you hire anyone? Every project is led by Mike Bastin, an SEO consultant in Valencia with more than 20 years in search, and you talk directly to the person who decides what gets done.',
     blocks: [
       ['You deal with Mike Bastin', 'Mike Bastin leads each engagement, from the first conversation to the monthly report. He founded BeTranslated, a translation agency with ten websites, one per country.'],
       ['Four working languages', 'Spanish, English, French and Dutch copy is written in-house. For German, Italian, Portuguese and other languages, native copywriters from the BeTranslated network step in.'],
