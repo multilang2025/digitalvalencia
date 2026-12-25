@@ -9,7 +9,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/aceleradoras/', languages: hreflang('/ecosistema/aceleradoras/') },
   title: { absolute: 'Aceleradoras de startups en Valencia: cómo elegir' },
-  description: 'Lanzadera, Mission (antes Demium), València Innovation Capital y programas sectoriales: qué ofrece cada aceleradora de Valencia y cómo elegir la que encaja con tu fase.',
+  description: 'Lanzadera, Mission (antes Demium), València Innovation Capital y programas sectoriales: qué ofrece cada aceleradora de Valencia y cómo elegir.',
 })
 
 // Checked 2026-12-20 against each organisation's own site and the VIC 2025 programming document. Programme dates and amounts change by call: every row points to the source.

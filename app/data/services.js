@@ -268,7 +268,7 @@ export const SERVICES = [
     mainKeyword: 'consultoría ia valencia',
     title: 'Consultoría de IA en Valencia: qué automatizar primero',
     description:
-      'Consultoría y agencia de IA en Valencia: auditoría gratuita de 20 minutos y plan por escrito de qué automatizar primero, con qué herramientas y con revisión humana.',
+      'Consultoría y agencia de IA en Valencia: auditoría gratuita de 20 minutos y plan por escrito de qué automatizar primero, con revisión humana.',
     h1: 'Consultoría de IA en Valencia',
     card: '¿No sabes por dónde empezar con la IA en tu empresa? Un plan por escrito con la primera tarea que merece automatizarse.',
     answer: [

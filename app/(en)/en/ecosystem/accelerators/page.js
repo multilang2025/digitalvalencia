@@ -9,7 +9,7 @@ import PageJsonLd from '../../../../components/PageJsonLd'
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/accelerators/', languages: hreflang('/ecosistema/aceleradoras/') },
   title: { absolute: 'Startup accelerators in Valencia: how to choose one' },
-  description: 'Lanzadera, Mission (formerly Demium), València Innovation Capital and sector programmes: what each Valencia accelerator offers and how to pick the one that fits your stage.',
+  description: 'Lanzadera, Mission (formerly Demium), València Innovation Capital and sector programmes: what each Valencia accelerator offers and how to choose.',
 })
 
 // Checked 2026-12-20 against each organisation's own site and the VIC 2025 programming document. Dates and amounts change by call: every row points to the source.
