@@ -94,7 +94,7 @@ export default function Privacidad() {
             tratamiento, así como retirar tu consentimiento en cualquier momento, escribiendo a{' '}
             <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>. Te responderemos en un mes como máximo (prorrogable dos meses si
             la solicitud es compleja) y es gratuito. Si consideras que no tratamos bien tus datos, puedes reclamar ante la{' '}
-            <a href="https://www.aepd.es/" rel="noopener">Agencia Española de Protección de Datos</a>.
+            <a href="https://www.aepd.es/" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.
           </p>
 
           <h2>Cookies</h2>

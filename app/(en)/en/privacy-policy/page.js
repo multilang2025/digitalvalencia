@@ -91,7 +91,7 @@ export default function PrivacyPolicy() {
             You can ask for access to, rectification, erasure, restriction and portability of your data, object to its processing and
             withdraw your consent at any time by writing to <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>. We will reply within
             one month at most (extendable by two months for complex requests), free of charge. If you think we are not handling your
-            data properly, you can complain to the <a href="https://www.aepd.es/" rel="noopener">Spanish Data Protection Agency (AEPD)</a>.
+            data properly, you can complain to the <a href="https://www.aepd.es/" target="_blank" rel="noopener">Spanish Data Protection Agency (AEPD)</a>.
           </p>
 
           <h2>Cookies</h2>

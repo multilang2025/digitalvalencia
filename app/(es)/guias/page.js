@@ -38,7 +38,7 @@ export default function Guias() {
           <div className="section" style={{ paddingTop: 24 }}>
             <h1>Guías de marketing digital</h1>
             <p className="muted" style={{ maxWidth: 720 }}>
-              Guías prácticas para decidir y ejecutar mejor: analítica, publicidad, SEO y ayudas, pensadas para empresas de Valencia.
+              Guías prácticas para decidir y ejecutar mejor: analítica, publicidad, SEO y ayudas, pensadas para empresas de Valencia. Si prefieres un plan a tu medida, mira la <Link href="/servicios/consultoria-marketing-digital-valencia/">consultoría con plan de marketing digital por escrito</Link>.
             </p>
           </div>
         </div>

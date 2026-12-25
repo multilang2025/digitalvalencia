@@ -1,3 +1,4 @@
+import Rich from './Rich'
 import { imageUrl } from '../data/images'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -58,7 +59,7 @@ export function Faq({ items }) {
       {items.map(([q, a]) => (
         <details key={q}>
           <summary>{q}</summary>
-          <div>{a}</div>
+          <div>{typeof a === 'string' ? <Rich text={a} /> : a}</div>
         </details>
       ))}
     </div>

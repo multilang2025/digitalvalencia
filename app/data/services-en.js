@@ -47,12 +47,12 @@ export const SERVICES_EN = [
     forWho:
       'Companies in and around Valencia that want their website to generate enquiries from Google and AI assistants, and prefer a clear, measurable plan to promises.',
     includes: [
-      ['Audit and plan', 'We review your site and your visibility on Google and in AI assistants, and give you a written plan ordered by value.'],
-      ['Keywords by intent', 'We research what your customer searches at each stage, focusing on commercial and local searches.'],
+      ['Audit and plan', 'You get a review of your site and your visibility on Google and in AI assistants, with a written plan ordered by value.'],
+      ['Keywords by intent', 'You learn what your customer searches at each stage, with a focus on commercial and local searches.'],
       ['Technical SEO', '[Crawling, indexing, speed](/en/services/technical-seo/), redirects, sitemaps and structured data fixed and verified.'],
       ['Content', '[Service pages and articles](/en/services/content-marketing-valencia/) written to answer what your customer is looking for.'],
       ['Local SEO', '[Google Business Profile](/en/services/local-seo-valencia/), reviews and local citations, plus pages by service and area where it applies.'],
-      ['AI tracking', 'We measure whether ChatGPT, Claude, Perplexity and Google’s [AI Overviews cite you](/en/services/ai-seo-geo/), and which enquiries that brings.'],
+      ['AI tracking', 'Each month you see whether ChatGPT, Claude, Perplexity and Google’s [AI Overviews cite you](/en/services/ai-seo-geo/), and which enquiries that brings.'],
     ],
     deliverables: [
       'Audit report with fixes ordered by value',
@@ -62,10 +62,10 @@ export const SERVICES_EN = [
     ],
     faq: [
       ['How long does SEO take to work?', 'A trend usually shows after a few months, depending on competition and the state of the site. The first things you will see are the order of fixes and the monthly report.'],
-      ['How much does SEO cost?', `SEO starts from ${eurEn(SEO_FROM[0])} a month, with levels from ${eurEn(SEO_FROM[1])} and ${eurEn(SEO_FROM[2])} depending on pages, markets and technical work. The scope is set in writing after the free audit, month to month and with no lock-in.`],
+      ['How much does SEO cost?', `SEO starts from ${eurEn(SEO_FROM[0])} a month, with levels from ${eurEn(SEO_FROM[1])} and ${eurEn(SEO_FROM[2])} depending on pages, markets and technical work, with the detail on [the price list](/en/pricing/website-cost-valencia/). The scope is set in writing after the free audit, month to month and with no lock-in.`],
       ['Does the SEO service have a lock-in contract?', 'No. The work is month to month and either side can end it with fair notice.'],
-      ['How is local SEO different from general SEO?', 'Local SEO works on your Google Business Profile, reviews, local citations and pages by service and area, so you appear when your customer searches near you.'],
-      ['Do you also work on visibility in ChatGPT and Google AI?', 'Yes. It is part of the monthly tracking and has its own service: SEO for AI (GEO).'],
+      ['How is local SEO different from general SEO?', 'Local SEO works on your [Google Business Profile](/en/guides/seo/google-business-profile/), reviews, local citations and pages by service and area, so you appear when your customer searches near you.'],
+      ['Do you also work on visibility in ChatGPT and Google AI?', 'Yes. It is part of the monthly tracking and has its own service: [SEO for AI (GEO)](/en/services/ai-seo-geo/).'],
     ],
     ctaService: 'seo',
     ctaLabel: 'Book the free SEO audit',
@@ -86,7 +86,7 @@ export const SERVICES_EN = [
       'Websites that underperform, companies about to change platform, domain or URLs, and businesses with [a multilingual site](/en/services/international-seo/) that want every version to work.',
     includes: [
       ['Written audit', 'Hreflang, canonicals, redirects, sitemaps, indexing, speed and structured data, reviewed in Search Console and with a full site crawl.'],
-      ['Fixes done', 'We apply them on WordPress (with WPML, Polylang, TranslatePress or Weglot), Shopify or Webflow, or pass them to your development team, and check every change.'],
+      ['Fixes done', 'They are applied on WordPress (with WPML, Polylang, TranslatePress or Weglot), Shopify or Webflow, or handed to your development team, and every change is checked.'],
       ['Monthly monitoring', 'Crawling, indexing and rankings watched every month, with a report per language if your site has several.'],
       ['Migrations', 'Changing platform, domain or URLs: every old address is mapped to the new one and redirects are checked before and after launch.'],
     ],
@@ -97,10 +97,10 @@ export const SERVICES_EN = [
       'Monthly report on crawling, indexing and rankings',
     ],
     faq: [
-      ['What is technical SEO?', 'It is the work on the technical side of a website (crawling, indexing, speed, redirects, structured data) so search engines can read it properly.'],
-      ['Does technical SEO include the fixes or only the audit?', 'Both. We apply them directly on your site or hand them over in writing to your development team, as you prefer.'],
+      ['What is technical SEO?', 'It is the work on the technical side of a website (crawling, indexing, [speed](/en/guides/web/core-web-vitals/), redirects, structured data) so search engines can read it properly.'],
+      ['Does technical SEO include the fixes or only the audit?', 'Both. The fixes are applied directly on your site or handed over in writing to your development team, as you prefer.'],
       ['Which platforms does the technical SEO service cover?', 'WordPress (with WPML, Polylang, TranslatePress or Weglot), Shopify and Webflow.'],
-      ['I am changing my site or domain: how do I avoid losing rankings?', 'We map every old URL to its new address and check the redirects before and after launch.'],
+      ['I am changing my site or domain: how do I avoid losing rankings?', 'Every old URL is mapped to its new address, and the redirects are checked before and after launch.'],
     ],
     ctaService: 'seo',
     ctaLabel: 'Free technical audit',
@@ -126,7 +126,7 @@ export const SERVICES_EN = [
       ['Consistent names', 'Your company, services and claims are named the same way on your site, in profiles and on your market’s platforms.'],
       ['Structured data', 'Validated schema, limited to what the page really states.'],
       ['Media mentions', 'Earned coverage in publications in your market.'],
-      ['Monthly tracking', 'We measure citations in ChatGPT, Claude, Perplexity and AI Overviews and [relate them to the enquiries you receive](/en/services/web-analytics-valencia/).'],
+      ['Monthly tracking', 'Citations in ChatGPT, Claude, Perplexity and AI Overviews are measured every month and [related to the enquiries you receive](/en/services/web-analytics-valencia/).'],
     ],
     deliverables: [
       'GEO audit',
@@ -136,8 +136,8 @@ export const SERVICES_EN = [
     ],
     faq: [
       ['What is GEO, or SEO for AI?', 'GEO stands for generative engine optimisation: preparing your content so ChatGPT, Perplexity or Google’s AI Overviews use it and cite it in their answers.'],
-      ['Is SEO for AI the same as SEO?', 'Not the same, but it builds on it. We keep working on your Google rankings and add pages designed to be cited.'],
-      ['Can anyone guarantee that ChatGPT will name my company?', 'Nobody can. What we do is audit where you can get in, prepare the pages and measure every month whether you are cited.'],
+      ['Is SEO for AI the same as SEO?', 'Not the same, but it builds on it. Your Google rankings stay in the work, and pages designed to be cited are added.'],
+      ['Can anyone guarantee that ChatGPT will name my company?', 'Nobody can. The work is to audit where you can get in, prepare the pages and measure every month whether you are cited.'],
       ['Which languages is SEO for AI available in?', 'Spanish, English, French and Dutch in-house. German, Italian, Portuguese and others with native writers from the BeTranslated network.'],
     ],
     ctaService: 'seo',
@@ -160,11 +160,11 @@ export const SERVICES_EN = [
       'Companies that already sell abroad and want their other-language versions to generate enquiries, or that are deciding which markets to enter first.',
     includes: [
       ['Candidate markets', 'A ranked list of markets (usually 8 to 12), scored on search volume, competition, commercial fit, localisation cost and regulatory burden.'],
-      ['Domain structure', 'We advise on country domains, subdomains or subdirectories.'],
+      ['Domain structure', 'You choose between country domains, subdomains or subdirectories with a reasoned recommendation.'],
       ['Technical setup', '[Hreflang, sitemaps per language](/en/services/technical-seo/) and localised structured data.'],
       ['Native content', 'Keywords, currency, legal references and trust signals adapted to each market.'],
       ['Local links and citations', 'Local links and citation tracking in ChatGPT, Claude, Perplexity and AI Overviews.'],
-      ['Launch in waves', 'We enter three or four markets first and keep a second wave as a test.'],
+      ['Launch in waves', 'You start with three or four markets and keep a second wave as a test.'],
     ],
     deliverables: [
       'Ranked list of candidate markets',
@@ -175,8 +175,8 @@ export const SERVICES_EN = [
     faq: [
       ['What do multilingual SEO services include?', 'Keyword research and native copywriting for each language, the domain structure, hreflang and sitemaps per language, local links and a monthly report per market.'],
       ['Which languages does the international SEO service cover?', 'English, French, Spanish and Dutch are written in-house. German, Italian, Portuguese and others are written by natives from the BeTranslated network.'],
-      ['Which is better: country domain, subdomain or subdirectory?', 'We decide with you based on your markets and current site. It is one of the decisions made at the start of the plan.'],
-      ['How many markets should I open at once?', 'We recommend entering three or four first and keeping a second wave as a test.'],
+      ['Which is better: country domain, subdomain or subdirectory?', 'It is decided with you, based on your markets and current site. It is one of the decisions made at the start of the plan.'],
+      ['How many markets should I open at once?', 'The recommendation is to enter three or four first and keep a second wave as a test.'],
       ['Is translating my site the same as international SEO?', 'No. Each language needs its own keyword research and native copywriting; plain translation rarely captures what buyers in each market search for.'],
     ],
     ctaService: 'seo',
@@ -202,7 +202,7 @@ export const SERVICES_EN = [
       ['Native ads', 'Keywords, headlines and [landing pages](/en/services/lead-generation-valencia/) written natively in each language.'],
       ['Tracking to the enquiry', '[GA4, Google Tag Manager and a CRM connection](/en/services/web-analytics-valencia/), to measure the cost per qualified enquiry.'],
       ['Monthly optimisation', 'Search terms, keywords, negatives and bids, with a report every month.'],
-      ['When it makes sense', 'We tell you whether to start with advertising, SEO or both together.'],
+      ['When it makes sense', 'You find out whether to start with advertising, [with SEO](/en/services/seo-valencia/) or with both together.'],
     ],
     deliverables: [
       'Review of your current accounts, or a plan to get started',
@@ -211,10 +211,10 @@ export const SERVICES_EN = [
       'Monthly report with cost per qualified enquiry',
     ],
     faq: [
-      ['How much does a Google Ads agency cost?', 'There are two costs: ad spend, which you pay directly to Google, and our management fee, which we set in writing after the free audit based on the scope.'],
-      ['What minimum budget do I need for Google Ads?', 'We recommend a budget per market in the written scope, after reviewing your case and your competition.'],
-      ['Which ad platforms are managed besides Google Ads?', 'We also work on Microsoft Advertising, Meta and LinkedIn.'],
-      ['How do I know my Google Ads campaigns work?', 'We set up tracking through to the qualified enquiry and report the cost per enquiry every month.'],
+      ['How much does a Google Ads agency cost?', 'There are two costs: ad spend, which you pay directly to Google, and the management fee, which is set in writing after the free audit based on the scope.'],
+      ['What minimum budget do I need for Google Ads?', 'You get a recommended budget per market in the written scope, after a review of your case and your competition.'],
+      ['Which ad platforms are managed besides Google Ads?', 'Campaigns on Microsoft Advertising, Meta and LinkedIn are managed as well as Google Ads.'],
+      ['How do I know my Google Ads campaigns work?', 'Tracking is set up through to the qualified enquiry, and you get the cost per enquiry every month.'],
       ['Does Google Ads management have a lock-in contract?', 'No. The work is month to month, with no lock-in.'],
     ],
     ctaService: 'ads',
@@ -240,21 +240,21 @@ export const SERVICES_EN = [
       ['Google Ads conversions', 'Tied to the same definitions, so campaigns and analytics count the same things.'],
       ['Offline conversions', 'Results from your CRM flow back into GA4 and Google Ads, so [bids reflect real value](/en/services/google-ads-valencia/).'],
       ['Consent mode', 'Consent Mode per market, with consent rates in the report.'],
-      ['Conversion definition', 'Agreed with you and with sales: we filter out spam, tests and job applications.'],
+      ['Conversion definition', 'Agreed with you and with sales; it leaves out spam, tests and job applications.'],
       ['Monthly report', 'Which markets convert and which only bring traffic.'],
     ],
     deliverables: [
       'Review of your current setup',
       'Written scope with events, markets, accounts, reports and conversion definition',
-      'Tracking installed and tested before we report',
+      'Tracking installed and tested before the first report',
       'Monthly report with consent rates and budget recommendations',
     ],
     faq: [
-      ['What does the Google Tag Manager service include?', 'A review of your current container, the GA4 and Google Ads tags, the triggers for your key events and consent mode, all tested before the first report. If you do not have a container yet, it is created and installed.'],
+      ['What does the Google Tag Manager service include?', 'A review of your current container, the [GA4](/en/guides/web-analytics/ga4/) and Google Ads tags, the triggers for your key events and consent mode, all tested before the first report. If you do not have a container yet, it is created and installed.'],
       ['What is conversion tracking?', 'It means measuring the actions you care about (an enquiry, a call, a purchase) and which channel, campaign or language they come from.'],
-      ['How is a website measured when cookie consent is required?', 'We set up Consent Mode for each market and report consent rates alongside the results.'],
-      ['Can I measure sales I close outside the website?', 'Yes. We connect your CRM to send the results to GA4 and Google Ads.'],
-      ['Does web analytics also work for online shops?', 'Yes. We also measure cart actions.'],
+      ['How is a website measured when cookie consent is required?', 'With Consent Mode set up for each market: consent rates appear in the report alongside the results.'],
+      ['Can I measure sales I close outside the website?', 'Yes. Your CRM is connected to send the results to GA4 and Google Ads, so sales closed by phone or in person count too.'],
+      ['Does web analytics also work for online shops?', 'Yes. In an [online shop](/en/services/online-shop-valencia/), cart actions such as adding a product or starting checkout are measured too.'],
     ],
     ctaService: 'analitica',
     ctaLabel: 'Book a free review',
@@ -275,7 +275,7 @@ export const SERVICES_EN = [
     forWho:
       'Companies in and around Valencia that serve customers in Spanish, English or other languages and want to use AI with judgement, without losing the trust of each market.',
     includes: [
-      ['First task to automate', 'We go through your tools and workflow and point to [where AI gives you the most hours back](/en/services/process-automation/).'],
+      ['First task to automate', 'A review of your tools and workflow points to [where AI gives you the most hours back](/en/services/process-automation/).'],
       ['Reviewed machine translation', 'An engine tuned to your sector prepares the first draft and a person who reads the language reviews it where there is risk.'],
       ['Conversational AI for customer service', 'A multilingual assistant answers repetitive questions in the customer’s language, based on your own material, and hands over to a person when the question is too much for it.'],
       ['Reading what your markets say', 'Analysis of reviews, tickets and mentions language by language, to spot patterns a manual review would take weeks to find.'],
@@ -289,12 +289,12 @@ export const SERVICES_EN = [
       'Human review in every language where AI publishes something under your name',
     ],
     faq: [
-      ['How does AI consulting start?', 'With a free 20-minute audit, in person in Valencia or by video call. Your tools and workflow are reviewed and you get the scope of the first quarter in writing.'],
+      ['How does AI consulting start?', 'With a free 20-minute audit, in person in Valencia or by video call. [Your tools and workflow](/en/services/digital-transformation-valencia/) are reviewed and you get the scope of the first quarter in writing.'],
       ['Does the AI consultancy cover conversational AI?', 'Yes. The plan can include an assistant that answers repetitive questions in the customer’s language, based on your own material, and hands over to a person when the question is too much for it.'],
       ['Does AI replace the person who translates or writes?', 'You do not have to choose. The machine can prepare the first draft and a person who reads the language checks it is accurate before it is published.'],
       ['Is it only for companies in Valencia?', 'No. It serves companies in Valencia, the rest of Spain and other European countries, in every language they sell in.'],
       ['How much does AI consulting cost?', 'Each fee is set in writing after the free audit. The work is month to month and either side can end it with fair notice.'],
-      ['Do you also work on getting ChatGPT to cite me?', 'Yes, and it has its own service: SEO for AI (GEO), which you can hire separately or together with the consulting.'],
+      ['Do you also work on getting ChatGPT to cite me?', 'Yes, and it has its own service: [SEO for AI (GEO)](/en/services/ai-seo-geo/), which you can hire separately or together with the consulting.'],
     ],
     ctaService: 'ia',
     ctaLabel: 'Book the free AI audit',
@@ -329,7 +329,7 @@ export const SERVICES_EN = [
       'A handover session with your team',
     ],
     faq: [
-      ['Which process should I automate first?', 'The one that repeats every week, moves data between tools and has clear rules: documents, reports, customer onboarding or approvals. The free audit points to the first one.'],
+      ['Which process should I automate first?', 'The one that repeats every week, moves data between tools and has clear rules: documents, reports, customer onboarding or approvals. The free audit [points to the first one](/en/services/ai-consulting-valencia/).'],
       ['How long does an automation take?', 'It depends on the process and the integrations. The pace is agreed with you without rush, starting with the simplest part, together with the scope.'],
       ['How much does it cost to automate a process?', `Automating one manual process end to end costs from ${eurEn(DEV_FROM[0].from)}, excluding VAT. Scope and budget are agreed in writing before you start and, if the scope changes mid-project, the change is quoted before it is invoiced.`],
       ['Does it work with the tools I already use?', 'Yes, through their APIs: ERP, CRM, online shops, accounting and messaging. If a system has no API, import and export bridges are built.'],
@@ -373,7 +373,7 @@ export const SERVICES_EN = [
       ['How long does a custom software project take?', 'It depends on the tool. The pace is agreed with you without rush, together with the scope, and you can start with a small first version.'],
       ['How much does custom software cost?', `A custom web app costs from ${eurEn(DEV_FROM[1].from)} and a multilingual platform from ${eurEn(DEV_FROM[2].from)}, excluding VAT. It is not charged by the hour: scope and budget are agreed before you start and, if the scope changes, the change is quoted in writing before any extra cost is generated.`],
       ['Who owns the code of a custom software project?', 'You do, fully: you receive the complete source code, the repository, the deployment configuration and the documentation, with no licences or per-user fees.'],
-      ['Can it integrate with the systems I already use?', 'Yes. It connects to ERP, CRM, online shops, accounting and messaging through their APIs, and import and export bridges are built when there is no API.'],
+      ['Can it integrate with the systems I already use?', 'Yes. It connects to [ERP](/en/services/odoo-valencia/), CRM, online shops, accounting and messaging through their APIs, and import and export bridges are built when there is no API.'],
       ['Can I meet in person in Valencia?', 'Yes. If your company is in or around Valencia, the scoping meeting can be in person; the rest of the project can be in person or by video call.'],
     ],
     ctaService: 'software',
@@ -467,7 +467,7 @@ export const SERVICES_EN = [
     "faq": [
       [
         "How much does a website cost in Valencia?",
-        "It depends on the number of pages, languages and features such as bookings or a shop. You get the price in writing before work starts."
+        "It depends on the number of pages, languages and features such as bookings or a shop. You get the price in writing before work starts, and the factors that change the figure are on [website prices in Valencia](/en/pricing/website-cost-valencia/)."
       ],
       [
         "Can I keep my rankings when I change website?",
@@ -475,7 +475,7 @@ export const SERVICES_EN = [
       ],
       [
         "Can the website be in several languages?",
-        "Yes. Each language has its own pages and hreflang tags, so Google shows the right version to each person."
+        "Yes. Each language has [its own pages and hreflang tags](/en/services/international-seo/), so Google shows the right version to each person."
       ],
       [
         "What do I need to prepare before starting?",
@@ -528,7 +528,7 @@ export const SERVICES_EN = [
       "Are your customers, invoices and stock spread across spreadsheets, or do you have an Odoo nobody maintains? You get Odoo set up around the way you work, your data migrated and your team trained, with maintenance to keep it running.",
       "Scope and price are set in writing before work starts."
     ],
-    "forWho": "Small businesses and freelancers in Valencia that want to organise sales, invoicing or stock, or already use Odoo and need someone to look after it.",
+    "forWho": "Small businesses and freelancers in Valencia that want to [organise sales, invoicing or stock](/en/services/digital-transformation-valencia/), or already use Odoo and need someone to look after it.",
     "includes": [
       [
         "Process review",
@@ -683,7 +683,7 @@ export const SERVICES_EN = [
       ["Which social networks should my company be on?", "The ones your customer uses. It is better to look after one or two than to open profiles that stay empty."],
       ["How much does a community manager cost?", "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."],
       ["Do I approve the posts before they go out?", "Yes. You receive the calendar and the pieces in advance so you can review them."],
-      ["Does social media management include advertising?", "No. This service covers content and profile management."]
+      ["Does social media management include advertising?", "No. This service covers content and profile management; paid ads have their own [online advertising](/en/services/online-advertising-valencia/) service."]
     ],
     "ctaService": "redes",
     "ctaLabel": "Ask for a proposal",
@@ -855,7 +855,7 @@ export const SERVICES_EN = [
       ],
       [
         "Can an online shop connect to my management software?",
-        "It depends on the program you use. It is checked when the scope is defined, also if you work with Odoo."
+        "It depends on the program you use. It is checked when the scope is defined, also if you work with [Odoo](/en/services/odoo-valencia/)."
       ],
       [
         "Which legal texts does an online shop need?",
@@ -941,7 +941,7 @@ export const SERVICES_EN = [
       ],
       [
         "Does lead generation work for selling to businesses?",
-        "Yes. In B2B, search, useful content and orderly follow-up matter, because decisions take longer."
+        "Yes. In B2B, search, [useful content](/en/services/content-marketing-valencia/) and orderly follow-up matter, because decisions take longer."
       ],
       [
         "How much does a lead generation service cost?",
@@ -1086,7 +1086,7 @@ export const SERVICES_EN = [
       ],
       [
         "Is artificial intelligence used to write the content?",
-        "It can be used as support. Every fact is checked and every text is reviewed before publishing."
+        "It can be used as support, [with judgement and human review](/en/services/ai-consulting-valencia/). Every fact is checked and every text is reviewed before publishing."
       ],
       [
         "How much does content marketing cost?",
@@ -1141,7 +1141,7 @@ export const SERVICES_EN = [
       ],
       [
         "Which email marketing tool is used?",
-        "The one that best fits your volume and what you already have. We recommend keeping the account in your name; this is agreed at the start."
+        "The one that best fits your volume and what you already have. The recommendation is to keep the account in your name; this is agreed at the start."
       ],
       [
         "Does email marketing work with a small list?",

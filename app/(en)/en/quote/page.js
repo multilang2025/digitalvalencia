@@ -8,7 +8,7 @@ import PageJsonLd from '../../../components/PageJsonLd'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/quote/', languages: hreflang('/presupuesto/') },
-  title: 'Get a quote or a free audit',
+  title: 'Quote for SEO, a website or ads in Valencia',
   description: 'Request a quote for SEO, web design, advertising or automation in Valencia in three steps, or start with a free 20-minute audit.',
 })
 

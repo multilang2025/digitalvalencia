@@ -26,7 +26,7 @@ export default function LegalNotice() {
           <p>
             In compliance with Spanish Law 34/2002 on information society services and electronic commerce (LSSI-CE), we inform you
             that digitalvalencia.com is operated under the trade name {OWNER.tradeName}, which belongs to
-            the <a href={OWNER.groupUrl}>BeTranslated group</a>. The owner is:
+            the <a href={OWNER.groupUrl} target="_blank" rel="noopener">BeTranslated group</a>. The owner is:
           </p>
           <ul>
             <li><strong>Owner:</strong> {OWNER.name} (trade name: {OWNER.tradeName})</li>

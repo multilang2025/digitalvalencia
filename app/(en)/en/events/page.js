@@ -10,7 +10,7 @@ export const revalidate = 86400
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/events/', languages: hreflang('/eventos/') },
-  title: { absolute: 'Digital events in Valencia: upcoming dates' },
+  title: { absolute: 'Tech and startup events in Valencia: upcoming dates' },
   description: 'Technology, startup and digital marketing events in Valencia, Spain, with dates and venues confirmed by the organiser.',
 })
 
