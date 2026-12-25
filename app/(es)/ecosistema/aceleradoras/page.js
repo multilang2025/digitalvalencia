@@ -5,6 +5,7 @@ import { ClipboardCheck } from 'lucide-react'
 import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
 import { pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
+import { SideArt } from '../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/aceleradoras/', languages: hreflang('/ecosistema/aceleradoras/') },
@@ -42,6 +43,7 @@ export default function Aceleradoras() {
       <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Aceleradoras de startups en Valencia: cómo elegir la tuya'} description={'Qué ofrecen Lanzadera, Mission (antes Demium) y València Innovation Capital, con los programas sectoriales de 2025, y cómo elegir según tu fase.'} path={'/ecosistema/aceleradoras/'} lang={'es'} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="orbit" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/ecosistema/startups-valencia/', 'Ecosistema'], ['', 'Aceleradoras']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Aceleradoras de startups en Valencia: cómo elegir la tuya</h1>

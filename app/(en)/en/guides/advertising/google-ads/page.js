@@ -5,6 +5,7 @@ import Cta from '../../../../../components/Cta'
 import { hreflang } from '../../../../../data/i18n'
 import { pageMeta } from '../../../../../data/seo'
 import PageJsonLd from '../../../../../components/PageJsonLd'
+import { SideArt } from '../../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/guides/advertising/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
@@ -39,6 +40,7 @@ export default function GoogleAdsEn() {
       <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Google Ads for businesses in Valencia: how it works and where to start'} description={'Practical Google Ads guide: campaign types, local targeting, bidding and measurement for businesses in Valencia.'} path={'/en/guides/advertising/google-ads/'} lang={'en'} image="guides/google-ads" />
       <div className="container" style={{ maxWidth: 880 }}>
+        <SideArt kind="signal" />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/guides/', 'Guides'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Ads for businesses in Valencia: how it works and where to start</h1>

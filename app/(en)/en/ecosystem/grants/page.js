@@ -5,6 +5,7 @@ import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../
 import { hreflang } from '../../../../data/i18n'
 import { pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { SideArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/grants/', languages: hreflang('/ecosistema/ayudas-subvenciones/') },
@@ -39,6 +40,7 @@ export default function GrantsEn() {
       <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Digitalisation grants for Valencia SMEs: current status'} description={'Current status of Kit Digital and IVACE Digitaliza-CV: who can apply, what they cover and where to check the next call.'} path={'/en/ecosystem/grants/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="grants" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Grants']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Digitalisation grants for Valencia SMEs: current status</h1>

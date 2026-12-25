@@ -5,6 +5,7 @@ import { Breadcrumbs, AnswerBox, Faq, ArticleJsonLd, RelatedLinks } from '../../
 import { hreflang } from '../../../../data/i18n'
 import { pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { SideArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/accelerators/', languages: hreflang('/ecosistema/aceleradoras/') },
@@ -42,6 +43,7 @@ export default function AcceleratorsEn() {
       <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Startup accelerators in Valencia: how to choose yours'} description={'What Lanzadera, Mission (formerly Demium) and València Innovation Capital offer, with the 2025 sector programmes, and how to choose by stage.'} path={'/en/ecosystem/accelerators/'} lang={'en'} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="orbit" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['/en/ecosystem/startups-valencia/', 'Ecosystem'], ['', 'Accelerators']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>Startup accelerators in Valencia: how to choose yours</h1>

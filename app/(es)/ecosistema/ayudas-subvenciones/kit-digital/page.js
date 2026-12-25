@@ -5,6 +5,7 @@ import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../data/i18n'
 import { pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { HeadArt, BlockArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/ecosistema/ayudas-subvenciones/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
@@ -47,7 +48,7 @@ export default function KitDigital() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Ecosistema'], ['/ecosistema/ayudas-subvenciones/', 'Ayudas'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Kit Digital en Valencia: estado actual e importes por segmento</h1>
+          <div className="head-row"><h1>Kit Digital en Valencia: estado actual e importes por segmento</h1><HeadArt kind="grants" /></div>
           <AnswerBox updated="diciembre de 2026">
             <p>
               El Kit Digital cerró su periodo de solicitudes: a finales de octubre de 2025 terminó el plazo de las dos últimas
@@ -105,6 +106,7 @@ export default function KitDigital() {
               </p>
               <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
             </div>
+            <BlockArt kind="signal" />
           </div>
         </div>
       </section>

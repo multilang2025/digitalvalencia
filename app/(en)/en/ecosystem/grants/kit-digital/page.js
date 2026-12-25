@@ -5,6 +5,7 @@ import { ClipboardCheck } from 'lucide-react'
 import { hreflang } from '../../../../../data/i18n'
 import { pageMeta } from '../../../../../data/seo'
 import PageJsonLd from '../../../../../components/PageJsonLd'
+import { HeadArt, BlockArt } from '../../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/en/ecosystem/grants/kit-digital/', languages: hreflang('/ecosistema/ayudas-subvenciones/kit-digital/') },
@@ -44,7 +45,7 @@ export default function KitDigitalEn() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Ecosystem'], ['/en/ecosystem/grants/', 'Grants'], ['', 'Kit Digital']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Kit Digital: grant amounts by company size and current status</h1>
+          <div className="head-row"><h1>Kit Digital: grant amounts by company size and current status</h1><HeadArt kind="grants" /></div>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
               Kit Digital has stopped taking applications: the period of the last two open calls ended in late October 2025
@@ -102,6 +103,7 @@ export default function KitDigitalEn() {
               </p>
               <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
             </div>
+            <BlockArt kind="signal" />
           </div>
         </div>
       </section>

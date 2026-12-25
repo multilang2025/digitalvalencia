@@ -8,6 +8,9 @@ import { PAIN_EN } from '../data/pain-points-en'
 import Cta from './Cta'
 import ServiceImage from './ServiceImage'
 import PainPoints from './PainPoints'
+
+// Shape drawn under the pain-point heading on wide screens (VoidArt.js); 'signal' when a service is not listed.
+const PAIN_ART = { 'seo-local-valencia': 'map', 'consultoria-marketing-digital-valencia': 'people', 'consultoria-transformacion-digital': 'people', 'redes-sociales-valencia': 'people', 'consultoria-ia-valencia': 'orbit', 'automatizacion-de-procesos': 'orbit', 'seo-para-ia-geo': 'orbit', 'seo-internacional': 'orbit', 'email-marketing-valencia': 'calendar', 'odoo-valencia': 'grants' }
 import PageJsonLd from './PageJsonLd'
 import { SITE, ORG_ID, cardUrl, pageMeta, fromOffer } from '../data/seo'
 import { serviceFacts, tariffOf } from '../data/service-facts'
@@ -119,7 +122,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
         </div>
       </section>
 
-      <PainPoints data={(en ? PAIN_EN : PAIN_ES)[esKey]} />
+      <PainPoints data={(en ? PAIN_EN : PAIN_ES)[esKey]} art={PAIN_ART[esKey]} />
 
       <section className="section section-alt">
         <div className="container">

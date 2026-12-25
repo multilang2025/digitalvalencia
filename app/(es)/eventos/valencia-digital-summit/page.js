@@ -3,6 +3,7 @@ import { hreflang } from '../../../data/i18n'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq } from '../../../components/ui'
 import { SITE, cardUrl, pageMeta } from '../../../data/seo'
 import PageJsonLd from '../../../components/PageJsonLd'
+import { SideArt } from '../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/eventos/valencia-digital-summit/', languages: hreflang('/eventos/valencia-digital-summit/') },
@@ -69,6 +70,7 @@ export default function VDS() {
       <PageJsonLd meta={metadata} />
       <JsonLd data={jsonLd} />
       <div className="container" style={{ maxWidth: 960 }}>
+        <SideArt kind="calendar" col={960} />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/eventos/', 'Eventos'], ['', 'Valencia Digital Summit']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Valencia Digital Summit (VDS) 2027: fechas, sede y cómo asistir</h1>

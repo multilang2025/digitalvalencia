@@ -4,6 +4,7 @@ import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } f
 import GuideImage from '../../../../components/GuideImage'
 import { pageMeta } from '../../../../data/seo'
 import PageJsonLd from '../../../../components/PageJsonLd'
+import { SideArt } from '../../../../components/VoidArt'
 
 export const metadata = pageMeta({
   alternates: { canonical: '/guias/publicidad/google-ads/', languages: hreflang('/guias/publicidad/google-ads/') },
@@ -38,6 +39,7 @@ export default function GoogleAds() {
       <PageJsonLd meta={metadata} />
       <ArticleJsonLd headline={'Google Ads para negocios locales: cómo funciona y por dónde empezar'} description={'Guía práctica de Google Ads: tipos de campaña, segmentación local, pujas y medición para empresas de Valencia.'} path={'/guias/publicidad/google-ads/'} lang={'es'} image="guides/google-ads" />
       <div className="container" style={{ maxWidth: 880 }}>
+        <SideArt kind="signal" />
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['/guias/', 'Guías'], ['', 'Google Ads']]} />
         <article className="section" style={{ paddingTop: 24 }}>
           <h1>Google Ads para negocios locales: cómo funciona y por dónde empezar</h1>
