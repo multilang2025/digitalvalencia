@@ -6,6 +6,10 @@ const nextConfig = {
   trailingSlash: true, // URL plan in docs/02 uses /section/page/
   skipTrailingSlashRedirect: true, // Next's built-in slash redirect is a 308; proxy.js adds the slash with a 301
   images: { loader: 'custom', loaderFile: './app/image-loader.js', deviceSizes: [480, 640, 828, 1080, 1376, 1600], imageSizes: [96, 192] },
+  // Older tools guess this address for the Apple icon: serve app/apple-icon.png there (no redirect, no second copy).
+  async rewrites() {
+    return [{ source: '/apple-touch-icon.png', destination: '/apple-icon.png' }]
+  },
   // Legacy URLs that still have backlinks (Ahrefs, docs/01 + seo/legacy-redirects.csv).
   async redirects() {
     const r = (source, destination) => ({ source, destination, statusCode: 301 }) // HARD RULE: always 301 (never permanent:true = 308)
