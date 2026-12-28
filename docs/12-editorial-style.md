@@ -63,6 +63,8 @@ Two pages must never target the same head term. Current map (change it here firs
 | `/servicios/seo-valencia/` | servicio de SEO en Valencia | Links back to the home with the head term as anchor ("agencia SEO en Valencia"). |
 | `/servicios/seo-tecnico/`, `/seo-para-ia-geo/`, `/seo-internacional/`, `/google-ads-valencia/`, `/analitica-web-valencia/` | their own terms | Do not repeat "agencia SEO" in their H1 or title. |
 | `/servicios/seo-local-valencia/` | seo local valencia | Commercial page. The guide `/guias/seo/seo-local/` keeps the informational term "seo local" and links to it. |
+| `/guias/seo/seo-local/` | seo local | Ranking factors, service and area pages on the website, mentions elsewhere, measuring. Listing set-up is only linked, never repeated. |
+| `/guias/seo/google-business-profile/` | google business profile / ficha de Google | Listing only: verification, name, categories, service area, photos, reviews, performance. Ranking factors are only linked, never repeated. |
 | `/servicios/consultoria-ia-valencia/` | consultoría ia valencia | Not "SEO para IA": that term stays on `/servicios/seo-para-ia-geo/`. |
 | `/servicios/automatizacion-de-procesos/` | automatización de procesos con ia | |
 | `/servicios/desarrollo-software-a-medida-valencia/` | desarrollo de software a medida valencia | |
