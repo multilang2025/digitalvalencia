@@ -5,6 +5,7 @@ export const OWNER = {
   tradeName: 'Digital Valencia',
   nif: 'B40654865',
   address: 'Calle del Doctor Ferran, 13, 46021 Valencia (España)',
+  addressEn: 'Calle del Doctor Ferran, 13, 46021 Valencia, Spain',
   email: 'hello@digitalvalencia.com',
   phone: '+34 962 02 22 22',
   phoneHref: 'tel:+34962022222',

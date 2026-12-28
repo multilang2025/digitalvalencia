@@ -38,8 +38,9 @@ export default function StartupsValencia() {
           <h1>Ecosistema de startups en Valencia: aceleradoras, espacios y eventos</h1>
           <AnswerBox updated="diciembre de 2026">
             <p>
-              Valencia tiene uno de los ecosistemas de startups más activos de España, con aceleradoras privadas, centros
-              públicos de innovación y grandes eventos anuales. Aquí tienes un mapa de los actores principales y cómo
+              La Comunitat Valenciana suma <a href="https://startupvalencia.org/startup-investment-valencia-2026/" rel="noopener" target="_blank">1.852 startups y 23.250 empleos</a>, según
+              el Observatorio Startup 2026. En Valencia encuentras aceleradoras privadas, centros públicos de innovación y
+              eventos anuales. Aquí tienes un mapa de los actores principales y cómo
               acercarte a cada uno.
             </p>
           </AnswerBox>
@@ -60,12 +61,6 @@ export default function StartupsValencia() {
           <h2>Startups en Valencia: preguntas frecuentes</h2>
           <Faq items={FAQ} />
 
-          <div className="card" style={{ marginTop: 32 }}>
-            <p className="small muted" style={{ margin: 0 }}>
-              ¿Llegaste desde un enlace antiguo? Esta página sustituye a la de la jornada «Marketing digital en realidad virtual
-              y startups» que se publicó en este dominio.
-            </p>
-          </div>
         </div>
       </div>
 

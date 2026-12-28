@@ -100,14 +100,14 @@ export const tariffOf = (esSlug) => TARIFF[esSlug] || null
 
 const UI = {
   es: {
-    title: 'datos clave', what: 'Qué es', price: 'Precio', area: 'Zona', languages: 'Idiomas', lead: 'Dirección', terms: 'Condiciones',
+    title: 'precio, zona y condiciones', what: 'Qué es', price: 'Precio', area: 'Zona', languages: 'Idiomas', lead: 'Dirección', terms: 'Condiciones',
     month: (n) => `Desde ${eur(n)} al mes, según el alcance`, once: (n) => `Desde ${eur(n)} (sin IVA), según el alcance`,
     quote: 'Presupuesto por escrito después de una auditoría gratuita de 20 minutos',
     areaText: 'Valencia y su área metropolitana; a distancia, el resto de España y Europa', languagesText: 'Español, inglés, francés y neerlandés',
     termsText: 'Alcance por escrito y sin permanencia', updated: 'Actualizado: diciembre de 2026',
   },
   en: {
-    title: 'key facts', what: 'What it is', price: 'Price', area: 'Area', languages: 'Languages', lead: 'Led by', terms: 'Terms',
+    title: 'price, area and terms', what: 'What it is', price: 'Price', area: 'Area', languages: 'Languages', lead: 'Led by', terms: 'Terms',
     month: (n) => `From ${eurEn(n)} a month, depending on scope`, once: (n) => `From ${eurEn(n)} (excluding VAT), depending on scope`,
     quote: 'Written quote after a free 20-minute audit',
     areaText: 'Valencia and its metropolitan area; remotely, the rest of Spain and Europe', languagesText: 'Spanish, English, French and Dutch',

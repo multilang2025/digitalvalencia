@@ -8,7 +8,7 @@ import { SEO_FROM, DEV_FROM, eur } from './pricing'
 export const CASES = [
   {
     name: 'Bufete de abogados de Valencia',
-    text: 'Web en cuatro idiomas con campañas de búsqueda separadas por idioma y SEO por mercado. Recibe consultas regulares desde búsquedas comerciales y aparece citado en AI Overviews, AI Mode y Perplexity.',
+    text: 'Web en cuatro idiomas con campañas de búsqueda separadas por idioma y SEO por mercado.',
   },
   {
     name: 'Inmobiliaria en República Dominicana',
@@ -16,11 +16,11 @@ export const CASES = [
   },
   {
     name: 'BeTranslated',
-    text: 'Diez dominios por país con posicionamientos orgánicos consistentes en varios mercados europeos.',
+    text: 'Proyecto propio: agencia de traducción con nueve dominios, cada uno orientado a su mercado.',
   },
   {
     name: 'ValenciaMove',
-    text: 'Web de relocation para quienes se mudan a Valencia, en cinco idiomas.',
+    text: 'Proyecto propio: web para quienes se mudan a Valencia, en más de 20 idiomas.',
   },
 ]
 
@@ -68,7 +68,7 @@ export const SERVICES = [
       ['¿Cuánto cuesta el posicionamiento SEO en Valencia?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])} según las páginas, los mercados y el trabajo técnico, con el detalle en [las tarifas](/precios/precio-pagina-web-valencia/). El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
       ['¿El servicio de SEO tiene permanencia?', 'No. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
       ['¿En qué se diferencia el SEO local del SEO general?', 'El SEO local trabaja la [ficha de Google Business Profile](/guias/seo/google-business-profile/), las reseñas, las citaciones locales y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti.'],
-      ['¿Trabajáis también la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/).'],
+      ['¿El servicio de SEO incluye la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/).'],
     ],
     ctaService: 'seo',
     ctaLabel: 'Auditoría SEO gratis',
@@ -115,12 +115,12 @@ export const SERVICES = [
     mainKeyword: 'posicionamiento en chatgpt',
     title: 'SEO para IA (GEO): aparece en ChatGPT y Google AI',
     description:
-      'Posicionamiento en ChatGPT, Perplexity y Google AI Overviews: auditoría GEO gratuita, páginas reescritas para ser citadas y seguimiento mensual de citas.',
+      'Posicionamiento en ChatGPT, Perplexity y Google AI Overviews: revisión inicial gratuita, páginas reescritas para ser citadas y seguimiento mensual de citas.',
     h1: 'SEO para IA (GEO): que ChatGPT, Perplexity y Google te citen',
     card: '¿Tus clientes preguntan a la IA y no te nombra? Páginas pensadas para que ChatGPT, Perplexity y los AI Overviews te citen.',
     answer: [
       '¿Tus clientes preguntan a ChatGPT o a Google AI y no te nombran? El SEO para IA, o GEO (optimización para motores generativos), prepara tus páginas para que ChatGPT, Perplexity y los AI Overviews de Google te nombren cuando alguien pregunta por lo que vendes, sin perder tus posiciones en Google.',
-      'Empiezas con una auditoría GEO gratuita: qué preguntas de tus clientes responden hoy las IA, qué fuentes citan y dónde podrían incluirse tus páginas.',
+      'Empiezas con una revisión gratuita de 20 minutos: ves si las IA te nombran hoy en algunas preguntas clave de tus clientes. La auditoría GEO completa, con las fuentes que citan y las páginas que conviene preparar, forma parte del servicio.',
     ],
     forWho:
       'Empresas que quieren ser nombradas en las respuestas de IA en el idioma de sus clientes: servicios profesionales, inmobiliarias, comercio y empresas B2B.',
@@ -145,7 +145,7 @@ export const SERVICES = [
       ['¿En qué idiomas se hace el SEO para IA?', 'Español, inglés, francés y neerlandés en casa. Alemán, italiano, portugués y otros con redactores nativos de la red BeTranslated.'],
     ],
     ctaService: 'seo',
-    ctaLabel: 'Auditoría GEO gratis',
+    ctaLabel: 'Revisión GEO gratis',
   },
   {
     slug: 'seo-internacional',
@@ -195,11 +195,11 @@ export const SERVICES = [
     h1: 'Agencia SEM y Google Ads en Valencia',
     card: '¿Pagas por clics sin saber qué campaña trae consultas reales? Seguimiento hasta la consulta cualificada y coste por consulta cada mes.',
     answer: [
-      '¿Inviertes en anuncios sin saber cuánto te cuesta cada consulta? Tu publicidad de búsqueda en Google Ads, Microsoft Advertising, Meta y LinkedIn se gestiona con seguimiento hasta la consulta cualificada, para que sepas cuánto te cuesta cada una.',
+      '¿Inviertes en anuncios sin saber cuánto te cuesta cada consulta? Tus campañas de búsqueda en Google y Microsoft, y las de redes en Meta y LinkedIn, se gestionan con seguimiento hasta la consulta cualificada, para que sepas cuánto te cuesta cada una.',
       'La inversión publicitaria se paga directamente a Google, Microsoft o Meta; la gestión es una tarifa aparte.',
     ],
     forWho:
-      'Empresas B2B y B2C que quieren captar clientes con anuncios de búsqueda, en un idioma o en varios, y saber qué campaña trae consultas reales.',
+      'Empresas B2B y B2C que quieren captar clientes con anuncios en buscadores y redes, en un idioma o en varios, y saber qué campaña trae consultas reales.',
     includes: [
       ['Cuentas y campañas', 'Una cuenta o campaña por mercado e idioma, cada una con su presupuesto y sus pujas.'],
       ['Anuncios nativos', 'Palabras clave, titulares y [páginas de destino](/servicios/generacion-leads-valencia/) escritos de forma nativa en cada idioma.'],
@@ -296,7 +296,7 @@ export const SERVICES = [
       ['¿La IA sustituye a quien traduce o redacta?', 'No hace falta elegir. La máquina puede preparar el primer borrador y una persona que lee el idioma comprueba que sea exacto antes de publicarlo.'],
       ['¿Es solo para empresas de Valencia?', 'No. Sirve a empresas de Valencia, del resto de España y de otros países de Europa, en cada idioma en que vendan.'],
       ['¿Cuánto cuesta la consultoría de IA?', 'Cada tarifa se fija por escrito después de la auditoría gratuita. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
-      ['¿También trabajáis para que ChatGPT me cite?', 'Sí, y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/), que se contrata aparte o junto a la consultoría.'],
+      ['¿La consultoría sirve también para que ChatGPT me cite?', 'Sí, y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/), que se contrata aparte o junto a la consultoría.'],
     ],
     ctaService: 'ia',
     ctaLabel: 'Auditoría de IA gratis',
@@ -371,7 +371,7 @@ export const SERVICES = [
       'Una sesión de traspaso con tu equipo',
     ],
     faq: [
-      ['¿Qué es el desarrollo de software asistido por IA?', 'Los ingenieros dirigen herramientas de IA que generan el código y después lo revisan, prueban y refuerzan. Acelera la construcción y mantiene a una persona responsable de la arquitectura, la seguridad y la calidad.'],
+      ['¿Qué es el desarrollo de software asistido por IA?', 'Es una forma de programar en la que una persona dirige herramientas de IA que generan el código y después lo revisa, prueba y refuerza. Acelera la construcción y mantiene a esa persona responsable de la arquitectura, la seguridad y la calidad.'],
       ['¿Cuánto tarda un proyecto de software a medida?', 'Depende de la herramienta. El ritmo se acuerda contigo sin prisas, junto con el alcance, y puedes empezar por una versión pequeña.'],
       ['¿Cuánto cuesta un software a medida?', `Una aplicación web a medida cuesta desde ${eur(DEV_FROM[1].from)} y una plataforma multilingüe desde ${eur(DEV_FROM[2].from)}, sin IVA. No se cobra por horas: el alcance y el presupuesto se acuerdan antes de empezar y, si el alcance cambia, el cambio se presupuesta por escrito antes de generar ningún coste extra.`],
       ['¿De quién es el código de un software a medida?', 'Tuyo, del todo: recibes el código fuente completo, el repositorio, la configuración de despliegue y la documentación, sin licencias ni cuotas por usuario.'],
@@ -573,7 +573,7 @@ export const SERVICES = [
         "La edición Community es de código abierto y sin licencia. La edición Enterprise se paga por usuario a Odoo. Alojamiento, configuración y mantenimiento son costes aparte en ambos casos."
       ],
       [
-        "¿Podéis mantener un Odoo que ya está instalado?",
+        "¿Se puede contratar el mantenimiento de un Odoo ya instalado?",
         "Sí. Primero se revisan la versión, los módulos, las personalizaciones y las copias de seguridad, y recibes por escrito qué conviene corregir."
       ],
       [
@@ -660,7 +660,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta una consultoría de marketing?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende de cuántos canales se revisan, de los datos que ya tienes y de si quieres solo el plan o también la ejecución. Recibes la cifra por escrito antes de empezar."
       ],
       [
         "¿Sirve una consultoría de marketing si ya tengo una agencia?",
@@ -731,7 +731,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta digitalizar una pyme?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende de cuántos procesos se cambian, de los programas que hay que conectar y de los datos que hay que migrar. Recibes la cifra por escrito antes de empezar."
       ],
       [
         "¿Tengo que cambiar todos mis programas?",
@@ -821,7 +821,7 @@ export const SERVICES = [
       ],
       [
         "¿La cuenta de anuncios queda a mi nombre?",
-        "Es lo recomendable, porque así conservas el historial y el control. La titularidad y los accesos se fijan al inicio."
+        "Sí, así conservas el historial y el control. Los accesos se fijan al inicio."
       ],
       [
         "¿Cuándo se ven resultados con la publicidad online?",
@@ -872,7 +872,7 @@ export const SERVICES = [
     "faq": [
       [
         "¿Cuánto cuesta una tienda online?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende del número de productos, los métodos de pago y envío, los idiomas y la conexión con tu programa de gestión. Recibes la cifra por escrito antes de empezar."
       ],
       [
         "¿Podré gestionar yo los productos de la tienda online?",
@@ -958,7 +958,7 @@ export const SERVICES = [
     "faq": [
       [
         "¿Qué hace un community manager para una empresa de Valencia?",
-        "Prepara el plan de contenidos, publica en tus perfiles, responde a los mensajes y te entrega un informe mensual con lo que funcionó. Tú apruebas las publicaciones antes de que salgan y decides qué redes se llevan."
+        "Prepara el plan de contenidos, publica en tus perfiles, acuerda contigo cómo se responde a comentarios y mensajes y te entrega un informe mensual con lo que funcionó. Tú apruebas las publicaciones antes de que salgan y decides qué redes se llevan."
       ],
       [
         "¿En qué redes sociales conviene que esté mi empresa?",
@@ -966,7 +966,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta un community manager?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende de cuántas redes se llevan, cuántas publicaciones salen al mes y si hay que producir fotos o vídeo. Recibes la cifra por escrito antes de empezar."
       ],
       [
         "¿Puedo aprobar las publicaciones antes de que salgan?",
@@ -1033,7 +1033,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta un servicio de generación de leads?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende de los canales, las páginas de destino necesarias y la conexión con tu CRM. La inversión en anuncios se paga aparte. Recibes la cifra por escrito antes de empezar."
       ]
     ],
     "ctaService": "otro",
@@ -1088,7 +1088,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta un proyecto de branding?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende de si partes de cero o de una marca existente, de las piezas que necesitas y de los idiomas. Recibes la cifra por escrito antes de empezar."
       ],
       [
         "¿Qué necesito aportar a un proyecto de branding?",
@@ -1182,7 +1182,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta el marketing de contenidos?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende de cuántos textos se publican, de su extensión, de los idiomas y de la investigación que pide cada tema. Recibes la cifra por escrito antes de empezar."
       ]
     ],
     "ctaService": "otro",
@@ -1241,7 +1241,7 @@ export const SERVICES = [
       ],
       [
         "¿Cuánto cuesta el email marketing?",
-        "Depende del alcance. Recibes una cifra por escrito antes de empezar, con lo que incluye y lo que queda fuera."
+        "Depende del tamaño de tu lista, los envíos al mes y las automatizaciones. La cuota de la herramienta va aparte. Recibes la cifra por escrito antes de empezar."
       ]
     ],
     "ctaService": "otro",

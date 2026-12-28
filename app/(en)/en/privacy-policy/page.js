@@ -25,7 +25,7 @@ export default function PrivacyPolicy() {
           <h2>Data controller</h2>
           <p>
             The controller of the personal data processed on digitalvalencia.com is {OWNER.name} (tax ID {OWNER.nif}),
-            {' '}{OWNER.address}, which operates this website under the trade name {OWNER.tradeName}. For any question about your
+            {' '}{OWNER.addressEn}, which operates this website under the trade name {OWNER.tradeName}. For any question about your
             data, write to <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a> or call <a href={OWNER.phoneHref}>{OWNER.phone}</a>.
           </p>
 

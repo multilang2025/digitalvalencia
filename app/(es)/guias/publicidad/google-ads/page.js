@@ -30,7 +30,7 @@ const FAQ = [
   ['¿Google Ads y Google AdWords son lo mismo?', 'Sí. Google cambió el nombre de AdWords a Google Ads en 2018. Las guías antiguas que hablan de AdWords se refieren a la misma plataforma, aunque muchas funciones han cambiado.'],
   ['¿Cuánto hay que invertir?', 'No hay mínimo. Pagas por clic y el coste depende de la competencia de cada palabra clave en tu sector y zona. Estimarlo con el Planificador de palabras clave es el primer paso.'],
   ['¿Qué es el nivel de calidad?', 'Una puntuación de 1 a 10 que estima la relevancia de anuncio, palabra clave y página de destino. A mejor calidad, menor coste por clic para la misma posición.'],
-  ['¿Lo gestiono yo o una agencia?', 'Una cuenta pequeña se puede gestionar con formación básica. Si el gasto crece o hay varias campañas, una agencia especializada suele recuperar su coste mejorando la rentabilidad.'],
+  ['¿Lo gestiono yo o una agencia?', 'Una cuenta pequeña se puede gestionar con formación básica. Si el gasto crece o hay varias campañas, compara la tarifa de una agencia con lo que ahorrarías en clics sin valor y con las consultas extra que necesitas para cubrirla.'],
 ]
 
 export default function GoogleAds() {
@@ -79,12 +79,6 @@ export default function GoogleAds() {
             <Link href="/presupuesto/" className="btn btn-outline">Pedir presupuesto</Link>
           </div>
 
-          <div className="card" style={{ marginTop: 32 }}>
-            <p className="small muted" style={{ margin: 0 }}>
-              ¿Llegaste desde un enlace antiguo? Esta guía sustituye a la página de la jornada «Novedades en Google AdWords»
-              que se publicó en este dominio. Las próximas jornadas están en <Link href="/eventos/">eventos</Link>.
-            </p>
-          </div>
           <div style={{ marginTop: 32 }}><AuthorBox /></div>
                   <RelatedLinks
             title='Sigue leyendo'

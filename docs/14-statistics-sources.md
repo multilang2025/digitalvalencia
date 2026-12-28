@@ -116,3 +116,9 @@ Figures read:
 Arcom AI audience barometer, Afnic, Team France Export, OpenAI/NBER usage paper, Semrush AI Overviews study, Similarweb, Think with Google,
 Fundación Telefónica (no 2026 edition), GEM Comunitat Valenciana (official PDF not found), Visit València dashboard, Aena, Startup Genome:
 not reachable, gated, or no figure could be read on the publisher's own page.
+
+## Sources read on 2026-12-28 (claims corrected after the editorial audit)
+- Kit Digital II: Red.es, expression of interest A038/26-IA (PDF signed 10 December 2026): planned initial funding 200 million euros, answers until 1 February 2027, 11:00. It is a consultation, not a call: sede.red.gob.es (PDF linked in the Kit Digital page).
+- Startups: 1,852 startups (+15.45%) and 23,250 jobs in the Valencian Community, Startup Observatory 2026: startupvalencia.org/startup-investment-valencia-2026/.
+- IVACE Digitaliza-CV results (7.1 million euros, 231 projects, 447 applications): elperiodic.com, 4 December 2026. The official Generalitat release was not found; replace the link when it is.
+- Google local ranking: the help page uses "popularity" / "popularidad" in the summary and "Prominence" / "Prominencia" as the factor's heading. The site's term is correct.

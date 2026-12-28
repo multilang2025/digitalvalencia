@@ -21,7 +21,7 @@ import { ClipboardCheck } from 'lucide-react'
 // includes / how / get / faq follow the service name ("SEO local: qué incluye"), so each H2 makes sense on its own to readers and AI assistants.
 const UI = {
   es: {
-    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'qué incluye', how: 'cómo es el proceso',
+    home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'qué incluye el servicio', how: 'cómo es el proceso',
     get: 'qué recibes', cases: 'casos reales', faq: 'preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
     who: <>Dirige cada proyecto <Link href="/sobre-nosotros/">Mike Bastin</Link>, fundador de{' '}<a href="https://betranslated.es/" target="_blank" rel="noopener">BeTranslated</a>, con más de dos décadas en búsqueda multilingüe. Más información en{' '}<a href="https://mikebastin.com/" target="_blank" rel="noopener">mikebastin.com</a>.</>,
@@ -30,7 +30,7 @@ const UI = {
     more: 'Para saber más', pricingLabel: 'Precios de SEO y de páginas web', pricingDesc: 'SEO mensual desde 300 € y desarrollo a medida desde 1.500 €.', guidesLabel: 'Guías de marketing digital',
   },
   en: {
-    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what is included', how: 'how the process works',
+    home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what the service includes', how: 'how the process works',
     get: 'what you get', cases: 'real cases', faq: 'frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
     who: <>Every project is led by <Link href="/en/about/">Mike Bastin</Link>, founder of{' '}<a href="https://betranslated.es/" target="_blank" rel="noopener">BeTranslated</a>, with more than two decades in multilingual search. More at{' '}<a href="https://mikebastin.com/" target="_blank" rel="noopener">mikebastin.com</a>.</>,

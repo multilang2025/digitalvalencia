@@ -34,7 +34,7 @@ const FAQ = [
   ['Is Kit Digital still open?', 'No. The application period of the last two open calls ended in late October 2025, which closed the programme to new applications. Companies that already hold a voucher follow the conditions in their grant resolution on acelerapyme.gob.es.'],
   ['How much did Kit Digital give?', 'A digital voucher of between €3,000 and €29,000, depending on the number of employees. The table on this page lists the amount for each segment.'],
   ['Which solutions did it cover?', 'Among others: website and basic internet presence, e-commerce and social media management.'],
-  ['Will there be a similar grant?', 'There is no confirmed equivalent call that we can cite. Check acelerapyme.gob.es and the Red.es electronic office, and we will update this guide if a new one appears.'],
+  ['Will there be a similar grant?', 'Yes, one is in preparation. Red.es has announced [Kit Digital II, with planned initial funding of €200 million](https://sede.red.gob.es/RestExterno/rest/documentoservice/obtenerBinarioDocumento/MTk3OTA3MQ==), and is collecting proposals on its solutions until 1 February 2027. That document is a consultation: the call and its dates will be published separately on the Red.es electronic office.'],
 ]
 
 export default function KitDigitalEn() {

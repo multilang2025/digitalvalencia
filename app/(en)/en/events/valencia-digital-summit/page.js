@@ -76,7 +76,7 @@ export default function VDSEn() {
           <h1>Valencia Digital Summit (VDS) 2027: dates, venue and how to attend</h1>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
-              Valencia Digital Summit (VDS) is Valencia's big international technology event: it brings together startups,
+              Valencia Digital Summit (VDS) is the <a href="https://vds.tech/organizer/" rel="noopener" target="_blank">international tech event organised by Startup Valencia</a>: it brings together startups,
               corporates and investors from Europe, Latin America and the United States. The 2027 edition, the 10th
               anniversary, will be on 20 and 21 October at the City of Arts and Sciences.
             </p>

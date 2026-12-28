@@ -81,7 +81,7 @@ export const PAIN_EN = {
       [
         'Everyone talks about this and it is hard to tell what is hype',
         'There are many promises around AI and little data. It is worth being plain: nobody can guarantee a place in a particular answer, and answers change from one day to the next.',
-        'What you can have is steady measurement. You choose the questions that matter to your business, check every month who gets cited and relate it to the enquiries you receive. The [free GEO audit](/en/quote/?service=seo) gives you the first snapshot, and if your site needs groundwork first, you will know from the start.',
+        'What you can have is steady measurement. You choose the questions that matter to your business, check every month who gets cited and relate it to the enquiries you receive. The [free GEO review](/en/quote/?service=seo) gives you the first snapshot, and if your site needs groundwork first, you will know from the start.',
       ],
     ],
   },

@@ -2,7 +2,7 @@
 export const SERVICE_GROUPS = [
   {
     key: 'seo',
-    title: { es: 'SEO', en: 'SEO' },
+    title: { es: 'Visibilidad en buscadores e IA', en: 'Search and AI visibility' },
     slugs: ['seo-valencia', 'seo-local-valencia', 'seo-tecnico', 'seo-para-ia-geo', 'seo-internacional'],
   },
   {

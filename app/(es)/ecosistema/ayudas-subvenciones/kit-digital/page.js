@@ -37,7 +37,7 @@ const FAQ = [
   ['¿Necesito un agente digitalizador en Valencia?', 'Solo si ya tienes un bono concedido: en ese caso debe ser un agente adherido, y el catálogo oficial está en acelerapyme.gob.es. Para un proyecto nuevo, sin bono, puedes trabajar con cualquier proveedor.'],
   ['¿Cuánto daba el Kit Digital?', 'Entre 3.000 € y 29.000 € de bono digital, según el número de empleados de la empresa. La tabla de esta página recoge el importe de cada segmento.'],
   ['¿Qué soluciones cubría?', 'Entre otras: sitio web y presencia básica en internet, comercio electrónico y gestión de redes sociales.'],
-  ['¿Habrá una ayuda parecida?', 'No hay una convocatoria equivalente confirmada que podamos citar. Consulta acelerapyme.gob.es y la sede de Red.es, y si aparece una nueva, actualizaremos esta guía.'],
+  ['¿Habrá una ayuda parecida?', 'Sí, está en preparación. Red.es ha anunciado el [Kit Digital II, con una dotación inicial prevista de 200 millones de euros](https://sede.red.gob.es/RestExterno/rest/documentoservice/obtenerBinarioDocumento/MTk3OTA3MQ==), y recoge propuestas sobre sus soluciones hasta el 1 de febrero de 2027. Ese documento es una consulta: la convocatoria y sus plazos se publicarán aparte, en la sede de Red.es.'],
 ]
 
 export default function KitDigital() {

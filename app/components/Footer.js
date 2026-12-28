@@ -154,7 +154,7 @@ export default function Footer() {
           <span>
             © <FooterYear /> {OWNER.tradeName} · {t.trade} {OWNER.name} · CIF {OWNER.nif}
             <br />
-            {OWNER.address}
+            {lang === 'en' ? OWNER.addressEn : OWNER.address}
           </span>
           <span className="row footer-legal">
             <Link href={t.legal[0]}>{t.legal[1]}</Link>

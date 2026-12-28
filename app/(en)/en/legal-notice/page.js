@@ -31,7 +31,7 @@ export default function LegalNotice() {
           <ul>
             <li><strong>Owner:</strong> {OWNER.name} (trade name: {OWNER.tradeName})</li>
             <li><strong>Tax ID (CIF):</strong> {OWNER.nif}</li>
-            <li><strong>Registered address:</strong> {OWNER.address}</li>
+            <li><strong>Registered address:</strong> {OWNER.addressEn}</li>
             <li><strong>Email:</strong> <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a></li>
             <li><strong>Phone:</strong> <a href={OWNER.phoneHref}>{OWNER.phone}</a></li>
           </ul>

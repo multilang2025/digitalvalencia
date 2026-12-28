@@ -6,7 +6,7 @@ import { SEO_FROM, DEV_FROM, eurEn } from './pricing'
 export const CASES_EN = [
   {
     name: 'Law firm in Valencia',
-    text: 'Four-language website with separate search campaigns per language and SEO per market. It receives regular enquiries from commercial searches and is cited in AI Overviews, AI Mode and Perplexity.',
+    text: 'Four-language website with separate search campaigns per language and SEO per market.',
   },
   {
     name: 'Real estate agency in the Dominican Republic',
@@ -14,11 +14,11 @@ export const CASES_EN = [
   },
   {
     name: 'BeTranslated',
-    text: 'Ten country domains with consistent organic rankings across several European markets.',
+    text: 'Own project: a translation agency with nine domains, each aimed at its own market.',
   },
   {
     name: 'ValenciaMove',
-    text: 'Relocation website for people moving to Valencia, in five languages.',
+    text: 'Own project: a website for people moving to Valencia, in more than 20 languages.',
   },
 ]
 
@@ -111,12 +111,12 @@ export const SERVICES_EN = [
     short: 'SEO for AI (GEO)',
     title: 'SEO for AI (GEO): get cited in ChatGPT and Google AI',
     description:
-      'Rank in ChatGPT, Perplexity and Google AI Overviews: free GEO audit, pages rewritten to be cited and monthly citation tracking.',
+      'Rank in ChatGPT, Perplexity and Google AI Overviews: free first review, pages rewritten to be cited and monthly citation tracking.',
     h1: 'SEO for AI (GEO): get cited by ChatGPT, Perplexity and Google',
     card: 'Do your customers ask AI and it does not name you? Pages built so ChatGPT, Perplexity and AI Overviews cite you.',
     answer: [
       'Do your customers ask ChatGPT or Google AI and not get your name? SEO for AI, or GEO (generative engine optimisation), prepares your pages so ChatGPT, Perplexity and Google’s AI Overviews name you when someone asks about what you sell, without losing your Google rankings.',
-      'You start with a free GEO audit: which of your customers’ questions AI answers today, which sources it cites and where your pages could be included.',
+      'You start with a free 20-minute review: you see whether AI names you today for a few of your customers’ key questions. The full GEO audit, with the sources AI cites and the pages worth preparing, is part of the service.',
     ],
     forWho:
       'Companies that want to be named in AI answers in their customers’ language: professional services, real estate, retail and B2B.',
@@ -141,7 +141,7 @@ export const SERVICES_EN = [
       ['Which languages is SEO for AI available in?', 'Spanish, English, French and Dutch in-house. German, Italian, Portuguese and others with native writers from the BeTranslated network.'],
     ],
     ctaService: 'seo',
-    ctaLabel: 'Book the free GEO audit',
+    ctaLabel: 'Book the free GEO review',
   },
   {
     slug: 'international-seo',
@@ -192,11 +192,11 @@ export const SERVICES_EN = [
     h1: 'SEM and Google Ads agency in Valencia',
     card: 'Paying for clicks without knowing which campaign brings real enquiries? Tracking through to the qualified enquiry, with cost per enquiry every month.',
     answer: [
-      'Spending on ads without knowing what each enquiry costs? Your search advertising on Google Ads, Microsoft Advertising, Meta and LinkedIn is managed with tracking through to the qualified enquiry, so you know what each one costs.',
+      'Spending on ads without knowing what each enquiry costs? Your search campaigns on Google and Microsoft, and your social campaigns on Meta and LinkedIn, are managed with tracking through to the qualified enquiry, so you know what each one costs.',
       'Ad spend is paid directly to Google, Microsoft or Meta; management is a separate fee.',
     ],
     forWho:
-      'B2B and B2C companies that want to win customers with search ads, in one language or several, and know which campaign brings real enquiries.',
+      'B2B and B2C companies that want to win customers with search and social ads, in one language or several, and know which campaign brings real enquiries.',
     includes: [
       ['Accounts and campaigns', 'One account or campaign per market and language, each with its own budget and bids.'],
       ['Native ads', 'Keywords, headlines and [landing pages](/en/services/lead-generation-valencia/) written natively in each language.'],
@@ -369,7 +369,7 @@ export const SERVICES_EN = [
       'A handover session with your team',
     ],
     faq: [
-      ['What is AI-assisted software development?', 'Engineers direct AI tools that generate the code, then review, test and harden it. It speeds up the build and keeps a person accountable for architecture, security and quality.'],
+      ['What is AI-assisted software development?', 'It is a way of building software in which a person directs AI tools that generate the code, then reviews, tests and hardens it. It speeds up the build and keeps that person accountable for architecture, security and quality.'],
       ['How long does a custom software project take?', 'It depends on the tool. The pace is agreed with you without rush, together with the scope, and you can start with a small first version.'],
       ['How much does custom software cost?', `A custom web app costs from ${eurEn(DEV_FROM[1].from)} and a multilingual platform from ${eurEn(DEV_FROM[2].from)}, excluding VAT. It is not charged by the hour: scope and budget are agreed before you start and, if the scope changes, the change is quoted in writing before any extra cost is generated.`],
       ['Who owns the code of a custom software project?', 'You do, fully: you receive the complete source code, the repository, the deployment configuration and the documentation, with no licences or per-user fees.'],
@@ -639,7 +639,7 @@ export const SERVICES_EN = [
     ],
     faq: [
       ['Where does a digital transformation start?', 'With your processes, before any software. You note which tasks are repeated and where information gets lost, and choose a first improvement that is small and easy to check.'],
-      ['How much does it cost to digitalise a small business?', 'It depends on the scope. You get a figure in writing before work starts, with what it includes and what is left out.'],
+      ['How much does it cost to digitalise a small business?', 'It depends on how many processes change, which programs have to be connected and how much data has to be moved. You get the figure in writing before you start.'],
       ['Do I have to replace all the software I use?', 'Not necessarily. Often it is enough to connect what you already use. The roadmap shows what is worth keeping and what to replace.'],
       ['Are there grants to digitalise a company in Valencia?', 'It depends on the calls open at the time, as grants change with each one. The grants guide on this website lists the ones that have been reviewed and their current status.'],
     ],
@@ -681,7 +681,7 @@ export const SERVICES_EN = [
     ],
     "faq": [
       ["Which social networks should my company be on?", "The ones your customer uses. It is better to look after one or two than to open profiles that stay empty."],
-      ["How much does a community manager cost?", "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."],
+      ["How much does a community manager cost?", "It depends on how many networks are managed, how many posts go out each month and whether photos or video have to be produced. You get the figure in writing before you start."],
       ["Do I approve the posts before they go out?", "Yes. You receive the calendar and the pieces in advance so you can review them."],
       ["Does social media management include advertising?", "No. This service covers content and profile management; paid ads have their own [online advertising](/en/services/online-advertising-valencia/) service."]
     ],
@@ -733,7 +733,7 @@ export const SERVICES_EN = [
       ],
       [
         "How much does marketing consulting cost?",
-        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+        "It depends on how many channels are reviewed, the data you already have and whether you want the plan only or the execution too. You get the figure in writing before you start."
       ],
       [
         "Is marketing consulting useful if I already have an agency?",
@@ -847,7 +847,7 @@ export const SERVICES_EN = [
     "faq": [
       [
         "How much does an online shop cost?",
-        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+        "It depends on the number of products, payment and shipping methods, languages and the connection to your management software. You get the figure in writing before you start."
       ],
       [
         "Will I be able to manage the shop’s products myself?",
@@ -945,7 +945,7 @@ export const SERVICES_EN = [
       ],
       [
         "How much does a lead generation service cost?",
-        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+        "It depends on the channels, the landing pages you need and the connection to your CRM. Ad spend is paid separately. You get the figure in writing before you start."
       ]
     ],
     "ctaService": "otro",
@@ -1000,7 +1000,7 @@ export const SERVICES_EN = [
       ],
       [
         "How much does a branding project cost?",
-        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+        "It depends on whether you start from scratch or from an existing brand, the pieces you need and the languages. You get the figure in writing before you start."
       ],
       [
         "What do I need to bring to a branding project?",
@@ -1090,7 +1090,7 @@ export const SERVICES_EN = [
       ],
       [
         "How much does content marketing cost?",
-        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+        "It depends on how many texts are published, their length, the languages and the research each topic needs. You get the figure in writing before you start."
       ]
     ],
     "ctaService": "otro",
@@ -1149,7 +1149,7 @@ export const SERVICES_EN = [
       ],
       [
         "How much does email marketing cost?",
-        "It depends on the scope. You get a figure in writing before you start, with what is included and what is left out."
+        "It depends on the size of your list, the emails sent each month and the automations. The tool subscription is separate. You get the figure in writing before you start."
       ]
     ],
     "ctaService": "otro",

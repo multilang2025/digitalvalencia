@@ -28,11 +28,11 @@ const DETAILS = [
 ]
 
 const FAQ = [
-  ['¿Hay ahora mismo una ayuda abierta para digitalizar mi pyme?', 'No hay una convocatoria abierta confirmada que podamos citar. El Kit Digital está cerrado y el plazo de IVACE Digitaliza-CV terminó el 3 de marzo de 2026. Consulta ivace.es, que publica cada nueva línea.'],
+  ['¿Hay ahora mismo una ayuda abierta para digitalizar mi pyme?', 'En diciembre de 2026, ni el Kit Digital ni IVACE Digitaliza-CV admiten solicitudes. Red.es prepara un [Kit Digital II con 200 millones de euros previstos](https://sede.red.gob.es/RestExterno/rest/documentoservice/obtenerBinarioDocumento/MTk3OTA3MQ==), todavía sin convocatoria. Las nuevas líneas del IVACE se publican en ivace.es.'],
   ['¿Dónde se solicitan las ayudas a la digitalización en Valencia?', 'En la sede electrónica de la administración que convoca: el IVACE para las líneas de la Comunitat Valenciana y Red.es para las estatales. Las condiciones y los plazos están en las bases de cada convocatoria.'],
   ['¿Una agencia puede tramitar mi ayuda?', 'Puede acompañarte con la parte digital del proyecto. La solicitud la firma tu empresa con certificado digital en la sede electrónica de la administración convocante.'],
   ['¿Mi proyecto de SEO o de web encaja en IVACE Digitaliza-CV?', 'La línea se dirige a inversiones de digitalización industrial. Compara tu proyecto con las bases de la convocatoria antes de contar con la ayuda, y consulta al IVACE si tienes dudas.'],
-  ['¿Cuántos proyectos financió la última convocatoria?', 'El Ivace+i informó de 7,1 millones de euros concedidos a 231 proyectos de digitalización de pymes, según la Generalitat (4 de diciembre de 2026).'],
+  ['¿Cuántos proyectos financió la última convocatoria?', 'El Ivace+i concedió [7,1 millones de euros a 231 proyectos de digitalización de pymes](https://www.elperiodic.com/ivacei-concede-millones-euros-para-impulsar-digitalizacion-pymes-valencianas_1105975), entre 447 solicitudes, según la información publicada por elperiodic.com el 4 de diciembre de 2026.'],
 ]
 
 export default function Ayudas() {
@@ -47,7 +47,7 @@ export default function Ayudas() {
           <h1>Ayudas para digitalizar tu pyme en Valencia: estado actual</h1>
           <AnswerBox updated="diciembre de 2026">
             <p>
-              Ahora mismo no hay una ayuda abierta confirmada: el <Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital</Link> cerró en octubre de 2025 y
+              En diciembre de 2026 las dos ayudas principales están cerradas: el <Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital</Link> cerró en octubre de 2025 y
               la última convocatoria de <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> estuvo abierta del 15 de enero al 3 de marzo de 2026.
               Si tu empresa es industrial o de servicios industriales, prepara el proyecto ahora y revisa ivace.es para actuar en cuanto se publique la siguiente.
             </p>

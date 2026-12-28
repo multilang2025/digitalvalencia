@@ -31,7 +31,7 @@ const FAQ = [
   ['Are Google Ads and Google AdWords the same thing?', 'Yes. Google renamed AdWords to Google Ads in 2018. Old guides about AdWords describe the same platform, although many features have changed.'],
   ['How much should I invest?', 'There is no minimum. You pay per click and the cost depends on the competition for each keyword in your sector and area. Estimating it with Keyword Planner is the first step.'],
   ['What is Quality Score?', 'A score from 1 to 10 that estimates the relevance of the ad, the keyword and the landing page. The better the quality, the lower the cost per click for the same position.'],
-  ['Should I run it myself or hire an agency?', 'A small account can be run with basic training. If spend grows or there are several campaigns, a specialist agency usually pays for itself by improving profitability.'],
+  ['Should I run it myself or hire an agency?', 'A small account can be run with basic training. If spend grows or there are several campaigns, compare an agency fee with what you would save on wasted clicks and the extra enquiries you need to cover it.'],
 ]
 
 export default function GoogleAdsEn() {

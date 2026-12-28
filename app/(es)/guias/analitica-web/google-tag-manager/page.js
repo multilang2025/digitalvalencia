@@ -88,12 +88,6 @@ export default function GoogleTagManager() {
           <h2>Google Tag Manager: preguntas frecuentes</h2>
           <Faq items={FAQ} />
 
-          <div className="card" style={{ marginTop: 32 }}>
-            <p className="small muted" style={{ margin: 0 }}>
-              ¿Llegaste desde un enlace antiguo? Esta guía sustituye a la página de la jornada «Análisis web 2016: no sin GTM»
-              que se publicó en este dominio. Las próximas jornadas están en <Link href="/eventos/">eventos</Link>.
-            </p>
-          </div>
           <div style={{ marginTop: 32 }}><AuthorBox /></div>
                   <RelatedLinks
             title='Sigue leyendo'

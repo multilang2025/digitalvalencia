@@ -28,10 +28,10 @@ const DETAILS = [
 ]
 
 const FAQ = [
-  ['Is there a grant open right now to digitalise my SME?', 'No open call is confirmed that we can cite. Kit Digital is closed and the IVACE Digitaliza-CV application period ended on 3 March 2026. Check ivace.es, which publishes each new line.'],
+  ['Is there a grant open right now to digitalise my SME?', 'As of December 2026, neither Kit Digital nor IVACE Digitaliza-CV is taking applications. Red.es is preparing a [Kit Digital II with a planned €200 million](https://sede.red.gob.es/RestExterno/rest/documentoservice/obtenerBinarioDocumento/MTk3OTA3MQ==), with no call published yet. New IVACE lines are published on ivace.es.'],
   ['Can an agency handle my grant application?', 'It can support you with the digital side of the project. Your company signs the application with a digital certificate on the awarding body\'s online portal.'],
   ['Does my SEO or website project fit IVACE Digitaliza-CV?', 'The line targets industrial digitalisation investment. Compare your project with the call rules before counting on the grant, and ask IVACE if in doubt.'],
-  ['How many projects did the last call fund?', 'Ivace+i reported €7.1 million granted to 231 SME digitalisation projects, according to the Generalitat (4 December 2026).'],
+  ['How many projects did the last call fund?', 'Ivace+i granted [€7.1 million to 231 SME digitalisation projects](https://www.elperiodic.com/ivacei-concede-millones-euros-para-impulsar-digitalizacion-pymes-valencianas_1105975), out of 447 applications, as reported by elperiodic.com on 4 December 2026.'],
 ]
 
 export default function GrantsEn() {
@@ -46,7 +46,7 @@ export default function GrantsEn() {
           <h1>Digitalisation grants for Valencia SMEs: current status</h1>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
-              No grant is confirmed open right now: <Link href="/en/ecosystem/grants/kit-digital/">Kit Digital</Link> closed in October 2025 and
+              As of December 2026 the two main grants are closed: <Link href="/en/ecosystem/grants/kit-digital/">Kit Digital</Link> closed in October 2025 and
               the last <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> call was open from 15 January to 3 March 2026.
               If your company works in industry or industrial services, prepare the project now and watch ivace.es so you can act as soon as the next call is published.
             </p>

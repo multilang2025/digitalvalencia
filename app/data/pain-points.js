@@ -83,7 +83,7 @@ export const PAIN_ES = {
       [
         'Todo el mundo habla de esto y cuesta saber qué es humo',
         'Alrededor de la IA hay muchas promesas y pocos datos. Conviene decirlo claro: aparecer en una respuesta concreta es algo que nadie puede garantizar, y las respuestas cambian de un día a otro.',
-        'Lo que sí puedes tener es una medición constante. Se eligen las preguntas que importan a tu negocio, se mira cada mes quién sale citado y se relaciona con las consultas que recibes. La [auditoría GEO gratuita](/presupuesto/?servicio=seo) te da la primera foto, y si la base de tu web necesita trabajo previo, lo sabrás desde el principio.',
+        'Lo que sí puedes tener es una medición constante. Se eligen las preguntas que importan a tu negocio, se mira cada mes quién sale citado y se relaciona con las consultas que recibes. La [revisión GEO gratuita](/presupuesto/?servicio=seo) te da la primera foto, y si la base de tu web necesita trabajo previo, lo sabrás desde el principio.',
       ],
     ],
   },
