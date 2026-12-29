@@ -72,6 +72,10 @@ export const SERVICES = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Auditoría SEO gratis',
+    cases: [
+      ['ValenciaMove', 'Proyecto propio: web para quienes se mudan a Valencia. De marzo al 25 de diciembre de 2026 sumó [39.300 clics desde Google](https://mikebastin.com/es/casos-de-exito/mudanza-valencia/), todos de búsqueda orgánica, y recibe más de cincuenta consultas al mes.'],
+      ['Bufete de abogados de Valencia', 'Web en cuatro idiomas con SEO por mercado: cada idioma se posiciona con lo que buscan sus propios clientes.'],
+    ],
   },
   {
     slug: 'seo-tecnico',
@@ -108,6 +112,10 @@ export const SERVICES = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Auditoría técnica gratis',
+    cases: [
+      ['BeTranslated', 'Proyecto propio: agencia de traducción con nueve dominios. Cada uno tiene su propio sitemap y sus propias señales de idioma y país, para que Google muestre la web correcta en cada mercado.'],
+      ['Inmobiliaria en República Dominicana', 'Las fichas de inmuebles cambian cada semana y la web tiene cuatro idiomas. El trabajo técnico consiste en que cada cambio llegue a las cuatro versiones a la vez.'],
+    ],
   },
   {
     slug: 'seo-para-ia-geo',
@@ -146,6 +154,9 @@ export const SERVICES = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Revisión GEO gratis',
+    cases: [
+      ['ValenciaMove', 'Proyecto propio: las respuestas de IA de Google, ChatGPT, Perplexity y Gemini citan 360 de sus páginas cuando alguien pregunta por mudarse a Valencia. Ahrefs contó [1.200 citas en diciembre de 2026](https://mikebastin.com/es/casos-de-exito/mudanza-valencia/).'],
+    ],
   },
   {
     slug: 'seo-internacional',
@@ -184,6 +195,10 @@ export const SERVICES = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Auditoría gratuita',
+    cases: [
+      ['BeTranslated', 'Proyecto propio: agencia de traducción con nueve dominios. Cada mercado tiene su propia investigación de palabras clave, a partir de lo que se busca allí y no de una traducción de la lista española.'],
+      ['Bufete de abogados de Valencia', 'Contenido jurídico en cuatro idiomas, con SEO por mercado y cada término elegido con la precisión que exige un despacho.'],
+    ],
   },
   {
     slug: 'google-ads-valencia',
@@ -222,6 +237,9 @@ export const SERVICES = [
     ],
     ctaService: 'ads',
     ctaLabel: 'Auditar mis anuncios',
+    cases: [
+      ['Bufete de abogados de Valencia', 'Campañas de búsqueda separadas por idioma: cada cliente ve el anuncio en su lengua y llega a la página en ese mismo idioma.'],
+    ],
   },
   {
     slug: 'analitica-web-valencia',
@@ -261,6 +279,9 @@ export const SERVICES = [
     ],
     ctaService: 'analitica',
     ctaLabel: 'Revisión gratuita',
+    cases: [
+      ['ValenciaMove', 'Proyecto propio: los clics y las búsquedas se siguen con Search Console, y los enlaces y las citas en respuestas de IA con Ahrefs. [Los gráficos están publicados en mikebastin.com](https://mikebastin.com/es/casos-de-exito/mudanza-valencia/).'],
+    ],
   },
   {
     slug: 'consultoria-ia-valencia',
@@ -380,6 +401,9 @@ export const SERVICES = [
     ],
     ctaService: 'software',
     ctaLabel: 'Pedir un presupuesto',
+    cases: [
+      ['Inmobiliaria en República Dominicana', 'Web en cuatro idiomas construida con WordPress headless, WPML y WooCommerce: el equipo gestiona los inmuebles en un solo sitio y la parte pública se desarrolla por separado.'],
+    ],
   },
   {
     slug: 'seo-local-valencia',
@@ -513,10 +537,10 @@ export const SERVICES = [
         "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
-    "caseNames": [
-      "Inmobiliaria en República Dominicana",
-      "ValenciaMove"
-    ]
+    cases: [
+      ['Inmobiliaria en República Dominicana', 'Web inmobiliaria en cuatro idiomas, con fichas de inmuebles que se mantienen al día en todos ellos aunque la oferta cambie cada semana.'],
+      ['ValenciaMove', 'Proyecto propio: web para quienes se mudan a Valencia, en más de 20 idiomas, con guías prácticas sobre la llegada a la ciudad.'],
+    ],
   },
   {
     "slug": "odoo-valencia",
@@ -610,7 +634,6 @@ export const SERVICES = [
         "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -673,7 +696,6 @@ export const SERVICES = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Auditoría gratuita",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -771,7 +793,6 @@ export const SERVICES = [
         "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -830,7 +851,6 @@ export const SERVICES = [
     ],
     "ctaService": "ads",
     "ctaLabel": "Pedir propuesta",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -916,7 +936,6 @@ export const SERVICES = [
         "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -979,7 +998,6 @@ export const SERVICES = [
     ],
     "ctaService": "redes",
     "ctaLabel": "Propuesta de redes",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1038,7 +1056,6 @@ export const SERVICES = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Plan de captación",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1124,7 +1141,6 @@ export const SERVICES = [
         "Cualquiera de las dos partes puede terminar avisando con tiempo."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1187,7 +1203,6 @@ export const SERVICES = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Plan de contenidos",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1246,7 +1261,6 @@ export const SERVICES = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Propuesta de email",
-    "caseNames": [],
     "noPricing": true
   },
 ]

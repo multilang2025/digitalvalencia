@@ -69,6 +69,10 @@ export const SERVICES_EN = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Book the free SEO audit',
+    cases: [
+      ['ValenciaMove', 'Own project: a website for people moving to Valencia. From March to 25 December 2026 it earned [39,300 clicks from Google](https://mikebastin.com/projects/expat-relocation-valencia/), all from organic search, and it receives more than fifty enquiries a month.'],
+      ['Law firm in Valencia', 'Four-language website with SEO per market: each language is positioned on what its own clients search for.'],
+    ],
   },
   {
     slug: 'technical-seo',
@@ -104,6 +108,10 @@ export const SERVICES_EN = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Free technical audit',
+    cases: [
+      ['BeTranslated', 'Own project: a translation agency with nine domains. Each one has its own sitemap and its own language and country signals, so Google shows the right site in each market.'],
+      ['Real estate agency in the Dominican Republic', 'Property listings change every week and the website has four languages. The technical work is making each change reach all four versions at once.'],
+    ],
   },
   {
     slug: 'ai-seo-geo',
@@ -142,6 +150,9 @@ export const SERVICES_EN = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Book the free GEO review',
+    cases: [
+      ['ValenciaMove', 'Own project: AI answers from Google, ChatGPT, Perplexity and Gemini cite 360 of its pages when someone asks about moving to Valencia. Ahrefs counted [1,200 citations in December 2026](https://mikebastin.com/projects/expat-relocation-valencia/).'],
+    ],
   },
   {
     slug: 'international-seo',
@@ -181,6 +192,10 @@ export const SERVICES_EN = [
     ],
     ctaService: 'seo',
     ctaLabel: 'Book the free audit',
+    cases: [
+      ['BeTranslated', 'Own project: a translation agency with nine domains. Each market has its own keyword research, based on what people search there and not on a translated list.'],
+      ['Law firm in Valencia', 'Legal content in four languages, with SEO per market and each term chosen with the precision a law firm requires.'],
+    ],
   },
   {
     slug: 'google-ads-valencia',
@@ -219,6 +234,9 @@ export const SERVICES_EN = [
     ],
     ctaService: 'ads',
     ctaLabel: 'Audit my ads',
+    cases: [
+      ['Law firm in Valencia', 'Search campaigns separated by language: each client sees the ad in their own language and lands on the page in that same language.'],
+    ],
   },
   {
     slug: 'web-analytics-valencia',
@@ -258,6 +276,9 @@ export const SERVICES_EN = [
     ],
     ctaService: 'analitica',
     ctaLabel: 'Book a free review',
+    cases: [
+      ['ValenciaMove', 'Own project: clicks and searches are tracked with Search Console, and links and citations in AI answers with Ahrefs. [The charts are published on mikebastin.com](https://mikebastin.com/projects/expat-relocation-valencia/).'],
+    ],
   },
   {
     slug: 'ai-consulting-valencia',
@@ -378,6 +399,9 @@ export const SERVICES_EN = [
     ],
     ctaService: 'software',
     ctaLabel: 'Ask for a quote',
+    cases: [
+      ['Real estate agency in the Dominican Republic', 'Four-language website built on headless WordPress, WPML and WooCommerce: the team manages the properties in one place and the public side is developed separately.'],
+    ],
   },
   {
     slug: 'local-seo-valencia',
@@ -511,10 +535,10 @@ export const SERVICES_EN = [
         "Either side can end it with fair notice."
       ]
     ],
-    "caseNames": [
-      "Real estate agency in the Dominican Republic",
-      "ValenciaMove"
-    ]
+    cases: [
+      ['Real estate agency in the Dominican Republic', 'Real estate website in four languages, with property listings that stay up to date in all of them even though the stock changes every week.'],
+      ['ValenciaMove', 'Own project: a website for people moving to Valencia, in more than 20 languages, with practical guides to settling in the city.'],
+    ],
   },
   {
     "slug": "odoo-valencia",
@@ -608,7 +632,6 @@ export const SERVICES_EN = [
         "Either side can end it with fair notice."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -652,7 +675,6 @@ export const SERVICES_EN = [
       ['send', 'Handover', 'You receive the access details and the instructions for your team.'],
       ['send', 'No lock-in', 'Either side can end it with fair notice.'],
     ],
-    caseNames: [],
     noPricing: true,
   },
   {
@@ -687,7 +709,6 @@ export const SERVICES_EN = [
     ],
     "ctaService": "redes",
     "ctaLabel": "Ask for a proposal",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -746,7 +767,6 @@ export const SERVICES_EN = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Book the free audit",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -805,7 +825,6 @@ export const SERVICES_EN = [
     ],
     "ctaService": "ads",
     "ctaLabel": "Ask for a proposal",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -891,7 +910,6 @@ export const SERVICES_EN = [
         "Either side can end it with fair notice."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -950,7 +968,6 @@ export const SERVICES_EN = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Get a lead plan",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1036,7 +1053,6 @@ export const SERVICES_EN = [
         "Either side can end it with fair notice."
       ]
     ],
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1095,7 +1111,6 @@ export const SERVICES_EN = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Ask for a content plan",
-    "caseNames": [],
     "noPricing": true
   },
   {
@@ -1154,7 +1169,6 @@ export const SERVICES_EN = [
     ],
     "ctaService": "otro",
     "ctaLabel": "Get an email proposal",
-    "caseNames": [],
     "noPricing": true
   },
 ]

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, Faq, Icon, JsonLd, RelatedLinks } from './ui'
-import { SERVICES, CASES, WAY_OF_WORKING, bySlug } from '../data/services'
-import { SERVICES_EN, CASES_EN, WAY_OF_WORKING_EN, bySlugEn } from '../data/services-en'
+import { SERVICES, WAY_OF_WORKING, bySlug } from '../data/services'
+import { SERVICES_EN, WAY_OF_WORKING_EN, bySlugEn } from '../data/services-en'
 import { hreflang } from '../data/i18n'
 import { PAIN_ES } from '../data/pain-points'
 import { PAIN_EN } from '../data/pain-points-en'
@@ -22,7 +22,7 @@ import { ClipboardCheck } from 'lucide-react'
 const UI = {
   es: {
     home: 'Inicio', services: 'Servicios', crumbs: 'Migas de pan', includes: 'qué incluye el servicio', how: 'cómo es el proceso',
-    get: 'qué recibes', cases: 'casos reales', faq: 'preguntas frecuentes', related: 'Servicios relacionados',
+    get: 'qué recibes', cases: ['caso real', 'casos reales'], faq: 'preguntas frecuentes', related: 'Servicios relacionados',
     band: 'Empieza con una auditoría gratuita', bandText: 'Sin compromiso: 20 minutos para ver dónde están las mayores ganancias.',
     who: <>Dirige cada proyecto <Link href="/sobre-nosotros/">Mike Bastin</Link>, fundador de{' '}<a href="https://betranslated.es/" target="_blank" rel="noopener">BeTranslated</a>, con más de dos décadas en búsqueda multilingüe. Más información en{' '}<a href="https://mikebastin.com/" target="_blank" rel="noopener">mikebastin.com</a>.</>,
     quote: '/presupuesto/', base: '/servicios/', pricing: '/precios/precio-pagina-web-valencia/', homeHref: '/',
@@ -31,7 +31,7 @@ const UI = {
   },
   en: {
     home: 'Home', services: 'Services', crumbs: 'Breadcrumbs', includes: 'what the service includes', how: 'how the process works',
-    get: 'what you get', cases: 'real cases', faq: 'frequently asked questions', related: 'Related services',
+    get: 'what you get', cases: ['a real case', 'real cases'], faq: 'frequently asked questions', related: 'Related services',
     band: 'Start with a free audit', bandText: 'No commitment: 20 minutes to see where the biggest gains are.',
     who: <>Every project is led by <Link href="/en/about/">Mike Bastin</Link>, founder of{' '}<a href="https://betranslated.es/" target="_blank" rel="noopener">BeTranslated</a>, with more than two decades in multilingual search. More at{' '}<a href="https://mikebastin.com/" target="_blank" rel="noopener">mikebastin.com</a>.</>,
     quote: '/en/quote/', base: '/en/services/', pricing: '/en/pricing/website-cost-valencia/', homeHref: '/en/',
@@ -54,9 +54,9 @@ export default function ServicePage({ slug, lang = 'es' }) {
   const en = lang === 'en'
   const u = UI[lang]
   const s = en ? bySlugEn(slug) : bySlug(slug)
-  const CASE_LIST = en ? CASES_EN : CASES
   const WAY = s.way || (en ? WAY_OF_WORKING_EN : WAY_OF_WORKING)
-  const cases = s.caseNames ? CASE_LIST.filter((x) => s.caseNames.includes(x.name)) : CASE_LIST
+  // Only cases that show this service, each with its own text (docs/12-editorial-style.md). None: the section is left out.
+  const cases = s.cases || []
   const esKey = en ? s.es : s.slug
   const path = `${u.base}${s.slug}/`
   const facts = serviceFacts(esKey, lang)
@@ -165,12 +165,12 @@ export default function ServicePage({ slug, lang = 'es' }) {
 
       {cases.length > 0 && <section className="section section-alt">
         <div className="container">
-          <h2>{s.short}: {u.cases}</h2>
+          <h2>{s.short}: {u.cases[cases.length > 1 ? 1 : 0]}</h2>
           <div className="grid grid-2">
-            {cases.map((c) => (
-              <div key={c.name} className="card">
-                <h3>{c.name}</h3>
-                <p className="muted" style={{ margin: 0 }}>{c.text}</p>
+            {cases.map(([name, text]) => (
+              <div key={name} className="card">
+                <h3>{name}</h3>
+                <p className="muted" style={{ margin: 0 }}><Rich text={text} /></p>
               </div>
             ))}
           </div>

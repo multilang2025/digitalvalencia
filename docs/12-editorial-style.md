@@ -41,6 +41,9 @@ Digital Valencia is a sales site first: every page has a reader who might hire u
 H1 with the keyword -> a 40 to 60 word direct answer (what it is, for whom, what you get) -> what is included -> how we work
 (`WAY_OF_WORKING`) -> a real case (`CASES`) -> "desde" price block -> FAQ -> closing CTA to `/presupuesto/`.
 The hero fits above the fold on a phone (390 x 700, with room for the bottom action bar).
+Cases: a service page shows only the cases that prove that service, with a text written for it (`cases` on the service in
+`app/data/services.js`). No fitting case: no section. The full list (`CASES`) appears only on `/servicios/` and `/en/services/`.
+`WAY_OF_WORKING` stays shared.
 
 ## Sitemaps (ValenciaMove rule 35)
 `app/data/sitemap-pages.js` is the single registry behind `/sitemap.xml` and the HTML sitemap (`/mapa-del-sitio/`, `/en/sitemap/`).
