@@ -8,7 +8,7 @@ export const ABOUT = {
     h1: 'Consultor SEO en Valencia: quién está detrás de Digital Valencia',
     answer: '¿Quieres saber quién va a tocar tu web antes de contratar? Cada proyecto lo dirige Mike Bastin, consultor SEO en Valencia con más de 20 años en búsqueda, y hablas directamente con quien decide qué se hace.',
     blocks: [
-      ['Trato directo con Mike Bastin', 'Mike Bastin dirige cada encargo, desde la primera conversación hasta el informe mensual. Es el fundador de BeTranslated, agencia de traducción con diez webs, una por país.'],
+      ['Trato directo con Mike Bastin', 'Mike Bastin dirige cada encargo, desde la primera conversación hasta el informe mensual. Es el fundador de BeTranslated, agencia de traducción con nueve webs, una por país.'],
       ['Cuatro idiomas de trabajo', 'Los textos en español, inglés, francés y neerlandés se escriben en casa. Para alemán, italiano, portugués y otros idiomas entran redactores nativos de la red de BeTranslated.'],
       ['Lo que recibes por escrito', 'Antes de empezar tienes por escrito el alcance y el precio. Después, un informe mensual con resultados y siguientes pasos.'],
     ],
@@ -26,7 +26,7 @@ export const ABOUT = {
     h1: 'SEO consultant in Valencia: who is behind Digital Valencia',
     answer: 'Want to know who will work on your website before you hire anyone? Every project is led by Mike Bastin, an SEO consultant in Valencia with more than 20 years in search, and you talk directly to the person who decides what gets done.',
     blocks: [
-      ['You deal with Mike Bastin', 'Mike Bastin leads each engagement, from the first conversation to the monthly report. He founded BeTranslated, a translation agency with ten websites, one per country.'],
+      ['You deal with Mike Bastin', 'Mike Bastin leads each engagement, from the first conversation to the monthly report. He founded BeTranslated, a translation agency with nine websites, one per country.'],
       ['Four working languages', 'Spanish, English, French and Dutch copy is written in-house. For German, Italian, Portuguese and other languages, native copywriters from the BeTranslated network step in.'],
       ['What you get in writing', 'Before work starts you have the scope and the price in writing. After that, a monthly report with results and next steps.'],
     ],
