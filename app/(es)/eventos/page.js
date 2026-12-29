@@ -35,7 +35,7 @@ export default function Eventos() {
           <div className="stack" style={{ margin: '24px 0' }}>
             {events.map((e) => {
               const Card = e.slug ? Link : 'a'
-              const link = e.slug ? { href: e.slug } : { href: e.url, target: '_blank', rel: 'noopener noreferrer' }
+              const link = e.slug ? { href: e.slug } : { href: e.url, target: '_blank', rel: 'nofollow noopener noreferrer' }
               return (
                 <Card key={e.title} {...link} className="card card-link event">
                   <div className="date-block">

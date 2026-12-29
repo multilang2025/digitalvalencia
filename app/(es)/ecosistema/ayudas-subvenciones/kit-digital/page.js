@@ -52,7 +52,7 @@ export default function KitDigital() {
           <AnswerBox updated="diciembre de 2026">
             <p>
               El Kit Digital cerró su periodo de solicitudes: a finales de octubre de 2025 terminó el plazo de las dos últimas
-              convocatorias (<a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital" rel="noopener" target="_blank">España Digital</a>). Fue una ayuda pública de Red.es que daba a
+              convocatorias (<a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital" rel="nofollow noopener" target="_blank">España Digital</a>). Fue una ayuda pública de Red.es que daba a
               pymes y autónomos un bono digital de entre 3.000 € y 29.000 €, según el número de empleados, para contratar
               soluciones digitales con un agente digitalizador adherido.
             </p>
@@ -72,7 +72,7 @@ export default function KitDigital() {
                     <td><strong>{a.seg}</strong></td>
                     <td>{a.size}</td>
                     <td className="r"><strong>{a.amount}</strong></td>
-                    <td className="small"><a href={a.url} rel="noopener" target="_blank">{a.src}</a></td>
+                    <td className="small"><a href={a.url} rel="nofollow noopener" target="_blank">{a.src}</a></td>
                   </tr>
                 ))}
               </tbody>

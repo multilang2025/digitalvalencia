@@ -47,7 +47,7 @@ export default function GrantsEn() {
           <AnswerBox updated="December 2026" label="Updated">
             <p>
               As of December 2026 the two main grants are closed: <Link href="/en/ecosystem/grants/kit-digital/">Kit Digital</Link> closed in October 2025 and
-              the last <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> call was open from 15 January to 3 March 2026.
+              the last <a href="https://www.ivace.es" rel="nofollow noopener" target="_blank">IVACE Digitaliza-CV</a> call was open from 15 January to 3 March 2026.
               If your company works in industry or industrial services, prepare the project now and watch ivace.es so you can act as soon as the next call is published.
             </p>
           </AnswerBox>
@@ -70,7 +70,7 @@ export default function GrantsEn() {
               <thead><tr><th>Topic</th><th>Condition</th><th>Source</th></tr></thead>
               <tbody>
                 {DETAILS.map(([t, d, url, src]) => (
-                  <tr key={t}><td><strong>{t}</strong></td><td>{d}</td><td className="small"><a href={url} rel="noopener" target="_blank">{src}</a></td></tr>
+                  <tr key={t}><td><strong>{t}</strong></td><td>{d}</td><td className="small"><a href={url} rel="nofollow noopener" target="_blank">{src}</a></td></tr>
                 ))}
               </tbody>
             </table>

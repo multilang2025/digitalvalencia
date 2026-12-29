@@ -49,9 +49,9 @@ export default function Aceleradoras() {
           <h1>Aceleradoras de startups en Valencia: cómo elegir la tuya</h1>
           <AnswerBox updated="diciembre de 2026">
             <p>
-              Si tu startup está en Valencia, tienes tres puertas de entrada: <a href="https://lanzadera.es/" rel="noopener" target="_blank">Lanzadera</a> si ya tienes producto,
-              {' '}<a href="https://valenciainnovationcapital.com/" rel="noopener" target="_blank">València Innovation Capital</a> si buscas programas públicos por fase o por sector, y
-              {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Mission (antes Demium)</a> si te interesa un inversor en fases tempranas. Elige según tu fase y
+              Si tu startup está en Valencia, tienes tres puertas de entrada: <a href="https://lanzadera.es/" rel="nofollow noopener" target="_blank">Lanzadera</a> si ya tienes producto,
+              {' '}<a href="https://valenciainnovationcapital.com/" rel="nofollow noopener" target="_blank">València Innovation Capital</a> si buscas programas públicos por fase o por sector, y
+              {' '}<a href="https://www.demium.com/" rel="nofollow noopener" target="_blank">Mission (antes Demium)</a> si te interesa un inversor en fases tempranas. Elige según tu fase y
               tu sector, y lee la convocatoria vigente antes de presentar tu candidatura: fechas e importes cambian cada año.
             </p>
           </AnswerBox>
@@ -63,7 +63,7 @@ export default function Aceleradoras() {
                 <span className="chip">{type}</span>
                 <p className="title-md" style={{ marginTop: 12 }}>{name}</p>
                 <p className="small muted">{desc}</p>
-                <a href={url} rel="noopener" target="_blank" className="small">Web oficial</a>
+                <a href={url} rel="nofollow noopener" target="_blank" className="small">Web oficial</a>
               </div>
             ))}
           </div>
@@ -71,7 +71,7 @@ export default function Aceleradoras() {
           <h2>Programas por sector y por fase en la programación de 2025</h2>
           <p>
             València Innovation Capital publicó en 2025 una{' '}
-            <a href="https://valenciainnovationcapital.com/wp-content/uploads/2025/07/VIC-Programming-25_EN_Optimizado.pdf" rel="noopener" target="_blank">programación con varios programas de aceleración</a>.
+            <a href="https://valenciainnovationcapital.com/wp-content/uploads/2025/07/VIC-Programming-25_EN_Optimizado.pdf" rel="nofollow noopener" target="_blank">programación con varios programas de aceleración</a>.
             Usa esta tabla para ver qué tipo de apoyo existe y busca la edición actual en su web.
           </p>
           <div className="table-wrap">

@@ -49,9 +49,9 @@ export default function AcceleratorsEn() {
           <h1>Startup accelerators in Valencia: how to choose yours</h1>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
-              If your startup is in Valencia you have three doors: <a href="https://lanzadera.es/" rel="noopener" target="_blank">Lanzadera</a> if you already have a product,
-              {' '}<a href="https://valenciainnovationcapital.com/" rel="noopener" target="_blank">València Innovation Capital</a> if you want public programmes by stage or sector, and
-              {' '}<a href="https://www.demium.com/" rel="noopener" target="_blank">Mission (formerly Demium)</a> if an early-stage investor interests you. Choose by stage and
+              If your startup is in Valencia you have three doors: <a href="https://lanzadera.es/" rel="nofollow noopener" target="_blank">Lanzadera</a> if you already have a product,
+              {' '}<a href="https://valenciainnovationcapital.com/" rel="nofollow noopener" target="_blank">València Innovation Capital</a> if you want public programmes by stage or sector, and
+              {' '}<a href="https://www.demium.com/" rel="nofollow noopener" target="_blank">Mission (formerly Demium)</a> if an early-stage investor interests you. Choose by stage and
               sector, and read the current call before applying: dates and amounts change every year.
             </p>
           </AnswerBox>
@@ -63,7 +63,7 @@ export default function AcceleratorsEn() {
                 <span className="chip">{type}</span>
                 <p className="title-md" style={{ marginTop: 12 }}>{name}</p>
                 <p className="small muted">{desc}</p>
-                <a href={url} rel="noopener" target="_blank" className="small">Official website</a>
+                <a href={url} rel="nofollow noopener" target="_blank" className="small">Official website</a>
               </div>
             ))}
           </div>
@@ -71,7 +71,7 @@ export default function AcceleratorsEn() {
           <h2>Programmes by sector and stage in the 2025 schedule</h2>
           <p>
             València Innovation Capital published a{' '}
-            <a href="https://valenciainnovationcapital.com/wp-content/uploads/2025/07/VIC-Programming-25_EN_Optimizado.pdf" rel="noopener" target="_blank">2025 schedule with several acceleration programmes</a>.
+            <a href="https://valenciainnovationcapital.com/wp-content/uploads/2025/07/VIC-Programming-25_EN_Optimizado.pdf" rel="nofollow noopener" target="_blank">2025 schedule with several acceleration programmes</a>.
             Use this table to see what kind of support exists, then look for the current edition on their site.
           </p>
           <div className="table-wrap">

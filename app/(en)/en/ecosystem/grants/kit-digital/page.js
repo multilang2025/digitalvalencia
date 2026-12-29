@@ -49,7 +49,7 @@ export default function KitDigitalEn() {
           <AnswerBox updated="December 2026" label="Updated">
             <p>
               Kit Digital has stopped taking applications: the period of the last two open calls ended in late October 2025
-              (<a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital" rel="noopener" target="_blank">España Digital</a>). It was a public grant from Red.es that gave SMEs and
+              (<a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital" rel="nofollow noopener" target="_blank">España Digital</a>). It was a public grant from Red.es that gave SMEs and
               self-employed people a digital voucher of between €3,000 and €29,000, depending on the number of employees, to buy
               digital solutions from a registered digitalisation agent.
             </p>
@@ -69,7 +69,7 @@ export default function KitDigitalEn() {
                     <td><strong>{a.seg}</strong></td>
                     <td>{a.size}</td>
                     <td className="r"><strong>{a.amount}</strong></td>
-                    <td className="small"><a href={a.url} rel="noopener" target="_blank">{a.src}</a></td>
+                    <td className="small"><a href={a.url} rel="nofollow noopener" target="_blank">{a.src}</a></td>
                   </tr>
                 ))}
               </tbody>

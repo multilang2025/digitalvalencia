@@ -91,3 +91,7 @@ Check before every new page: grep the title, H1 and anchors for the head term of
 - Article dates: a new guide or informational page is added to `PUBLISHED` in `app/data/seo.js`.
 - Social cards: one per page, drawn at build time as `/og/<page path>.jpg` (JPEG under 150 KB so WhatsApp shows it). Title and kicker live in `app/data/og-cards.js`; a service or any page listed in `sitemap-pages.js` gets a card automatically. No `opengraph-image.js` / `twitter-image.js` files.
 - Internal links: every guide, price and grant page ends with `RelatedLinks` (services, guides, prices); each service page links to its guide, to the prices and back to the home. Related services and supporting pages per service: `app/data/internal-links.js` (each service needs links from at least two other services). Links inside the copy go in the data files as `[text](/path/)`, on words that describe the target.
+
+## Outside links (owner, 2026-12-29)
+
+Links to official and other outside sources are `rel="nofollow noopener"`. Our own sites (BeTranslated, mikebastin.com, ValenciaMove) stay followed. Links written as `[text](https://...)` in the data files get this by themselves (`outRel` in `app/components/Rich.js`); add it by hand in page files.

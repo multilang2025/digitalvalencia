@@ -48,7 +48,7 @@ export default function Ayudas() {
           <AnswerBox updated="diciembre de 2026">
             <p>
               En diciembre de 2026 las dos ayudas principales están cerradas: el <Link href="/ecosistema/ayudas-subvenciones/kit-digital/">Kit Digital</Link> cerró en octubre de 2025 y
-              la última convocatoria de <a href="https://www.ivace.es" rel="noopener" target="_blank">IVACE Digitaliza-CV</a> estuvo abierta del 15 de enero al 3 de marzo de 2026.
+              la última convocatoria de <a href="https://www.ivace.es" rel="nofollow noopener" target="_blank">IVACE Digitaliza-CV</a> estuvo abierta del 15 de enero al 3 de marzo de 2026.
               Si tu empresa es industrial o de servicios industriales, prepara el proyecto ahora y revisa ivace.es para actuar en cuanto se publique la siguiente.
             </p>
           </AnswerBox>
@@ -71,7 +71,7 @@ export default function Ayudas() {
               <thead><tr><th>Tema</th><th>Condición</th><th>Fuente</th></tr></thead>
               <tbody>
                 {DETAILS.map(([t, d, url, src]) => (
-                  <tr key={t}><td><strong>{t}</strong></td><td>{d}</td><td className="small"><a href={url} rel="noopener" target="_blank">{src}</a></td></tr>
+                  <tr key={t}><td><strong>{t}</strong></td><td>{d}</td><td className="small"><a href={url} rel="nofollow noopener" target="_blank">{src}</a></td></tr>
                 ))}
               </tbody>
             </table>

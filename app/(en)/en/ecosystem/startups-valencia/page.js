@@ -38,7 +38,7 @@ export default function StartupsValenciaEn() {
           <h1>Startup ecosystem in Valencia: accelerators, spaces and events</h1>
           <AnswerBox updated="December 2026" label="Updated">
             <p>
-              The Valencian Community has <a href="https://startupvalencia.org/startup-investment-valencia-2026/" rel="noopener" target="_blank">1,852 startups and 23,250 jobs</a>, according
+              The Valencian Community has <a href="https://startupvalencia.org/startup-investment-valencia-2026/" rel="nofollow noopener" target="_blank">1,852 startups and 23,250 jobs</a>, according
               to the 2026 Startup Observatory. In Valencia you will find private accelerators, public innovation centres and
               annual events. Here is a map of the main players and how to approach each one.
             </p>
@@ -51,7 +51,7 @@ export default function StartupsValenciaEn() {
                 <span className="chip">{type}</span>
                 <p className="title-md" style={{ marginTop: 12 }}>{name}</p>
                 <p className="small muted">{desc}</p>
-                <a href={url} rel="noopener" target="_blank" className="small">Official website</a>
+                <a href={url} rel="nofollow noopener" target="_blank" className="small">Official website</a>
               </div>
             ))}
           </div>

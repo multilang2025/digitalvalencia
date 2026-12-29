@@ -1,5 +1,5 @@
 import { Breadcrumbs, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from './ui'
-import Rich from './Rich'
+import Rich, { outRel } from './Rich'
 import PageJsonLd from './PageJsonLd'
 import Cta from './Cta'
 import GuideImage from './GuideImage'
@@ -50,7 +50,7 @@ export default function GuidePage({ guide, lang = 'es' }) {
               {sec.note && <p style={{ marginTop: 16 }}><Rich text={sec.note} /></p>}
               {(sec.sources || (sec.source && [sec.source])) && (
                 <p className="source">{t.source}: {(sec.sources || [sec.source]).map(([label, url], i) => (
-                  <span key={label}>{i > 0 && ' · '}<a href={url} rel="noopener" target="_blank">{label}</a></span>
+                  <span key={label}>{i > 0 && ' · '}<a href={url} rel={outRel(url)} target="_blank">{label}</a></span>
                 ))}.</p>
               )}
             </section>
