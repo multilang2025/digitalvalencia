@@ -156,8 +156,6 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 .logo-text span { color: var(--accent-text); }
 .nav { display: flex; gap: var(--g-lg); margin-left: var(--g-md); }
 .nav a { color: var(--header-fg); text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 0; position: relative; }
-.nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; background: var(--accent); border-radius: 2px; transform: scaleX(0); transform-origin: left; transition: transform var(--t-normal); }
-.nav a:hover::after, .nav a:focus-visible::after { transform: scaleX(1); }
 .lang { display: flex; gap: 2px; font-size: 13px; font-weight: 700; margin-left: auto; }
 .lang a, .lang span { padding: 6px 8px; border-radius: var(--r-sm); text-decoration: none; color: var(--on-surface-variant); }
 .lang [aria-current] { color: var(--header-fg); background: color-mix(in srgb, var(--header-fg) 12%, transparent); }
@@ -228,7 +226,7 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 .card-link:hover .more svg { transform: translateX(4px); }
 
 @media (prefers-reduced-motion: reduce) {
-  .btn, .btn svg, .icon-tile, .logo .emblem, .nav a::after { transition: none !important; }
+  .btn, .btn svg, .icon-tile, .logo .emblem { transition: none !important; }
   .btn:hover, .btn:active { transform: none; }
   .btn-accent::after { display: none; }
 }
@@ -379,7 +377,7 @@ input[type="range"] { width: 100%; accent-color: var(--primary); min-height: 44p
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin-bottom: 8px; font-size: 14px; }
 .site-footer a { color: var(--footer-fg); text-decoration: none; }
-.site-footer a:hover { color: var(--footer-fg-strong); text-decoration: underline; }
+.site-footer a:hover { color: var(--footer-fg-strong); }
 .footer-bottom { border-top: 1px solid rgb(255 255 255 / 0.14); margin-top: var(--g-xl); padding-top: var(--g-lg); font-size: 13px; color: var(--footer-fg); }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -737,19 +735,22 @@ html, body { overflow-x: clip; }
 .proof-item::after, .lens::after, .brackets::after { right: -1px; bottom: -1px; border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: var(--r-xl); transform: translate(-8px, -8px); }
 .brackets::after { border-bottom-right-radius: inherit; }
 
-/* 10. Pen underline: a hand-drawn stroke is written under footer links */
-.site-footer li a {
+/* 10. Pen underline: a hand-drawn stroke is written under every text link (owner, 2026-12-29).
+   Buttons, cards, chips and logo carry a class and keep their own effect; the phone drawer and bottom bar are icon rows.
+   Links in running text keep their thin underline at rest, so they do not depend on colour alone. */
+:where(a:is(:not([class]), .small):not(.drawer a, .mobile-bar a), .footer-cookie-btn) {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M1 4C20 1 40 5 60 3S88 2 99 3' fill='none' stroke='%23FF7A29' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") left bottom / 0% 6px no-repeat;
   padding-bottom: 4px; transition: background-size 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
-.site-footer li a:focus-visible { background-size: 100% 6px; }
+:where(a:is(:not([class]), .small):not(.drawer a, .mobile-bar a), .footer-cookie-btn):focus-visible { background-size: 100% 6px; }
+.nav a { background-position: left bottom 2px; }
 
 @media (hover: hover) {
   .btn:hover .btn-arrow svg:first-child { transform: translateX(130%); }
   .btn:hover .btn-arrow svg + svg { transform: none; }
   .btn-outline:hover::before { transform: scale(60); }
   .proof-item:hover::before, .proof-item:hover::after, .lens:hover::before, .lens:hover::after, .brackets:hover::before, .brackets:hover::after { opacity: 1; transform: none; }
-  .site-footer li a:hover { background-size: 100% 6px; text-decoration: none; }
+  :where(a:is(:not([class]), .small):not(.drawer a, .mobile-bar a), .footer-cookie-btn):hover { background-size: 100% 6px; text-decoration-color: transparent; }
   /* 5. Lift and tilt */
   .card-link:hover { transform: translateY(-4px) rotate(-0.6deg); }
 }
@@ -782,8 +783,8 @@ html, body { overflow-x: clip; }
 .icon-btn { position: relative; }
 @media (max-width: 400px) { .icon-btn::after { content: ""; position: absolute; inset: -4px -3px; } }
 
-.footer-cookie-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; }
-.footer-cookie-btn:hover { text-decoration: underline; }
+.footer-cookie-btn { background-color: transparent; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; }
+.footer-cookie-btn:hover { color: var(--footer-fg-strong); }
 
 /* Decorative animated SVG in the empty areas of wide screens (app/components/VoidArt.js). Never on phones or tablets:
    there the columns stack and nothing is empty. All motion stops with prefers-reduced-motion (rule above). */

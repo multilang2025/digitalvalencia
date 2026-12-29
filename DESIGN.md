@@ -292,7 +292,7 @@ Eleven named effects. Rules for all of them: CSS first, 150 to 450ms, easing `cu
 | 7 | To Sent | The send button turns into a sent state with a check | Quote form, only after the server confirms | Not applied |
 | 8 | Selection hop | The selected marker jumps to the new option | ES/EN switch, form steps, filters | Not applied |
 | 9 | Plus to cross | The plus rotates into a cross | FAQ accordion (`.faq summary`) | Applied |
-| 10 | Pen underline | A hand-drawn stroke is written under the link | Footer and list links without an underline | Applied |
+| 10 | Pen underline | A hand-drawn stroke is written under the link | Every text link: menu, breadcrumbs, body copy, sources, lists, footer (owner, 2026-12-29). Not on buttons, cards, chips, logo, phone drawer or bottom bar | Applied |
 | 11 | Cursor ring | A ring opens around the pointer over an action | Desktop only, primary action; needs JavaScript | Not applied |
 
 #### Which effect for which page and intent
