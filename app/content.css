@@ -13,7 +13,7 @@
 .mig + .mig, .grid + .mig { margin-top: 40px; }
 .mig p, .mig li { max-width: 72ch; }
 .mig-team { background: var(--surface-lowest); border: 1px solid var(--outline-variant); border-radius: var(--r-md); padding: var(--g-lg); }
-.mig-links a { margin-right: 16px; }
+.mig-links a + a { margin-left: 16px; }
 .mig cite { font-style: normal; font-weight: 700; display: block; }
 .mig figure:not([class]) { margin: 1.6em 0; padding: 16px 20px; border: 1px solid var(--outline-variant); border-radius: var(--r); background: var(--surface-low); }
 .mig figure:not([class]) blockquote { margin: 12px 0 0; }
