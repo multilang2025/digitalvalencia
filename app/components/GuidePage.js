@@ -3,6 +3,7 @@ import Rich, { outRel } from './Rich'
 import PageJsonLd from './PageJsonLd'
 import Cta from './Cta'
 import GuideImage from './GuideImage'
+import MergedContent from './MergedContent'
 import { GUIDE_IMAGES } from '../data/guide-images'
 import { GUIDES } from '../data/guides'
 import { pageMeta } from '../data/seo'
@@ -55,6 +56,8 @@ export default function GuidePage({ guide, lang = 'es' }) {
               )}
             </section>
           ))}
+
+          <MergedContent path={g.path} bare />
 
           <h2>{g.mistakesTitle || `${topic}: ${t.mistakes.toLowerCase()}`}</h2>
           <ul>{g.mistakes.map((m) => <li key={m}><Rich text={m} /></li>)}</ul>

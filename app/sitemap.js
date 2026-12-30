@@ -8,11 +8,11 @@ const SITE = 'https://digitalvalencia.com'
 
 export default function sitemap() {
   const lastModified = new Date(MODIFIED)
-  return xmlEntries().map(({ path, priority, freq }) => {
+  return xmlEntries().map(({ path, priority, freq, modified }) => {
     const pair = PAIRS.find((p) => p.includes(path))
     return {
       url: SITE + path,
-      lastModified,
+      lastModified: modified ? new Date(modified) : lastModified,
       changeFrequency: freq,
       priority,
       ...(pair ? { alternates: { languages: { 'es-ES': SITE + pair[0], en: SITE + pair[1] } } } : {}),

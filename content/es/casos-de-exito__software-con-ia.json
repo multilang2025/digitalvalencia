@@ -1,0 +1,49 @@
+{
+ "path": "/casos-de-exito/software-con-ia/",
+ "from": "/es/casos-de-exito/software-con-ia/",
+ "type": "case",
+ "h1": "Globaprom: desarrollo de software con IA para un transitario",
+ "subhead": "",
+ "lead": [
+  "Alcance cerrado, precio cerrado, entrega en semanas, multilingüe desde la primera línea de código. Con el portal de seguimiento, los clientes del transitario consultan solos el estado de sus envíos."
+ ],
+ "published": "",
+ "modified": "",
+ "name": "",
+ "cover": null,
+ "alternates": {
+  "en": "https://mikebastin.com/projects/custom-ai-software/",
+  "fr": "https://mikebastin.com/fr/etudes-de-cas/logiciel-ia/"
+ },
+ "title": "Globaprom: desarrollo de software con IA, caso de éxito",
+ "description": "Desarrollo de software con IA a precio cerrado, entregado en semanas: el portal con el que un transitario dejó de atender llamadas de control a diario.",
+ "items": [],
+ "heroLinks": [
+  [
+   "https://globaprom.com",
+   "Visitar globaprom.com"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "block",
+   "html": "<ul><li>Cerrado Alcance y precio</li><li>Semanas De entrega</li></ul><h2>Lo que hicimos para Globaprom, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+  },
+  {
+   "kind": "block",
+   "html": "<img alt=\"La web de Globaprom en ordenador y en móvil\" height=\"1280\" loading=\"lazy\" src=\"/media/work/globaprom.webp\" width=\"1600\"/>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que Globaprom necesitaba</h2><p>Las pequeñas empresas que necesitan un software propio quieren un alcance cerrado, un precio con el que puedan planificar y una herramienta que encaje exactamente con su operativa. Si la empresa trabaja en varios idiomas, la herramienta también tiene que ser multilingüe desde el principio.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>Cómo abordamos el desarrollo de software con IA</h2><p>Desarrollo asistido por IA, con alcance y precio cerrados, entregado en semanas y multilingüe desde la primera línea de código. La base técnica es Next.js.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para Globaprom</h2><p>Un portal de seguimiento de envíos para TX International Freight que eliminó el control manual semanal, una plataforma interna para la conciliación semanal del equipo y la web multilingüe, con su sistema de seguimiento, que mueve las fichas inmobiliarias de Century 21 Perdomo.</p>"
+  }
+ ]
+}

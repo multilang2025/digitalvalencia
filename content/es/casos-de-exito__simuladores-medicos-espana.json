@@ -1,0 +1,49 @@
+{
+ "path": "/casos-de-exito/simuladores-medicos-espana/",
+ "from": "/es/casos-de-exito/simuladores-medicos-espana/",
+ "type": "case",
+ "h1": "Dunka Studio: SEO para fabricantes, el caso de un taller de simuladores médicos",
+ "subhead": "",
+ "lead": [
+  "Un taller de Onil, en la provincia de Alicante, que fabrica simuladores médicos y maniquíes de museo para hospitales, universidades y museos. Reconstruimos su web en torno a esos compradores, en español, en inglés y en francés."
+ ],
+ "published": "",
+ "modified": "",
+ "name": "",
+ "cover": null,
+ "alternates": {
+  "en": "https://mikebastin.com/projects/medical-simulators-spain/",
+  "fr": "https://mikebastin.com/fr/etudes-de-cas/simulateurs-medicaux-espagne/"
+ },
+ "title": "Dunka Studio, caso de éxito de SEO para fabricantes",
+ "description": "Un caso de SEO para fabricantes: un taller español de simuladores médicos y maniquíes de museo, reposicionado para compradores B2B en español y en inglés.",
+ "items": [],
+ "heroLinks": [
+  [
+   "https://dunkastudio.com",
+   "Visitar dunkastudio.com"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "block",
+   "html": "<ul><li>B2B Compradores institucionales</li><li>15 días De la primera llamada a la web en inglés</li><li>6 Países atendidos</li></ul><h2>Lo que hicimos para Dunka Studio, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+  },
+  {
+   "kind": "block",
+   "html": "<img alt=\"La web de Dunka Studio en ordenador y en móvil\" height=\"1280\" loading=\"lazy\" src=\"/media/work/dunka-studio.webp\" width=\"1600\"/>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que Dunka Studio necesitaba</h2><p>Dunka Studio fabrica simuladores médicos y veterinarios, maniquíes de simulación y maniquíes de museo en silicona y vinilo, y desarrolla y produce nuevos productos para empresas. Sus compradores son hospitales, universidades, museos, empresas farmacéuticas y empresas de ingeniería, y la web es lo primero que ven del taller. Con los años, la web también se había dirigido a particulares, y sus páginas en inglés, francés y portugués eran traducciones automáticas servidas al vuelo por un plugin, que desaparecieron al terminar la suscripción.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>SEO para fabricantes: cómo lo hicimos</h2><p>Mike dirige el proyecto. Empezamos con un estudio de intención de búsqueda en España, Francia y Estados Unidos y ordenamos la web en torno a tres líneas de negocio: simulación médica, museos, y desarrollo y producción de productos. En la web en español retiramos, a petición del taller, las páginas dirigidas a particulares, y cada dirección antigua redirige en un solo paso a su página activa más cercana; después reescribimos las páginas principales para compradores institucionales y dimos a cada página un único encabezado principal, con datos estructurados de Service y FAQ. La web en inglés se construyó después como un idioma propio en WPML, escrita en nativo para compradores internacionales, con cada dirección antigua en inglés de Search Console redirigida a su nueva página y un formulario de presupuesto en cada idioma. La web en francés siguió el mismo camino: páginas en francés nativo, escritas con el «vous» de cortesía, cada una enlazada con su original en español en WPML, con su propio menú y sus páginas legales en francés.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para Dunka Studio</h2><p>A los quince días de la primera llamada, la web en español habla desde la primera pantalla a hospitales, universidades, museos y empresas de ingeniería, y la web en inglés está en línea en dunkastudio.com/en/ para compradores de Estados Unidos, Alemania, Japón e Israel. La web en francés está en línea en dunkastudio.com/fr/, escrita en nativo del mismo modo.</p>"
+  }
+ ]
+}

@@ -2,6 +2,8 @@ import Link from 'next/link'
 import { Breadcrumbs, AnswerBox, ItemListJsonLd } from '../../components/ui'
 import { SERVICES, CASES } from '../../data/services'
 import { hreflang } from '../../data/i18n'
+import MergedContent from '../../components/MergedContent'
+import { contentEntries } from '../../data/content'
 import Cta from '../../components/Cta'
 import ServiceGroups from '../../components/ServiceGroups'
 import { ClipboardCheck } from 'lucide-react'
@@ -42,6 +44,22 @@ export default function Servicios() {
 
       <section className="section">
         <div className="container">
+          <h2>SEO por idioma, traducción y localización</h2>
+          <div className="grid grid-3">
+            {contentEntries('service').map((x) => (
+              <Link key={x.path} href={x.path} className="card card-link">
+                <p className="title-md">{x.name || x.h1}</p>
+                <p className="small muted" style={{ margin: 0 }}>{x.text}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <MergedContent path="/servicios/" />
+
+      <section className="section">
+        <div className="container">
           <h2>Casos reales</h2>
           <div className="grid grid-2">
             {CASES.map((c) => (
@@ -51,6 +69,7 @@ export default function Servicios() {
               </div>
             ))}
           </div>
+          <p style={{ marginTop: 24 }}><Link href="/casos-de-exito/">Todos los casos de éxito</Link></p>
           <div className="row" style={{ marginTop: 24 }}>
             <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>

@@ -1,6 +1,7 @@
 // Shared SEO layer: absolute URLs, article dates and the social metadata of every page.
 import { cardFor } from './og-cards'
 import { ogSize } from '../og-size'
+import INDEX from './content-index.json'
 
 export const SITE = 'https://digitalvalencia.com'
 export const ORG_ID = `${SITE}/#organization`
@@ -44,6 +45,8 @@ const at = (day) => `${day}T09:00:00${day.slice(5) > '03-28' && day.slice(5) < '
 
 // { published, modified } of an article page, or null for any other page.
 export function articleDates(path) {
+  const moved = INDEX[path]
+  if (moved?.type === 'post') return { published: at(moved.published), modified: at(moved.modified || moved.published) }
   const published = PUBLISHED[path]
   return published ? { published: at(published), modified: at(published > MODIFIED ? published : MODIFIED) } : null
 }

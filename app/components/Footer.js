@@ -93,12 +93,21 @@ const COLS = [
     title: 'Recursos',
     links: [
       ['/precios/precio-pagina-web-valencia/', 'Precios SEO y web'],
+      ['/casos-de-exito/', 'Casos de éxito'],
+      ['/blog/', 'Blog'],
       ['/guias/', 'Guías'],
       ['/eventos/', 'Eventos'],
       ['/sobre-nosotros/', 'Sobre nosotros'],
       ['/mapa-del-sitio/', 'Mapa del sitio'],
     ],
   },
+]
+
+// Public profiles, linked from every page as they were on mikebastin.com/es/.
+const PROFILES = [
+  ['https://www.linkedin.com/in/michaelbastin/', 'LinkedIn'],
+  ['https://x.com/mikebastin', 'X'],
+  ['https://www.google.com/maps?cid=5084624758674071823', 'Reseñas de Google'],
 ]
 
 const T = {
@@ -132,6 +141,7 @@ export default function Footer() {
             <ul className="footer-contact">
               <li><a href={OWNER.phoneHref}><Phone size={16} aria-hidden="true" />{OWNER.phone}</a></li>
               <li><a href={OWNER.whatsappHref} rel="noopener"><MessageCircle size={16} aria-hidden="true" />WhatsApp</a></li>
+              {lang === 'es' && PROFILES.map(([href, label]) => <li key={href}><a href={href} rel="me noopener noreferrer" target="_blank">{label}</a></li>)}
               <li><a href={`mailto:${OWNER.email}`}><Mail size={16} aria-hidden="true" />{OWNER.email}</a></li>
             </ul>
           </div>

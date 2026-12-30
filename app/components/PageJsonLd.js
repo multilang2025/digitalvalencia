@@ -6,6 +6,7 @@ const TYPES = {
   '/presupuesto/': 'ContactPage', '/en/quote/': 'ContactPage',
   '/servicios/': 'CollectionPage', '/en/services/': 'CollectionPage',
   '/guias/': 'CollectionPage', '/en/guides/': 'CollectionPage',
+  '/blog/': 'CollectionPage', '/casos-de-exito/': 'CollectionPage',
   '/eventos/': 'CollectionPage', '/en/events/': 'CollectionPage',
 }
 
@@ -15,7 +16,7 @@ export default function PageJsonLd({ meta }) {
   const path = meta.alternates.canonical
   const url = SITE + path
   const home = path === '/' || path === '/en/'
-  const type = TYPES[path] || 'WebPage'
+  const type = TYPES[path] || (path.startsWith('/blog/temas/') && 'CollectionPage') || 'WebPage'
   const dates = articleDates(path)
   // Node this page is about: the Service, Article, Event or ItemList printed next to it.
   const main = /^\/(servicios|en\/services)\/./.test(path) ? 'service' : path.includes('/valencia-digital-summit/') ? 'event' : dates ? 'article' : type === 'CollectionPage' ? 'list' : null

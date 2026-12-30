@@ -1,0 +1,53 @@
+{
+ "path": "/casos-de-exito/agencia-de-traduccion/",
+ "from": "/es/casos-de-exito/agencia-de-traduccion/",
+ "type": "case",
+ "h1": "BeTranslated: SEO para agencias de traducción en diez mercados",
+ "subhead": "",
+ "lead": [
+  "Una agencia de traducción con diez webs nacionales, de Estados Unidos a Italia, cada una posicionada por separado en su mercado."
+ ],
+ "published": "",
+ "modified": "",
+ "name": "",
+ "cover": null,
+ "alternates": {
+  "en": "https://mikebastin.com/projects/translation-agency/",
+  "fr": "https://mikebastin.com/fr/etudes-de-cas/agence-de-traduction/"
+ },
+ "title": "BeTranslated: SEO para agencias de traducción",
+ "description": "SEO para agencias de traducción: la agencia que dirigimos desde hace más de 20 años tiene diez dominios nacionales, cada uno posicionado en su propio mercado.",
+ "items": [],
+ "heroLinks": [
+  [
+   "https://betranslated.com",
+   "Visitar betranslated.com"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "block",
+   "html": "<ul><li>10 Dominios nacionales</li><li>20 años de actividad</li></ul><h2>Lo que hicimos para BeTranslated, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+  },
+  {
+   "kind": "block",
+   "html": "<img alt=\"La web de BeTranslated en ordenador y en móvil\" height=\"1280\" loading=\"lazy\" src=\"/media/work/betranslated.webp\" width=\"1600\"/>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que BeTranslated necesitaba</h2><p>Una agencia de traducción que vende en diez mercados necesita diez campañas SEO, cada una construida para su mercado. Cada dominio nacional (.com, .us, .ca, .co.uk, .be, .fr, .es, .de, .nl, .it) tiene sus propios competidores, sus propios hábitos de búsqueda y sus propias señales de confianza, así que cada uno se gestiona como una web independiente, preparada para competir con los rivales locales.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>Cómo trabajamos el SEO para agencias de traducción</h2><p>Mike fundó BeTranslated, la agencia de traducción que dirigimos desde hace más de 20 años. Cada dominio regional recibe su propio trabajo de SEO técnico: sitemaps separados, grupos hreflang separados e investigación de palabras clave propia de cada mercado, a partir de lo que busca ese mercado.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para BeTranslated</h2><p>Diez webs nacionales, cada una posicionada con los términos de su mercado, para la agencia de traducción que dirigimos desde hace más de 20 años.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">Una agencia, 10 dominios nacionales</p><h2>BeTranslated en 10 dominios nacionales, cada web posicionada en su mercado</h2><ul><li><a href=\"https://betranslated.com/\" rel=\"noopener\" target=\"_blank\">betranslated.com</a>Internacional</li><li><a href=\"https://betranslated.us/\" rel=\"noopener\" target=\"_blank\">betranslated.us</a>Estados Unidos</li><li><a href=\"https://betranslated.ca/\" rel=\"noopener\" target=\"_blank\">betranslated.ca</a>Canadá</li><li><a href=\"https://betranslated.co.uk/\" rel=\"noopener\" target=\"_blank\">betranslated.co.uk</a>Reino Unido</li><li><a href=\"https://betranslated.be/\" rel=\"noopener\" target=\"_blank\">betranslated.be</a>Bélgica</li><li><a href=\"https://betranslated.fr/\" rel=\"noopener\" target=\"_blank\">betranslated.fr</a>Francia</li><li><a href=\"https://betranslated.es/\" rel=\"noopener\" target=\"_blank\">betranslated.es</a>España</li><li><a href=\"https://betranslated.de/\" rel=\"noopener\" target=\"_blank\">betranslated.de</a>Alemania</li><li><a href=\"https://betranslated.nl/\" rel=\"noopener\" target=\"_blank\">betranslated.nl</a>Países Bajos</li><li><a href=\"https://betranslated.it/\" rel=\"noopener\" target=\"_blank\">betranslated.it</a>Italia</li></ul>"
+  }
+ ]
+}

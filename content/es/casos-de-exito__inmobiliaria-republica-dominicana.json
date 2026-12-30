@@ -1,0 +1,49 @@
+{
+ "path": "/casos-de-exito/inmobiliaria-republica-dominicana/",
+ "from": "/es/casos-de-exito/inmobiliaria-republica-dominicana/",
+ "type": "case",
+ "h1": "Century 21 Perdomo: SEO para inmobiliarias en cuatro idiomas",
+ "subhead": "",
+ "lead": [
+  "Una inmobiliaria en cuatro idiomas cuyas fichas de inmuebles siguen al día en cada idioma aunque la oferta cambie cada semana."
+ ],
+ "published": "",
+ "modified": "",
+ "name": "",
+ "cover": null,
+ "alternates": {
+  "en": "https://mikebastin.com/projects/real-estate-dominican-republic/",
+  "fr": "https://mikebastin.com/fr/etudes-de-cas/immobilier-republique-dominicaine/"
+ },
+ "title": "Century 21 Perdomo: SEO para inmobiliarias en cuatro idiomas",
+ "description": "SEO para inmobiliarias en cuatro idiomas sobre un WordPress headless con WPML y WooCommerce, con fichas que cambian cada semana. Descubre cómo.",
+ "items": [],
+ "heroLinks": [
+  [
+   "https://c21perdomo.com",
+   "Visitar c21perdomo.com"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "block",
+   "html": "<ul><li>4 Idiomas</li><li>Headless Arquitectura</li></ul><h2>Lo que hicimos para Century 21 Perdomo, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+  },
+  {
+   "kind": "block",
+   "html": "<img alt=\"La web de Century 21 Perdomo en ordenador y en móvil\" height=\"1280\" loading=\"lazy\" src=\"/media/work/c21perdomo.webp\" width=\"1600\"/>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que Century 21 Perdomo necesitaba</h2><p>Las fichas inmobiliarias cambian cada semana: un inmueble se vende, un precio se mueve, un estado cambia. Con cuatro idiomas, cada cambio tiene que llegar a las cuatro versiones a la vez, y una arquitectura headless con WordPress y WooCommerce convierte esa coherencia en un trabajo técnico además de editorial.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>Cómo abordamos el SEO para inmobiliarias</h2><p>Cobertura en inglés, francés, español y alemán sobre WordPress headless, WPML y WooCommerce, con la web multilingüe y su sistema de seguimiento desarrollados por Globaprom. SEO trabajado idioma por idioma, a partir de lo que busca cada mercado. Trabajo reciente: informes de inversión publicitaria para la agencia y un plan de nuevos segmentos de mercado que abrir a continuación.</p>"
+  },
+  {
+   "kind": "block",
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para Century 21 Perdomo</h2><p>Cuatro idiomas al día frente a una oferta que cambia cada semana, en una web inmobiliaria en producción.</p>"
+  }
+ ]
+}

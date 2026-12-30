@@ -1,6 +1,7 @@
 import { Breadcrumbs, AnswerBox } from './ui'
 import { ClipboardCheck } from 'lucide-react'
 import Cta from './Cta'
+import MergedContent from './MergedContent'
 import PageJsonLd from './PageJsonLd'
 import { pageMeta } from '../data/seo'
 import { ABOUT } from '../data/about'
@@ -33,6 +34,7 @@ export default function AboutPage({ lang = 'es' }) {
               </div>
             ))}
           </div>
+          <MergedContent path={a.path} bare />
           <h2 style={{ marginTop: 48 }}>{a.companyTitle}</h2>
           <p>{a.company(OWNER)}</p>
           <p>{a.more} <a href="https://mikebastin.com/" rel="noopener" target="_blank">mikebastin.com</a>.</p>

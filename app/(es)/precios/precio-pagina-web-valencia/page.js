@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
+import MergedContent from '../../../components/MergedContent'
 import Cta from '../../../components/Cta'
 import { CardImage, LevelArt } from '../../../components/PriceArt'
 import { ClipboardCheck } from 'lucide-react'
@@ -137,6 +138,8 @@ export default function PrecioWeb() {
           </div>
         </div>
       </section>
+
+      <MergedContent path={metadata.alternates.canonical} />
 
       <section className="section section-alt">
         <div className="container">

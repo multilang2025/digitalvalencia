@@ -18,7 +18,9 @@ export const NAV = {
     { href: '/servicios/', label: 'Servicios', sub: true },
     { href: '/precios/precio-pagina-web-valencia/', label: 'Precios' },
     { href: '/servicios/consultoria-transformacion-digital/', label: 'Digitalización' },
+    { href: '/casos-de-exito/', label: 'Casos' },
     { href: '/guias/', label: 'Guías' },
+    { href: '/blog/', label: 'Blog' },
     { href: '/eventos/', label: 'Eventos' },
   ],
   en: [

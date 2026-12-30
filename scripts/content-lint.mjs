@@ -36,7 +36,7 @@ for (const path of paths) {
   const heads = all(main, /<(h[1-4])[^>]*>([\s\S]*?)<\/\1>/g).map((m) => [m[1], text(m[2])])
   const paras = all(main, /<(p|li)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g).map((m) => text(m[2])).filter(Boolean)
   const links = (scope) => all(scope, /<a\s[^>]*>/g).map((m) => ({ href: decode(attr(m[0], 'href') || ''), target: attr(m[0], 'target'), rel: attr(m[0], 'rel') || '' }))
-  const faqs = all(main, /<details[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g).map((m) => [text(m[1]), text(m[2])])
+  const faqs = all(main.replace(/<details class="mig-toc[\s\S]*?<\/details>/g, ''), /<details[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g).map((m) => [text(m[1]), text(m[2])])
   pages[path] = { lang, title, desc, canonical, hreflang, heads, paras, mainLinks: links(main), allLinks: links(html), faqs, visible: text(main), words: text(main).split(' ').length }
 }
 

@@ -73,7 +73,7 @@ export const SERVICES = [
     ctaService: 'seo',
     ctaLabel: 'Auditoría SEO gratis',
     cases: [
-      ['ValenciaMove', 'Proyecto propio: web para quienes se mudan a Valencia. De marzo al 25 de diciembre de 2026 sumó [39.300 clics desde Google](https://mikebastin.com/es/casos-de-exito/mudanza-valencia/), todos de búsqueda orgánica, y recibe más de cincuenta consultas al mes.'],
+      ['ValenciaMove', 'Proyecto propio: web para quienes se mudan a Valencia. De marzo al 25 de diciembre de 2026 sumó [39.300 clics desde Google](/casos-de-exito/mudanza-valencia/), todos de búsqueda orgánica, y recibe más de cincuenta consultas al mes.'],
       ['Bufete de abogados de Valencia', 'Web en cuatro idiomas con SEO por mercado: cada idioma se posiciona con lo que buscan sus propios clientes.'],
     ],
   },
@@ -155,7 +155,7 @@ export const SERVICES = [
     ctaService: 'seo',
     ctaLabel: 'Revisión GEO gratis',
     cases: [
-      ['ValenciaMove', 'Proyecto propio: las respuestas de IA de Google, ChatGPT, Perplexity y Gemini citan 360 de sus páginas cuando alguien pregunta por mudarse a Valencia. Ahrefs contó [1.200 citas en diciembre de 2026](https://mikebastin.com/es/casos-de-exito/mudanza-valencia/).'],
+      ['ValenciaMove', 'Proyecto propio: las respuestas de IA de Google, ChatGPT, Perplexity y Gemini citan 360 de sus páginas cuando alguien pregunta por mudarse a Valencia. Ahrefs contó [1.200 citas en diciembre de 2026](/casos-de-exito/mudanza-valencia/).'],
     ],
   },
   {
@@ -280,7 +280,7 @@ export const SERVICES = [
     ctaService: 'analitica',
     ctaLabel: 'Revisión gratuita',
     cases: [
-      ['ValenciaMove', 'Proyecto propio: los clics y las búsquedas se siguen con Search Console, y los enlaces y las citas en respuestas de IA con Ahrefs. [Los gráficos están publicados en mikebastin.com](https://mikebastin.com/es/casos-de-exito/mudanza-valencia/).'],
+      ['ValenciaMove', 'Proyecto propio: los clics y las búsquedas se siguen con Search Console, y los enlaces y las citas en respuestas de IA con Ahrefs. [Los gráficos están publicados en mikebastin.com](/casos-de-exito/mudanza-valencia/).'],
     ],
   },
   {

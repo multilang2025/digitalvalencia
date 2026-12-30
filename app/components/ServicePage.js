@@ -8,6 +8,7 @@ import { PAIN_EN } from '../data/pain-points-en'
 import Cta from './Cta'
 import ServiceImage from './ServiceImage'
 import PainPoints from './PainPoints'
+import MergedContent from './MergedContent'
 
 // Shape drawn under the pain-point heading on wide screens (VoidArt.js); 'signal' when a service is not listed.
 const PAIN_ART = { 'seo-local-valencia': 'map', 'consultoria-marketing-digital-valencia': 'people', 'consultoria-transformacion-digital': 'people', 'redes-sociales-valencia': 'people', 'consultoria-ia-valencia': 'orbit', 'automatizacion-de-procesos': 'orbit', 'seo-para-ia-geo': 'orbit', 'seo-internacional': 'orbit', 'email-marketing-valencia': 'calendar', 'odoo-valencia': 'grants' }
@@ -176,6 +177,8 @@ export default function ServicePage({ slug, lang = 'es' }) {
           </div>
         </div>
       </section>}
+
+      <MergedContent path={path} />
 
       <section className="section">
         <div className="container grid grid-2" style={{ alignItems: 'start', gap: 40 }}>

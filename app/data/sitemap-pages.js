@@ -6,6 +6,10 @@
 import { SERVICES } from './services'
 import { SERVICES_EN } from './services-en'
 import { PAIRS } from './i18n'
+import CONTENT from './content-index.json'
+
+// Pages moved from mikebastin.com/es/ (content/es/): they list themselves, Spanish only here.
+const moved = (test, priority) => Object.entries(CONTENT).filter(([path, e]) => test(path, e)).map(([path, e]) => ({ es: [path, e.h1], priority, freq: 'monthly', modified: e.modified }))
 
 const serviceEn = (esSlug) => SERVICES_EN.find((s) => s.es === esSlug)
 
@@ -34,8 +38,11 @@ export const SITEMAP_CATEGORIES = [
         priority: s.slug === 'seo-valencia' ? 0.9 : 0.8,
         freq: 'monthly',
       })),
+      ...moved((path) => path.startsWith('/servicios/'), 0.8),
     ],
   },
+  { title: { es: 'Casos de éxito' }, pages: moved((path) => path.startsWith('/casos-de-exito/'), 0.7) },
+  { title: { es: 'Blog' }, pages: moved((path, e) => path.startsWith('/blog/') || e.type === 'page' && path.startsWith('/checklist'), 0.6) },
   {
     title: { es: 'Precios', en: 'Pricing' },
     pages: [
@@ -97,7 +104,7 @@ export function xmlEntries() {
   const out = []
   for (const c of SITEMAP_CATEGORIES) {
     for (const p of c.pages) {
-      for (const lang of ['es', 'en']) if (p[lang]) out.push({ path: p[lang][0], priority: p.priority, freq: p.freq })
+      for (const lang of ['es', 'en']) if (p[lang]) out.push({ path: p[lang][0], priority: p.priority, freq: p.freq, modified: p.modified })
     }
   }
   return out

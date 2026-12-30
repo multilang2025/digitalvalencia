@@ -82,6 +82,13 @@ Two pages must never target the same head term. Current map (change it here firs
 | `/servicios/branding-valencia/` | agencia branding valencia | ES only |
 | `/servicios/marketing-contenidos-valencia/` | marketing de contenidos valencia | ES only |
 | `/servicios/email-marketing-valencia/` | email marketing valencia | ES only |
+| `/blog/` and `/blog/temas/...` | blog de SEO y GEO | Articles moved from mikebastin.com/es/ keep the term they had there; `app/data/content-index.json` lists them. |
+| `/casos-de-exito/` | casos de éxito SEO | One page per client. |
+| `/servicios/seo-aleman/`, `/seo-frances/`, `/seo-ingles/`, `/seo-italiano/`, `/seo-neerlandes/`, `/seo-portugues/` | SEO en + language | `/servicios/seo-internacional/` keeps "SEO internacional" and "SEO multilingüe". |
+| `/servicios/publicidad-multilingue/` | publicidad multilingüe | "Google Ads Valencia" stays on `/servicios/google-ads-valencia/`. |
+| `/servicios/traduccion-profesional/` | traducción jurada Valencia | |
+| `/servicios/redaccion-seo-multilingue/`, `/posedicion-de-ia/`, `/traduccion-de-paginas-web/`, `/localizacion-de-aplicaciones/` | their own terms | |
+| `/checklist-analisis-de-competencia/` | checklist análisis de competencia | |
 | `/precios/...` | precio SEO / precio página web Valencia | |
 Check before every new page: grep the title, H1 and anchors for the head term of another row.
 
@@ -95,3 +102,5 @@ Check before every new page: grep the title, H1 and anchors for the head term of
 ## Outside links (owner, 2026-12-29)
 
 Links to official and other outside sources are `rel="nofollow noopener"`. Our own sites (BeTranslated, mikebastin.com, ValenciaMove) stay followed. Links written as `[text](https://...)` in the data files get this by themselves (`outRel` in `app/components/Rich.js`); add it by hand in page files.
+
+Exception (owner, 2026-12-30): the pages moved from mikebastin.com/es/ keep every outside link with the `rel` it had there.

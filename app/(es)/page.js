@@ -1,3 +1,4 @@
+import MergedContent from '../components/MergedContent'
 import Link from 'next/link'
 import Image from 'next/image'
 import { SEO_FROM, eur } from '../data/pricing'
@@ -202,6 +203,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <MergedContent path="/" />
 
       {/* FAQ */}
       <section className="section section-alt">
