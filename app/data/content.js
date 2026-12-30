@@ -33,5 +33,5 @@ export const TOPICS = {
 // Translations of these pages live on mikebastin.com, so the hreflang set spans both domains and must match the one printed there.
 export function crossLanguages(path, { en, fr } = {}) {
   if (!en && !fr) return undefined
-  return { es: path, ...(en && { en }), ...(fr && { fr }), 'x-default': en || path }
+  return { es: path, ...(en && { en }), ...(fr && { fr }), 'x-default': en || fr || path }
 }
