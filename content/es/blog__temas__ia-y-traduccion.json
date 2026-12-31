@@ -5,10 +5,10 @@
  "h1": "IA y traducción: de la traducción automática a la localización",
  "subhead": "",
  "lead": [
-  "Cómo cambia la IA la traducción automática y la localización, y cómo usarla en tus contenidos multilingües manteniendo una buena calidad."
+  "Quieres llegar a más idiomas y que cada texto siga sonando bien. Estas guías muestran qué puede traducir la IA y dónde conviene la mano de una persona nativa."
  ],
  "published": "",
- "modified": "",
+ "modified": "2026-12-31",
  "name": "",
  "cover": null,
  "alternates": {},
@@ -23,7 +23,7 @@
  "sections": [
   {
    "kind": "block",
-   "html": "<h2>Nuestros artículos sobre traducción automática y localización</h2><ul><li><a href=\"/blog/ia-traduccion-y-localizacion/\"><img alt=\"\" height=\"630\" loading=\"lazy\" src=\"/media/blog/how-ai-is-transforming-translation-and-localisation.webp\" width=\"1200\"/> Traducción con IA: qué cambia en tu localización La traducción con IA lleva tu localización a más mercados con el mismo presupuesto, y la revisión nativa asegura la precisión de cada uno. Actualizado el 24 de diciembre de 2026</a></li><li><a href=\"/blog/herramientas-ia-traduccion-automatica/\"><img alt=\"\" height=\"630\" loading=\"lazy\" src=\"/media/blog/how-to-use-ai-and-machine-translation-tools.webp\" width=\"1200\"/> Herramientas de traducción automática e IA para tu contenido multilingüe Herramientas de traducción automática e IA para cubrir más idiomas con el mismo presupuesto, con un editor nativo que responde de cada mercado. Actualizado el 24 de diciembre de 2026</a></li><li><a href=\"/blog/extensiones-chrome-traductores/\"><img alt=\"\" height=\"630\" loading=\"lazy\" src=\"/media/blog/chrome-extensions-for-translators.webp\" width=\"1200\"/> Extensiones de Chrome para traductores y lo que te ahorra cada una Las extensiones de Chrome para traductores que se ganan su sitio en nuestro navegador: borradores más rápidos, terminología segura y documentos limpios. Actualizado el 28 de noviembre de 2026</a></li></ul>"
+   "html": "<h2>Traducción automática y localización: guías y herramientas</h2><ul><li><a href=\"/blog/ia-traduccion-y-localizacion/\"><img alt=\"\" height=\"630\" loading=\"lazy\" src=\"/media/blog/how-ai-is-transforming-translation-and-localisation.webp\" width=\"1200\"/> Traducción con IA: qué cambia en tu localización La traducción con IA lleva tu localización a más mercados con el mismo presupuesto, y la revisión nativa asegura la precisión de cada uno. Actualizado el 24 de diciembre de 2026</a></li><li><a href=\"/blog/herramientas-ia-traduccion-automatica/\"><img alt=\"\" height=\"630\" loading=\"lazy\" src=\"/media/blog/how-to-use-ai-and-machine-translation-tools.webp\" width=\"1200\"/> Herramientas de traducción automática e IA para tu contenido multilingüe Herramientas de traducción automática e IA para cubrir más idiomas con el mismo presupuesto, con un editor nativo que responde de cada mercado. Actualizado el 24 de diciembre de 2026</a></li><li><a href=\"/blog/extensiones-chrome-traductores/\"><img alt=\"\" height=\"630\" loading=\"lazy\" src=\"/media/blog/chrome-extensions-for-translators.webp\" width=\"1200\"/> Extensiones de Chrome para traductores y lo que te ahorra cada una Las extensiones de Chrome para traductores que se ganan su sitio en nuestro navegador: borradores más rápidos, terminología segura y documentos limpios. Actualizado el 28 de noviembre de 2026</a></li></ul>"
   }
  ]
 }
