@@ -5,7 +5,7 @@
  "h1": "Globaprom: desarrollo de software con IA para un transitario",
  "subhead": "",
  "lead": [
-  "Alcance cerrado, precio cerrado, entrega en semanas, multilingüe desde la primera línea de código. Con el portal de seguimiento, los clientes del transitario consultan solos el estado de sus envíos."
+  "¿Tus clientes llaman para saber dónde está su envío? Con este portal de seguimiento, los clientes del transitario lo consultan solos. El software se hizo a medida, con el alcance definido desde el principio y varios idiomas desde la primera línea de código."
  ],
  "published": "",
  "modified": "",
@@ -16,7 +16,7 @@
   "fr": "https://mikebastin.com/fr/etudes-de-cas/logiciel-ia/"
  },
  "title": "Globaprom: desarrollo de software con IA, caso de éxito",
- "description": "Desarrollo de software con IA a precio cerrado, entregado en semanas: el portal con el que un transitario dejó de atender llamadas de control a diario.",
+ "description": "Desarrollo de software con IA y alcance por escrito: el portal con el que un transitario eliminó el control manual de sus envíos, multilingüe de origen.",
  "items": [],
  "heroLinks": [
   [
@@ -27,7 +27,7 @@
  "sections": [
   {
    "kind": "block",
-   "html": "<ul><li>Cerrado Alcance y precio</li><li>Semanas De entrega</li></ul><h2>Lo que hicimos para Globaprom, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+   "html": "<ul><li>3 herramientas creadas</li><li>Base técnica: Next.js</li></ul><h2>¿Tu equipo repite la misma tarea cada semana? Conviértela en una herramienta</h2><p>En la auditoría gratuita de 20 minutos cuentas cómo trabaja tu equipo y ves qué tareas podría asumir un software propio.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
   },
   {
    "kind": "block",
@@ -35,15 +35,15 @@
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que Globaprom necesitaba</h2><p>Las pequeñas empresas que necesitan un software propio quieren un alcance cerrado, un precio con el que puedan planificar y una herramienta que encaje exactamente con su operativa. Si la empresa trabaja en varios idiomas, la herramienta también tiene que ser multilingüe desde el principio.</p>"
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Una herramienta que encaje con la forma de trabajar</h2><p>Una pequeña empresa que necesita un software propio quiere saber qué va a recibir, contar con un presupuesto con el que pueda planificar y tener una herramienta que encaje exactamente con su operativa. Si trabaja en varios idiomas, la herramienta también tiene que ser multilingüe desde el principio.</p>"
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>Cómo abordamos el desarrollo de software con IA</h2><p>Desarrollo asistido por IA, con alcance y precio cerrados, entregado en semanas y multilingüe desde la primera línea de código. La base técnica es Next.js.</p>"
+   "html": "<p class=\"mig-eyebrow\">El trabajo</p><h2>Desarrollo de software con IA, con el alcance por escrito</h2><p>El desarrollo se apoya en la IA, con el alcance y el presupuesto por escrito, y es multilingüe desde la primera línea de código. La base técnica es Next.js.</p>"
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para Globaprom</h2><p>Un portal de seguimiento de envíos para TX International Freight que eliminó el control manual semanal, una plataforma interna para la conciliación semanal del equipo y la web multilingüe, con su sistema de seguimiento, que mueve las fichas inmobiliarias de Century 21 Perdomo.</p>"
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Tres herramientas que quitan trabajo manual</h2><p>TX International Freight tiene un portal de seguimiento de envíos que eliminó el control manual semanal, y su equipo, una plataforma interna para la conciliación semanal.</p><p>Century 21 Perdomo tiene la web multilingüe, con su sistema de seguimiento, que mueve sus fichas inmobiliarias.</p>"
   }
  ]
 }

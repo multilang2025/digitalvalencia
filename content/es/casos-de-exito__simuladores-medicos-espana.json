@@ -5,7 +5,7 @@
  "h1": "Dunka Studio: SEO para fabricantes, el caso de un taller de simuladores médicos",
  "subhead": "",
  "lead": [
-  "Un taller de Onil, en la provincia de Alicante, que fabrica simuladores médicos y maniquíes de museo para hospitales, universidades y museos. Reconstruimos su web en torno a esos compradores, en español, en inglés y en francés."
+  "Un hospital que busca un simulador médico juzga al fabricante por su web. La de este taller de Onil, en la provincia de Alicante, habla ahora a hospitales, universidades y museos en español, en inglés y en francés."
  ],
  "published": "",
  "modified": "",
@@ -27,7 +27,7 @@
  "sections": [
   {
    "kind": "block",
-   "html": "<ul><li>B2B Compradores institucionales</li><li>15 días De la primera llamada a la web en inglés</li><li>6 Países atendidos</li></ul><h2>Lo que hicimos para Dunka Studio, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+   "html": "<ul><li>Compradores institucionales (B2B)</li><li>Web en 3 idiomas</li><li>6 países atendidos</li></ul><h2>¿Fabricas para profesionales? Que tu web hable su idioma</h2><p>En la auditoría gratuita de 20 minutos ves cómo buscan tus compradores profesionales y qué páginas necesitan encontrar.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
   },
   {
    "kind": "block",
@@ -35,15 +35,15 @@
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que Dunka Studio necesitaba</h2><p>Dunka Studio fabrica simuladores médicos y veterinarios, maniquíes de simulación y maniquíes de museo en silicona y vinilo, y desarrolla y produce nuevos productos para empresas. Sus compradores son hospitales, universidades, museos, empresas farmacéuticas y empresas de ingeniería, y la web es lo primero que ven del taller. Con los años, la web también se había dirigido a particulares, y sus páginas en inglés, francés y portugués eran traducciones automáticas servidas al vuelo por un plugin, que desaparecieron al terminar la suscripción.</p>"
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Un taller B2B con una web para todos los públicos</h2><p>Dunka Studio fabrica simuladores médicos y veterinarios, maniquíes de simulación y maniquíes de museo en silicona y vinilo, y desarrolla y produce nuevos productos para empresas. Sus compradores son hospitales, universidades, museos, empresas farmacéuticas y empresas de ingeniería, y la web es lo primero que ven del taller.</p><p>Con los años, la web también se había dirigido a particulares. Sus páginas en inglés, francés y portugués eran traducciones automáticas servidas al vuelo por un plugin, que desaparecieron al terminar la suscripción.</p>"
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>SEO para fabricantes: cómo lo hicimos</h2><p>Mike dirige el proyecto. Empezamos con un estudio de intención de búsqueda en España, Francia y Estados Unidos y ordenamos la web en torno a tres líneas de negocio: simulación médica, museos, y desarrollo y producción de productos. En la web en español retiramos, a petición del taller, las páginas dirigidas a particulares, y cada dirección antigua redirige en un solo paso a su página activa más cercana; después reescribimos las páginas principales para compradores institucionales y dimos a cada página un único encabezado principal, con datos estructurados de Service y FAQ. La web en inglés se construyó después como un idioma propio en WPML, escrita en nativo para compradores internacionales, con cada dirección antigua en inglés de Search Console redirigida a su nueva página y un formulario de presupuesto en cada idioma. La web en francés siguió el mismo camino: páginas en francés nativo, escritas con el «vous» de cortesía, cada una enlazada con su original en español en WPML, con su propio menú y sus páginas legales en francés.</p>"
+   "html": "<p class=\"mig-eyebrow\">El trabajo</p><h2>SEO para fabricantes: tres líneas de negocio, tres idiomas</h2><p>Mike dirige el proyecto. El punto de partida fue un estudio de intención de búsqueda en España, Francia y Estados Unidos, y la web quedó ordenada en torno a tres líneas de negocio: simulación médica, museos, y desarrollo y producción de productos.</p><p>En la web en español, las páginas dirigidas a particulares se retiraron a petición del taller, y cada dirección antigua redirige en un solo paso a su página activa más cercana. Las páginas principales se reescribieron para compradores institucionales, con un único encabezado principal y datos estructurados de Service y FAQ.</p><p>La web en inglés es un idioma propio en WPML, escrita en nativo para compradores internacionales. Cada dirección antigua en inglés de Search Console redirige a su nueva página, y hay un formulario de presupuesto en cada idioma.</p><p>La web en francés siguió el mismo camino: páginas en francés nativo, escritas con el «vous» de cortesía, cada una enlazada con su original en español en WPML, con su propio menú y sus páginas legales en francés.</p>"
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para Dunka Studio</h2><p>A los quince días de la primera llamada, la web en español habla desde la primera pantalla a hospitales, universidades, museos y empresas de ingeniería, y la web en inglés está en línea en dunkastudio.com/en/ para compradores de Estados Unidos, Alemania, Japón e Israel. La web en francés está en línea en dunkastudio.com/fr/, escrita en nativo del mismo modo.</p>"
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Cada comprador se reconoce desde la primera pantalla</h2><p>La web en español habla desde la primera pantalla a hospitales, universidades, museos y empresas de ingeniería. La web en inglés está en línea en dunkastudio.com/en/ para compradores de Estados Unidos, Alemania, Japón e Israel, y la web en francés, en dunkastudio.com/fr/, escrita en nativo del mismo modo.</p>"
   }
  ]
 }

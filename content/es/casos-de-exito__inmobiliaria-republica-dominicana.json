@@ -5,7 +5,7 @@
  "h1": "Century 21 Perdomo: SEO para inmobiliarias en cuatro idiomas",
  "subhead": "",
  "lead": [
-  "Una inmobiliaria en cuatro idiomas cuyas fichas de inmuebles siguen al día en cada idioma aunque la oferta cambie cada semana."
+  "Un piso vendido que sigue anunciado en otro idioma te cuesta una llamada y un cliente. En Century 21 Perdomo, las fichas siguen al día en cuatro idiomas aunque la oferta cambie cada semana."
  ],
  "published": "",
  "modified": "",
@@ -16,7 +16,7 @@
   "fr": "https://mikebastin.com/fr/etudes-de-cas/immobilier-republique-dominicaine/"
  },
  "title": "Century 21 Perdomo: SEO para inmobiliarias en cuatro idiomas",
- "description": "SEO para inmobiliarias en cuatro idiomas sobre un WordPress headless con WPML y WooCommerce, con fichas que cambian cada semana. Descubre cómo.",
+ "description": "SEO para inmobiliarias en cuatro idiomas sobre un WordPress headless con WPML y WooCommerce, con fichas al día aunque la oferta cambie cada semana.",
  "items": [],
  "heroLinks": [
   [
@@ -27,7 +27,7 @@
  "sections": [
   {
    "kind": "block",
-   "html": "<ul><li>4 Idiomas</li><li>Headless Arquitectura</li></ul><h2>Lo que hicimos para Century 21 Perdomo, podemos hacerlo para ti</h2><p>Empieza con una auditoría gratuita de 20 minutos. Revisamos tu web y te mostramos de dónde llegarán tus próximas consultas.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
+   "html": "<ul><li>4 idiomas</li><li>Arquitectura headless</li></ul><h2>¿Tus fichas cambian cada semana? Mantén todos los idiomas al día</h2><p>En la auditoría gratuita de 20 minutos ves qué buscan los compradores de cada idioma y qué fichas pueden atraerlos.</p><p class=\"mig-links\"><a href=\"/presupuesto/\">Pedir una auditoría gratuita</a></p>"
   },
   {
    "kind": "block",
@@ -35,15 +35,15 @@
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Lo que Century 21 Perdomo necesitaba</h2><p>Las fichas inmobiliarias cambian cada semana: un inmueble se vende, un precio se mueve, un estado cambia. Con cuatro idiomas, cada cambio tiene que llegar a las cuatro versiones a la vez, y una arquitectura headless con WordPress y WooCommerce convierte esa coherencia en un trabajo técnico además de editorial.</p>"
+   "html": "<p class=\"mig-eyebrow\">El punto de partida</p><h2>Cada cambio, en cuatro idiomas a la vez</h2><p>Las fichas inmobiliarias cambian cada semana: un inmueble se vende, un precio se mueve, un estado cambia. Con cuatro idiomas, cada cambio tiene que llegar a las cuatro versiones a la vez.</p><p>Una arquitectura headless con WordPress y WooCommerce convierte esa coherencia en un trabajo técnico además de editorial.</p>"
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">Lo que hicimos</p><h2>Cómo abordamos el SEO para inmobiliarias</h2><p>Cobertura en inglés, francés, español y alemán sobre WordPress headless, WPML y WooCommerce, con la web multilingüe y su sistema de seguimiento desarrollados por Globaprom. SEO trabajado idioma por idioma, a partir de lo que busca cada mercado. Trabajo reciente: informes de inversión publicitaria para la agencia y un plan de nuevos segmentos de mercado que abrir a continuación.</p>"
+   "html": "<p class=\"mig-eyebrow\">El trabajo</p><h2>SEO para inmobiliarias, idioma por idioma</h2><p>La web cubre inglés, francés, español y alemán sobre WordPress headless, WPML y WooCommerce. Globaprom desarrolló la web multilingüe y su sistema de seguimiento, y el SEO se trabaja idioma por idioma, a partir de lo que busca cada mercado.</p><p>El trabajo reciente incluye informes de inversión publicitaria para la agencia y un plan con los próximos segmentos de mercado.</p>"
   },
   {
    "kind": "block",
-   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Lo que cambió para Century 21 Perdomo</h2><p>Cuatro idiomas al día frente a una oferta que cambia cada semana, en una web inmobiliaria en producción.</p>"
+   "html": "<p class=\"mig-eyebrow\">El resultado</p><h2>Una oferta que se lee igual en los cuatro idiomas</h2><p>El comprador ve la oferta al día en su idioma, sea cual sea de los cuatro. La web inmobiliaria está en producción y sigue el ritmo de una cartera que cambia cada semana.</p>"
   }
  ]
 }
