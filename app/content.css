@@ -20,6 +20,9 @@
 .mig address { font-style: normal; }
 .mig dl:not(.fiche) { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; }
 .mig dd { margin: 0; }
+.mig dl.qa:not(.fiche) { display: block; }
+.mig dl.qa dt { font-weight: 700; margin-top: 24px; }
+.mig dl.qa dd { margin-top: 6px; }
 .mig-toc { margin: 24px 0; }
 .mig-toc summary { cursor: pointer; font-weight: 700; min-height: 28px; }
 .mig-toc ol { margin: 12px 0 0; padding-left: 1.3em; }
