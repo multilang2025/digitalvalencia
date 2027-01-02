@@ -39,7 +39,7 @@ const LENSES = [
 
 const FAQ = [
   ['What is Digital Valencia?', 'Digital Valencia is an SEO and digital marketing agency based in Valencia, Spain. It works with freelancers and small businesses on SEO, SEO for AI, Google Ads, web analytics, web design and automation. Every project is led by Mike Bastin, with more than 20 years in search, and Digital Valencia is a trade name of BeTranslated SL.'],
-  ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month, excluding VAT: each level is a pack of 10, 25 or 40 hours. It starts with a free 20-minute audit.'],
+  ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month, excluding VAT: each level is a pack of 10, 20 or 40 hours. It starts with a free 20-minute audit.'],
   ['What does the monthly SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
   ['Does monthly SEO have a lock-in contract?', 'No lock-in: either side can end the service with fair notice.'],
   ['Does the service include SEO for ChatGPT and other AI?', 'Yes. Your pages are prepared so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],

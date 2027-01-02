@@ -47,7 +47,7 @@ const LENSES = [
 
 const FAQ = [
   ['¿Qué es Digital Valencia?', 'Digital Valencia es una agencia SEO y de marketing digital con sede en Valencia (España). Trabaja con autónomos y pymes en SEO, SEO para IA, Google Ads, analítica web, diseño web y automatización. Cada proyecto lo dirige Mike Bastin, con más de 20 años en búsqueda, y Digital Valencia es un nombre comercial de BeTranslated SL.'],
-  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes, sin IVA: cada nivel es una bolsa de 10, 25 o 40 horas. Se empieza con una auditoría gratuita de 20 minutos.'],
+  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes, sin IVA: cada nivel es una bolsa de 10, 20 o 40 horas. Se empieza con una auditoría gratuita de 20 minutos.'],
   ['¿Qué incluye el servicio de SEO mensual?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
   ['¿El SEO mensual tiene permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio avisando con tiempo.'],
   ['¿El servicio incluye SEO para ChatGPT y otras IA?', 'Sí. Tus páginas se preparan para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],

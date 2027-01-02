@@ -33,7 +33,7 @@ const FAQ = [
   ['¿Cuánto cuesta una página web en Valencia?', 'Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes el alcance y el presupuesto por escrito después de la auditoría gratuita.'],
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
   ['¿Puedo pagar la web, la tienda online o el SEO con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en la guía del Kit Digital.'],
-  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Cada nivel es una bolsa de 10, 25 o 40 horas al mes, con recomendaciones de enlaces en el Básico y link building en el Profesional y el Completo. Se empieza con una auditoría gratuita de 20 minutos.'],
+  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Cada nivel es una bolsa de 10, 20 o 40 horas al mes, con recomendaciones de enlaces en el Básico y link building en el Profesional y el Completo. Se empieza con una auditoría gratuita de 20 minutos.'],
 ]
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.

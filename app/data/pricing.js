@@ -5,7 +5,7 @@ export const SEO_FROM = [300, 600, 1200]
 // What each monthly SEO level includes (Mike, 2027-01-02): a pack of hours plus a link building level. Same order as SEO_FROM.
 export const SEO_LEVELS = [
   { hours: 10, es: ['Básico', 'Recomendaciones de enlaces: recibes la lista y los consigues tú.'], en: ['Basic', 'Link recommendations: you get the list and obtain the links yourself.'] },
-  { hours: 25, es: ['Profesional', 'Link building incluido: la búsqueda y la gestión de enlaces entran en tus horas.'], en: ['Professional', 'Link building included: finding and arranging links is part of your hours.'] },
+  { hours: 20, es: ['Profesional', 'Link building incluido: la búsqueda y la gestión de enlaces entran en tus horas.'], en: ['Professional', 'Link building included: finding and arranging links is part of your hours.'] },
   { hours: 40, es: ['Completo', 'Link building con algunos enlaces de pago al mes, dentro de un presupuesto acordado contigo.'], en: ['Full', 'Link building with a few paid links a month, within a budget agreed with you.'] },
 ]
 export const SEO_LEVELS_NOTE = {

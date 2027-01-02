@@ -32,7 +32,7 @@ const FAQ = [
   ['How much does a website cost?', 'It depends on the number of pages, languages and features such as bookings or a shop. You get the scope and the price in writing after the free audit.'],
   ['Why do quotes differ so much?', 'Because they do not quote the same thing: compare pages, features, included content and after-sales support.'],
   ['Can I pay for a website with Kit Digital?', 'No longer: the Kit Digital application period ended in late October 2025. Details are in the Kit Digital guide.'],
-  ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. Each level is a pack of 10, 25 or 40 hours a month, with link recommendations in Basic and link building in Professional and Full. It starts with a free 20-minute audit.'],
+  ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. Each level is a pack of 10, 20 or 40 hours a month, with link recommendations in Basic and link building in Professional and Full. It starts with a free 20-minute audit.'],
 ]
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.
