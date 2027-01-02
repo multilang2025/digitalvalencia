@@ -12,6 +12,9 @@ export const OWNER = {
   // WhatsApp is a different number from the landline (same one as betranslated.es, checked 2026-12-20).
   whatsapp: '+34 651 309 024',
   whatsappHref: 'https://wa.me/34651309024',
+  // Digital Valencia office hours, same as its Google listing (Mike, 2027-01-02).
+  hours: 'Lunes a viernes, 10:00-18:00',
+  hoursEn: 'Monday to Friday, 10:00-18:00',
   group: 'grupo BeTranslated',
   groupUrl: 'https://betranslated.es/',
 }

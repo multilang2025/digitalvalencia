@@ -79,7 +79,7 @@ export function pageMeta(meta) {
   }
 }
 
-// "Desde" tariff (app/data/pricing.js) as an Offer; `month` for a monthly one. Development tariffs exclude VAT.
+// "Desde" tariff (app/data/pricing.js) as an Offer; `month` for a monthly one. All tariffs exclude VAT.
 export function fromOffer(from, pricingPath, unit) {
   return {
     '@type': 'Offer',
@@ -89,7 +89,8 @@ export function fromOffer(from, pricingPath, unit) {
       '@type': unit ? 'UnitPriceSpecification' : 'PriceSpecification',
       minPrice: from,
       priceCurrency: 'EUR',
-      ...(unit ? { unitCode: 'MON' } : { valueAddedTaxIncluded: false }),
+      valueAddedTaxIncluded: false,
+      ...(unit && { unitCode: 'MON' }),
     },
   }
 }

@@ -62,7 +62,7 @@ export const SERVICES_EN = [
     ],
     faq: [
       ['How long does SEO take to work?', 'A trend usually shows after a few months, depending on competition and the state of the site. The first things you will see are the order of fixes and the monthly report.'],
-      ['How much does SEO cost?', `SEO starts from ${eurEn(SEO_FROM[0])} a month, with levels from ${eurEn(SEO_FROM[1])} and ${eurEn(SEO_FROM[2])} depending on pages, markets and technical work, with the detail on [the price list](/en/pricing/website-cost-valencia/). The scope is set in writing after the free audit, month to month and with no lock-in.`],
+      ['How much does SEO cost?', `SEO starts from ${eurEn(SEO_FROM[0])} a month, with levels from ${eurEn(SEO_FROM[1])} and ${eurEn(SEO_FROM[2])}, excluding VAT, depending on pages, markets and technical work, with the detail on [the price list](/en/pricing/website-cost-valencia/). The scope is set in writing after the free audit, month to month and with no lock-in.`],
       ['Does the SEO service have a lock-in contract?', 'No. The work is month to month and either side can end it with fair notice.'],
       ['How is local SEO different from general SEO?', 'Local SEO works on your [Google Business Profile](/en/guides/seo/google-business-profile/), reviews, local citations and pages by service and area, so you appear when your customer searches near you.'],
       ['Do you also work on visibility in ChatGPT and Google AI?', 'Yes. It is part of the monthly tracking and has its own service: [SEO for AI (GEO)](/en/services/ai-seo-geo/).'],

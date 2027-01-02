@@ -27,7 +27,7 @@ export default function Quote() {
           <h2 style={{ marginTop: 48 }}>What you get when you request a quote</h2>
           <ul>
             <li>A written proposal with the scope, what it includes and what it leaves out.</li>
-            <li>A price based on your project: SEO starts from {eurEn(SEO_FROM[0])} a month and automating a process from {eurEn(DEV_FROM[0].from)}, excluding VAT.</li>
+            <li>A price based on your project: SEO starts from {eurEn(SEO_FROM[0])} a month and automating a process from {eurEn(DEV_FROM[0].from)}, both excluding VAT.</li>
             <li>No lock-in on monthly services.</li>
           </ul>
           <h2 style={{ marginTop: 32 }}>What the free 20-minute audit is</h2>

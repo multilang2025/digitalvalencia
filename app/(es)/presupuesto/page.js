@@ -27,7 +27,7 @@ export default function Presupuesto() {
           <h2 style={{ marginTop: 48 }}>Qué recibes al pedir presupuesto</h2>
           <ul>
             <li>Una propuesta por escrito con el alcance, lo que incluye y lo que queda fuera.</li>
-            <li>Un precio según tu proyecto: el SEO empieza desde {eur(SEO_FROM[0])} al mes y la automatización de un proceso, desde {eur(DEV_FROM[0].from)} sin IVA.</li>
+            <li>Un precio según tu proyecto: el SEO empieza desde {eur(SEO_FROM[0])} al mes y la automatización de un proceso, desde {eur(DEV_FROM[0].from)}, ambos sin IVA.</li>
             <li>Condiciones sin permanencia en los servicios mensuales.</li>
           </ul>
           <h2 style={{ marginTop: 32 }}>Qué es la auditoría gratuita de 20 minutos</h2>

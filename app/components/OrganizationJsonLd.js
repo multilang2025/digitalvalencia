@@ -60,6 +60,7 @@ const graph = (t) => ({
       email: OWNER.email,
       telephone: '+34962022222',
       address: parent.address,
+      openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '10:00', closes: '18:00' },
       areaServed: { '@type': 'City', name: 'Valencia', sameAs: 'https://www.wikidata.org/wiki/Q8818' },
       knowsLanguage: ['es', 'en', 'fr', 'nl'],
       knowsAbout: t.knowsAbout,

@@ -34,6 +34,17 @@ export default function AboutPage({ lang = 'es' }) {
               </div>
             ))}
           </div>
+          <h2 style={{ marginTop: 48 }}>{a.teamTitle}</h2>
+          <p>{a.teamIntro}</p>
+          <ul className="grid" style={{ listStyle: 'none', padding: 0, margin: '24px 0 0', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))' }}>
+            {a.team.map((m) => (
+              <li key={m.photo}>
+                <img src={m.photo} alt={`${m.name}, ${m.role}`} width={640} height={800} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block' }} />
+                <h3 className="title-md" style={{ margin: '12px 0 4px' }}>{m.name}</h3>
+                <p className="small muted" style={{ margin: 0 }}>{m.role}</p>
+              </li>
+            ))}
+          </ul>
           <MergedContent path={a.path} bare />
           <h2 style={{ marginTop: 48 }}>{a.companyTitle}</h2>
           <p>{a.company(OWNER)}</p>

@@ -65,7 +65,7 @@ export const SERVICES = [
     ],
     faq: [
       ['¿Cuánto tarda el SEO en dar resultados?', 'Suele verse una tendencia al cabo de unos meses, según la competencia y el estado de la web. Lo primero que verás es el orden de las correcciones y el informe mensual.'],
-      ['¿Cuánto cuesta el posicionamiento SEO en Valencia?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])} según las páginas, los mercados y el trabajo técnico, con el detalle en [las tarifas](/precios/precio-pagina-web-valencia/). El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
+      ['¿Cuánto cuesta el posicionamiento SEO en Valencia?', `El SEO empieza desde ${eur(SEO_FROM[0])} al mes, con niveles desde ${eur(SEO_FROM[1])} y ${eur(SEO_FROM[2])}, sin IVA, según las páginas, los mercados y el trabajo técnico, con el detalle en [las tarifas](/precios/precio-pagina-web-valencia/). El alcance se fija por escrito después de la auditoría gratuita, mes a mes y sin permanencia.`],
       ['¿El servicio de SEO tiene permanencia?', 'No. El trabajo es mes a mes y cualquiera de las dos partes puede terminarlo avisando con tiempo.'],
       ['¿En qué se diferencia el SEO local del SEO general?', 'El SEO local trabaja la [ficha de Google Business Profile](/guias/seo/google-business-profile/), las reseñas, las citaciones locales y las páginas por servicio y zona, para aparecer cuando tu cliente busca cerca de ti.'],
       ['¿El servicio de SEO incluye la visibilidad en ChatGPT y Google AI?', 'Sí. Es parte del seguimiento mensual y tiene su propio servicio: [SEO para IA (GEO)](/servicios/seo-para-ia-geo/).'],
