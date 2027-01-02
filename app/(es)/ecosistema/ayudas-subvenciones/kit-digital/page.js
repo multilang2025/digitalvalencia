@@ -104,7 +104,7 @@ export default function KitDigital() {
               <p style={{ margin: 0 }}>
                 ¿No sabes qué soluciones digitales te convienen (web, SEO, publicidad, analítica) ni cómo ponerlas en marcha? Aunque no haya bono, puedes avanzar con un <Link href="/servicios/consultoria-transformacion-digital/">plan de digitalización para tu pyme</Link>. Empiezas con una auditoría gratuita y tienes <Link href="/precios/precio-pagina-web-valencia/">precios desde 300 € al mes</Link>.
               </p>
-              <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
+              <Cta href="/presupuesto/?servicio=auditoria" icon={ClipboardCheck}>Auditoría gratuita</Cta>
             </div>
             <BlockArt kind="signal" />
           </div>

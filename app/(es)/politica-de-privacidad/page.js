@@ -49,8 +49,8 @@ export default function Privacidad() {
                   <td>Consentimiento</td>
                 </tr>
                 <tr>
-                  <td>Pides presupuesto con el formulario</td>
-                  <td>Nombre, correo electrónico, empresa (opcional), servicio, presupuesto, plazo e idioma</td>
+                  <td>Pides presupuesto o una auditoría con el formulario</td>
+                  <td>Nombre, correo electrónico, empresa (opcional), servicio, presupuesto, plazo, mensaje (opcional) e idioma</td>
                   <td>Responder a tu solicitud y enviarte un presupuesto</td>
                   <td>Consentimiento</td>
                 </tr>

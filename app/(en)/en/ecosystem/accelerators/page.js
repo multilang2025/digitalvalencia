@@ -99,7 +99,7 @@ export default function AcceleratorsEn() {
               An accelerator gives you method and contacts, and your customers keep searching on Google. With <Link href="/en/guides/seo/local-seo/">local SEO</Link> and a well-kept business profile you show up when people search nearby, and
               {' '}<Link href="/en/pricing/website-cost-valencia/">monthly SEO starts from €300</Link>.
             </p>
-            <Cta href="/en/quote/" icon={ClipboardCheck}>Request a free audit</Cta>
+            <Cta href="/en/quote/?service=auditoria" icon={ClipboardCheck}>Request a free audit</Cta>
           </div>
 
           <h2>Accelerators in Valencia: frequently asked questions</h2>

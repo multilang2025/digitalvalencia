@@ -107,16 +107,16 @@ const COLS = [
 const PROFILES = [
   ['https://www.linkedin.com/in/michaelbastin/', 'LinkedIn'],
   ['https://x.com/mikebastin', 'X'],
-  ['https://www.google.com/maps?cid=5084624758674071823', 'Reseñas de Google'],
+  ['https://www.google.com/maps?cid=2010943646948022945', 'Reseñas de Mike Bastin en Google'],
 ]
 
 const T = {
   es: {
-    home: '/', pitch: 'Agencia SEO en Valencia', text: 'Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.', quote: '/presupuesto/', cta: 'Pide una auditoría gratuita',
+    home: '/', pitch: 'Agencia SEO en Valencia', text: 'Auditoría gratuita de 20 minutos, plan por escrito y sin permanencia.', quote: '/presupuesto/?servicio=auditoria', cta: 'Pide una auditoría gratuita',
     trade: 'Nombre comercial de', settings: 'Configurar cookies', legal: ['/aviso-legal/', 'Aviso legal'], privacy: ['/politica-de-privacidad/', 'Privacidad'], cookies: '/politica-de-cookies/', other: ['/en/', 'English', 'en'],
   },
   en: {
-    home: '/en/', pitch: 'SEO agency in Valencia', text: 'Free 20-minute audit, written plan and no lock-in.', quote: '/en/quote/', cta: 'Book a free audit',
+    home: '/en/', pitch: 'SEO agency in Valencia', text: 'Free 20-minute audit, written plan and no lock-in.', quote: '/en/quote/?service=auditoria', cta: 'Book a free audit',
     trade: 'Trade name of', settings: 'Cookie settings', legal: ['/en/legal-notice/', 'Legal notice'], privacy: ['/en/privacy-policy/', 'Privacy'], cookies: '/en/cookie-policy/', other: ['/', 'Español', 'es'],
   },
 }

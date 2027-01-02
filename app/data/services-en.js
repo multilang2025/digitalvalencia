@@ -14,7 +14,7 @@ export const CASES_EN = [
   },
   {
     name: 'BeTranslated',
-    text: 'Own project: a translation agency with nine domains, each aimed at its own market.',
+    text: 'Own project: a translation agency with ten domains, each aimed at its own market.',
   },
   {
     name: 'ValenciaMove',
@@ -109,7 +109,7 @@ export const SERVICES_EN = [
     ctaService: 'seo',
     ctaLabel: 'Free technical audit',
     cases: [
-      ['BeTranslated', 'Own project: a translation agency with nine domains. Each one has its own sitemap and its own language and country signals, so Google shows the right site in each market.'],
+      ['BeTranslated', 'Own project: a translation agency with ten domains. Each one has its own sitemap and its own language and country signals, so Google shows the right site in each market.'],
       ['Real estate agency in the Dominican Republic', 'Property listings change every week and the website has four languages. The technical work is making each change reach all four versions at once.'],
     ],
   },
@@ -193,7 +193,7 @@ export const SERVICES_EN = [
     ctaService: 'seo',
     ctaLabel: 'Book the free audit',
     cases: [
-      ['BeTranslated', 'Own project: a translation agency with nine domains. Each market has its own keyword research, based on what people search there and not on a translated list.'],
+      ['BeTranslated', 'Own project: a translation agency with ten domains. Each market has its own keyword research, based on what people search there and not on a translated list.'],
       ['Law firm in Valencia', 'Legal content in four languages, with SEO per market and each term chosen with the precision a law firm requires.'],
     ],
   },

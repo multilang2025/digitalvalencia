@@ -81,7 +81,7 @@ export default function ServicePage({ slug, lang = 'es' }) {
     },
     ...(tariff && { offers: fromOffer(tariff[0], u.pricing, tariff[1]) }),
   }
-  const cta = `${u.quote}?${en ? 'service' : 'servicio'}=${s.ctaService}`
+  const cta = `${u.quote}?${en ? 'service' : 'servicio'}=${/audit/i.test(s.ctaLabel) ? 'auditoria' : s.ctaService}`
 
   return (
     <main>

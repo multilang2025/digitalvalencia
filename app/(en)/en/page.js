@@ -5,6 +5,7 @@ import { hreflang } from '../../data/i18n'
 import HeroBackdrop from '../../components/HeroBackdrop'
 import HeroArt from '../../components/HeroArt'
 import Cta from '../../components/Cta'
+import SeoLevels from '../../components/SeoLevels'
 import PainPoints from '../../components/PainPoints'
 import { PAIN_EN } from '../../data/pain-points-en'
 import { SEO_FROM, eurEn } from '../../data/pricing'
@@ -38,7 +39,7 @@ const LENSES = [
 
 const FAQ = [
   ['What is Digital Valencia?', 'Digital Valencia is an SEO and digital marketing agency based in Valencia, Spain. It works with freelancers and small businesses on SEO, SEO for AI, Google Ads, web analytics, web design and automation. Every project is led by Mike Bastin, with more than 20 years in search, and Digital Valencia is a trade name of BeTranslated SL.'],
-  ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month depending on scope. It starts with a free 20-minute audit.'],
+  ['How much does an SEO agency in Valencia cost?', 'Monthly SEO starts from €300 a month, with levels at €600 and €1,200 a month: each level is a pack of 10, 25 or 40 hours. It starts with a free 20-minute audit.'],
   ['What does the monthly SEO service include?', 'A written plan, local, technical and content SEO, and a monthly report with rankings, the AI answers that cite you and the enquiries received.'],
   ['Does monthly SEO have a lock-in contract?', 'No lock-in: either side can end the service with fair notice.'],
   ['Does the service include SEO for ChatGPT and other AI?', 'Yes. Your pages are prepared so that ChatGPT, Perplexity and Google AI Overviews name you, without losing your search positions.'],
@@ -61,7 +62,7 @@ export default function HomeEn() {
               (<Link href="/en/services/seo-valencia/">see the SEO service</Link>). Multilingual work in Spanish, English, French and Dutch.
             </p>
             <div className="row">
-              <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
+              <Cta href="/en/quote/?service=auditoria" icon={ClipboardCheck}>Book a free audit</Cta>
               <Cta href="/en/services/" variant="outline" arrow>See services</Cta>
             </div>
           </div>
@@ -132,15 +133,7 @@ export default function HomeEn() {
       <section className="section section-alt">
         <div className="container">
           <h2>SEO prices: from {eurEn(SEO_FROM[0])} a month</h2>
-          <div className="grid grid-3">
-            {SEO_FROM.map((n) => (
-              <div key={n} className="card">
-                <p className="title-md">From</p>
-                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eurEn(n)}<span className="small muted"> /month</span></p>
-                <p className="small muted" style={{ margin: 0 }}>Written plan, monthly report and no lock-in.</p>
-              </div>
-            ))}
-          </div>
+          <SeoLevels lang="en" />
           <Link href="/en/pricing/website-cost-valencia/" className="btn btn-outline" style={{ marginTop: 24 }}>
             See prices
           </Link>
@@ -171,7 +164,7 @@ export default function HomeEn() {
               <h2>Start with a free audit</h2>
               <p style={{ margin: 0 }}>No commitment: 20 minutes to see where the biggest gains are. Projects are led by Mike Bastin, founder of BeTranslated.</p>
             </div>
-            <Cta href="/en/quote/" variant="outline">Book the free audit</Cta>
+            <Cta href="/en/quote/?service=auditoria" variant="outline">Book the free audit</Cta>
           </div>
         </div>
       </section>

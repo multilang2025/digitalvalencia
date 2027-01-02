@@ -5,6 +5,7 @@ import { CONFIRMATION } from '../../data/quote-email'
 
 const TEMPLATE = 'nuevo_presupuesto_web' // docs/kapso/template-nuevo-presupuesto.json
 const SERVICES = {
+  auditoria: 'Auditoría gratuita', traduccion: 'Traducción',
   seo: 'SEO', web: 'Página web', ads: 'Publicidad', redes: 'Redes sociales', analitica: 'Analítica',
   ia: 'IA y automatización', software: 'Software a medida', odoo: 'Odoo', otro: 'Otro',
 }
@@ -74,7 +75,7 @@ async function sendEmail(payload) {
 
 async function sendEmails(ref, lead) {
   const rows = [['Referencia', ref], ['Nombre', lead.name], ['Correo', lead.email], ['Empresa', lead.company], ['Servicio', lead.service],
-    ['Presupuesto', lead.budget], ['Inicio', lead.timing], ['Idioma', lead.lang]]
+    ['Presupuesto', lead.budget], ['Inicio', lead.timing], ['Mensaje', lead.message || 'Sin indicar'], ['Idioma', lead.lang]]
   await sendEmail({
     to: process.env.NOTIFY_EMAIL || 'hello@digitalvalencia.com',
     reply_to: lead.email,
@@ -126,19 +127,21 @@ export async function POST(request) {
   if (!body || typeof body !== 'object') return reply(400, { ok: false })
   if (body.website) return reply(200, { ok: true }) // honeypot: only bots fill it in
 
-  const budget = Number(body.budget)
+  const audit = body.service === 'auditoria' // the free audit asks for no budget
+  const budget = audit ? null : Number(body.budget)
   const lang = body.lang === 'en' ? 'en' : 'es'
   const lead = {
     name: clean(body.name, 80),
     email: clean(body.email, 120).toLowerCase(),
     company: clean(body.company, 80) || 'Sin indicar',
     service: Object.hasOwn(SERVICES, body.service) ? SERVICES[body.service] : '',
-    budget: budget >= 20000 ? '20.000 € o más' : `${budget} €`,
+    budget: audit ? 'Sin indicar' : budget >= 20000 ? '20.000 € o más' : `${budget} €`,
     timing: clean(body.timing, 40),
+    message: clean(body.message, 2000),
     lang,
   }
   const valid = lead.name && lead.service && lead.timing && body.consent === true &&
-    /^\S+@\S+\.\S+$/.test(lead.email) && budget >= 300 && budget <= 20000
+    /^\S+@\S+\.\S+$/.test(lead.email) && (audit || (budget >= 300 && budget <= 20000))
   if (!valid) return reply(400, { ok: false })
 
   const ip = clientIp(request)
@@ -165,7 +168,7 @@ export async function POST(request) {
       const res = await sb(TABLE, { method: 'POST', prefer: 'return=representation', body: {
         locale: lang, name: lead.name, email: lead.email, company: lead.company === 'Sin indicar' ? null : lead.company,
         service: body.service, budget, timing: lead.timing, consent: true, ip,
-        details: { service_label: lead.service },
+        details: { service_label: lead.service, ...(lead.message && { message: lead.message }) },
       } })
       saved = true
       mirrored = true

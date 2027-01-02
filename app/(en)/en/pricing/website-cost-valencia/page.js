@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../../components/ui'
 import Cta from '../../../../components/Cta'
-import { CardImage, LevelArt } from '../../../../components/PriceArt'
+import SeoLevels from '../../../../components/SeoLevels'
+import { CardImage } from '../../../../components/PriceArt'
 import { ClipboardCheck } from 'lucide-react'
 import { PaintBrush, Translate, SlidersHorizontal, Camera, TreeStructure, UsersThree } from '@phosphor-icons/react/dist/ssr'
 import { SEO_FROM, DEV_FROM, eurEn } from '../../../../data/pricing'
@@ -31,7 +32,7 @@ const FAQ = [
   ['How much does a website cost?', 'It depends on the number of pages, languages and features such as bookings or a shop. You get the scope and the price in writing after the free audit.'],
   ['Why do quotes differ so much?', 'Because they do not quote the same thing: compare pages, features, included content and after-sales support.'],
   ['Can I pay for a website with Kit Digital?', 'No longer: the Kit Digital application period ended in late October 2025. Details are in the Kit Digital guide.'],
-  ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. It starts with a free 20-minute audit.'],
+  ['What does monthly SEO include?', 'A written plan, monthly local, technical and content SEO work, and a monthly report, with no lock-in. Each level is a pack of 10, 25 or 40 hours a month, with link recommendations in Basic and link building in Professional and Full. It starts with a free 20-minute audit.'],
 ]
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.
@@ -55,7 +56,7 @@ export default function PricingEn() {
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Pricing'], ['', 'Website cost']]} />
         <div className="section" style={{ paddingTop: 24 }}>
           <h1>SEO and website prices in Valencia</h1>
-          <AnswerBox updated="December 2026" label="Updated">
+          <AnswerBox updated="January 2027" label="Updated">
             <p>
               Monthly SEO starts <strong className="num">from {eurEn(SEO_FROM[0])} a month</strong>, with levels at
               {' '}<strong className="num">{eurEn(SEO_FROM[1])}</strong> and <strong className="num">{eurEn(SEO_FROM[2])}</strong> a month
@@ -65,16 +66,7 @@ export default function PricingEn() {
           </AnswerBox>
 
           <h2>Monthly SEO: from €300, €600 and €1,200 a month</h2>
-          <div className="grid grid-3">
-            {SEO_FROM.map((n, i) => (
-              <div key={n} className="card">
-                <LevelArt level={i + 1} />
-                <p className="title-md">From</p>
-                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eurEn(n)}<span className="small muted"> /month</span></p>
-                <p className="small muted" style={{ margin: 0 }}>Written plan, monthly report and no lock-in.</p>
-              </div>
-            ))}
-          </div>
+          <SeoLevels lang="en" art />
           <p className="source">The level is set in the free 20-minute audit, based on the scope of your project. <Link href="/en/services/seo-valencia/">See the SEO service</Link>.</p>
         </div>
       </div>

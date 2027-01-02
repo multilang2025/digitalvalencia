@@ -19,7 +19,7 @@ export default function Presupuesto() {
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Pide presupuesto']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Pide presupuesto</h1>
+          <h1>Pide presupuesto o una auditoría gratuita</h1>
           <p className="lead">Tres pasos, dos minutos. Recibes una propuesta a medida, por escrito, para SEO, web, publicidad, analítica o automatización. SEO desde 300 € al mes, sin permanencia.</p>
           <Suspense fallback={null}>
             <QuoteForm />

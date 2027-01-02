@@ -2,7 +2,8 @@ import Link from 'next/link'
 import { Breadcrumbs, JsonLd, AnswerBox, Faq, AuthorBox, ArticleJsonLd, RelatedLinks } from '../../../components/ui'
 import MergedContent from '../../../components/MergedContent'
 import Cta from '../../../components/Cta'
-import { CardImage, LevelArt } from '../../../components/PriceArt'
+import SeoLevels from '../../../components/SeoLevels'
+import { CardImage } from '../../../components/PriceArt'
 import { ClipboardCheck } from 'lucide-react'
 import { PaintBrush, Translate, SlidersHorizontal, Camera, TreeStructure, UsersThree } from '@phosphor-icons/react/dist/ssr'
 import { SEO_FROM, DEV_FROM, eur } from '../../../data/pricing'
@@ -32,7 +33,7 @@ const FAQ = [
   ['¿Cuánto cuesta una página web en Valencia?', 'Depende del número de páginas, los idiomas y las funciones, como reservas o tienda. Recibes el alcance y el presupuesto por escrito después de la auditoría gratuita.'],
   ['¿Por qué hay tanta diferencia de precio entre presupuestos?', 'Porque no se presupuesta lo mismo: compara páginas, funcionalidades, contenidos incluidos y soporte posterior.'],
   ['¿Puedo pagar la web, la tienda online o el SEO con el Kit Digital?', 'Ya no: el plazo para solicitar el Kit Digital terminó a finales de octubre de 2025. Los detalles están en la guía del Kit Digital.'],
-  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Se empieza con una auditoría gratuita de 20 minutos.'],
+  ['¿Qué incluye el SEO mensual?', 'Un plan por escrito, trabajo mensual de SEO local, técnico y de contenidos, y un informe mensual, sin permanencia. Cada nivel es una bolsa de 10, 25 o 40 horas al mes, con recomendaciones de enlaces en el Básico y link building en el Profesional y el Completo. Se empieza con una auditoría gratuita de 20 minutos.'],
 ]
 
 // The three monthly SEO levels shown on the page, attached to the SEO service node.
@@ -55,8 +56,8 @@ export default function PrecioWeb() {
       <div className="container">
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/', 'Inicio'], ['', 'Precios'], ['', 'Precio página web']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Precio de páginas web y SEO en Valencia</h1>
-          <AnswerBox updated="diciembre de 2026">
+          <h1>Precios de SEO y presupuesto de páginas web en Valencia</h1>
+          <AnswerBox updated="enero de 2027">
             <p>
               El SEO mensual empieza <strong className="num">desde {eur(SEO_FROM[0])} al mes</strong>, con niveles de
               {' '}<strong className="num">{eur(SEO_FROM[1])}</strong> y <strong className="num">{eur(SEO_FROM[2])}</strong> al mes
@@ -66,16 +67,7 @@ export default function PrecioWeb() {
           </AnswerBox>
 
           <h2>SEO mensual: desde 300, 600 y 1.200 € al mes</h2>
-          <div className="grid grid-3">
-            {SEO_FROM.map((n, i) => (
-              <div key={n} className="card">
-                <LevelArt level={i + 1} />
-                <p className="title-md">Desde</p>
-                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eur(n)}<span className="small muted"> /mes</span></p>
-                <p className="small muted" style={{ margin: 0 }}>Plan por escrito, informe mensual y sin permanencia.</p>
-              </div>
-            ))}
-          </div>
+          <SeoLevels art />
           <p className="source">El nivel se decide en la auditoría gratuita de 20 minutos, según el alcance de tu proyecto. <Link href="/servicios/seo-valencia/">Ver el servicio de SEO</Link>.</p>
         </div>
       </div>

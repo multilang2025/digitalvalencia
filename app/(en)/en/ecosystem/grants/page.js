@@ -83,7 +83,7 @@ export default function GrantsEn() {
               A project with its diagnosis, goals and budget in order reaches the call with an advantage. Start from a free audit of your website and visibility, and check the{' '}
               <Link href="/en/pricing/website-cost-valencia/">SEO prices from €300 a month</Link> to size the digital part.
             </p>
-            <Cta href="/en/quote/" icon={ClipboardCheck}>Request a free audit</Cta>
+            <Cta href="/en/quote/?service=auditoria" icon={ClipboardCheck}>Request a free audit</Cta>
           </div>
 
           <h2>Digitalisation grants: frequently asked questions</h2>

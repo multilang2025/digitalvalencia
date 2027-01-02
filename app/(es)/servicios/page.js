@@ -71,7 +71,7 @@ export default function Servicios() {
           </div>
           <p style={{ marginTop: 24 }}><Link href="/casos-de-exito/">Todos los casos de éxito</Link></p>
           <div className="row" style={{ marginTop: 24 }}>
-            <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
+            <Cta href="/presupuesto/?servicio=auditoria" icon={ClipboardCheck}>Auditoría gratuita</Cta>
           </div>
         </div>
       </section>

@@ -101,7 +101,7 @@ export default function KitDigitalEn() {
               <p style={{ margin: 0 }}>
                 Not sure which digital solutions suit you (web, SEO, advertising, analytics) or how to put them in place? You start with a free audit, and <Link href="/en/pricing/website-cost-valencia/">prices start from €300 a month</Link>.
               </p>
-              <Cta href="/en/quote/" icon={ClipboardCheck}>Book a free audit</Cta>
+              <Cta href="/en/quote/?service=auditoria" icon={ClipboardCheck}>Book a free audit</Cta>
             </div>
             <BlockArt kind="signal" />
           </div>

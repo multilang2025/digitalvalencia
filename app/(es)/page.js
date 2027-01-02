@@ -8,6 +8,7 @@ import { SERVICES } from '../data/services'
 import { hreflang } from '../data/i18n'
 import HeroArt from '../components/HeroArt'
 import Cta from '../components/Cta'
+import SeoLevels from '../components/SeoLevels'
 import PainPoints from '../components/PainPoints'
 import { PAIN_ES } from '../data/pain-points'
 import { Faq } from '../components/ui'
@@ -46,7 +47,7 @@ const LENSES = [
 
 const FAQ = [
   ['¿Qué es Digital Valencia?', 'Digital Valencia es una agencia SEO y de marketing digital con sede en Valencia (España). Trabaja con autónomos y pymes en SEO, SEO para IA, Google Ads, analítica web, diseño web y automatización. Cada proyecto lo dirige Mike Bastin, con más de 20 años en búsqueda, y Digital Valencia es un nombre comercial de BeTranslated SL.'],
-  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes según el alcance. Se empieza con una auditoría gratuita de 20 minutos.'],
+  ['¿Cuánto cuesta una agencia SEO en Valencia?', 'El SEO mensual empieza desde 300 € al mes, con niveles de 600 € y 1.200 € al mes: cada nivel es una bolsa de 10, 25 o 40 horas. Se empieza con una auditoría gratuita de 20 minutos.'],
   ['¿Qué incluye el servicio de SEO mensual?', 'Un plan por escrito, SEO local, técnico y de contenidos, y un informe mensual con posiciones, respuestas de IA que te citan y consultas recibidas.'],
   ['¿El SEO mensual tiene permanencia?', 'No hay permanencia: cualquiera de las dos partes puede terminar el servicio avisando con tiempo.'],
   ['¿El servicio incluye SEO para ChatGPT y otras IA?', 'Sí. Tus páginas se preparan para que ChatGPT, Perplexity y los AI Overviews de Google te nombren, sin perder tus posiciones en el buscador.'],
@@ -73,7 +74,7 @@ export default function Home() {
               300 € al mes (<Link href="/servicios/seo-valencia/">ver el servicio de SEO</Link>).
             </p>
             <div className="row">
-              <Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>
+              <Cta href="/presupuesto/?servicio=auditoria" icon={ClipboardCheck}>Auditoría gratuita</Cta>
               <Cta href="/servicios/" variant="outline" arrow>Ver servicios</Cta>
             </div>
           </div>
@@ -160,15 +161,7 @@ export default function Home() {
       <section className="section section-alt">
         <div className="container">
           <h2>Precios de SEO: desde {eur(SEO_FROM[0])} al mes</h2>
-          <div className="grid grid-3">
-            {SEO_FROM.map((n) => (
-              <div key={n} className="card">
-                <p className="title-md">Desde</p>
-                <p className="num" style={{ fontSize: 32, lineHeight: '38px', fontWeight: 700, margin: '0 0 8px' }}>{eur(n)}<span className="small muted"> /mes</span></p>
-                <p className="small muted" style={{ margin: 0 }}>Plan por escrito, informe mensual y sin permanencia.</p>
-              </div>
-            ))}
-          </div>
+          <SeoLevels />
           <Link href="/precios/precio-pagina-web-valencia/" className="btn btn-outline" style={{ marginTop: 24 }}>
             Ver precios
           </Link>

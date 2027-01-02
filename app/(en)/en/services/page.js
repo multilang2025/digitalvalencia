@@ -52,7 +52,7 @@ export default function Services() {
             ))}
           </div>
           <div className="row" style={{ marginTop: 24 }}>
-            <Cta href="/en/quote/" icon={ClipboardCheck}>Book the free audit</Cta>
+            <Cta href="/en/quote/?service=auditoria" icon={ClipboardCheck}>Book the free audit</Cta>
           </div>
         </div>
       </section>

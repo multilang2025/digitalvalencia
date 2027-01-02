@@ -83,7 +83,7 @@ export default function ContentPage({ path, crumbs }) {
               {c.modified > c.published && <> · Actualizado el {day(c.modified)}</>}
             </p>
           )}
-          {!post && <div className="row" style={{ margin: '24px 0' }}><Cta href="/presupuesto/" icon={ClipboardCheck}>Auditoría gratuita</Cta>{c.heroLinks.map(([href, label]) => <a key={href} href={href} className="btn btn-outline" rel="noopener noreferrer" target="_blank">{label}</a>)}</div>}
+          {!post && <div className="row" style={{ margin: '24px 0' }}><Cta href="/presupuesto/?servicio=auditoria" icon={ClipboardCheck}>Auditoría gratuita</Cta>{c.heroLinks.map(([href, label]) => <a key={href} href={href} className="btn btn-outline" rel="noopener noreferrer" target="_blank">{label}</a>)}</div>}
           {c.cover && <img src={c.cover} alt="" width="1200" height="630" fetchPriority="high" className="guide-image mig-cover" />}
           {toc.length >= 3 && (
             <details className="mig-toc card">

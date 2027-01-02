@@ -48,7 +48,7 @@ export default function PrivacyPolicy() {
                 </tr>
                 <tr>
                   <td>You request a quote with the form</td>
-                  <td>Name, email, company (optional), service, budget, timing and language</td>
+                  <td>Name, email, company (optional), service, budget, timing, message (optional) and language</td>
                   <td>Answer your request and send you a quote</td>
                   <td>Consent</td>
                 </tr>

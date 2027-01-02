@@ -160,6 +160,12 @@ p { margin: 0 0 var(--g-md); max-width: 70ch; }
 .lang a, .lang span { padding: 6px 8px; border-radius: var(--r-sm); text-decoration: none; color: var(--on-surface-variant); }
 .lang [aria-current] { color: var(--header-fg); background: color-mix(in srgb, var(--header-fg) 12%, transparent); }
 .menu-btn { display: none; }
+/* Small laptops: tighter menu, so the last item stays clear of the language switch */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-header .container { gap: var(--g-md); }
+  .nav { gap: 14px; margin-left: 0; }
+  .nav a { font-size: 14px; white-space: nowrap; }
+}
 /* Phones and tablets: inline nav gives way to the drawer (see Header.js and the Drawer section below) */
 @media (max-width: 1023px) {
   .nav, .lang, .site-header .btn-accent { display: none; }

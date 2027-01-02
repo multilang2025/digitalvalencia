@@ -19,7 +19,7 @@ export default function Quote() {
       <div className="container" style={{ maxWidth: 880 }}>
         <Breadcrumbs path={metadata.alternates.canonical} items={[['/en/', 'Home'], ['', 'Get a quote']]} />
         <div className="section" style={{ paddingTop: 24 }}>
-          <h1>Get a quote</h1>
+          <h1>Get a quote or a free audit</h1>
           <p className="lead">Three steps, two minutes. You get a tailored proposal in writing for SEO, web design, advertising, analytics or automation. SEO from €300 a month, with no lock-in.</p>
           <Suspense fallback={null}>
             <QuoteForm lang="en" />
